@@ -1,0 +1,13 @@
+Verified supporting work for Erdos 64, December 5, 2026. Owner: janusnode. AI assistance: Codex (exact runtime model ID unavailable).
+
+The official submissions are in proofs/ and reductions/ on the separate batch branch. This research folder exposes reusable helpers, rather than claiming a complete proof of the parent problem.
+
+decagon/: NoMaximalTwo + cubicity + girth-ten bounds give at most8 decagons through a2path and16 through anedge. Under explicit UniqueTwo, vertex transitivity makes the number of actual supports through eachvertex uniformly1,2,or3. In the one-support case, exact parent involution exclusion implies that two distinct decagon supports have at mostone joining edge. Fullone-support dyadic conclusion remains open. All76 publictheorems passed axiom audits; fresh strict compilation and independent kernel replay passed.
+
+factor/: CycleFactor gives genuine factor-by-port coordinates from coverage and uniqueness of equal-length cycle supports. FactorMatching specializes to C12 and proves the remaining neighbor is an involutory factor-changing matching, with exact adjacency by the two internal cycle edges or matching. No assertion that the matching itself is a graph automorphism is made. All30 publictheorems passed axiom audits and independent kernel replay.
+
+arithmetic/: Bounded4/5 subset sums, optional closing defect, all66 small-return cases, and the arbitrary-return numerical dyadic gate. All sources compile with standard axioms only. This is the numerical component of the author-posted paper by Jonas Jakob Gebendorfer, Dyadic cycles in cubic dodecagonal-factor graphs: a first-return theorem and the exact finite spectrum, July19,2026, https://www.researchgate.net/publication/410599962_Dyadic_cycles_in_cubic_dodecagonal-factor_graphs_a_first-return_theorem_and_the_exact_finite_spectrum . The graph-to-arithmetic assembly is separate; these arithmetic files alone do not prove Q1.
+
+Pin Lean4.33.1 and Mathlib0df444a360eaa60ab8c11dca51a86af692955474. In a matching Lake project, add the absolute paths of decagon/, factor/, and arithmetic/ to LEAN_PATH before running lake env lean. Build modules in dependency order, supplying -R <folder> and -o <folder>/<module>.olean. Each imports only Mathlib or earlier local supporting modules. The manifest records exact source hashes. There are no sorry/admit/newaxioms/native_decide or trust bypasses in the claimed proofs. Standard axioms are propext, Classical.choice and Quot.sound (some arithmetic lemmas use fewer).
+
+The merged parent geometry is credited to RocketGorilla PR174580. New helper proofs are preserved here under the repository's Apache2.0 license. These files must not be treated as a full Erdos64 or fullone-support proof.

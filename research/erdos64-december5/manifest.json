@@ -1,0 +1,19 @@
+{
+  "session": "2026-12-05 America/Edmonton",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources": {
+    "decagon/DecagonCount.lean": "2aa970500138e9e2f0c2333383ffbdbf1973248678593eb1afaba49f2cfd6bb1",
+    "decagon/DecagonIncidence.lean": "4b8dfadec33eb04940e8f361bddd6aaca19c3cf340e332a0589b20e703597363",
+    "decagon/DecagonConnections.lean": "7fab79e48857b1554a042b0e88e01a1773cb76f1b4c77bc3f5368eb1ac35aab2",
+    "decagon/DecagonAntipode.lean": "6269d5c5c9eb6ebc049b1b1ba628563ba94c984f86b6b4dc3488424145d07158",
+    "decagon/DecagonQ1.lean": "e1381afc4a77514ccd03539a585365c66f28cc29ab014bc86185274f01307695",
+    "factor/CycleFactor.lean": "f1e7655e4b8a504d0414ab7b5d936ecd7699e6d4a4709294adf80b729db11ca6",
+    "factor/FactorMatching.lean": "2635e4eee22d81576f8329762ed8069f1e154423b73bbc2bca898ec46fd294b5",
+    "arithmetic/Bounded45.lean": "05f396e97773cb4fabaacd89c705ff9673007c1569f6ae9ae0acb17544e66a34",
+    "arithmetic/LargeGate.lean": "0f2b3ddce43c03c437e48bdf2b2d2c607f36ab7051ad3c47061c883ed03b4683",
+    "arithmetic/NumericalGate.lean": "f279e7a2ce51992efb792e9ad7d3a8d07785d9e90fe8d2f45d3459e5c72f6f03",
+    "arithmetic/SmallLedger.lean": "5cb7997f831d65260ab69b8f049dd862db6bb2f642834328d8f92ac922f2cf82"
+  },
+  "scope": "supporting results only; general Erdos64 and full Q1 remain open"
+}
