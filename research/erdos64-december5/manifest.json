@@ -13,7 +13,9 @@
     "arithmetic/Bounded45.lean": "05f396e97773cb4fabaacd89c705ff9673007c1569f6ae9ae0acb17544e66a34",
     "arithmetic/LargeGate.lean": "0f2b3ddce43c03c437e48bdf2b2d2c607f36ab7051ad3c47061c883ed03b4683",
     "arithmetic/NumericalGate.lean": "f279e7a2ce51992efb792e9ad7d3a8d07785d9e90fe8d2f45d3459e5c72f6f03",
-    "arithmetic/SmallLedger.lean": "5cb7997f831d65260ab69b8f049dd862db6bb2f642834328d8f92ac922f2cf82"
+    "arithmetic/SmallLedger.lean": "5cb7997f831d65260ab69b8f049dd862db6bb2f642834328d8f92ac922f2cf82",
+    "complete-cases/Q1Public.lean": "471d8e5ae05a650042b1a57a0517af2cb7e84748d94b8db99a6ca2bc72b33aab",
+    "complete-cases/Q2Public.lean": "5b92ba6e4fe4841197cac6a63be02e0bfceb0b197a7d8cafb4e0b847770223da"
   },
-  "scope": "supporting results only; general Erdos64 and full Q1 remain open"
+  "scope": "girth-twelve one- and two-support cases proved; girth-twelve at-least-three case, girth-ten one-support case and general Erdos64 remain open"
 }
