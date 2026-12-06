@@ -15,7 +15,8 @@
     "arithmetic/NumericalGate.lean": "f279e7a2ce51992efb792e9ad7d3a8d07785d9e90fe8d2f45d3459e5c72f6f03",
     "arithmetic/SmallLedger.lean": "5cb7997f831d65260ab69b8f049dd862db6bb2f642834328d8f92ac922f2cf82",
     "complete-cases/Q1Public.lean": "471d8e5ae05a650042b1a57a0517af2cb7e84748d94b8db99a6ca2bc72b33aab",
-    "complete-cases/Q2Public.lean": "5b92ba6e4fe4841197cac6a63be02e0bfceb0b197a7d8cafb4e0b847770223da"
+    "complete-cases/Q2Public.lean": "5b92ba6e4fe4841197cac6a63be02e0bfceb0b197a7d8cafb4e0b847770223da",
+    "complete-cases/UniqueTwoStandalone.lean": "b432a92dab4e6d22b5c8e02ef3dd265f2b7fc8e9d01c3db8155292598154df22"
   },
-  "scope": "girth-twelve one- and two-support cases proved; girth-twelve at-least-three case, girth-ten one-support case and general Erdos64 remain open"
+  "scope": "girth-twelve one-support dyadic, two-support C32, and UniqueTwo/triple-support C32 cases proved; residual girth-twelve triple-support case with failure of UniqueTwo, girth-ten one-support case and general Erdos64 remain open"
 }
