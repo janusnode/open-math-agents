@@ -1,0 +1,3 @@
+'FullTurnCertificate.girth_twelve_of_bipartite_and_four_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

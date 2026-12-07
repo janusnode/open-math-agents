@@ -1,0 +1,2 @@
+'FullTurnCertificate.raw17_compact_ranks_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw17_compact_length_summary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FullTurnCertificate.raw19_chunk_evidence_3074' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw19_chunk_evidence_3117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw19_chunk_evidence_3138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw19_chunk_evidence_3163' depends on axioms: [propext, Classical.choice, Quot.sound]

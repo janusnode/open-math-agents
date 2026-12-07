@@ -1,0 +1,5 @@
+'FullTurnCertificate.compatible_of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.merge_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.fits_univ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.fits_of_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.fits_of_overlapPattern' depends on axioms: [propext, Classical.choice, Quot.sound]

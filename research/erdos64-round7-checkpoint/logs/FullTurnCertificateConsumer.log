@@ -1,0 +1,3 @@
+'FullTurnCertificate.evidence_of_checked_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.extension_edge_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.false_of_checked_actual_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

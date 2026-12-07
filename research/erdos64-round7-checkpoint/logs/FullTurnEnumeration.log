@@ -1,0 +1,3 @@
+'FullTurnCertificate.enumerateStates_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.enumerateContacts_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.unpruned_enumeration_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

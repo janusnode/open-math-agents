@@ -1,0 +1,5 @@
+'FullTurnCertificate.cycle_contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.false_of_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.false_of_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.false_of_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.clean_theta_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

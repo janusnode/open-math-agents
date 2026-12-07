@@ -1,0 +1,3 @@
+'FullTurnCertificate.degreePruneBool_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.oldPathFromValid_isPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.valid_of_oracle' does not depend on any axioms

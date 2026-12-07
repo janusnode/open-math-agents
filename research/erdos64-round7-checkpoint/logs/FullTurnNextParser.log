@@ -1,0 +1,3 @@
+'FullTurnCertificate.next_valid_of_checked_parsed' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.checked_next_exists' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.target_copy_of_checked_next' depends on axioms: [propext, Quot.sound]

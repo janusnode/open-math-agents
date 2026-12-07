@@ -1,0 +1,2 @@
+'ThetaTwoCoverage.turnSupport_of_clean_theta_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaTwoCoverage.all_two_paths_of_clean_theta_two' depends on axioms: [propext, Classical.choice, Quot.sound]

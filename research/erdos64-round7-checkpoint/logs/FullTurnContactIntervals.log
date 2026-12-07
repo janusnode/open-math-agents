@@ -1,0 +1,3 @@
+'FullTurnCertificate.overlapPattern_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.oriented_overlap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.exactContacts_overlapPattern' depends on axioms: [propext, Classical.choice, Quot.sound]

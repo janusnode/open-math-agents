@@ -1,0 +1,5 @@
+'FullTurnCertificate.boundedEdgeRealization' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.patchFaceCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.patchFaces_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.patchFace_missing_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.patchTurn_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]

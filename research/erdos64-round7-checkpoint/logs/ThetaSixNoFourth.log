@@ -1,0 +1,2 @@
+'ThetaSixNoFourth.interval_obstruction' depends on axioms: [propext]
+'ThetaSixNoFourth.fourth_cycle_forces_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'FullTurnCertificate.initial_unpruned_patch_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.initial_triple_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.initialThetaTwo_to_raw_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.initialThetaTwo_excluded_of_seed_closures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

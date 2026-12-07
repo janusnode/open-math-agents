@@ -1,0 +1,3 @@
+'FullTurnCertificate.partial_degree_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.old_path_agrees_with_cycle_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.short_arc_metric_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]

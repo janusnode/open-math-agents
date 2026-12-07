@@ -1,0 +1,4 @@
+'FullTurnCertificate.exists_exactContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.realize_injective' does not depend on any axioms
+'FullTurnCertificate.extend_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.mem_old_cycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

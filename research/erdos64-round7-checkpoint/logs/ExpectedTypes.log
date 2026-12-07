@@ -1,0 +1,3 @@
+'FullTurnFinalAudit.expected_statement_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnFinalAudit.coverage_alias_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnFinalAudit.clean_theta_alias_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

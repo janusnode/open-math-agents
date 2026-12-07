@@ -1,0 +1,3 @@
+'FullTurnCertificate.mem_rootedOverlapPatterns' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.mem_anchoredOverlapPatterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rootedOverlapPatterns_length' depends on axioms: [propext]

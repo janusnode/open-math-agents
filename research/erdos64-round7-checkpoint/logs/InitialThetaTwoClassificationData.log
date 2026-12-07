@@ -1,0 +1,3 @@
+'FullTurnCertificate.initialC_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.initialD2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.initialD6_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

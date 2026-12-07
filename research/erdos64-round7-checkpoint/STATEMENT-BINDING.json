@@ -1,0 +1,8 @@
+{
+  "status": "Exact published H2 statement matches the proved native statement",
+  "normalized_statement_sha256": "0efac308b7cef93448bb28907becdc1ee02663733cdc4e938c4f3c85954f7539",
+  "native_source_modules": 806,
+  "all_modules_strict_pass": true,
+  "whole_theta2_checked": true,
+  "whole_erdos64_proved": false
+}

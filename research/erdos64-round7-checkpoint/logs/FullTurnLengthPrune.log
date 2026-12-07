@@ -1,0 +1,2 @@
+'FullTurnCertificate.lengthPruneBool_of_metricPruneBool' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.extensionPruneBool_lengthFirst' depends on axioms: [propext, Classical.choice, Quot.sound]

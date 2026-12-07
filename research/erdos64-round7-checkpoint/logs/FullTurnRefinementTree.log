@@ -1,0 +1,3 @@
+'FullTurnCertificate.assignmentEqBool_sound' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.child_of_checked_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.success_of_foldlM_mem' depends on axioms: [propext]

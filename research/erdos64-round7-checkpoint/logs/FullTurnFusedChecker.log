@@ -1,0 +1,3 @@
+'FullTurnCertificate.checkStates_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.checkStates_flatMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.checkEnumeration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

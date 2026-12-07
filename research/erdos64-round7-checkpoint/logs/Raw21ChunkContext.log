@@ -1,0 +1,2 @@
+'FullTurnCertificate.raw21_chunk_plan_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw21_chunk_plan_faces' depends on axioms: [propext, Classical.choice, Quot.sound]

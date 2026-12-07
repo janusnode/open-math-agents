@@ -1,0 +1,2 @@
+'FullTurnCertificate.copyOfLabelMap' does not depend on any axioms
+'FullTurnCertificate.nextPatchCopy' depends on axioms: [propext, Quot.sound]

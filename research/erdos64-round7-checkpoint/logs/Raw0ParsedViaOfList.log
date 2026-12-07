@@ -1,0 +1,2 @@
+'FullTurnCertificate.raw0_hop_chars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw0_hop_values' depends on axioms: [propext, Classical.choice, Quot.sound]

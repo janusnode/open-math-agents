@@ -1,0 +1,226 @@
+FullTurnFinalAudit.expanded_polymorphic_redundancy.{u_1} {V : Type u_1} [Fintype.{u_1} V] {G : SimpleGraph.{u_1} V}
+  [DecidableRel.{u_1 + 1, u_1 + 1} (Adj.{u_1} G)] (hdeg : ∀ (v : V), Eq.{1} (degree.{u_1} G v) 3)
+  (hmin : ∀ (v : V) (q : Walk.{u_1} G v v), Walk.IsCycle.{u_1} q → LE.le.{0} 12 (Walk.length.{u_1} q))
+  (hbip : IsBipartite.{u_1} G) (h16 : ¬IsContained.{0, u_1} (cycleGraph 16) G)
+  (hcover :
+    ∀ (x v y : V),
+      Adj.{u_1} G x v →
+        Adj.{u_1} G v y → Ne.{u_1 + 1} x y → ∃ E, Eq.{u_1 + 1} (E 0) x ∧ Eq.{u_1 + 1} (E 1) v ∧ Eq.{u_1 + 1} (E 2) y)
+  (htheta :
+    ∃ A B,
+      (∀ (i : Fin 12), Membership.mem.{u_1, u_1} (Set.range.{u_1, 1} ⇑B) (A i) ↔ LE.le.{0} (↑i) 2) ∧
+        ∀ (i : Fin 12), LE.le.{0} (↑i) 2 → Eq.{u_1 + 1} (A i) (B i)) :
+  (∃ A B,
+      (∀ (i : Fin 12), Membership.mem.{u_1, u_1} (Set.range.{u_1, 1} ⇑B) (A i) ↔ LE.le.{0} (↑i) 3) ∧
+        ∀ (i : Fin 12), LE.le.{0} (↑i) 3 → Eq.{u_1 + 1} (A i) (B i)) ∨
+    (∃ A B,
+        (∀ (i : Fin 12), Membership.mem.{u_1, u_1} (Set.range.{u_1, 1} ⇑B) (A i) ↔ LE.le.{0} (↑i) 5) ∧
+          ∀ (i : Fin 12), LE.le.{0} (↑i) 5 → Eq.{u_1 + 1} (A i) (B i)) ∨
+      IsContained.{0, u_1} (cycleGraph 32) G
+FullTurnFinalAudit.expanded_coverage_graph_statement (V : Type) (G : SimpleGraph V) [Fintype V]
+  [@DecidableRel V V (@Adj V G)] :
+  (∀ (v : V),
+      @Eq Nat
+        (@degree V G v
+          (@Subtype.fintype V (@Membership.mem V (Set V) (@Set.instMembership V) (@neighborSet V G v))
+            (fun a => @neighborSet.memDecidable V G v inst✝ a) inst✝¹))
+        (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) →
+    @IsBipartite V G →
+      Not
+          (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) V
+            (cycleGraph (@OfNat.ofNat Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) G) →
+        Not
+            (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) V
+              (cycleGraph (@OfNat.ofNat Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) G) →
+          Not
+              (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) V
+                (cycleGraph (@OfNat.ofNat Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) G) →
+            Not
+                (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) V
+                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) G) →
+              Not
+                  (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) V
+                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) G) →
+                (∀ (x v y : V),
+                    @Adj V G x v →
+                      @Adj V G v y →
+                        @Ne V x y →
+                          ∃ E,
+                            And
+                              (@Eq V
+                                (@DFunLike.coe
+                                  (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                  (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  E
+                                  (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    (nat_lit 0)
+                                    (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                      (nat_lit 0))))
+                                x)
+                              (And
+                                (@Eq V
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    E
+                                    (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (nat_lit 1)
+                                      (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                        (nat_lit 1))))
+                                  v)
+                                (@Eq V
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    E
+                                    (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (nat_lit 2)
+                                      (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                        (nat_lit 2))))
+                                  y))) →
+                  (∃ A B,
+                      And
+                        (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                          Iff
+                            (@Membership.mem V (Set V) (@Set.instMembership V)
+                              (@Set.range V (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                (@DFunLike.coe
+                                  (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                  (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  B))
+                              (@DFunLike.coe
+                                (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                A i))
+                            (@LE.le Nat instLENat
+                              (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                              (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                        (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                          @LE.le Nat instLENat (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                              (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+                            @Eq V
+                              (@DFunLike.coe
+                                (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                A i)
+                              (@DFunLike.coe
+                                (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                B i))) →
+                    Not
+                        (∃ A B,
+                          And
+                            (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                              Iff
+                                (@Membership.mem V (Set V) (@Set.instMembership V)
+                                  (@Set.range V (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    (@DFunLike.coe
+                                      (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                      (@Copy.instFunLike
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      B))
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    A i))
+                                (@LE.le Nat instLENat
+                                  (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                                  (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                            (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                              @LE.le Nat instLENat
+                                  (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                                  (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+                                @Eq V
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    A i)
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    B i))) →
+                      Not
+                          (∃ A B,
+                            And
+                              (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                                Iff
+                                  (@Membership.mem V (Set V) (@Set.instMembership V)
+                                    (@Set.range V (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (@DFunLike.coe
+                                        (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                        (@Copy.instFunLike
+                                          (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                        B))
+                                    (@DFunLike.coe
+                                      (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                      (@Copy.instFunLike
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      A i))
+                                  (@LE.le Nat instLENat
+                                    (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                                    (@OfNat.ofNat Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))))
+                              (∀ (i : Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))),
+                                @LE.le Nat instLENat
+                                    (@Fin.val (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) i)
+                                    (@OfNat.ofNat Nat (nat_lit 5) (instOfNatNat (nat_lit 5))) →
+                                  @Eq V
+                                    (@DFunLike.coe
+                                      (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                      (@Copy.instFunLike
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      A i)
+                                    (@DFunLike.coe
+                                      (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                      (@Copy.instFunLike
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                      B i))) →
+                        @IsContained (Fin (@OfNat.ofNat Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) V
+                          (cycleGraph (@OfNat.ofNat Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) G
+'FullTurnFinalAudit.expanded_coverage_graph_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnFinalAudit.expanded_polymorphic_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnFinalAudit.expanded_vertex_transitive_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]

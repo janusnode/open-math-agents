@@ -1,0 +1,6 @@
+'FullTurnCertificate.theta_two_redundancy_from_checked_stages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullTurnCertificate.vertex_transitive_theta_two_redundancy_from_checked_stages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

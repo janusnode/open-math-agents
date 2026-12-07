@@ -1,0 +1,3 @@
+'FullTurnCertificate.refinementEvidence_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.refinementEvidence_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transition_of_lengthEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,151 @@
+structure FullTurnCertificate.AvoidsWitnesses.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] : Prop
+number of parameters: 4
+fields:
+  FullTurnCertificate.AvoidsWitnesses.degree : ∀ (v : V), G.degree v ≤ 3
+  FullTurnCertificate.AvoidsWitnesses.girth : ∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length
+  FullTurnCertificate.AvoidsWitnesses.bipartite : G.IsBipartite
+  FullTurnCertificate.AvoidsWitnesses.no16 : ¬cycleGraph 16 ⊑ G
+  FullTurnCertificate.AvoidsWitnesses.no32 : ¬cycleGraph 32 ⊑ G
+  FullTurnCertificate.AvoidsWitnesses.noTheta3 : ¬DodecagonTheta.CleanTheta G 3
+  FullTurnCertificate.AvoidsWitnesses.noTheta5 : ¬DodecagonTheta.CleanTheta G 5
+constructor:
+  FullTurnCertificate.AvoidsWitnesses.mk.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} [DecidableRel G.Adj]
+    (degree : ∀ (v : V), G.degree v ≤ 3) (girth : ∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length)
+    (bipartite : G.IsBipartite) (no16 : ¬cycleGraph 16 ⊑ G) (no32 : ¬cycleGraph 32 ⊑ G)
+    (noTheta3 : ¬DodecagonTheta.CleanTheta G 3) (noTheta5 : ¬DodecagonTheta.CleanTheta G 5) : AvoidsWitnesses G
+def FullTurnCertificate.FullTurnCoverage.{u_1} : {V : Type u_1} → SimpleGraph V → Prop :=
+fun {V} G => ∀ (x v y : V), G.Adj x v → G.Adj v y → x ≠ y → ∃ E, E 0 = x ∧ E 1 = v ∧ E 2 = y
+def FullTurnCertificate.LengthSummaryValid.{u_1} : {U : Type u_1} →
+  (U → U → Option (List U)) → (U → U → Option ℕ) → Prop :=
+fun {U} oracle lengths => ∀ (u v : U) (d : ℕ), lengths u v = some d → ∃ p, oracle u v = some p ∧ p.length - 1 = d
+def FullTurnCertificate.SupportPlanValid : {n : ℕ} → Finset (Fin n) → List (RefinementFace n) → Prop :=
+fun {n} S x => List.brecOn (motive := fun x => Finset (Fin n) → Prop) x SupportPlanValid._f S
+def FullTurnCertificate.RefinementEvidence : {n : ℕ} →
+  List (ℕ × ℕ) →
+    List NextTarget →
+      (PartialState (Fin n) → Bool) → Finset (Fin n) → List (RefinementFace n) → AssignmentTree n → Prop :=
+fun {n} edges targets prune S faces tree =>
+  ∀ (contact : Fin 12 → Option (Fin n)),
+    (∀ (S : Finset (Fin n)) (m : Fin 12 → Option (Fin n)), Fits contact S m → prune (S, m) = true) →
+      (∀ F ∈ faces, Injective F.face) →
+        (∀ F ∈ faces, ∃ p, ∀ (i j : Fin 12), contact i = some (F.face j) ↔ OverlapRel p i j) →
+          SupportPlanValid S faces →
+            Fits contact S tree.assignment → LeafEvidence (extensionEdges edges (cycleLabel contact)) targets
+@rawPatch_transition_of_lengthEvidence_expanded : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : @DecidableRel V V (@Adj V G)],
+  (∀ (v : V),
+      @LE.le Nat instLENat
+        (@degree V G v
+          (@Subtype.fintype V (@Membership.mem V (Set V) (@Set.instMembership V) (@neighborSet V G v))
+            (fun a => @neighborSet.memDecidable V G v inst_1 a) inst))
+        (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) →
+    (∀ (v : V) (walk : @Walk V G v v),
+        @Walk.IsCycle V G v walk →
+          @LE.le Nat instLENat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+            (@Walk.length V G v v walk)) →
+      @IsBipartite V G →
+        Not
+            (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) V
+              (cycleGraph (@OfNat.ofNat Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) G) →
+          Not
+              (@IsContained (Fin (@OfNat.ofNat Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) V
+                (cycleGraph (@OfNat.ofNat Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) G) →
+            Not (@DodecagonTheta.CleanTheta V G (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) →
+              Not (@DodecagonTheta.CleanTheta V G (@OfNat.ofNat Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))) →
+                (∀ (x v y : V),
+                    @Adj V G x v →
+                      @Adj V G v y →
+                        @Ne V x y →
+                          ∃ E,
+                            And
+                              (@Eq V
+                                (@DFunLike.coe
+                                  (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                  (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                  E
+                                  (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    (nat_lit 0)
+                                    (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                      (nat_lit 0))))
+                                x)
+                              (And
+                                (@Eq V
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    E
+                                    (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (nat_lit 1)
+                                      (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                        (nat_lit 1))))
+                                  v)
+                                (@Eq V
+                                  (@DFunLike.coe
+                                    (@Copy (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) (fun x => V)
+                                    (@Copy.instFunLike (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      V (cycleGraph (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                                    E
+                                    (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (nat_lit 2)
+                                      (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) ⋯
+                                        (nat_lit 2))))
+                                  y))) →
+                  ∀ (p : RawPatchData) (hp : PatchPositive p)
+                    (neighbors : Fin p.target.vertexCount → Finset (Fin p.target.vertexCount))
+                    (oracle :
+                      Fin p.target.vertexCount → Fin p.target.vertexCount → Option (List (Fin p.target.vertexCount)))
+                    (lengths : Fin p.target.vertexCount → Fin p.target.vertexCount → Option Nat),
+                    @neighborHintsValid (Fin p.target.vertexCount) (natEdgeGraph p.target.vertexCount p.target.edges)
+                        neighbors →
+                      @OracleValid (Fin p.target.vertexCount) (natEdgeGraph p.target.vertexCount p.target.edges)
+                          oracle →
+                        @LengthSummaryValid (Fin p.target.vertexCount) oracle lengths →
+                          ∀ (targets : List NextTarget) (S : Finset (Fin p.target.vertexCount))
+                            (faces : List (RefinementFace p.target.vertexCount))
+                            (tree : AssignmentTree p.target.vertexCount),
+                            @Eq (Finset (Fin p.target.vertexCount)) S
+                                (@assignmentSupport (Fin p.target.vertexCount) (instDecidableEqFin p.target.vertexCount)
+                                  (Fin.fintype p.target.vertexCount) (patchRootAssignment p hp)) →
+                              @Eq
+                                  (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) →
+                                    Option (Fin p.target.vertexCount))
+                                  (@AssignmentTree.assignment p.target.vertexCount tree) (patchRootAssignment p hp) →
+                                @SupportPlanValid p.target.vertexCount S faces →
+                                  @Eq
+                                      (List
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) →
+                                          Fin p.target.vertexCount))
+                                      (@List.map (RefinementFace p.target.vertexCount)
+                                        (Fin (@OfNat.ofNat Nat (nat_lit 12) (instOfNatNat (nat_lit 12))) →
+                                          Fin p.target.vertexCount)
+                                        (@RefinementFace.face p.target.vertexCount) faces)
+                                      (patchFaceFunctions p hp) →
+                                    @RefinementEvidence p.target.vertexCount p.target.edges targets
+                                        (@lengthDegreePrune (Fin p.target.vertexCount)
+                                          (instDecidableEqFin p.target.vertexCount) neighbors lengths)
+                                        S faces tree →
+                                      ∀
+                                        (f :
+                                          @Copy (Fin p.target.vertexCount) V
+                                            (natEdgeGraph p.target.vertexCount p.target.edges) G),
+                                        ∃ index target,
+                                          And
+                                            (@Eq (Option NextTarget)
+                                              (@getElem? (List NextTarget) Nat NextTarget
+                                                (fun as i => @LT.lt Nat instLTNat i (@List.length NextTarget as))
+                                                (@List.instGetElem?NatLtLength NextTarget) targets index)
+                                              (@some NextTarget target))
+                                            (@IsContained (Fin target.vertexCount) V
+                                              (natEdgeGraph target.vertexCount target.edges) G)
+'FullTurnCertificate.rawPatch_transition_of_lengthEvidence_expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

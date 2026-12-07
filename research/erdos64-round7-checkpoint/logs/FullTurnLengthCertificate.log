@@ -1,0 +1,6 @@
+'FullTurnCertificate.lengthDegreePrune_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw_contact_mem_lengthEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transitionWith_of_lengthChecked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullTurnCertificate.rawPatch_transitionWith_of_lengthFolded' depends on axioms: [propext, Classical.choice, Quot.sound]

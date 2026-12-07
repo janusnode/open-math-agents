@@ -1,0 +1,3 @@
+'FullTurnCertificate.raw_contact_mem_enumerationWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transitionWith_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_excludedWith_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FullTurnCertificate.false_of_valid_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.valid_of_checked_parsed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.false_of_checked_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
