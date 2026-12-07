@@ -1,0 +1,13 @@
+{
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checker_commit": "5b4bee70a075a4f1dba88a9b869aadbfa67777b7",
+  "metadata_source_commit": "5f807ac62f4f8ab6ca9b10b264741ec5f28dfd77",
+  "metadata_reused_after_429": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

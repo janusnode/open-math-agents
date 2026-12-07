@@ -1,0 +1,63 @@
+--- round5-original
++++ round6-without-exact-helpers
+@@ -7,14 +7,20 @@
+ H1 is the direct unique-dodecagon-factor theorem, and H2 is the direct C32
+ closure for exactly two dodecagon supports through every vertex. H4 closes the
+ triple-support case when a two-edge path determines its dodecagon support.
+-H3 retains every original parent premise and assumes three distinct supports
+-through one vertex together with failure of that two-path uniqueness property.
++H3 retains every original global premise, triple witness, and failure of
++two-path uniqueness. Its new structural premise leaves full ordered two-path
++C12 coverage or a clean five-edge overlap. A missing-coverage graph with a
++triple instead forces theta5 or an actual C32; the latter closes it. Both
++remaining regimes are open. The nested theta reduction is folded here so
++all reductions depend only on already merged parents. The reusable theta2
++lemma also proves full coverage and four distinct supports per vertex.
+ Vertex transitivity supplies two supports everywhere when uniqueness fails;
+ in the absence of a triple, those two exhaust all supports.
+ The original parent geometry and attribution are retained from merged PR #174580.
+ The q1 arithmetic mechanism is attributed to Jonas Jakob Gebendorfer's
+ first-return theorem and numerical ledger in the separate H1 proof.
+ -/
++
+ 
+ namespace OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2
+ 
+@@ -51,7 +57,7 @@
+     cycleGraph 32 ⊑ G
+ 
+ 
+-/-- The original girth-twelve branch with a triple and repeated two-path overlap. -/
++/-- All original open-case premises, with the proved coverage-or-theta5 normal form. -/
+ def H3 : Prop :=
+   ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],
+     G.Connected →
+@@ -87,6 +93,11 @@
+       Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →
+     (¬ ∀ c d : (cycleGraph 12).Copy G,
+       c 0 = d 0 → c 1 = d 1 → c 2 = d 2 → Set.range c = Set.range d) →
++    ((∀ u v w, G.Adj u v → G.Adj v w → u≠w →
++        ∃ C : (cycleGraph 12).Copy G, C 0=u ∧ C 1=v ∧ C 2=w) ∨
++      ∃ A B : (cycleGraph 12).Copy G,
++        (∀ i : Fin 12, A i ∈ Set.range B ↔ i.val≤5) ∧
++        (∀ i : Fin 12, i.val≤5 → A i=B i)) →
+     ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G
+ 
+ /-- Three supports force C32 when every two-edge path determines its support. -/
+@@ -157,8 +168,15 @@
+           c 0 = d 0 → c 1 = d 1 → c 2 = d 2 → Set.range c = Set.range d
+       · have hc32 := hq4 V G hdeg hbip h4 h6 h8 h10 hpath htrans htriple
+         exact ⟨5, by decide, by simpa using hc32⟩
+-      · exact hthree V G hconn hbridge hdeg htrans hbip hodd h4 h6 h8 h10 h12 h16 hcover
++      · have hfinish := hthree V G hconn hbridge hdeg htrans hbip hodd h4 h6 h8 h10 h12 h16 hcover
+           hcollar hoverlap heven hsize hpow hprime hinvol htriple hpath
++        by_cases hall : ∀ u v w, G.Adj u v → G.Adj v w → u≠w →
++            ∃ C : (cycleGraph 12).Copy G, C 0=u ∧ C 1=v ∧ C 2=w
++        · exact hfinish (Or.inl hall)
++        · rcases ThetaTripleMissingInline.triple_missing_data G hdeg htrans hbip h4 h6 h8 h10
++              htriple hall with hfive | hc32
++          · exact hfinish (Or.inr hfive)
++          · exact ⟨5,by decide,by simpa using hc32⟩
+     · have htwo : ∀ y : V, ∃ a b : (cycleGraph 12).Copy G,
+           y ∈ Set.range a ∧ y ∈ Set.range b ∧ Set.range a ≠ Set.range b ∧
+           ∀ e : (cycleGraph 12).Copy G, y ∈ Set.range e →

@@ -1,0 +1,12 @@
+Checked initial theta2 patch and normalization
+=============================================
+
+InitialThetaTwoPatch.lean strictly compiles at Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474 and FormalConjectures9097e2f90e66d2f6244209cb1c07f7120d17ec53. All printed axioms are standard propext, Classical.choice and Quot.sound.
+
+initialThetaTwo_copy proves that every finite cubic graph of girth at least12 with an actual clean theta2 contains the displayed22-vertex graph: A has labels0..11, B has labels0,1,2,12..20, and the actual third neighbor of vertex1 has label21. Injectivity proves that21 is outside BOTH faces; no fresh-neighbor premise is assumed. Extra ambient edges are allowed.
+
+initialThetaTwo_normalized additionally assumes full ordered two-path C12 coverage. It supplies an actual patch copy f and actual C12 C with C0=f0, C1=f1, C2=f21, and C11=f11. A finite checked arm-swap self-copy justifies the last normalization when the unnormalized other neighbor was20. No other cycle contact is restricted. No bipartiteness, vertex transitivity, noC16, noC32, theta3/5 exclusion or order premise is used in this helper.
+
+The separate expanded statement audit spells out CleanTheta and FullTurnCoverage and checks the exact25 directed edge entries (including the two duplicate shared edges), plus involutivity of the arm swap. INITIAL-REPLAY.json records fresh rebuilds of ThetaTwoCoverage, this module and its audit against the already independently rebuilt immutable bridge dependencies. DEPENDENCY-REPLAY.json is the exact consumed dependency receipt; no compiled object is part of the portable source packet.
+
+This is a starting-patch lemma, NOT the complete theta2 finite-redundancy theorem or Erdős64. The complete branch computation and its composition remain separate obligations.

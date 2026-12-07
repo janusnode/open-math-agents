@@ -1,0 +1,12 @@
+Checked raw-patch universal exact-contact bridge
+===============================================
+
+patchFaceFunctions turns checked positive raw patch faces into actual finite C12 functions. patchFaceFunctions_injective proves each one is injective; patchFaceFunctions_cover proves the processed old supports cover every old label. patchRootAssignment records only the selected ordered turn at cycle positions0/1/2.
+
+rawPatch_extend_at_turn works for any actual copy f of a positive finite raw patch in an arbitrary finite ambient graph with degree<=3, girth>=12, full ordered two-path C12 coverage, noC16 and no clean theta3/5. It produces an actual new C12 E, the complete ExactContacts map against ALL old labels, its Fits root invariant, and a complete oriented pattern with every named face. There is no extra freshness, shortest-path, noC32, vertex-transitivity or bipartiteness assumption.
+
+The separate statement audit proves rawPatch_unpruned_extension: an actual exact contact occurs in the unconditional complete baseline enumerator. It makes no closed finite computation or runtime claim. PatchPositive's named faces ALONE cover every old label here, so this bridge applies to the post-initial raw seed/continuation patches. The original22-label A/B+pendant patch is handled separately by initial-enumeration, whose theorem uses faces OR forced pendant21.
+
+Strict source compilation passed. A coherent fresh22-module backend replay rebuilt the immutable BASELINE bridge and backend, then both new modules, with warningAsError and only newly owned outputs+Mathlib on the dependency path. BACKEND-FRESH-REPLAY.json binds all source/log hashes, pins, exit codes and transitive standard axioms. Only propext, Classical.choice and Quot.sound occur. The optimized FAST enumerator/consumer is a separate later checkpoint and must not be silently mixed into this baseline replay.
+
+Pins: Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474, FormalConjectures9097e2f90e66d2f6244209cb1c07f7120d17ec53. This universal bridge is NOT the complete theta2 redundancy theorem or Erdős64. Concrete hint/oracle validity, complete ordered branch checks, target closure and initial-to-seed composition are separate obligations.

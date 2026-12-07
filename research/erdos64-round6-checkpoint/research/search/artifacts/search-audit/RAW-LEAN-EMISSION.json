@@ -1,0 +1,91 @@
+{
+  "status": "Ground Lean checks emitted; compile logs determine checked status",
+  "catalog_source_bytes": 48491,
+  "next_checks_source_bytes": 2586,
+  "next_cases": [
+    {
+      "source": 0,
+      "contact": "B0KJ.......T",
+      "target": 8,
+      "code": "N80123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabghijklm"
+    },
+    {
+      "source": 1,
+      "contact": "B0KJ.......A",
+      "target": 9,
+      "code": "N90123456789ABCDEFGHIJKLMNOPQRSTUVWXYZafghijkl"
+    },
+    {
+      "source": 3,
+      "contact": "B0K........A",
+      "target": 10,
+      "code": "NA0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZaefghijkl"
+    },
+    {
+      "source": 5,
+      "contact": "B0KJ........",
+      "target": 11,
+      "code": "NB0123456789ABCDEFGHIJKLMNOPUVWXYZab"
+    },
+    {
+      "source": 5,
+      "contact": "B0KJ.......A",
+      "target": 12,
+      "code": "NC0123456789ABCDEFGHIJKLMNOPUVWXYZa"
+    },
+    {
+      "source": 7,
+      "contact": "B0KJ.......A",
+      "target": 13,
+      "code": "ND0123456789ABCDEFGHIJKLMNOPQRSTYZabcde"
+    },
+    {
+      "source": 9,
+      "contact": "32CD.......4",
+      "target": 14,
+      "code": "NE0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghmnopqrs"
+    },
+    {
+      "source": 11,
+      "contact": "32CD.......4",
+      "target": 15,
+      "code": "NF0123456789ABCDEFGHIJKLMNOPQRSTUVWXcdefghi"
+    },
+    {
+      "source": 12,
+      "contact": "32CD........",
+      "target": 16,
+      "code": "NG0123456789ABCDEFGHIJKLMNOPQRSTUVWbcdefghi"
+    },
+    {
+      "source": 12,
+      "contact": "32CD.......4",
+      "target": 17,
+      "code": "NH0123456789ABCDEFGHIJKLMNOPQRSTUVWbcdefgh"
+    },
+    {
+      "source": 13,
+      "contact": "32CD.......4",
+      "target": 18,
+      "code": "NI0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZafghijkl"
+    },
+    {
+      "source": 15,
+      "contact": "54ed.......6",
+      "target": 19,
+      "code": "NJ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdejklmnop"
+    },
+    {
+      "source": 16,
+      "contact": "9AWV.......8",
+      "target": 20,
+      "code": "NK0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdejklmnop"
+    },
+    {
+      "source": 18,
+      "contact": "MLQR.......N",
+      "target": 21,
+      "code": "NL0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghmnopqrs"
+    }
+  ]
+}

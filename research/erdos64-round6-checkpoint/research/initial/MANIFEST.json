@@ -1,0 +1,45 @@
+{
+  "status": "checked initial embedding and normalization only; finite theta2 closure unfinished",
+  "files": {
+    "InitialThetaTwoPatch.lean": {
+      "bytes": 12766,
+      "sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1"
+    },
+    "InitialThetaTwoStatementAudit.lean": {
+      "bytes": 1239,
+      "sha256": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6"
+    },
+    "compile_initial.py": {
+      "bytes": 902,
+      "sha256": "dde362ed3da561044494337c921fb82a8bd23520214b11a7006c4e00555f63aa"
+    },
+    "replay_initial.py": {
+      "bytes": 2876,
+      "sha256": "a45818d16c5ba5c58bbb6e6df5614124847fa70bf6b18d4c570c654b1d68f13c"
+    },
+    "INITIAL-REPLAY.json": {
+      "bytes": 6308,
+      "sha256": "151e319d75b7ee32302730d1bc0ec53dd68ce84add99e33f647253c16f6cee21"
+    },
+    "DEPENDENCY-REPLAY.json": {
+      "bytes": 8853,
+      "sha256": "81755dcb37d02a2d5932703395d0970df0342671d2121882b69f59e11c94f83e"
+    },
+    "InitialThetaTwoPatch.log": {
+      "bytes": 317,
+      "sha256": "0a2e341693db4a13ed1585bf0fbc5261f471cf7780e9de28d3393681906951ea"
+    },
+    "InitialThetaTwoStatementAudit.log": {
+      "bytes": 108,
+      "sha256": "414efe014bc728c8a6e3091e0156577209de128529e0ffdd468602ff464e3ab1"
+    },
+    "ThetaTwoCoverage.log": {
+      "bytes": 220,
+      "sha256": "5ea096920fdc21a66d190e8c22ef4192492d7fe451e9e949d51ef73513c2f030"
+    },
+    "RESULT.txt": {
+      "bytes": 1813,
+      "sha256": "84d8367fdd3d41ffea72560951225892317a984a53e041e64b4a5527a4bc78d3"
+    }
+  }
+}

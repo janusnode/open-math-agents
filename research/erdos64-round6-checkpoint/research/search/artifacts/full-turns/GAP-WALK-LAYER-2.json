@@ -1,0 +1,37 @@
+{
+  "layer": 2,
+  "states": [
+    {
+      "state": 0,
+      "turn": [
+        7,
+        6,
+        47
+      ],
+      "stats": {
+        "gap_walk_completions": 2834,
+        "girth_valid_unions": 2834,
+        "contains_C32": 26,
+        "contains_C16": 2808
+      },
+      "seconds": 12.010105041030329,
+      "survivors": []
+    },
+    {
+      "state": 1,
+      "turn": [
+        5,
+        4,
+        43
+      ],
+      "stats": {
+        "gap_walk_completions": 4272,
+        "girth_valid_unions": 4272,
+        "contains_C16": 4241,
+        "contains_C32": 31
+      },
+      "seconds": 46.3986316670198,
+      "survivors": []
+    }
+  ]
+}

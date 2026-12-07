@@ -1,0 +1,315 @@
+{
+  "status": "Positive raw patches and per-contact COMPLETE-leaf witnesses; partial enumeration completeness not certified here",
+  "raw_depth_counts": {
+    "0": 8,
+    "1": 6,
+    "2": 5,
+    "3": 3
+  },
+  "total_complete_leaves": 13527,
+  "total_stream_ascii_bytes": 225099,
+  "states": [
+    {
+      "patch_id": 0,
+      "depth": 0,
+      "leaves": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 6,
+        "C16": 14,
+        "next_patch": 1,
+        "theta3": 3,
+        "theta5": 2
+      },
+      "stream_ascii_bytes": 699,
+      "seconds": 0.07379324996145442
+    },
+    {
+      "patch_id": 1,
+      "depth": 0,
+      "leaves": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 5,
+        "theta3": 4,
+        "C16": 16,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 674,
+      "seconds": 0.06946529203560203
+    },
+    {
+      "patch_id": 2,
+      "depth": 0,
+      "leaves": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 9,
+        "C16": 16,
+        "theta3": 1
+      },
+      "stream_ascii_bytes": 686,
+      "seconds": 0.07247141702100635
+    },
+    {
+      "patch_id": 3,
+      "depth": 0,
+      "leaves": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 8,
+        "C16": 15,
+        "theta3": 2,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 707,
+      "seconds": 0.08248904102947563
+    },
+    {
+      "patch_id": 4,
+      "depth": 0,
+      "leaves": 10,
+      "counts": {
+        "degree4": 2,
+        "C32": 6,
+        "C16": 2
+      },
+      "stream_ascii_bytes": 252,
+      "seconds": 0.017710208019707352
+    },
+    {
+      "patch_id": 5,
+      "depth": 0,
+      "leaves": 6,
+      "counts": {
+        "C32": 2,
+        "next_patch": 2,
+        "theta3": 1,
+        "C16": 1
+      },
+      "stream_ascii_bytes": 183,
+      "seconds": 0.014187499997206032
+    },
+    {
+      "patch_id": 6,
+      "depth": 0,
+      "leaves": 10,
+      "counts": {
+        "degree4": 2,
+        "C32": 6,
+        "C16": 2
+      },
+      "stream_ascii_bytes": 252,
+      "seconds": 0.014410208037588745
+    },
+    {
+      "patch_id": 7,
+      "depth": 0,
+      "leaves": 4,
+      "counts": {
+        "C32": 3,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 141,
+      "seconds": 0.016127708018757403
+    },
+    {
+      "patch_id": 8,
+      "depth": 1,
+      "leaves": 173,
+      "counts": {
+        "degree4": 55,
+        "C32": 16,
+        "C16": 85,
+        "odd_cycle": 16,
+        "theta5": 1
+      },
+      "stream_ascii_bytes": 2670,
+      "seconds": 0.4965664579649456
+    },
+    {
+      "patch_id": 9,
+      "depth": 1,
+      "leaves": 185,
+      "counts": {
+        "degree4": 59,
+        "C32": 16,
+        "C16": 92,
+        "odd_cycle": 16,
+        "next_patch": 1,
+        "theta5": 1
+      },
+      "stream_ascii_bytes": 2873,
+      "seconds": 0.5266566249774769
+    },
+    {
+      "patch_id": 10,
+      "depth": 1,
+      "leaves": 173,
+      "counts": {
+        "degree4": 55,
+        "C32": 16,
+        "C16": 85,
+        "odd_cycle": 16,
+        "theta5": 1
+      },
+      "stream_ascii_bytes": 2670,
+      "seconds": 0.5665090000256896
+    },
+    {
+      "patch_id": 11,
+      "depth": 1,
+      "leaves": 94,
+      "counts": {
+        "C32": 8,
+        "C16": 68,
+        "odd_cycle": 16,
+        "next_patch": 1,
+        "theta5": 1
+      },
+      "stream_ascii_bytes": 1805,
+      "seconds": 0.23000654199859127
+    },
+    {
+      "patch_id": 12,
+      "depth": 1,
+      "leaves": 94,
+      "counts": {
+        "C32": 6,
+        "C16": 65,
+        "odd_cycle": 16,
+        "next_patch": 2,
+        "theta5": 2,
+        "theta3": 3
+      },
+      "stream_ascii_bytes": 1829,
+      "seconds": 0.17802604200551286
+    },
+    {
+      "patch_id": 13,
+      "depth": 1,
+      "leaves": 92,
+      "counts": {
+        "C32": 11,
+        "C16": 64,
+        "odd_cycle": 16,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 1812,
+      "seconds": 0.31820183398667723
+    },
+    {
+      "patch_id": 14,
+      "depth": 2,
+      "leaves": 790,
+      "counts": {
+        "degree4": 283,
+        "C32": 22,
+        "C16": 393,
+        "odd_cycle": 92
+      },
+      "stream_ascii_bytes": 10902,
+      "seconds": 4.858793749997858
+    },
+    {
+      "patch_id": 15,
+      "depth": 2,
+      "leaves": 565,
+      "counts": {
+        "C32": 9,
+        "C16": 367,
+        "odd_cycle": 155,
+        "short_cycle": 32,
+        "theta5": 1,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 9581,
+      "seconds": 1.8207137919962406
+    },
+    {
+      "patch_id": 16,
+      "depth": 2,
+      "leaves": 565,
+      "counts": {
+        "C32": 9,
+        "C16": 367,
+        "odd_cycle": 155,
+        "short_cycle": 32,
+        "theta5": 1,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 9673,
+      "seconds": 1.796092292002868
+    },
+    {
+      "patch_id": 17,
+      "depth": 2,
+      "leaves": 406,
+      "counts": {
+        "C32": 10,
+        "C16": 269,
+        "odd_cycle": 99,
+        "short_cycle": 28
+      },
+      "stream_ascii_bytes": 7035,
+      "seconds": 1.2749947090051137
+    },
+    {
+      "patch_id": 18,
+      "depth": 2,
+      "leaves": 468,
+      "counts": {
+        "C32": 19,
+        "C16": 352,
+        "odd_cycle": 96,
+        "next_patch": 1
+      },
+      "stream_ascii_bytes": 8475,
+      "seconds": 4.626967834017705
+    },
+    {
+      "patch_id": 19,
+      "depth": 3,
+      "leaves": 2405,
+      "counts": {
+        "C32": 9,
+        "C16": 1392,
+        "odd_cycle": 870,
+        "short_cycle": 128,
+        "degree4": 6
+      },
+      "stream_ascii_bytes": 39718,
+      "seconds": 1.5675045829848386
+    },
+    {
+      "patch_id": 20,
+      "depth": 3,
+      "leaves": 2405,
+      "counts": {
+        "C32": 9,
+        "C16": 1392,
+        "odd_cycle": 870,
+        "short_cycle": 128,
+        "degree4": 6
+      },
+      "stream_ascii_bytes": 40002,
+      "seconds": 1.5777507920283824
+    },
+    {
+      "patch_id": 21,
+      "depth": 3,
+      "leaves": 4934,
+      "counts": {
+        "C32": 15,
+        "C16": 2705,
+        "odd_cycle": 2146,
+        "short_cycle": 68
+      },
+      "stream_ascii_bytes": 82460,
+      "seconds": 3.4256780830328353
+    }
+  ],
+  "seconds": 23.668130124977324,
+  "untrusted_next_hop_ascii_bytes": 35822,
+  "untrusted_neighbor_ascii_bytes": 2628
+}

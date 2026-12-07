@@ -1,0 +1,469 @@
+{
+  "description": "Bounded differential check of scout reference merger versus CSP pruning.\n\nThe candidates originate in the two scout functions. Their accept/reject\nfilter uses the audit's independent graph construction and BFS girth test.\nNo candidate or generated file is written to the scout directory.\n",
+  "bounded_reference_stop": {
+    "label": [
+      "layer",
+      1,
+      0
+    ],
+    "raw_candidates_limit": 100000,
+    "explanation": "An earlier differential run reached the deliberate reference cap. This rerun compares all eight seeds and all five layer-zero patches; later patches use CSP only."
+  },
+  "patches": [
+    {
+      "label": [
+        "seed",
+        0
+      ],
+      "reference": {
+        "raw_candidates": 1409,
+        "degree_rejected": 455,
+        "valid_candidates": 26,
+        "girth_rejected": 456,
+        "bipartite_rejected": 472,
+        "distinct_valid_unions": 26
+      },
+      "CSP": {
+        "raw_candidates": 37,
+        "degree_rejected": 11,
+        "valid_candidates": 26,
+        "distinct_valid_unions": 26
+      },
+      "independent_DFS_outcomes": {
+        "survivors": 1,
+        "contains_C16": 14,
+        "contains_C32": 6,
+        "contains_theta3_or5": 5
+      },
+      "seconds": 0.14767479203874245
+    },
+    {
+      "label": [
+        "seed",
+        1
+      ],
+      "reference": {
+        "raw_candidates": 1181,
+        "degree_rejected": 379,
+        "valid_candidates": 26,
+        "girth_rejected": 372,
+        "bipartite_rejected": 404,
+        "distinct_valid_unions": 26
+      },
+      "CSP": {
+        "raw_candidates": 37,
+        "degree_rejected": 11,
+        "valid_candidates": 26,
+        "distinct_valid_unions": 26
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 16,
+        "contains_theta3_or5": 4,
+        "contains_C32": 5,
+        "survivors": 1
+      },
+      "seconds": 0.1322370829875581
+    },
+    {
+      "label": [
+        "seed",
+        2
+      ],
+      "reference": {
+        "raw_candidates": 1409,
+        "degree_rejected": 455,
+        "valid_candidates": 26,
+        "girth_rejected": 456,
+        "bipartite_rejected": 472,
+        "distinct_valid_unions": 26
+      },
+      "CSP": {
+        "raw_candidates": 37,
+        "degree_rejected": 11,
+        "valid_candidates": 26,
+        "distinct_valid_unions": 26
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 16,
+        "contains_C32": 9,
+        "contains_theta3_or5": 1
+      },
+      "seconds": 0.15509399998700246
+    },
+    {
+      "label": [
+        "seed",
+        3
+      ],
+      "reference": {
+        "raw_candidates": 1181,
+        "degree_rejected": 379,
+        "valid_candidates": 26,
+        "girth_rejected": 372,
+        "bipartite_rejected": 404,
+        "distinct_valid_unions": 26
+      },
+      "CSP": {
+        "raw_candidates": 37,
+        "degree_rejected": 11,
+        "valid_candidates": 26,
+        "distinct_valid_unions": 26
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 15,
+        "contains_C32": 8,
+        "survivors": 1,
+        "contains_theta3_or5": 2
+      },
+      "seconds": 0.14609433303121477
+    },
+    {
+      "label": [
+        "seed",
+        4
+      ],
+      "reference": {
+        "raw_candidates": 10,
+        "degree_rejected": 2,
+        "valid_candidates": 8,
+        "distinct_valid_unions": 8
+      },
+      "CSP": {
+        "raw_candidates": 10,
+        "degree_rejected": 2,
+        "valid_candidates": 8,
+        "distinct_valid_unions": 8
+      },
+      "independent_DFS_outcomes": {
+        "contains_C32": 6,
+        "contains_C16": 2
+      },
+      "seconds": 0.028047458035871387
+    },
+    {
+      "label": [
+        "seed",
+        5
+      ],
+      "reference": {
+        "raw_candidates": 6,
+        "valid_candidates": 6,
+        "distinct_valid_unions": 6
+      },
+      "CSP": {
+        "raw_candidates": 6,
+        "valid_candidates": 6,
+        "distinct_valid_unions": 6
+      },
+      "independent_DFS_outcomes": {
+        "contains_theta3_or5": 1,
+        "contains_C32": 2,
+        "survivors": 2,
+        "contains_C16": 1
+      },
+      "seconds": 0.013785125047434121
+    },
+    {
+      "label": [
+        "seed",
+        6
+      ],
+      "reference": {
+        "raw_candidates": 10,
+        "degree_rejected": 2,
+        "valid_candidates": 8,
+        "distinct_valid_unions": 8
+      },
+      "CSP": {
+        "raw_candidates": 10,
+        "degree_rejected": 2,
+        "valid_candidates": 8,
+        "distinct_valid_unions": 8
+      },
+      "independent_DFS_outcomes": {
+        "contains_C32": 6,
+        "contains_C16": 2
+      },
+      "seconds": 0.024600165954325348
+    },
+    {
+      "label": [
+        "seed",
+        7
+      ],
+      "reference": {
+        "raw_candidates": 4,
+        "valid_candidates": 4,
+        "distinct_valid_unions": 4
+      },
+      "CSP": {
+        "raw_candidates": 4,
+        "valid_candidates": 4,
+        "distinct_valid_unions": 4
+      },
+      "independent_DFS_outcomes": {
+        "contains_C32": 3,
+        "survivors": 1
+      },
+      "seconds": 0.019677208038046956
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        0
+      ],
+      "reference": {
+        "raw_candidates": 62525,
+        "degree_rejected": 26819,
+        "valid_candidates": 102,
+        "bipartite_rejected": 26188,
+        "girth_rejected": 9416,
+        "distinct_valid_unions": 102
+      },
+      "CSP": {
+        "raw_candidates": 173,
+        "degree_rejected": 55,
+        "valid_candidates": 102,
+        "bipartite_rejected": 16,
+        "distinct_valid_unions": 102
+      },
+      "independent_DFS_outcomes": {
+        "contains_C32": 16,
+        "contains_C16": 85,
+        "contains_theta3_or5": 1
+      },
+      "seconds": 3.135142708022613
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        1
+      ],
+      "reference": {
+        "raw_candidates": 62237,
+        "degree_rejected": 26707,
+        "valid_candidates": 110,
+        "bipartite_rejected": 26232,
+        "girth_rejected": 9188,
+        "distinct_valid_unions": 110
+      },
+      "CSP": {
+        "raw_candidates": 185,
+        "degree_rejected": 59,
+        "valid_candidates": 110,
+        "bipartite_rejected": 16,
+        "distinct_valid_unions": 110
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 92,
+        "contains_C32": 16,
+        "contains_theta3_or5": 1,
+        "survivors": 1
+      },
+      "seconds": 3.1224344999645837
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        2
+      ],
+      "reference": {
+        "raw_candidates": 824,
+        "valid_candidates": 78,
+        "girth_rejected": 337,
+        "bipartite_rejected": 409,
+        "distinct_valid_unions": 78
+      },
+      "CSP": {
+        "raw_candidates": 94,
+        "valid_candidates": 78,
+        "bipartite_rejected": 16,
+        "distinct_valid_unions": 78
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 68,
+        "contains_C32": 8,
+        "survivors": 1,
+        "contains_theta3_or5": 1
+      },
+      "seconds": 0.2456463749986142
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        3
+      ],
+      "reference": {
+        "raw_candidates": 688,
+        "valid_candidates": 78,
+        "bipartite_rejected": 340,
+        "girth_rejected": 270,
+        "distinct_valid_unions": 78
+      },
+      "CSP": {
+        "raw_candidates": 94,
+        "valid_candidates": 78,
+        "bipartite_rejected": 16,
+        "distinct_valid_unions": 78
+      },
+      "independent_DFS_outcomes": {
+        "contains_theta3_or5": 5,
+        "contains_C16": 65,
+        "contains_C32": 6,
+        "survivors": 2
+      },
+      "seconds": 0.2456602500169538
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        4
+      ],
+      "reference": {
+        "raw_candidates": 596,
+        "valid_candidates": 76,
+        "bipartite_rejected": 296,
+        "girth_rejected": 224,
+        "distinct_valid_unions": 76
+      },
+      "CSP": {
+        "raw_candidates": 92,
+        "valid_candidates": 76,
+        "bipartite_rejected": 16,
+        "distinct_valid_unions": 76
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 64,
+        "contains_C32": 11,
+        "survivors": 1
+      },
+      "seconds": 0.3750822499860078
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        0
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 790,
+        "degree_rejected": 283,
+        "valid_candidates": 415,
+        "bipartite_rejected": 92,
+        "distinct_valid_unions": 415
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 393,
+        "contains_C32": 22
+      },
+      "seconds": 4.9760549159836955
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        1
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 565,
+        "valid_candidates": 378,
+        "bipartite_rejected": 155,
+        "girth_rejected": 32,
+        "distinct_valid_unions": 378
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 367,
+        "contains_C32": 9,
+        "survivors": 1,
+        "contains_theta3_or5": 1
+      },
+      "seconds": 1.7743623749702238
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        2
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 406,
+        "valid_candidates": 279,
+        "bipartite_rejected": 99,
+        "girth_rejected": 28,
+        "distinct_valid_unions": 279
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 269,
+        "contains_C32": 10
+      },
+      "seconds": 1.2278312499984168
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        3
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 468,
+        "valid_candidates": 372,
+        "bipartite_rejected": 96,
+        "distinct_valid_unions": 372
+      },
+      "independent_DFS_outcomes": {
+        "contains_C16": 352,
+        "survivors": 1,
+        "contains_C32": 19
+      },
+      "seconds": 4.565242292010225
+    },
+    {
+      "label": [
+        "layer",
+        2,
+        0
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 2405,
+        "valid_candidates": 1401,
+        "bipartite_rejected": 890,
+        "girth_rejected": 108,
+        "degree_rejected": 6,
+        "distinct_valid_unions": 1401
+      },
+      "independent_DFS_outcomes": {
+        "classification_delegated_to_independent_edge_enumeration": 1401
+      },
+      "seconds": 1.2353317079832777
+    },
+    {
+      "label": [
+        "layer",
+        2,
+        1
+      ],
+      "reference": "not checked beyond the declared bound",
+      "CSP": {
+        "raw_candidates": 4934,
+        "valid_candidates": 2720,
+        "bipartite_rejected": 2146,
+        "girth_rejected": 68,
+        "distinct_valid_unions": 2720
+      },
+      "independent_DFS_outcomes": {
+        "classification_delegated_to_independent_edge_enumeration": 2720
+      },
+      "seconds": 2.5690946669783443
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source": "ThetaThreeInline.lean",
+  "sha256": "01478d8c0218fe36454ab985492e5e5b6c4556b09cd5d731e256ec21247b5713",
+  "bytes": 111883,
+  "scanner": "<repository>/.oma/erdos64-round5/client-snapshot/tools/lint.py",
+  "forbiddenHits": [],
+  "stripperErrors": [],
+  "auditCommandsRemoved": [
+    "#print axioms theta_three_missing_data"
+  ],
+  "hashCommands": [],
+  "imports": [
+    "import Mathlib"
+  ],
+  "options": [
+    {
+      "name": "maxHeartbeats",
+      "value": "12000000",
+      "scoped": true,
+      "allowed": true
+    },
+    {
+      "name": "maxRecDepth",
+      "value": "1000000",
+      "scoped": true,
+      "allowed": true
+    },
+    {
+      "name": "maxRecDepth",
+      "value": "100000",
+      "scoped": true,
+      "allowed": true
+    }
+  ],
+  "attributes": [],
+  "topLevelDeclarations": [
+    "lemma theta_three_missing_data {V : Type} [Fintype V]"
+  ],
+  "localDefinitions": [
+    "CI_forward",
+    "CI_IntervalPattern",
+    "DT_forward",
+    "DT_reindex",
+    "DT_reparam",
+    "DT_CleanTheta",
+    "NF_forward",
+    "TC_TurnSupport",
+    "TC_copiesAt",
+    "TC_copyEquiv",
+    "DA_forward",
+    "CC_Region",
+    "CC_inner",
+    "CC_vertex",
+    "CC_order",
+    "TM_Universal",
+    "TM_HasMate",
+    "TM_mate",
+    "TS_TripleAt",
+    "TS_UniqueEdge"
+  ],
+  "doubleQuotesInCode": false,
+  "nulBytes": false
+}

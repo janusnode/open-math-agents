@@ -1,0 +1,11 @@
+{
+  "source_sha256": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e",
+  "H1_H2_H4_byte_identical": true,
+  "H3_all_original_premises_and_conclusion_byte_identical": true,
+  "H3_only_addition": "\n    ((\u2200 u v w, G.Adj u v \u2192 G.Adj v w \u2192 u\u2260w \u2192\n        \u2203 C : (cycleGraph 12).Copy G, C 0=u \u2227 C 1=v \u2227 C 2=w) \u2228\n      \u2203 A B : (cycleGraph 12).Copy G,\n        (\u2200 i : Fin 12, A i \u2208 Set.range B \u2194 i.val\u22645) \u2227\n        (\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i)) \u2192",
+  "inline_sources": {
+    "theta2/ThetaTwoInline.lean": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+    "theta3/ThetaTripleMissingInline.lean": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40"
+  },
+  "removed_nested_candidate": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean"
+}

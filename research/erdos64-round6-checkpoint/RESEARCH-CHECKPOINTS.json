@@ -1,0 +1,194 @@
+{
+  "formal": {
+    "manifest_sha256": "7e7e52c85534bf46942b0723bfce9682a0f893a1a2160442c97b738c20344621",
+    "packet_manifest": "research/formal/MANIFEST.json",
+    "status": "Frozen checked components; whole theta2-to-theta3/theta5/C32 implication unfinished",
+    "dependency_family": "BASELINE",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 13,
+    "lean_sources": [
+      "research/formal/FullTurnContactIntervals.lean",
+      "research/formal/FullTurnCoverageBridge.lean",
+      "research/formal/FullTurnEnumeration.lean",
+      "research/formal/FullTurnNatAdapter.lean",
+      "research/formal/FullTurnPatchBridge.lean",
+      "research/formal/FullTurnPatternMerge.lean",
+      "research/formal/FullTurnPruning.lean",
+      "research/formal/FullTurnWitnesses.lean",
+      "research/formal/ThetaPublic.lean",
+      "research/formal/ThetaSixNoFourth.lean"
+    ],
+    "rebuild_output_root": "research-build/formal",
+    "rebuild_dependency_families": []
+  },
+  "search": {
+    "manifest_sha256": "61d2713cd08a359042edaa31c49ada29dcae55eea8b34290db37cf559fe7a718",
+    "packet_manifest": "research/search/MANIFEST.json",
+    "status": "FROZEN PARTIAL CHECKPOINT:22 positive patches+14 N embeddings checked; full rejecting-leaf coverage NOT established",
+    "dependency_family": "BASELINE full-turns checkpoint-bridge-20261207-115439; later fast/rooted cores need separate coherent replay",
+    "completed_ground_checks": {
+      "positive_raw_patches": 22,
+      "canonical_next_maps": 14,
+      "decoded_C32": 1,
+      "python_complete_leaf_records": 13527,
+      "complete_lean_rejecting_leaf_coverage": false
+    },
+    "whole_theta2_closure_complete": false,
+    "members": 105,
+    "lean_sources": [
+      "research/search/lean/ThetaPublic.lean",
+      "research/search/lean/ThetaSixNoFourth.lean",
+      "research/search/lean/FullTurnPatchBridge.lean",
+      "research/search/lean/FullTurnContactIntervals.lean",
+      "research/search/lean/FullTurnCoverageBridge.lean",
+      "research/search/lean/FullTurnPatternMerge.lean",
+      "research/search/lean/FullTurnEnumeration.lean",
+      "research/search/lean/FullTurnPruning.lean",
+      "research/search/lean/FullTurnNatAdapter.lean",
+      "research/search/lean/FullTurnWitnesses.lean",
+      "research/search/lean/FullTurnWitnessSemantics.lean",
+      "research/search/lean/FullTurnWitnessParser.lean",
+      "research/search/lean/FullTurnNextPatch.lean",
+      "research/search/lean/FullTurnNextParser.lean",
+      "research/search/lean/FullTurnPatchData.lean",
+      "research/search/lean/FullTurnRawCatalog.lean",
+      "research/search/lean/FullTurnRawNextChecks.lean",
+      "research/search/lean/FullTurnDecodedMilestone.lean",
+      "research/search/lean/FullTurnFastWitness.lean",
+      "research/search/lean/FullTurnBackendIntegration.lean",
+      "research/search/lean/FullTurnRawPatchBridge.lean",
+      "research/search/lean/FullTurnRawPatchStatementAudit.lean"
+    ],
+    "rebuild_output_root": "research-build/search",
+    "rebuild_dependency_families": []
+  },
+  "initial": {
+    "manifest_sha256": "c039d48d4db8f3463eea6d3abb91481ab03420bd8d5a054391a4bd1fb9c9bd3f",
+    "packet_manifest": "research/initial/MANIFEST.json",
+    "status": "checked initial embedding and normalization only; finite theta2 closure unfinished",
+    "dependency_family": "BASELINE",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 11,
+    "lean_sources": [
+      "research/initial/InitialThetaTwoPatch.lean",
+      "research/initial/InitialThetaTwoStatementAudit.lean"
+    ],
+    "editable_dependency_source": "editable/theta/ThetaTwoCoverage.lean",
+    "rebuild_output_root": "research-build/initial",
+    "rebuild_dependency_families": [
+      "formal"
+    ]
+  },
+  "rooted": {
+    "manifest_sha256": "d7a51b0734d6a0ff9ef598a8a9411de8fa239362b161f95202f3de7cf1487e7a",
+    "packet_manifest": "research/rooted/MANIFEST.json",
+    "status": "checked exact rooted24 domain and guarded completeness; whole finite proof unfinished",
+    "dependency_family": "BASELINE",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 10,
+    "lean_sources": [
+      "research/rooted/FullTurnRootedPatterns.lean",
+      "research/rooted/FullTurnRootedStatementAudit.lean"
+    ],
+    "rebuild_output_root": "research-build/rooted",
+    "rebuild_dependency_families": [
+      "formal"
+    ]
+  },
+  "consumer": {
+    "manifest_sha256": "c07111a8b1200267dc1aa99f8e57ae8e94ebfb4ac939c4b57f4755fdf827ee46",
+    "packet_manifest": "research/consumer/MANIFEST.json",
+    "status": "Coherent FAST generic consumer checkpoint; whole theta2 implication unfinished.",
+    "dependency_family": "coherent-fast-consumer",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 36,
+    "lean_sources": [
+      "research/consumer/lean/EnumerationBenchmark.lean",
+      "research/consumer/lean/FullTurnBackendIntegration.lean",
+      "research/consumer/lean/FullTurnCertificateConsumer.lean",
+      "research/consumer/lean/FullTurnContactIntervals.lean",
+      "research/consumer/lean/FullTurnCoverageBridge.lean",
+      "research/consumer/lean/FullTurnDecodedMilestone.lean",
+      "research/consumer/lean/FullTurnEnumeration.lean",
+      "research/consumer/lean/FullTurnExecutablePrune.lean",
+      "research/consumer/lean/FullTurnFastWitness.lean",
+      "research/consumer/lean/FullTurnHintInputs.lean",
+      "research/consumer/lean/FullTurnMetricPrune.lean",
+      "research/consumer/lean/FullTurnNatAdapter.lean",
+      "research/consumer/lean/FullTurnNextParser.lean",
+      "research/consumer/lean/FullTurnNextPatch.lean",
+      "research/consumer/lean/FullTurnPatchBridge.lean",
+      "research/consumer/lean/FullTurnPatchData.lean",
+      "research/consumer/lean/FullTurnPatternMerge.lean",
+      "research/consumer/lean/FullTurnPruning.lean",
+      "research/consumer/lean/FullTurnRawCatalog.lean",
+      "research/consumer/lean/FullTurnRawCertificate.lean",
+      "research/consumer/lean/FullTurnRawNextChecks.lean",
+      "research/consumer/lean/FullTurnRawPatchBridge.lean",
+      "research/consumer/lean/FullTurnRawPatchStatementAudit.lean",
+      "research/consumer/lean/FullTurnRootedPatterns.lean",
+      "research/consumer/lean/FullTurnRootedStatementAudit.lean",
+      "research/consumer/lean/FullTurnWitnessParser.lean",
+      "research/consumer/lean/FullTurnWitnessSemantics.lean",
+      "research/consumer/lean/FullTurnWitnesses.lean",
+      "research/consumer/lean/InitialThetaTwoEnumeration.lean",
+      "research/consumer/lean/InitialThetaTwoPatch.lean",
+      "research/consumer/lean/ThetaPublic.lean",
+      "research/consumer/lean/ThetaSixNoFourth.lean",
+      "research/consumer/lean/ThetaTwoCoverage.lean"
+    ],
+    "rebuild_output_root": "research-build/consumer",
+    "rebuild_dependency_families": []
+  },
+  "raw-bridge": {
+    "manifest_sha256": "870a9e9d352b10598ea81e4657e61d0c4ba85d82e7f35045e1f6b57a3710a22e",
+    "packet_manifest": "research/raw-bridge/MANIFEST.json",
+    "status": "checked baseline raw-patch universal bridge; complete finite theta2 closure unfinished",
+    "dependency_family": "BASELINE",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 8,
+    "lean_sources": [
+      "research/raw-bridge/FullTurnRawPatchBridge.lean",
+      "research/raw-bridge/FullTurnRawPatchStatementAudit.lean"
+    ],
+    "rebuild_output_root": "research-build/raw-bridge",
+    "rebuild_dependency_families": [
+      "search"
+    ]
+  },
+  "initial-enumeration": {
+    "manifest_sha256": "c481913650fe3a4625b2d1c5ba84b6637a3fcc1eb8e666fa895f273f4005ac67",
+    "packet_manifest": "research/initial-enumeration/MANIFEST.json",
+    "status": "checked initial exact-contact enumeration bridge only; concrete whole closure unfinished",
+    "dependency_family": "BASELINE",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 9,
+    "lean_sources": [
+      "research/initial-enumeration/InitialThetaTwoEnumeration.lean"
+    ],
+    "rebuild_output_root": "research-build/initial-enumeration",
+    "rebuild_dependency_families": [
+      "formal",
+      "initial"
+    ]
+  },
+  "raw0-diagnostic": {
+    "manifest_sha256": "93330b13c77394cb078a9089395a914a02ee2f69ffade1be137e2176aa6edfdb",
+    "packet_manifest": "research/raw0-diagnostic/MANIFEST.json",
+    "status": "diagnostic text only: neighbor-only prefix passed; Oracle120s and wholeRaw0600s timed out; no full transition or theta2 closure",
+    "dependency_family": "DIAGNOSTIC TEXT; not a checked module family",
+    "completed_ground_checks": {},
+    "whole_theta2_closure_complete": false,
+    "members": 12,
+    "lean_sources": [],
+    "rebuild_excluded": true,
+    "checked_Lean_family": false,
+    "rebuild_exclusion_reason": "Diagnostic source text and bounded status only; no raw0 transition theorem"
+  }
+}

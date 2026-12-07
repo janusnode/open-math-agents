@@ -1,0 +1,18 @@
+{
+  "status": "Frozen checked FAST components; whole theta2 implication unfinished",
+  "checkpoint_manifest": "<round6>/full-turns/checkpoint-fast-20261207-123750/MANIFEST.json",
+  "checkpoint_manifest_sha256": "c07111a8b1200267dc1aa99f8e57ae8e94ebfb4ac939c4b57f4755fdf827ee46",
+  "fresh_modules_passed": 33,
+  "source_lean_bytes": 243628,
+  "report": {
+    "path": "<round6>/full-turns/FINAL-CHECKPOINT-REPORT.txt",
+    "sha256": "353619067603cb40dc9ee3517f490ddb5f30d5d6546cea06272aacc4c1e9bde4"
+  },
+  "unverified_diagnostic": {
+    "path": "<round6>/full-turns/RAW0-UNVERIFIED-STATUS.json",
+    "sha256": "60cece26b8eccd06f3c443efc46a0fbfc34a3a8ec7e1cbd5509b82042f55002e",
+    "role": "UNVERIFIED_RAW0_TIMEOUT_ONLY"
+  },
+  "whole_implication_proved": false,
+  "raw0_transition_proved": false
+}

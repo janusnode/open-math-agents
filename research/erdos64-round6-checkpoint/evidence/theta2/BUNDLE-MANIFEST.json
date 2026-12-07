@@ -1,0 +1,18 @@
+{
+  "bundle": "<round6>/theta2/ThetaTwoPublic.lean",
+  "sha256": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+  "reused_sources": {
+    "ThetaPublic.lean": "8e48f44a762863dd58cf023534de293178edeb5f9eb960694b5675cc6905e7cd",
+    "ThetaSixNoFourth.lean": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+  },
+  "helper_recipe": [
+    "Exact ThetaPublic slice def reindex to before private theorem align_edge.",
+    "Exact ThetaPublic CleanTheta definition to before the repeated-two-path theorem.",
+    "Exact ThetaSixNoFourth namespace start to before def interval, then close namespace."
+  ],
+  "modules": {
+    "ThetaTwoCoverage.lean": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+    "ThetaTwoFourSupports.lean": "efc266f07a05db4d5be5fe75133cacc236df67b1ff8fa5b9c9eb20045c3dd648"
+  },
+  "module_recipe": "Delete only import and #print lines; prepend module comment; preserve all other source bytes linewise."
+}

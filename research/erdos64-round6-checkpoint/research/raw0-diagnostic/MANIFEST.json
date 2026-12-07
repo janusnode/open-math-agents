@@ -1,0 +1,49 @@
+{
+  "status": "diagnostic text only: neighbor-only prefix passed; Oracle120s and wholeRaw0600s timed out; no full transition or theta2 closure",
+  "files": {
+    "RESULT.json": {
+      "bytes": 1235,
+      "sha256": "ad0867155896acd85420a3dcfef58006feaed373a7728cec3f1ba5f7f4db0145"
+    },
+    "check_prefixes.py": {
+      "bytes": 3082,
+      "sha256": "57082eb085560a587f72df8748ddeb8aad80807f5632c1564d1e530302fc4d36"
+    },
+    "METHOD.txt": {
+      "bytes": 1965,
+      "sha256": "5316ec41ba6f72ba6dab89fed2bf4499c96d0790bb1fae39d12ca59022d84e61"
+    },
+    "Raw0Certificate-UNVERIFIED.lean.txt": {
+      "bytes": 2379,
+      "sha256": "c1122b61fc2474bfac481846fe41926b08267ac5f8aa1b66a7edf6c816091ca4"
+    },
+    "Raw0NeighborsPrefix.lean.txt": {
+      "bytes": 1278,
+      "sha256": "b8d2ad66c23b8369f1519bbadb42d93b48b62102cb34b009355990b8898ecc24"
+    },
+    "Raw0OraclePrefix-UNVERIFIED.lean.txt": {
+      "bytes": 1530,
+      "sha256": "f35418afe4c47e3bfa8bd4461f34f9f7a4684f26b435180dd18ea79118405b00"
+    },
+    "Raw0NeighborsPrefix.txt": {
+      "bytes": 102,
+      "sha256": "b98685b928956c5418b1d97ce52ef5c8014bc1c255058bd9f8e62d49ddb1823f"
+    },
+    "Raw0OraclePrefix.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "RAW0-UNVERIFIED-STATUS.json": {
+      "bytes": 2613,
+      "sha256": "60cece26b8eccd06f3c443efc46a0fbfc34a3a8ec7e1cbd5509b82042f55002e"
+    },
+    "FINAL-CHECKPOINT-REPORT.txt": {
+      "bytes": 6233,
+      "sha256": "353619067603cb40dc9ee3517f490ddb5f30d5d6546cea06272aacc4c1e9bde4"
+    },
+    "FAST-DELIVERY-MANIFEST.json": {
+      "bytes": 1065,
+      "sha256": "c214ede05b599130d5316b1f512423be523db70a6a2c480cfab05f5d2f2ffd0b"
+    }
+  }
+}

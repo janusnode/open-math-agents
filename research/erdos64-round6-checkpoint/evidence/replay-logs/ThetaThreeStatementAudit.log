@@ -1,0 +1,10 @@
+'ThetaThreeUncovered.cycle32_of_hasMate_triple_no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeUncovered.theta_three_missing_forces_five_or_cycle32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaThreeUncovered.theta_three_missing_forces_five_or_cycle32_forbidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaThreeUncovered.theta_three_triple_forces_full_turns_or_five_or_cycle32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

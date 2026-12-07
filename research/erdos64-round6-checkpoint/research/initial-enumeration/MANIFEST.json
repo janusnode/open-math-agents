@@ -1,0 +1,37 @@
+{
+  "status": "checked initial exact-contact enumeration bridge only; concrete whole closure unfinished",
+  "files": {
+    "InitialThetaTwoEnumeration.lean": {
+      "bytes": 3526,
+      "sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557"
+    },
+    "compile_initial_enumeration.py": {
+      "bytes": 922,
+      "sha256": "ba212319a2e3155d4f512e9436f5e9105ac94abd115881e055358897fc9d831c"
+    },
+    "replay_initial_enumeration.py": {
+      "bytes": 1796,
+      "sha256": "5c7b91ac82d76a16b8bc5310a98cbbcf020064c6c3b710595eddcba08519848e"
+    },
+    "INITIAL-ENUMERATION-REPLAY.json": {
+      "bytes": 874,
+      "sha256": "8e8628868c63531741361a67f1a829153e399a4ea05642dcaee7d54421349218"
+    },
+    "InitialThetaTwoEnumeration.log": {
+      "bytes": 230,
+      "sha256": "a7b9527833ed82bc3d5b8c4d6cc0464b44ce843b3e4b7dc75d54aab2d3fdfdc0"
+    },
+    "INITIAL-DEPENDENCY-REPLAY.json": {
+      "bytes": 6308,
+      "sha256": "151e319d75b7ee32302730d1bc0ec53dd68ce84add99e33f647253c16f6cee21"
+    },
+    "BRIDGE-DEPENDENCY-REPLAY.json": {
+      "bytes": 8853,
+      "sha256": "81755dcb37d02a2d5932703395d0970df0342671d2121882b69f59e11c94f83e"
+    },
+    "RESULT.txt": {
+      "bytes": 1724,
+      "sha256": "45743c065541673a0400d10a94ca15ae52ab6dd495bfac3b1153c36e5d545dbb"
+    }
+  }
+}

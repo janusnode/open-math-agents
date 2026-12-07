@@ -1,0 +1,10 @@
+Bounded Raw0 compilation diagnostics; NOT a completed finite certificate
+====================================================================
+
+The original whole Raw0Certificate module exceeded600seconds and produced no olean. Its exact source and699-byte/37-leaf generation status are preserved. The complete raw0 transition, all22 streams and the entire theta2 implication remain UNVERIFIED.
+
+After the coherent FAST33-module replay, root isolated two exact complete theorem prefixes without altering any proof/data definition. The first (neighbor hints only) strict-compiled in12.47seconds, exit0, with standard axiom output. The second repeats that neighbor proof and additionally checks OracleValid; it exceeded120seconds and produced no accepted oracle result. This establishes that oracle-input validation is itself an unresolved runtime bottleneck; it does not establish that later full leaf checking would be fast or successful.
+
+RESULT.json binds the exact original/prefix source and output hashes, time limits, statuses and elapsed times. check_prefixes.py records the workspace procedure against the coherent FAST dependency output; that script was run exactly once. Proof code is stored with .lean.txt suffixes here as diagnostic text, excluded from all checked-source rebuild groups. To retry, copy a selected prefix to its .lean module name and strict-compile it against one coherently rebuilt FAST output directory and pinned Mathlib, using an explicit -o in a separate output directory. Do not import both prefixes simultaneously: they intentionally contain the same initial declaration. No compiled artifacts are included.
+
+The final scout report and delivery receipt are preserved unchanged. Their earlier statement that no ground hint check was completed refers to the600second whole-module attempt; this later isolated12.47second neighbor-only check is recorded separately and does not upgrade any oracle, full certificate or transition claim.

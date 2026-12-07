@@ -1,0 +1,47 @@
+{
+  "status": "pass: no remaining blocking findings",
+  "review_kind": "read-only prepublication review",
+  "reviewed_hashes": {
+    "publish_current.py": "2e167668f2e2ee578bc3d2bb66b44e76de474ecb4def23d314ea1a7ea08a5120",
+    "submission/PR_TITLE.txt": "75c4769f111a10b498a961f7d3bc02d7b9139c24286c9108fa7f749df620cf21",
+    "submission/PR_BODY.txt": "e6cb93b390dc7bd0b08e7bd4445c943ef7e3bb236bebe53a272d516f7d4ac857",
+    "submission/publication-state.json": "1e47f48e4686571b28a0127fc493c613925f1cdebde50addd8f27680ddaf2f7f",
+    "submission/acceptance-bindings.json": "b1a15c145e1a3b13065bf4a9547ff41a64d81856b970d582cb6d1684cd4587ed"
+  },
+  "candidate_sha256": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e",
+  "prepared_head": "0370e05c89aae09f04ef798abf7bb07922dc1c50",
+  "prepared_base": "c1b49a260c7592cbbfde7d727484c4a9c4f91b61",
+  "prepared_tree": "e2f2ada7b26ffa70910319a053f591324058d563",
+  "checks": {
+    "four_fresh_exact_accepted_bindings": true,
+    "six_other_exact_prior_accepted_bindings": true,
+    "all_ten_staged_sources_match_prepared_state": true,
+    "six_proof_blobs_unchanged": true,
+    "three_other_reduction_blobs_unchanged": true,
+    "nested_reduction_absent": true,
+    "actual_private_commit_has_old_head_and_fresh_main_as_parents": true,
+    "actual_private_diff_to_base_is_exact_ten_paths": true,
+    "actual_private_tree_matches_every_source_blob": true,
+    "publisher_explicit_fork_PR_branch_and_author_checks": true,
+    "publisher_nonforce_push_only": true,
+    "publisher_remote_ref_server_tree_PR_head_pathset_blob_readbacks": true,
+    "publisher_title_body_readback_before_receipt": true,
+    "PR_text_residuals_and_unfinished_search_not_claimed_closed": true,
+    "PR_text_source_and_checker_provenance_accurate": true
+  },
+  "resolved_text_findings": [
+    {
+      "issue": "theta2 coverage bullet was broader than the exported inline statement",
+      "resolution": "Conservative bipartite wording now matches the inline source; the standalone hmin theorem also supports the broader girth reading."
+    },
+    {
+      "issue": "coverage-or-theta5 normal form could be read as unconditional",
+      "resolution": "Text explicitly says the C32 alternative is closed directly first."
+    }
+  ],
+  "nonblocking_limits": [
+    "No publisher action, network request, or network mutation was run by this review.",
+    "Publication readbacks are implemented in the reviewed publisher; this report independently verifies the prepared local Git objects only.",
+    "An interrupted push/description must be resumed through the publisher readbacks; preparation alone is not publication."
+  ]
+}

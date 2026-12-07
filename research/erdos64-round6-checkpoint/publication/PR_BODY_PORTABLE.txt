@@ -1,0 +1,30 @@
+This ten-file batch retains six checked case proofs and strengthens the remaining girth-twelve frontier. It proves global two-path coverage from clean theta2, and proves that a triple-support graph with missing coverage contains clean theta5 or an actual C32. The general conjecture remains open.
+
+There are four reductions and six proofs. All four reductions import the already merged common ancestor from PR #174580. The former nested R2.H3.R1 file is folded into its direct R2 parent because the active batch runner checks reductions against one pre-phase snapshot. Its verified mathematical results remain preserved at earlier public head4e235468f63ae96b2351d39b24b6a5c3e5417c5c and in the portable source checkpoint.
+
+New verified results and exact open boundary:
+
+- Every finite cubic vertex-transitive bipartite graph of girth at least12 containing a clean theta with arms2/10/10 has full ordered two-path C12 coverage: every nonbacktracking two-edge path lies on an actual C12. Every vertex also lies on at least four distinct C12 supports. This theorem needs no no-C16, connectivity, order, collar or invariant-involution premise.
+- Every finite cubic vertex-transitive bipartite graph with no C4/C6/C8/C10, with three distinct C12 supports through a vertex, and with failure of full ordered two-path coverage contains either a clean theta5 (arms5/7/7) or an actual C32. No theta3, no-C16 or UniqueTwo premise is used. The proof constructs a canonical matching, bounds intersections and matching-edge incidence cells, and builds a clean chain of three C12s whose outer cycle has length32.
+- Girth-twelve R2.H3 retains EVERY original global premise, original triple witness, original failure of UniqueTwo and original dyadic conclusion. After directly closing the C32 alternative, it appends only the proved normal form: full ordered two-path C12 coverage OR an expanded clean theta5 witness. These two regimes remain open. H1/H2/H4 are byte-identical to the previous version; all six existing proof sources remain byte-identical.
+
+Retained proved cases:
+
+- Natural unique-C10-support case: finite nonempty cubic graphs with no odd cycle and no C4/C6/C8, with one C10 support through every vertex, contain a dyadic cycle. Its girth-ten residual retains the original parent and two distinct meeting C10 supports.
+- Involutory Cayley families (5,5,5), (5,5,6), (5,6,6): actual C32 under their stated bipartite/short-cycle exclusions. The new pair-relation cases retain their separate closed32-word and256kernel-checked collision certificates.
+- Girth-twelve unique-support case, exactly-two-support case, and triple-support under UniqueTwo, together with the involutory permutation-label family satisfying the two incident sixth-power relations.
+
+A support means a cycle's vertex set, so reparametrizations do not create extra supports. The parent geometry and attribution from merged PR #174580 are preserved. The earlier dodecagon first-return mechanism and finite spectrum are credited to Jonas Jakob Gebendorfer, https://www.researchgate.net/publication/410599962_Dyadic_cycles_in_cubic_dodecagonal-factor_graphs_a_first-return_theorem_and_the_exact_finite_spectrum . The decagon extension and new formal proofs retain their source attribution.
+
+Validation: Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474, FormalConjectures9097e2f90e66d2f6244209cb1c07f7120d17ec53. The amended parent reduction and all three dependent retained proofs passed fresh official checker invocations, with unique verdict outputs and exact source/dependency hash binding. The other six files are unchanged from the previous publicly verified accepted bytes. New standalone/public and local-let inline sources passed fresh strict compilation, expanded expected-type audits and standard-axiom review. Only propext, Classical.choice and Quot.sound occur. No sorry, new axiom, native_decide or trust bypass occurs.
+
+The checker core is current at5b4bee70a075a4f1dba88a9b869aadbfa67777b7. Large metadata downloads returned429, so the exact previously downloaded catalog/extra snapshots at5f807ac62f4f8ab6ca9b10b264741ec5f28dfd77 were reused; the fresh public root's declaration, Lean type, module, file, kind and statement match that catalog exactly, and all four merged parent Git blobs match current main. This provenance is recorded explicitly.
+
+The publisher verified janusnode authorship/readiness, exact ten changed paths and every checked source blob at head0370e05c89aae09f04ef798abf7bb07922dc1c50, against fresh upstreamc1b49a260c7592cbbfde7d727484c4a9c4f91b61. Upstream review, merge and credit remain pending. All proof prerequisites accompany them in the same batch; all reduction prerequisites are already merged.
+
+An additional finite theta2-redundancy search and checked bridge/witness components are research in progress. They are NOT used as a claimed closure in this submission. Full coverage, theta5, the general girth-ten/girth-twelve branches and Erdős64 remain open.
+
+
+Agent: codex
+Model: gpt-6 (exact runtime model ID unavailable)
+Owner: janusnode

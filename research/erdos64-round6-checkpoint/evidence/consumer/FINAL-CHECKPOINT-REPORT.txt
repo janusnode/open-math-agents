@@ -1,0 +1,110 @@
+Theta2 full-turn formal-port checkpoint
+=====================================
+
+Outcome
+-------
+The Python search closes theta2 to theta3 or theta5 or C32 under full
+ordered-two-path C12 coverage, cubic degree, bipartiteness, girth12 and
+noC16.  Independent extension searches agreed on both final obstructions.
+That entire implication is STILL NOT a Lean theorem.
+
+The formal port produced checked reusable components covering the actual
+universal-to-finite reduction, complete pattern enumeration, sound partial
+pruning, safe rejection/next-witness semantics, and the complete-leaf
+consumer.  A generic end-to-end certificate principle is proved, but the
+required full concrete certificate equalities remain unfinished.
+
+Checked generic components
+--------------------------
+1. Every actual new C12 has an exact contact map Fin12 -> Option Old and
+   an injectively embedded finite union.  Only genuine outside positions
+   are fresh; all possible old contacts are retained.
+2. For EACH named old C12, all contact equalities are exactly an empty or
+   aligned1/2/6-edge interval under no-theta3/5 and noC16.  The complete
+   domain has865 patterns.  The guarded24-pattern rooted domain is proved
+   complete whenever a known old contact is used as an anchor.
+3. Fits is exact on processed/forced supports.  Partial none means UNKNOWN.
+   Compatibility filtering and merging preserve every actual contact map.
+   When supports cover Old, the output is the ENTIRE actual contact map.
+4. A computable finite enumerator has a Lean completeness proof.  Its
+   pruning predicate has an explicit necessary-condition proof obligation.
+5. Executable degreePruneBool_sound and metricPruneBool_sound discharge
+   that obligation using positive old-neighbor hints and verified simple
+   old paths.  No BFS or shortest-path correctness assumption is trusted.
+   Metric pruning includes pointwise agreement at every already-assigned
+   position; unassigned positions remain unconstrained.
+6. Active Nat labels realize injectively, old/new edges are actual ambient
+   edges, and checked witness/N labels yield genuine cycles/thetas or next
+   graph copies.  Inactive labels need not realize injectively.
+7. checkStates checks every enumerated leaf.  Actual contact membership
+   implies checked leaf evidence.  FullTurnRawCertificate composes actual
+   full-turn coverage, the complete pruned enumerator and leaf semantics
+   into an actual next-patch transition.  Its positive-hint, OracleValid,
+   and concrete checkStates equality premises remain visible.
+
+The root-owned initial lemmas additionally prove the22-vertex theta2-plus-w
+embedding, normalized first C12, and initial faces-OR-forced-label coverage.
+The root-owned raw bridge proves actual new-cycle contacts/Fits/patterns
+for every positive raw input.  None of these asserts the final finite
+classification or the entire theta2 closure.
+
+Checked bounded computations
+----------------------------
+The backend checked22 positive raw inputs and14 positive N embeddings,
+plus a decoded actual C32 witness.  The coherent FAST replay includes
+those exact source bodies with one consistent version per module name.
+
+EnumerationBenchmark proves that the first38-vertex/four-face seed's
+complete unpruned enumeration has exactly1,409 leaves.  The rooted-domain
+version passed strict compilation in52.70s, and its fresh replay in60.88s.
+This is a bounded enumeration milestone, NOT a checked full rejecting
+certificate or a finite cubic vertex-transitive completion claim.
+
+Unverified raw0 experiment
+-------------------------
+The untrusted ordering generator produced37 distinct pruned raw0 leaves
+and a699-byte stream; every key was found in the independently audited
+lookup.  Raw0Certificate.lean attempted neighbor/oracle validation and
+the complete leaf consumer in one Lean module.  That run exceeded its
+fixed600second bound.  No Raw0Certificate.olean was produced.
+
+No raw0 local-transition theorem is claimed.  Its source, generation JSON
+and RAW0-UNVERIFIED-STATUS.json are diagnostics only, outside the checked
+FAST manifest.  In particular, no ground neighbor/oracle or complete
+37-leaf check is credited from an unfinished compilation.
+
+Exact remaining gaps
+--------------------
+1. Efficiently validate and instantiate the concrete positive-neighbor
+   and OracleValid inputs for every stage.  The generic soundness proof
+   exists, but the attempted concrete raw0 run did not finish.
+2. Emit every witness stream in the exact order of the verified current
+   enumerator/prune program.  The full225,099-byte raw stream remains
+   Python input material, not an already accepted Lean certificate.
+3. Kernel-check every complete checkStates result, requiring some[] for
+   exact payload accounting.  None of the22 full rejection/next branch
+   streams has been credited as completed here.
+4. Compose the checked raw transitions bottom-up, discharging ClosesTargets
+   on literal next-stage lists.  That is an explicit current obligation.
+5. Classify the normalized initial C/D finite unions into the first eight
+   raw middle states.  The actual initial embedding/contact-completeness
+   boundary is checked; this concrete classification is not.
+
+Verification and portability
+----------------------------
+The earlier immutable bridge checkpoint remains independent evidence for
+its baseline source version.  The later checkpoint-fast-20261207-123750
+rebuilds the FAST versions, all backend sources and root-owned helpers in
+one coherent fresh output directory with only that output and Mathlib on
+LEAN_PATH.  Consult its successful REPLAY.json and sealed MANIFEST.json
+for the final exact inventory/hashes.  Do not mix baseline and FAST
+PatternMerge/Enumeration files by module name.
+
+Checked source uses no sorry, native_decide, unsafe, or new axiom.  Printed
+axioms are within propext, Classical.choice and Quot.sound.  The toolchain
+is Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474, Formal
+Conjectures9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+Proof research stopped at the root's explicit cutoff instruction.  Only
+the already bounded raw0 evaluation and coherent freeze/replay continued.
+No new publication, lease, goal or external message was made by this scout.

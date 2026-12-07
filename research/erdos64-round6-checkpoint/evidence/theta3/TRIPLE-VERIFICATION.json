@@ -1,0 +1,34 @@
+{
+  "status": "Checked global triple-support missing-coverage normalization; full coverage and theta5 remain open",
+  "theorem": "ThetaTripleMissingInline.triple_missing_data",
+  "assumptions": [
+    "finite",
+    "cubic",
+    "vertex transitive",
+    "bipartite",
+    "no C4/6/8/10",
+    "expanded original triple C12-support witness",
+    "failure ordered two-path C12 coverage"
+  ],
+  "conclusion": "Expanded clean theta5 witness OR actual C32",
+  "theta3Premise": false,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": {
+    "modularCompilation": true,
+    "strictFreshPublicReplay": true,
+    "expandedPublicTypeAudit": true,
+    "strictFreshInlineReplay": true,
+    "expandedInlineTypeAudit": true,
+    "clientPublicSourceScan": true,
+    "clientInlineSourceScan": true,
+    "frozenInputsUnchanged": true
+  },
+  "replay": "TRIPLE-REPLAY.json",
+  "publicSourceAudit": "TRIPLE-SOURCE-AUDIT.json",
+  "inlineSourceAudit": "TRIPLE-INLINE-SOURCE-AUDIT.json",
+  "frozenComparison": "TRIPLE-FROZEN-COMPARISON.json"
+}

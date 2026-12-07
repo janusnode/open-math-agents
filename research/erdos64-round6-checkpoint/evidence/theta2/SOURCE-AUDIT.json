@@ -1,0 +1,18 @@
+{
+  "source": "<round6>/theta2/ThetaTwoPublic.lean",
+  "sha256": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+  "bytes": 22435,
+  "scanner": "<repository>/.oma/erdos64-round5/client-snapshot/tools/lint.py",
+  "forbidden_hits": [],
+  "stripper_errors": [],
+  "hash_commands": [],
+  "options": [],
+  "attributes": [
+    "simp"
+  ],
+  "imports": [
+    "import Mathlib"
+  ],
+  "double_quotes_in_code": false,
+  "nul_bytes": false
+}

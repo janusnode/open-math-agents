@@ -1,0 +1,82 @@
+Theta2 independent audit and checked backend: final partial checkpoint
+====================================================================
+
+Complete checked work
+---------------------
+The independent Python audit found no gap/countermodel. It reconstructs all
+160 initial cases, verifies 98 survivors/eight seeds, 19 representative old
+patches, 13 exact graph maps, and independently enumerates all 7,106 final
+extensions without interval/gap assumptions. Every final extension has an
+actual simple C16 or C32 witness. AUDIT-REPORT.txt states its bounded direct-
+enumerator limit and the exact Python/Lean boundary.
+
+Lean proves generic active-label realization semantics for degree-four,
+short/odd cycle, C16/C32, and aligned clean-theta witnesses; a total compact
+decoder/checker; checked positive next-patch label maps and N parsing; and
+positive raw input semantics with genuine displayed C12s and label coverage.
+
+All 22 raw patches have kernel-decided positive checks: bounded nonloop
+edges, genuine C12 lists, full label coverage, known turn edges/distinctness,
+old degree three at the center, and support-triple absence from every named
+old C12. All 14 intermediate N maps are kernel-checked and yield actual
+canonical next-patch embeddings. No graph-isomorphism deduplication occurs.
+An actual final-patch compact C32 certificate is parsed and kernel-checked.
+
+The bounded final optimization module proves soundness of a positive fast
+adjacency view and its implication to the existing witness semantics. It
+does not check all neighbor tables or all rejecting leaves, and is unused
+by the completed ground checks. No byte-cursor whole-stream checker exists.
+
+Root's RawPatchBridge and RawPatchStatementAudit are included in the fresh
+replay. Their unconditional theorem supplies an actual extension contact in
+the complete baseline enumerator; it does not assert a closed computation.
+
+Unfinished work: no closure theorem
+-----------------------------------
+The raw no-iso catalogue has stages 8 -> 6 -> 5 -> 3 -> 0 and 13,527 complete
+current-Python-CSP leaf records, keyed by complete contact map. Encoded leaf
+witnesses total 225,099 ASCII bytes. These records are independently checked
+Python data. Their complete Lean rejecting-leaf coverage is NOT proved.
+The final verified enumeration order/efficient finite consumer, ordered full
+stream checks, and initial-to-seed closure still need completion.
+
+The old-path hints (35,822 bytes) and padded neighbor hints (2,628 bytes) are
+untrusted auxiliary data. Any use in pruning must validate actual paths or
+edges; the checkpoint does not assume shortestness from these hints.
+
+No sorry, native_decide, unsafe definition, implemented_by, or new axiom is
+used by the checked sources. Axiom reports show only ordinary propext,
+Classical.choice, and Quot.sound (some generic helpers are axiom-free).
+This checkpoint makes no claim to solve Erdos64 or the proposed local
+theta2 implication. No submission, publication, lease, or official checker
+was invoked. All original 31 audit artifacts remain byte-identical.
+
+Exact dependencies and portable source layout
+---------------------------------------------
+The final fresh replay uses one coherent module root rebuilt from copied
+sources, including ThetaPublic SHA256
+  6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c
+and ThetaSixNoFourth SHA256
+  2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c.
+It does not use live split DodecagonTheta or a mutable overlap helper root.
+This is the BASELINE core family: PatternMerge 488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4
+and Enumeration 3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7.
+Later fast/rooted core variants require their own coherent replay; they
+must not be substituted into this checkpoint's recorded replay claim.
+The manifest records every module source hash, exact dependency map, source
+order, replay/log hashes, and status. Only source/data/evidence are included;
+no .olean, .log, caches, or operational tool state is needed in the packet.
+
+lean/ contains the exact coherent 22-module source snapshot. artifacts/
+search-audit preserves independent audit data/rebuild scripts and concrete
+raw certificate JSON. artifacts/full-turns supplies the frozen scout inputs
+needed by Python audit/generation. Current-MRV streams are derivable from
+the contact-key JSON and are excluded from the portable checkpoint.
+
+rebuild_checkpoint.py requires an already installed Lean 4.33.1 and the
+package-only LEAN_PATH of the pinned Mathlib checkout. It performs a strict
+local source rebuild without network setup. The replay fixes formal-
+conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53 and Mathlib
+0df444a360eaa60ab8c11dca51a86af692955474. BACKEND-FRESH-REPLAY.json records
+the actual fresh result. A complete theorem requires the unfinished work
+above, regardless of successful rebuilding of this partial checkpoint.

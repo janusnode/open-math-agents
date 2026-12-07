@@ -1,0 +1,33 @@
+import FullTurnRawCertificate
+import FullTurnRawCatalog
+namespace FullTurnCertificate
+open SimpleGraph
+def raw0NextTargets : List NextTarget := [rawPatch8.target,rawPatch9.target,rawPatch10.target,rawPatch11.target,rawPatch12.target,rawPatch13.target]
+def raw0Certificate : String := "DB0ATnDB0ATnDB0ATnDB0ATnDB0ATnCW01LUVWXYZab32CDEFGHIJKfghijklmTBCGLMNOPQRSTmlkXWVUCG3456789ABTmlkZabCG3456789ABTmlYZabCG3456789ABTmlYZabCW01LUVWXYZab32CDEFGHIJKfghiPQRSTBDB0ATnDB0ATnDB0ATnDB0ATnDB0ATnN00123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabghijklmCG23baZYhgJIHGFEDCCG23baZYhgJIHGFEDCCG23baZihgJIHGFEDCCG3456789ABTmlYZabT310KJIHGFEDC210KJghiPONMLDB0ATnT3210BA9876543210BTmlkFEDCCW0123baZYXWVULMNOPQRSTBAmlkjihgfKCG3456789AmlkXYZabT30123456789AB0123baZYhgfKCW0123456789ABTSRQPONMLUVWXYZihgfKT53210BA9876543210BAmlYZabCW0123baZYXWVULMNOPQRSTBAmlkjihgJKCG23baZYhgJIHGFEDCCG23baZYhgJIHGFEDCCG23baZihgJIHGFEDCT53210BA9876543210BAmlYZabCG23456789AmlkFEDCCW0123baZYXWVULMNOPQRSTBA9876ihgfKCG23456ihgJIHGFEDC"
+set_option maxRecDepth 1000000 in
+set_option maxHeartbeats 0 in
+theorem raw0_neighbors_valid :
+    neighborHintsValid (natEdgeGraph rawPatch0.target.vertexCount rawPatch0.target.edges)
+      (rawHintNeighbors rawPatch0) := by decide
+set_option maxRecDepth 1000000 in
+set_option maxHeartbeats 0 in
+theorem raw0_oracle_valid :
+    OracleValid (natEdgeGraph rawPatch0.target.vertexCount rawPatch0.target.edges)
+      (rawHintOracle rawPatch0) := by decide
+set_option maxRecDepth 1000000 in
+set_option maxHeartbeats 0 in
+theorem raw0_checked :
+    checkStates raw0NextTargets rawPatch0.target.edges (rawEnumeration rawPatch0 rawPatch0_positive)
+      raw0Certificate.toList=some [] := by decide
+theorem raw0_transition {V : Type*} [Fintype V] {G : SimpleGraph V} [DecidableRel G.Adj]
+    (avoid : AvoidsWitnesses G) (cover : FullTurnCoverage G)
+    (f : (natEdgeGraph rawPatch0.target.vertexCount rawPatch0.target.edges).Copy G) :
+    ∃ (index : ℕ) (target : NextTarget), raw0NextTargets[index]?=some target ∧
+      (natEdgeGraph target.vertexCount target.edges) ⊑ G :=
+  rawPatch_transition_of_checked avoid cover rawPatch0 rawPatch0_positive
+    raw0_neighbors_valid raw0_oracle_valid raw0NextTargets raw0Certificate.toList raw0_checked f
+#print axioms raw0_neighbors_valid
+#print axioms raw0_oracle_valid
+#print axioms raw0_checked
+#print axioms raw0_transition
+end FullTurnCertificate

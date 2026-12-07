@@ -1,0 +1,2071 @@
+{
+  "standalone": [
+    {
+      "source": "standalone/theta2/ThetaTwoPublic.lean",
+      "root": "standalone/theta2",
+      "output": "standalone/theta2/ThetaTwoPublic.olean",
+      "search_roots": [
+        "standalone/theta2"
+      ],
+      "strict": true
+    },
+    {
+      "source": "standalone/theta2/ThetaTwoInline.lean",
+      "root": "standalone/theta2",
+      "output": "standalone/theta2/ThetaTwoInline.olean",
+      "search_roots": [
+        "standalone/theta2"
+      ],
+      "strict": true
+    },
+    {
+      "source": "standalone/theta3/ThetaThreePublic.lean",
+      "root": "standalone/theta3",
+      "output": "standalone/theta3/ThetaThreePublic.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": false
+    },
+    {
+      "source": "standalone/theta3/ThetaThreeInline.lean",
+      "root": "standalone/theta3",
+      "output": "standalone/theta3/ThetaThreeInline.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "standalone/theta3/ThetaTripleMissingPublic.lean",
+      "root": "standalone/theta3",
+      "output": "standalone/theta3/ThetaTripleMissingPublic.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "standalone/theta3/ThetaTripleMissingInline.lean",
+      "root": "standalone/theta3",
+      "output": "standalone/theta3/ThetaTripleMissingInline.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta2/ThetaTwoStatementAudit.lean",
+      "root": "type-audits/theta2",
+      "output": "standalone/theta2/ThetaTwoStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta2"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta2/ThetaTwoInlineStatementAudit.lean",
+      "root": "type-audits/theta2",
+      "output": "standalone/theta2/ThetaTwoInlineStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta2"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta3/ThetaThreeStatementAudit.lean",
+      "root": "type-audits/theta3",
+      "output": "standalone/theta3/ThetaThreeStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta3/ThetaThreeInlineStatementAudit.lean",
+      "root": "type-audits/theta3",
+      "output": "standalone/theta3/ThetaThreeInlineStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta3/ThetaTripleMissingPublicStatementAudit.lean",
+      "root": "type-audits/theta3",
+      "output": "standalone/theta3/ThetaTripleMissingPublicStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    },
+    {
+      "source": "type-audits/theta3/ThetaTripleMissingInlineStatementAudit.lean",
+      "root": "type-audits/theta3",
+      "output": "standalone/theta3/ThetaTripleMissingInlineStatementAudit.olean",
+      "search_roots": [
+        "standalone/theta3"
+      ],
+      "strict": true
+    }
+  ],
+  "editable": [
+    {
+      "source": "editable/theta/ThetaPublic.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaPublic.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaSixNoFourth.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaTwoCoverage.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaTwoCoverage.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaTwoFourSupports.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaTwoFourSupports.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/DodecagonArcs.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/DodecagonArcs.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ShortDetourCycle.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ShortDetourCycle.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/DodecagonSupport.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/DodecagonSupport.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/CleanDodecagonChain.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/CleanDodecagonChain.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaThreeMatching.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaThreeMatching.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaThreeGeometry.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaThreeGeometry.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaThreeSelection.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaThreeSelection.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaThreeUncovered.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaThreeUncovered.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    },
+    {
+      "source": "editable/theta/ThetaTripleMissing.lean",
+      "root": "editable/theta",
+      "output": "editable/theta/ThetaTripleMissing.olean",
+      "search_roots": [
+        "editable/theta"
+      ],
+      "strict": false
+    }
+  ],
+  "research": [
+    {
+      "family": "formal",
+      "module": "FullTurnPatchBridge",
+      "source": "research/formal/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "ThetaPublic",
+      "source": "research/formal/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/formal",
+      "output": "research-build/formal/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnNatAdapter",
+      "source": "research/formal/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnWitnesses",
+      "source": "research/formal/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "ThetaSixNoFourth",
+      "source": "research/formal/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/formal",
+      "output": "research-build/formal/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnContactIntervals",
+      "source": "research/formal/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/formal/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnPatternMerge",
+      "source": "research/formal/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnEnumeration",
+      "source": "research/formal/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "formal",
+      "module": "FullTurnPruning",
+      "source": "research/formal/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/formal",
+      "output": "research-build/formal/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/formal"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnPatchBridge",
+      "source": "research/search/lean/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "ThetaPublic",
+      "source": "research/search/lean/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/search/lean",
+      "output": "research-build/search/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnNatAdapter",
+      "source": "research/search/lean/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnWitnesses",
+      "source": "research/search/lean/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "ThetaSixNoFourth",
+      "source": "research/search/lean/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/search/lean",
+      "output": "research-build/search/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnContactIntervals",
+      "source": "research/search/lean/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnWitnessSemantics",
+      "source": "research/search/lean/FullTurnWitnessSemantics.lean",
+      "source_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnWitnessSemantics.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/search/lean/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnPatternMerge",
+      "source": "research/search/lean/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnWitnessParser",
+      "source": "research/search/lean/FullTurnWitnessParser.lean",
+      "source_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnWitnessParser.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnDecodedMilestone",
+      "source": "research/search/lean/FullTurnDecodedMilestone.lean",
+      "source_sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnDecodedMilestone.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnEnumeration",
+      "source": "research/search/lean/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnNextPatch",
+      "source": "research/search/lean/FullTurnNextPatch.lean",
+      "source_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnNextPatch.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnPruning",
+      "source": "research/search/lean/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnNextParser",
+      "source": "research/search/lean/FullTurnNextParser.lean",
+      "source_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnNextParser.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnPatchData",
+      "source": "research/search/lean/FullTurnPatchData.lean",
+      "source_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnPatchData.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnFastWitness",
+      "source": "research/search/lean/FullTurnFastWitness.lean",
+      "source_sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnFastWitness.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnRawCatalog",
+      "source": "research/search/lean/FullTurnRawCatalog.lean",
+      "source_sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnRawCatalog.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnRawPatchBridge",
+      "source": "research/search/lean/FullTurnRawPatchBridge.lean",
+      "source_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnRawPatchBridge.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnRawNextChecks",
+      "source": "research/search/lean/FullTurnRawNextChecks.lean",
+      "source_sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnRawNextChecks.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnRawPatchStatementAudit",
+      "source": "research/search/lean/FullTurnRawPatchStatementAudit.lean",
+      "source_sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnRawPatchStatementAudit.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "search",
+      "module": "FullTurnBackendIntegration",
+      "source": "research/search/lean/FullTurnBackendIntegration.lean",
+      "source_sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "root": "research/search/lean",
+      "output": "research-build/search/FullTurnBackendIntegration.olean",
+      "search_roots": [
+        "research-build/search"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnPatchBridge",
+      "source": "research/formal/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "ThetaPublic",
+      "source": "research/formal/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/formal",
+      "output": "research-build/initial/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnNatAdapter",
+      "source": "research/formal/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnWitnesses",
+      "source": "research/formal/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "ThetaSixNoFourth",
+      "source": "research/formal/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/formal",
+      "output": "research-build/initial/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnContactIntervals",
+      "source": "research/formal/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "ThetaTwoCoverage",
+      "source": "editable/theta/ThetaTwoCoverage.lean",
+      "source_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "root": "editable/theta",
+      "output": "research-build/initial/ThetaTwoCoverage.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/formal/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnPatternMerge",
+      "source": "research/formal/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnEnumeration",
+      "source": "research/formal/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "FullTurnPruning",
+      "source": "research/formal/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/formal",
+      "output": "research-build/initial/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "InitialThetaTwoPatch",
+      "source": "research/initial/InitialThetaTwoPatch.lean",
+      "source_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "root": "research/initial",
+      "output": "research-build/initial/InitialThetaTwoPatch.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial",
+      "module": "InitialThetaTwoStatementAudit",
+      "source": "research/initial/InitialThetaTwoStatementAudit.lean",
+      "source_sha256": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+      "root": "research/initial",
+      "output": "research-build/initial/InitialThetaTwoStatementAudit.olean",
+      "search_roots": [
+        "research-build/initial"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnPatchBridge",
+      "source": "research/formal/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "ThetaPublic",
+      "source": "research/formal/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/formal",
+      "output": "research-build/rooted/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnNatAdapter",
+      "source": "research/formal/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnWitnesses",
+      "source": "research/formal/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "ThetaSixNoFourth",
+      "source": "research/formal/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/formal",
+      "output": "research-build/rooted/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnContactIntervals",
+      "source": "research/formal/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/formal/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnPatternMerge",
+      "source": "research/formal/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnEnumeration",
+      "source": "research/formal/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnPruning",
+      "source": "research/formal/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/formal",
+      "output": "research-build/rooted/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnRootedPatterns",
+      "source": "research/rooted/FullTurnRootedPatterns.lean",
+      "source_sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "root": "research/rooted",
+      "output": "research-build/rooted/FullTurnRootedPatterns.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "rooted",
+      "module": "FullTurnRootedStatementAudit",
+      "source": "research/rooted/FullTurnRootedStatementAudit.lean",
+      "source_sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "root": "research/rooted",
+      "output": "research-build/rooted/FullTurnRootedStatementAudit.olean",
+      "search_roots": [
+        "research-build/rooted"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnPatchBridge",
+      "source": "research/consumer/lean/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "ThetaPublic",
+      "source": "research/consumer/lean/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnNatAdapter",
+      "source": "research/consumer/lean/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnWitnesses",
+      "source": "research/consumer/lean/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "ThetaSixNoFourth",
+      "source": "research/consumer/lean/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnContactIntervals",
+      "source": "research/consumer/lean/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnWitnessSemantics",
+      "source": "research/consumer/lean/FullTurnWitnessSemantics.lean",
+      "source_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnWitnessSemantics.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "ThetaTwoCoverage",
+      "source": "research/consumer/lean/ThetaTwoCoverage.lean",
+      "source_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/ThetaTwoCoverage.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/consumer/lean/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnPatternMerge",
+      "source": "research/consumer/lean/FullTurnPatternMerge.lean",
+      "source_sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnWitnessParser",
+      "source": "research/consumer/lean/FullTurnWitnessParser.lean",
+      "source_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnWitnessParser.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnDecodedMilestone",
+      "source": "research/consumer/lean/FullTurnDecodedMilestone.lean",
+      "source_sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnDecodedMilestone.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnNextPatch",
+      "source": "research/consumer/lean/FullTurnNextPatch.lean",
+      "source_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnNextPatch.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnPruning",
+      "source": "research/consumer/lean/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRootedPatterns",
+      "source": "research/consumer/lean/FullTurnRootedPatterns.lean",
+      "source_sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRootedPatterns.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "InitialThetaTwoPatch",
+      "source": "research/consumer/lean/InitialThetaTwoPatch.lean",
+      "source_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/InitialThetaTwoPatch.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnEnumeration",
+      "source": "research/consumer/lean/FullTurnEnumeration.lean",
+      "source_sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnExecutablePrune",
+      "source": "research/consumer/lean/FullTurnExecutablePrune.lean",
+      "source_sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnExecutablePrune.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnNextParser",
+      "source": "research/consumer/lean/FullTurnNextParser.lean",
+      "source_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnNextParser.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRootedStatementAudit",
+      "source": "research/consumer/lean/FullTurnRootedStatementAudit.lean",
+      "source_sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRootedStatementAudit.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "EnumerationBenchmark",
+      "source": "research/consumer/lean/EnumerationBenchmark.lean",
+      "source_sha256": "8044204dec009b6e5f42dd50b3618105e46fdd34a64919e934a6fa5877a7c660",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/EnumerationBenchmark.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnMetricPrune",
+      "source": "research/consumer/lean/FullTurnMetricPrune.lean",
+      "source_sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnMetricPrune.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnPatchData",
+      "source": "research/consumer/lean/FullTurnPatchData.lean",
+      "source_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnPatchData.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "InitialThetaTwoEnumeration",
+      "source": "research/consumer/lean/InitialThetaTwoEnumeration.lean",
+      "source_sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/InitialThetaTwoEnumeration.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnCertificateConsumer",
+      "source": "research/consumer/lean/FullTurnCertificateConsumer.lean",
+      "source_sha256": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnCertificateConsumer.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnFastWitness",
+      "source": "research/consumer/lean/FullTurnFastWitness.lean",
+      "source_sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnFastWitness.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnHintInputs",
+      "source": "research/consumer/lean/FullTurnHintInputs.lean",
+      "source_sha256": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnHintInputs.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRawCatalog",
+      "source": "research/consumer/lean/FullTurnRawCatalog.lean",
+      "source_sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRawCatalog.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRawPatchBridge",
+      "source": "research/consumer/lean/FullTurnRawPatchBridge.lean",
+      "source_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRawPatchBridge.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRawCertificate",
+      "source": "research/consumer/lean/FullTurnRawCertificate.lean",
+      "source_sha256": "54cc83c2c74fd9683f14b3891e4f292d1d24bcd143e2966e754d0bbe567e7916",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRawCertificate.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRawNextChecks",
+      "source": "research/consumer/lean/FullTurnRawNextChecks.lean",
+      "source_sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRawNextChecks.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnRawPatchStatementAudit",
+      "source": "research/consumer/lean/FullTurnRawPatchStatementAudit.lean",
+      "source_sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnRawPatchStatementAudit.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "consumer",
+      "module": "FullTurnBackendIntegration",
+      "source": "research/consumer/lean/FullTurnBackendIntegration.lean",
+      "source_sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "root": "research/consumer/lean",
+      "output": "research-build/consumer/FullTurnBackendIntegration.olean",
+      "search_roots": [
+        "research-build/consumer"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnPatchBridge",
+      "source": "research/search/lean/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "ThetaPublic",
+      "source": "research/search/lean/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnNatAdapter",
+      "source": "research/search/lean/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnWitnesses",
+      "source": "research/search/lean/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "ThetaSixNoFourth",
+      "source": "research/search/lean/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnContactIntervals",
+      "source": "research/search/lean/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnWitnessSemantics",
+      "source": "research/search/lean/FullTurnWitnessSemantics.lean",
+      "source_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnWitnessSemantics.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/search/lean/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnPatternMerge",
+      "source": "research/search/lean/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnWitnessParser",
+      "source": "research/search/lean/FullTurnWitnessParser.lean",
+      "source_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnWitnessParser.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnDecodedMilestone",
+      "source": "research/search/lean/FullTurnDecodedMilestone.lean",
+      "source_sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnDecodedMilestone.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnEnumeration",
+      "source": "research/search/lean/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnNextPatch",
+      "source": "research/search/lean/FullTurnNextPatch.lean",
+      "source_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnNextPatch.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnPruning",
+      "source": "research/search/lean/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnNextParser",
+      "source": "research/search/lean/FullTurnNextParser.lean",
+      "source_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnNextParser.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnPatchData",
+      "source": "research/search/lean/FullTurnPatchData.lean",
+      "source_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnPatchData.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnFastWitness",
+      "source": "research/search/lean/FullTurnFastWitness.lean",
+      "source_sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnFastWitness.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnRawCatalog",
+      "source": "research/search/lean/FullTurnRawCatalog.lean",
+      "source_sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnRawCatalog.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnRawPatchBridge",
+      "source": "research/raw-bridge/FullTurnRawPatchBridge.lean",
+      "source_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "root": "research/raw-bridge",
+      "output": "research-build/raw-bridge/FullTurnRawPatchBridge.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnRawNextChecks",
+      "source": "research/search/lean/FullTurnRawNextChecks.lean",
+      "source_sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnRawNextChecks.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnRawPatchStatementAudit",
+      "source": "research/raw-bridge/FullTurnRawPatchStatementAudit.lean",
+      "source_sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "root": "research/raw-bridge",
+      "output": "research-build/raw-bridge/FullTurnRawPatchStatementAudit.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "raw-bridge",
+      "module": "FullTurnBackendIntegration",
+      "source": "research/search/lean/FullTurnBackendIntegration.lean",
+      "source_sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "root": "research/search/lean",
+      "output": "research-build/raw-bridge/FullTurnBackendIntegration.olean",
+      "search_roots": [
+        "research-build/raw-bridge"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnPatchBridge",
+      "source": "research/formal/FullTurnPatchBridge.lean",
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnPatchBridge.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "ThetaPublic",
+      "source": "research/formal/ThetaPublic.lean",
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/ThetaPublic.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnNatAdapter",
+      "source": "research/formal/FullTurnNatAdapter.lean",
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnNatAdapter.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnWitnesses",
+      "source": "research/formal/FullTurnWitnesses.lean",
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnWitnesses.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "ThetaSixNoFourth",
+      "source": "research/formal/ThetaSixNoFourth.lean",
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/ThetaSixNoFourth.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnContactIntervals",
+      "source": "research/formal/FullTurnContactIntervals.lean",
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnContactIntervals.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "ThetaTwoCoverage",
+      "source": "editable/theta/ThetaTwoCoverage.lean",
+      "source_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "root": "editable/theta",
+      "output": "research-build/initial-enumeration/ThetaTwoCoverage.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnCoverageBridge",
+      "source": "research/formal/FullTurnCoverageBridge.lean",
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnCoverageBridge.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnPatternMerge",
+      "source": "research/formal/FullTurnPatternMerge.lean",
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnPatternMerge.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnEnumeration",
+      "source": "research/formal/FullTurnEnumeration.lean",
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnEnumeration.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "FullTurnPruning",
+      "source": "research/formal/FullTurnPruning.lean",
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "root": "research/formal",
+      "output": "research-build/initial-enumeration/FullTurnPruning.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "InitialThetaTwoPatch",
+      "source": "research/initial/InitialThetaTwoPatch.lean",
+      "source_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "root": "research/initial",
+      "output": "research-build/initial-enumeration/InitialThetaTwoPatch.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "InitialThetaTwoEnumeration",
+      "source": "research/initial-enumeration/InitialThetaTwoEnumeration.lean",
+      "source_sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "root": "research/initial-enumeration",
+      "output": "research-build/initial-enumeration/InitialThetaTwoEnumeration.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    },
+    {
+      "family": "initial-enumeration",
+      "module": "InitialThetaTwoStatementAudit",
+      "source": "research/initial/InitialThetaTwoStatementAudit.lean",
+      "source_sha256": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+      "root": "research/initial",
+      "output": "research-build/initial-enumeration/InitialThetaTwoStatementAudit.olean",
+      "search_roots": [
+        "research-build/initial-enumeration"
+      ],
+      "strict": true
+    }
+  ],
+  "research_families": {
+    "formal": {
+      "output_root": "research-build/formal",
+      "dependency_families": [],
+      "dependency_family": "BASELINE",
+      "module_sources": {
+        "FullTurnContactIntervals": "research/formal/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/formal/FullTurnCoverageBridge.lean",
+        "FullTurnEnumeration": "research/formal/FullTurnEnumeration.lean",
+        "FullTurnNatAdapter": "research/formal/FullTurnNatAdapter.lean",
+        "FullTurnPatchBridge": "research/formal/FullTurnPatchBridge.lean",
+        "FullTurnPatternMerge": "research/formal/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/formal/FullTurnPruning.lean",
+        "FullTurnWitnesses": "research/formal/FullTurnWitnesses.lean",
+        "ThetaPublic": "research/formal/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/formal/ThetaSixNoFourth.lean"
+      },
+      "module_sha256": {
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+      }
+    },
+    "search": {
+      "output_root": "research-build/search",
+      "dependency_families": [],
+      "dependency_family": "BASELINE full-turns checkpoint-bridge-20261207-115439; later fast/rooted cores need separate coherent replay",
+      "module_sources": {
+        "FullTurnBackendIntegration": "research/search/lean/FullTurnBackendIntegration.lean",
+        "FullTurnContactIntervals": "research/search/lean/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/search/lean/FullTurnCoverageBridge.lean",
+        "FullTurnDecodedMilestone": "research/search/lean/FullTurnDecodedMilestone.lean",
+        "FullTurnEnumeration": "research/search/lean/FullTurnEnumeration.lean",
+        "FullTurnFastWitness": "research/search/lean/FullTurnFastWitness.lean",
+        "FullTurnNatAdapter": "research/search/lean/FullTurnNatAdapter.lean",
+        "FullTurnNextParser": "research/search/lean/FullTurnNextParser.lean",
+        "FullTurnNextPatch": "research/search/lean/FullTurnNextPatch.lean",
+        "FullTurnPatchBridge": "research/search/lean/FullTurnPatchBridge.lean",
+        "FullTurnPatchData": "research/search/lean/FullTurnPatchData.lean",
+        "FullTurnPatternMerge": "research/search/lean/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/search/lean/FullTurnPruning.lean",
+        "FullTurnRawCatalog": "research/search/lean/FullTurnRawCatalog.lean",
+        "FullTurnRawNextChecks": "research/search/lean/FullTurnRawNextChecks.lean",
+        "FullTurnRawPatchBridge": "research/search/lean/FullTurnRawPatchBridge.lean",
+        "FullTurnRawPatchStatementAudit": "research/search/lean/FullTurnRawPatchStatementAudit.lean",
+        "FullTurnWitnessParser": "research/search/lean/FullTurnWitnessParser.lean",
+        "FullTurnWitnessSemantics": "research/search/lean/FullTurnWitnessSemantics.lean",
+        "FullTurnWitnesses": "research/search/lean/FullTurnWitnesses.lean",
+        "ThetaPublic": "research/search/lean/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/search/lean/ThetaSixNoFourth.lean"
+      },
+      "module_sha256": {
+        "FullTurnBackendIntegration": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnDecodedMilestone": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnFastWitness": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnNextParser": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+        "FullTurnNextPatch": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatchData": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnRawCatalog": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+        "FullTurnRawNextChecks": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+        "FullTurnRawPatchBridge": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+        "FullTurnRawPatchStatementAudit": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+        "FullTurnWitnessParser": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+        "FullTurnWitnessSemantics": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+      }
+    },
+    "initial": {
+      "output_root": "research-build/initial",
+      "dependency_families": [
+        "formal"
+      ],
+      "dependency_family": "BASELINE",
+      "module_sources": {
+        "FullTurnContactIntervals": "research/formal/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/formal/FullTurnCoverageBridge.lean",
+        "FullTurnEnumeration": "research/formal/FullTurnEnumeration.lean",
+        "FullTurnNatAdapter": "research/formal/FullTurnNatAdapter.lean",
+        "FullTurnPatchBridge": "research/formal/FullTurnPatchBridge.lean",
+        "FullTurnPatternMerge": "research/formal/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/formal/FullTurnPruning.lean",
+        "FullTurnWitnesses": "research/formal/FullTurnWitnesses.lean",
+        "InitialThetaTwoPatch": "research/initial/InitialThetaTwoPatch.lean",
+        "InitialThetaTwoStatementAudit": "research/initial/InitialThetaTwoStatementAudit.lean",
+        "ThetaPublic": "research/formal/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/formal/ThetaSixNoFourth.lean",
+        "ThetaTwoCoverage": "editable/theta/ThetaTwoCoverage.lean"
+      },
+      "module_sha256": {
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "InitialThetaTwoPatch": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+        "InitialThetaTwoStatementAudit": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+        "ThetaTwoCoverage": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2"
+      }
+    },
+    "rooted": {
+      "output_root": "research-build/rooted",
+      "dependency_families": [
+        "formal"
+      ],
+      "dependency_family": "BASELINE",
+      "module_sources": {
+        "FullTurnContactIntervals": "research/formal/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/formal/FullTurnCoverageBridge.lean",
+        "FullTurnEnumeration": "research/formal/FullTurnEnumeration.lean",
+        "FullTurnNatAdapter": "research/formal/FullTurnNatAdapter.lean",
+        "FullTurnPatchBridge": "research/formal/FullTurnPatchBridge.lean",
+        "FullTurnPatternMerge": "research/formal/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/formal/FullTurnPruning.lean",
+        "FullTurnRootedPatterns": "research/rooted/FullTurnRootedPatterns.lean",
+        "FullTurnRootedStatementAudit": "research/rooted/FullTurnRootedStatementAudit.lean",
+        "FullTurnWitnesses": "research/formal/FullTurnWitnesses.lean",
+        "ThetaPublic": "research/formal/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/formal/ThetaSixNoFourth.lean"
+      },
+      "module_sha256": {
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnRootedPatterns": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+        "FullTurnRootedStatementAudit": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+      }
+    },
+    "consumer": {
+      "output_root": "research-build/consumer",
+      "dependency_families": [],
+      "dependency_family": "coherent-fast-consumer",
+      "module_sources": {
+        "EnumerationBenchmark": "research/consumer/lean/EnumerationBenchmark.lean",
+        "FullTurnBackendIntegration": "research/consumer/lean/FullTurnBackendIntegration.lean",
+        "FullTurnCertificateConsumer": "research/consumer/lean/FullTurnCertificateConsumer.lean",
+        "FullTurnContactIntervals": "research/consumer/lean/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/consumer/lean/FullTurnCoverageBridge.lean",
+        "FullTurnDecodedMilestone": "research/consumer/lean/FullTurnDecodedMilestone.lean",
+        "FullTurnEnumeration": "research/consumer/lean/FullTurnEnumeration.lean",
+        "FullTurnExecutablePrune": "research/consumer/lean/FullTurnExecutablePrune.lean",
+        "FullTurnFastWitness": "research/consumer/lean/FullTurnFastWitness.lean",
+        "FullTurnHintInputs": "research/consumer/lean/FullTurnHintInputs.lean",
+        "FullTurnMetricPrune": "research/consumer/lean/FullTurnMetricPrune.lean",
+        "FullTurnNatAdapter": "research/consumer/lean/FullTurnNatAdapter.lean",
+        "FullTurnNextParser": "research/consumer/lean/FullTurnNextParser.lean",
+        "FullTurnNextPatch": "research/consumer/lean/FullTurnNextPatch.lean",
+        "FullTurnPatchBridge": "research/consumer/lean/FullTurnPatchBridge.lean",
+        "FullTurnPatchData": "research/consumer/lean/FullTurnPatchData.lean",
+        "FullTurnPatternMerge": "research/consumer/lean/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/consumer/lean/FullTurnPruning.lean",
+        "FullTurnRawCatalog": "research/consumer/lean/FullTurnRawCatalog.lean",
+        "FullTurnRawCertificate": "research/consumer/lean/FullTurnRawCertificate.lean",
+        "FullTurnRawNextChecks": "research/consumer/lean/FullTurnRawNextChecks.lean",
+        "FullTurnRawPatchBridge": "research/consumer/lean/FullTurnRawPatchBridge.lean",
+        "FullTurnRawPatchStatementAudit": "research/consumer/lean/FullTurnRawPatchStatementAudit.lean",
+        "FullTurnRootedPatterns": "research/consumer/lean/FullTurnRootedPatterns.lean",
+        "FullTurnRootedStatementAudit": "research/consumer/lean/FullTurnRootedStatementAudit.lean",
+        "FullTurnWitnessParser": "research/consumer/lean/FullTurnWitnessParser.lean",
+        "FullTurnWitnessSemantics": "research/consumer/lean/FullTurnWitnessSemantics.lean",
+        "FullTurnWitnesses": "research/consumer/lean/FullTurnWitnesses.lean",
+        "InitialThetaTwoEnumeration": "research/consumer/lean/InitialThetaTwoEnumeration.lean",
+        "InitialThetaTwoPatch": "research/consumer/lean/InitialThetaTwoPatch.lean",
+        "ThetaPublic": "research/consumer/lean/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/consumer/lean/ThetaSixNoFourth.lean",
+        "ThetaTwoCoverage": "research/consumer/lean/ThetaTwoCoverage.lean"
+      },
+      "module_sha256": {
+        "EnumerationBenchmark": "8044204dec009b6e5f42dd50b3618105e46fdd34a64919e934a6fa5877a7c660",
+        "FullTurnBackendIntegration": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+        "FullTurnCertificateConsumer": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnDecodedMilestone": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+        "FullTurnEnumeration": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+        "FullTurnExecutablePrune": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+        "FullTurnFastWitness": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+        "FullTurnHintInputs": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+        "FullTurnMetricPrune": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnNextParser": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+        "FullTurnNextPatch": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatchData": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+        "FullTurnPatternMerge": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnRawCatalog": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+        "FullTurnRawCertificate": "54cc83c2c74fd9683f14b3891e4f292d1d24bcd143e2966e754d0bbe567e7916",
+        "FullTurnRawNextChecks": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+        "FullTurnRawPatchBridge": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+        "FullTurnRawPatchStatementAudit": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+        "FullTurnRootedPatterns": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+        "FullTurnRootedStatementAudit": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+        "FullTurnWitnessParser": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+        "FullTurnWitnessSemantics": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "InitialThetaTwoEnumeration": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+        "InitialThetaTwoPatch": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+        "ThetaTwoCoverage": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2"
+      }
+    },
+    "raw-bridge": {
+      "output_root": "research-build/raw-bridge",
+      "dependency_families": [
+        "search"
+      ],
+      "dependency_family": "BASELINE",
+      "module_sources": {
+        "FullTurnBackendIntegration": "research/search/lean/FullTurnBackendIntegration.lean",
+        "FullTurnContactIntervals": "research/search/lean/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/search/lean/FullTurnCoverageBridge.lean",
+        "FullTurnDecodedMilestone": "research/search/lean/FullTurnDecodedMilestone.lean",
+        "FullTurnEnumeration": "research/search/lean/FullTurnEnumeration.lean",
+        "FullTurnFastWitness": "research/search/lean/FullTurnFastWitness.lean",
+        "FullTurnNatAdapter": "research/search/lean/FullTurnNatAdapter.lean",
+        "FullTurnNextParser": "research/search/lean/FullTurnNextParser.lean",
+        "FullTurnNextPatch": "research/search/lean/FullTurnNextPatch.lean",
+        "FullTurnPatchBridge": "research/search/lean/FullTurnPatchBridge.lean",
+        "FullTurnPatchData": "research/search/lean/FullTurnPatchData.lean",
+        "FullTurnPatternMerge": "research/search/lean/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/search/lean/FullTurnPruning.lean",
+        "FullTurnRawCatalog": "research/search/lean/FullTurnRawCatalog.lean",
+        "FullTurnRawNextChecks": "research/search/lean/FullTurnRawNextChecks.lean",
+        "FullTurnRawPatchBridge": "research/raw-bridge/FullTurnRawPatchBridge.lean",
+        "FullTurnRawPatchStatementAudit": "research/raw-bridge/FullTurnRawPatchStatementAudit.lean",
+        "FullTurnWitnessParser": "research/search/lean/FullTurnWitnessParser.lean",
+        "FullTurnWitnessSemantics": "research/search/lean/FullTurnWitnessSemantics.lean",
+        "FullTurnWitnesses": "research/search/lean/FullTurnWitnesses.lean",
+        "ThetaPublic": "research/search/lean/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/search/lean/ThetaSixNoFourth.lean"
+      },
+      "module_sha256": {
+        "FullTurnBackendIntegration": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnDecodedMilestone": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnFastWitness": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnNextParser": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+        "FullTurnNextPatch": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatchData": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnRawCatalog": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+        "FullTurnRawNextChecks": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+        "FullTurnRawPatchBridge": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+        "FullTurnRawPatchStatementAudit": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+        "FullTurnWitnessParser": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+        "FullTurnWitnessSemantics": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+      }
+    },
+    "initial-enumeration": {
+      "output_root": "research-build/initial-enumeration",
+      "dependency_families": [
+        "formal",
+        "initial"
+      ],
+      "dependency_family": "BASELINE",
+      "module_sources": {
+        "FullTurnContactIntervals": "research/formal/FullTurnContactIntervals.lean",
+        "FullTurnCoverageBridge": "research/formal/FullTurnCoverageBridge.lean",
+        "FullTurnEnumeration": "research/formal/FullTurnEnumeration.lean",
+        "FullTurnNatAdapter": "research/formal/FullTurnNatAdapter.lean",
+        "FullTurnPatchBridge": "research/formal/FullTurnPatchBridge.lean",
+        "FullTurnPatternMerge": "research/formal/FullTurnPatternMerge.lean",
+        "FullTurnPruning": "research/formal/FullTurnPruning.lean",
+        "FullTurnWitnesses": "research/formal/FullTurnWitnesses.lean",
+        "InitialThetaTwoEnumeration": "research/initial-enumeration/InitialThetaTwoEnumeration.lean",
+        "InitialThetaTwoPatch": "research/initial/InitialThetaTwoPatch.lean",
+        "InitialThetaTwoStatementAudit": "research/initial/InitialThetaTwoStatementAudit.lean",
+        "ThetaPublic": "research/formal/ThetaPublic.lean",
+        "ThetaSixNoFourth": "research/formal/ThetaSixNoFourth.lean",
+        "ThetaTwoCoverage": "editable/theta/ThetaTwoCoverage.lean"
+      },
+      "module_sha256": {
+        "FullTurnContactIntervals": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+        "FullTurnCoverageBridge": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+        "FullTurnEnumeration": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+        "FullTurnNatAdapter": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+        "FullTurnPatchBridge": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+        "FullTurnPatternMerge": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+        "FullTurnPruning": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+        "FullTurnWitnesses": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+        "InitialThetaTwoEnumeration": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+        "InitialThetaTwoPatch": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+        "InitialThetaTwoStatementAudit": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+        "ThetaPublic": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+        "ThetaSixNoFourth": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+        "ThetaTwoCoverage": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2"
+      }
+    }
+  }
+}

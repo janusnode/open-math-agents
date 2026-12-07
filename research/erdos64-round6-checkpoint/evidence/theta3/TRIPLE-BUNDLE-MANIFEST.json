@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "file": "ThetaTripleMissing.lean",
+      "sha256": "342b9b2d84ad394d944a5e72150cd0efa6d9b3e243517d209de808caefa3bead"
+    },
+    {
+      "file": "ThetaThreePublic.lean",
+      "sha256": "8fd5c6bffc2ec80286109dc55babe7becb1bc3a6d5da7e139e481a26c72b234f"
+    },
+    {
+      "file": "ThetaThreeInline.lean",
+      "sha256": "01478d8c0218fe36454ab985492e5e5b6c4556b09cd5d731e256ec21247b5713"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "ThetaTripleMissingPublic.lean",
+      "bytes": 120628,
+      "sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd"
+    },
+    {
+      "file": "ThetaTripleMissingInline.lean",
+      "bytes": 117740,
+      "sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40"
+    }
+  ],
+  "transformation": "Public copies frozen declarations sans import/print and normalizes deprecated push_neg to push Not; inline preserves frozen localized helpers and localizes the new branch/triple lemmas, deleting only the outer theta3 premise."
+}

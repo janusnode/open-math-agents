@@ -1,0 +1,351 @@
+{
+  "description": "Measure a compact real-witness stream for the current CSP leaf order.\n\nThis is sizing data and independently checked finite witnesses, not a\ncompleteness certificate. Rejected partial CSP domains are not encoded here.\n",
+  "witness_stream_encoding": {
+    "D": "center + four distinct neighbors",
+    "S": "length + short simple cycle",
+    "O": "length + odd simple cycle",
+    "C": "length + simple C16/C32",
+    "T": "shared length + two C12 lists",
+    "N": "65-char placeholder, including tag, for a next-patch embedding"
+  },
+  "patches": [
+    {
+      "label": [
+        "seed",
+        0
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 6,
+        "C16": 14,
+        "next_patch": 1,
+        "theta3": 3,
+        "theta5": 2
+      },
+      "encoded_ascii_bytes": 717,
+      "seconds": 0.06669320800574496
+    },
+    {
+      "label": [
+        "seed",
+        1
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 5,
+        "theta3": 4,
+        "C16": 16,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 693,
+      "seconds": 0.06417533400235698
+    },
+    {
+      "label": [
+        "seed",
+        2
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 9,
+        "C16": 16,
+        "theta3": 1
+      },
+      "encoded_ascii_bytes": 686,
+      "seconds": 0.06922870804555714
+    },
+    {
+      "label": [
+        "seed",
+        3
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 37,
+      "counts": {
+        "degree4": 11,
+        "C32": 8,
+        "C16": 15,
+        "theta3": 2,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 725,
+      "seconds": 0.07184141699690372
+    },
+    {
+      "label": [
+        "seed",
+        4
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 10,
+      "counts": {
+        "degree4": 2,
+        "C32": 6,
+        "C16": 2
+      },
+      "encoded_ascii_bytes": 252,
+      "seconds": 0.01660312502644956
+    },
+    {
+      "label": [
+        "seed",
+        5
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 6,
+      "counts": {
+        "C32": 2,
+        "next_patch": 2,
+        "theta3": 1,
+        "C16": 1
+      },
+      "encoded_ascii_bytes": 242,
+      "seconds": 0.007433457998558879
+    },
+    {
+      "label": [
+        "seed",
+        6
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 10,
+      "counts": {
+        "degree4": 2,
+        "C32": 6,
+        "C16": 2
+      },
+      "encoded_ascii_bytes": 252,
+      "seconds": 0.013392499997280538
+    },
+    {
+      "label": [
+        "seed",
+        7
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 4,
+      "counts": {
+        "C32": 3,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 167,
+      "seconds": 0.01105683296918869
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        0
+      ],
+      "raw_no_iso_multiplicity": 2,
+      "leaf_count": 173,
+      "counts": {
+        "degree4": 55,
+        "C32": 16,
+        "C16": 85,
+        "odd_cycle": 16,
+        "theta5": 1
+      },
+      "encoded_ascii_bytes": 2670,
+      "seconds": 0.47647912497632205
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        1
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 185,
+      "counts": {
+        "degree4": 59,
+        "C32": 16,
+        "C16": 92,
+        "odd_cycle": 16,
+        "next_patch": 1,
+        "theta5": 1
+      },
+      "encoded_ascii_bytes": 2885,
+      "seconds": 0.5045549590140581
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        2
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 94,
+      "counts": {
+        "C32": 8,
+        "C16": 68,
+        "odd_cycle": 16,
+        "next_patch": 1,
+        "theta5": 1
+      },
+      "encoded_ascii_bytes": 1827,
+      "seconds": 0.16548266599420458
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        3
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 94,
+      "counts": {
+        "C32": 6,
+        "C16": 65,
+        "odd_cycle": 16,
+        "next_patch": 2,
+        "theta5": 2,
+        "theta3": 3
+      },
+      "encoded_ascii_bytes": 1874,
+      "seconds": 0.15868316701380536
+    },
+    {
+      "label": [
+        "layer",
+        0,
+        4
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 92,
+      "counts": {
+        "C32": 11,
+        "C16": 64,
+        "odd_cycle": 16,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 1831,
+      "seconds": 0.30296858301153407
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        0
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 790,
+      "counts": {
+        "degree4": 283,
+        "C32": 22,
+        "C16": 393,
+        "odd_cycle": 92
+      },
+      "encoded_ascii_bytes": 10902,
+      "seconds": 4.781379791966174
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        1
+      ],
+      "raw_no_iso_multiplicity": 2,
+      "leaf_count": 565,
+      "counts": {
+        "C32": 9,
+        "C16": 367,
+        "odd_cycle": 155,
+        "short_cycle": 32,
+        "theta5": 1,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 9596,
+      "seconds": 1.788458958035335
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        2
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 406,
+      "counts": {
+        "C32": 10,
+        "C16": 269,
+        "odd_cycle": 99,
+        "short_cycle": 28
+      },
+      "encoded_ascii_bytes": 7035,
+      "seconds": 1.2996857909602113
+    },
+    {
+      "label": [
+        "layer",
+        1,
+        3
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 468,
+      "counts": {
+        "C32": 19,
+        "C16": 352,
+        "odd_cycle": 96,
+        "next_patch": 1
+      },
+      "encoded_ascii_bytes": 8487,
+      "seconds": 4.727311209018808
+    },
+    {
+      "label": [
+        "layer",
+        2,
+        0
+      ],
+      "raw_no_iso_multiplicity": 2,
+      "leaf_count": 2405,
+      "counts": {
+        "C32": 9,
+        "C16": 1392,
+        "odd_cycle": 870,
+        "short_cycle": 128,
+        "degree4": 6
+      },
+      "encoded_ascii_bytes": 39718,
+      "seconds": 1.5664108749479055
+    },
+    {
+      "label": [
+        "layer",
+        2,
+        1
+      ],
+      "raw_no_iso_multiplicity": 1,
+      "leaf_count": 4934,
+      "counts": {
+        "C32": 15,
+        "C16": 2705,
+        "odd_cycle": 2146,
+        "short_cycle": 68
+      },
+      "encoded_ascii_bytes": 82460,
+      "seconds": 3.3722253749729134
+    }
+  ],
+  "representative_totals": {
+    "leaves": 10384,
+    "witness_ascii_bytes": 173019
+  },
+  "raw_no_iso_totals": {
+    "leaves": 13527,
+    "witness_ascii_bytes": 225003,
+    "stage_counts_after_seeds": [
+      6,
+      5,
+      3,
+      0
+    ]
+  }
+}

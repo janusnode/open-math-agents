@@ -1,0 +1,105 @@
+{
+  "success": true,
+  "kind": "reduction-compatible supporting lemma; no dyadic-cycle closure",
+  "strict_fresh_replay": {
+    "fresh_directory": "<round6>/theta2/fresh-inline-replay-20261207-110414",
+    "strict": true,
+    "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "LEAN_PATH": "<round6>/theta2/fresh-inline-replay-20261207-110414:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "checks": [
+      {
+        "module": "ThetaTwoInline",
+        "exit_code": 0,
+        "seconds": 12.691,
+        "sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+        "log": "<round6>/theta2/fresh-inline-replay-20261207-110414/ThetaTwoInline.log"
+      },
+      {
+        "module": "ThetaTwoInlineStatementAudit",
+        "exit_code": 0,
+        "seconds": 6.98,
+        "sha256": "9b55f41552962399820f26cc6ff732563f4bdce0e45aca768552f66a64379d42",
+        "log": "<round6>/theta2/fresh-inline-replay-20261207-110414/ThetaTwoInlineStatementAudit.log"
+      }
+    ],
+    "success": true
+  },
+  "axioms": [
+    {
+      "theorem": "ThetaTwoInline.theta_two_rich_data",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "ThetaTwoInline.theta_two_rich_data",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope_and_lexical_audit": {
+    "source": "<round6>/theta2/ThetaTwoInline.lean",
+    "sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+    "bytes": 24827,
+    "audit_commands_removed": [
+      "#print axioms theta_two_rich_data"
+    ],
+    "top_level_declarations": [
+      "lemma theta_two_rich_data {V : Type} [Fintype V]"
+    ],
+    "local_definitions": [
+      "DT_reindex",
+      "DT_reparam",
+      "DT_CleanTheta",
+      "NF_forward",
+      "TC_TurnSupport",
+      "TC_copiesAt",
+      "TC_copyEquiv"
+    ],
+    "scanner": "<repository>/.oma/erdos64-round5/client-snapshot/tools/lint.py",
+    "forbidden_hits": [],
+    "stripper_errors": [],
+    "hash_commands": [],
+    "options": [
+      {
+        "name": "maxHeartbeats",
+        "value": "12000000",
+        "scoped": true,
+        "allowed": true
+      },
+      {
+        "name": "maxRecDepth",
+        "value": "1000000",
+        "scoped": true,
+        "allowed": true
+      }
+    ],
+    "attributes": [],
+    "imports": [
+      "import Mathlib"
+    ],
+    "double_quotes_in_code": false,
+    "nul_bytes": false
+  },
+  "frozen_normal_sources_unchanged": {
+    "ThetaTwoCoverage.lean": true,
+    "ThetaTwoFourSupports.lean": true,
+    "ThetaTwoPublic.lean": true,
+    "ThetaTwoStatementAudit.lean": true
+  },
+  "files": {
+    "ThetaTwoInline.lean": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+    "ThetaTwoInlineStatementAudit.lean": "9b55f41552962399820f26cc6ff732563f4bdce0e45aca768552f66a64379d42",
+    "bundle_theta_two_inline.py": "9d93fba7b22f2134f47b9e224973b3a007adbf34406c46740e7f6a30b58ad169",
+    "replay_theta_two_inline.py": "98e2ca5080be22cd75da57c65abc100e49fa336c37dbe92c5b6f2eb75ba3e228",
+    "audit_theta_two_inline.py": "3fad42d7baf11c84e6c831514197ffd3f55579a3b090d3f573e5a093f111560a",
+    "INLINE-RESULT.md": "21d626889870a9fcaaf3aa1bfdc606b599c6c1d6895a5a2056e52622ecbebb24"
+  }
+}

@@ -1,0 +1,150 @@
+Formal-port checkpoint: verified bridge and enumeration foundation
+================================================================
+
+Scope and status
+----------------
+The proposed theta2 -> theta3 or theta5 or C32 implication is NOT yet a Lean
+theorem.  This checkpoint verifies the universal-to-finite bridge and the
+generic completeness/pruning foundations before running any large closed
+certificate computation.  No publication, lease, native_decide, sorry, or
+new axiom was introduced.
+
+Verified modules (all strict-compile, standard axioms only)
+--------------------------------------------------------
+
+FullTurnPatchBridge.lean
+  ExactContacts f E contact means, for EVERY i and old label u,
+    contact i = some u  iff  E i = f u.
+  The extension vertex type is Old + {i : Fin12 | contact i=none}.
+  extend_copy proves every actual E has an exact contact record and an
+  actual injective graph copy of the finite union in G.  All old contacts
+  are allowed; only genuinely unassigned positions are fresh.
+
+FullTurnContactIntervals.lean
+  oriented_overlap_exists proves that two distinct shortest C12 supports
+  have exactly one of 865 complete patterns under no-theta3/5 and noC16:
+  empty, or every cyclic placement and direction of a path of1,2,6edges.
+  The theorem controls EVERY equality E i=A j, not only membership or the
+  contacts near the selected turn.  exactContacts_overlapPattern lifts it
+  to finite old labels.
+
+FullTurnCoverageBridge.lean
+  extend_at_turn uses actual full ordered two-path coverage and a missing
+  old turn to produce E, its exact finite union, and SIMULTANEOUS valid
+  patterns for every supplied old C12, including all mixed C12s.
+
+FullTurnPatternMerge.lean
+  Fits contact S m is exact only on the processed old support S.
+  A partial m i=none means UNKNOWN, not fresh.
+  compatible_of_fits proves the pairwise compatibility rejection sound.
+  merge_fits preserves exactness on the union of old supports.
+  fits_of_extends initializes from forced old turn labels, using actual
+  contact injectivity.  Thus the initial pendant w need not lie on A/B.
+  fits_univ_eq identifies the completed partial assignment with the ENTIRE
+  actual contact map once processed/forced supports cover all old labels.
+
+FullTurnEnumeration.lean
+  enumerateStates is a computable exhaustive finite-pattern enumerator.
+  enumerateContacts_complete is proved by induction: any actual contact
+  map occurs in its output, after compatible merges and ANY explicitly
+  proved sound partial pruning predicate.
+  unpruned_enumeration_complete discharges that premise unconditionally
+  for prune=true.  The proposed optimized checker still must instantiate
+  the sound-prune premise; no arbitrary Boolean has been declared sound.
+
+FullTurnPruning.lean
+  partial_degree_le_three proves the degree filter via a genuine copy of
+  the old graph plus every edge forced by successive assigned E positions.
+  old_path_agrees_with_cycle_path proves equality of an old path and an
+  E-cycle path when their lengths sum to less than12.
+  short_arc_metric_constraint gives BOTH length equality and pointwise
+  equality along the whole short arc, including positions not assigned
+  yet.  It needs a valid old simple path, not a trusted BFS/shortest-path
+  assertion.  A finite optimized checker must verify those path witnesses
+  before applying this pruning rule.
+
+FullTurnNatAdapter.lean
+  vertexLabel maps old Fin n labels to0..n-1 and fresh cycle slots to n+i.
+  nat_extension_realization gives F:Nat->V injective on ACTIVE labels,
+  the exact old/new images, and all actual old/new edge adjacencies.
+  old_label_active / cycle_label_active supply endpoint activity.  With
+  the auditor's vertices_subset_of_endpoints and InjOn.mono this is exactly
+  the edge-list realization API consumed by its checked witness semantics.
+  Inactive/padding labels need not realize injectively.
+
+FullTurnWitnesses.lean
+  A small explicit ground milestone checks C32 in the valid opposite-arm
+  (L,M,c)=(2,3,3) patch and transports it through graph copies and the exact
+  extension bridge.  No implication from Python output is used.
+
+Fresh verification
+------------------
+replay_bridge.py rebuilds the two required round-five helper modules from
+source, then all eight new modules, with only fresh output and Mathlib on
+LEAN_PATH.  It enables warningAsError and records source hashes, versions,
+logs and exit codes in BRIDGE-REPLAY.json.  Frozen helper sources are not
+edited: an owned fresh copy migrates deprecated push_neg syntax to push Not.
+This is a syntax-only tactic migration; both original and replay hashes
+are recorded.  New source contains no sorry/native_decide/axiom/unsafe.
+
+Concrete certificate architecture for the next phase
+--------------------------------------------------
+1. Represent each raw old patch by its finite edge list, named C12 arrays,
+   forced turn labels, and verified coverage of old labels by named faces
+   OR forced labels.  The theta2 union plus its actual middle third neighbor
+   w is a legitimate initial patch: w is proved outside A/B by inducedness,
+   and its forced E-position covers the one old label not on A/B.
+
+2. Initialize Fits with the forced turn map.  For each old face choose its
+   complete oriented pattern, merge it, and apply only proved necessary
+   compatibility, degree and short-path filters.  The current verified
+   enumerator processes a supplied fixed face order.  A bounded-index MRV
+   selector or rooted-domain optimization can be added with its own small
+   completeness lemma if required for kernel runtime; heuristic optimality
+   never needs proof.  Do not silently switch to the Python CSP algorithm.
+
+3. Instantiate the explicit sound-prune premise using the verified degree
+   and metric theorems.  Any computed old path used in metric pruning must
+   first pass a finite edge/path/Nodup validator; it need not be proved to
+   be shortest.  No unknown E position may be assumed fresh at this stage.
+
+4. At a completed state, old-label coverage plus fits_univ_eq recovers the
+   actual contact map.  Build the exact finite union and its active Nat
+   edge-list realization through FullTurnNatAdapter.  The search auditor's
+   FullTurnWitnessSemantics/Parser already verifies decoded degree4,
+   short/odd cycle, C16/C32 and aligned theta3/5 witnesses semantically.
+
+5. For a surviving leaf, a separate N/next-patch checker must verify a finite
+   active-label map into the extension: target labels map injectively to
+   active extension labels, and every target edge maps to an extension edge.
+   Compose that checked copy with the Nat realization.  This is dense
+   relabelling of a raw next state, not isomorphism deduplication.  The
+   auditor is supplying the generic copy-of-label-map semantic helper.
+
+6. Consume the witness stream in the exact order of the VERIFIED enumerator;
+   require the final unconsumed character list to be empty.  Current frozen
+   Python streams are evidence/input material, not already certificates
+   for this different enumerator order.  Regenerate a derived ordered
+   stream and check every leaf plus every next-patch map in Lean.
+
+7. Compose the raw local extension statements without graph-isomorphism
+   deduplication.  The audited raw branching is8 ->6 ->5 ->3 ->0.  Initial
+   middle classification is either24 scalar cases under no-theta3/5, or
+   two generic extension steps beginning with the theta2-plus-w patch.
+
+Budget and remaining gap
+------------------------
+The eight new foundation modules total44,642bytes at this checkpoint.
+The auditor's backend is14,201bytes.  Audited raw-noiso witness payloads
+are225,003 ASCIIbytes for13,527 complete leaves, including reserved next
+placeholders.  With the root's approximate150KB generic normal form, this
+uses roughly434KB, leaving about78KB under a conservative512,000byte cap
+for concrete patch arrays, optimized prune/checker code and final assembly.
+
+The remaining substantive work is the optimized finite prune predicate's
+checked instantiation, deterministic certificate consumer, checked next-patch
+maps, actual closed ground validations, and final initial-case/branch
+composition.  None of these is claimed complete here.  Kernel runtime must
+be tested on one real patch before scaling to the complete stream; the
+unconditional complete baseline is proved but is not intended for a huge
+unpruned reduction.

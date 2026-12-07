@@ -1,0 +1,28 @@
+{
+  "strict": true,
+  "dependency_replay_sha256": "81755dcb37d02a2d5932703395d0970df0342671d2121882b69f59e11c94f83e",
+  "dependency_replay": "<round6>/initial-patch/DEPENDENCY-REPLAY.json",
+  "fresh_directory": "<round6>/rooted-patterns/fresh-replay-20261207T181634Z",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checks": [
+    {
+      "module": "FullTurnRootedPatterns",
+      "source_sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "exit_code": 0,
+      "seconds": 9.538426665996667,
+      "log": "<round6>/rooted-patterns/fresh-replay-20261207T181634Z/FullTurnRootedPatterns.log",
+      "log_sha256": "e631601faadb7f249e17f70693d091437a3587040e02937f404e4905f58c4e94"
+    },
+    {
+      "module": "FullTurnRootedStatementAudit",
+      "source_sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "exit_code": 0,
+      "seconds": 7.97307670803275,
+      "log": "<round6>/rooted-patterns/fresh-replay-20261207T181634Z/FullTurnRootedStatementAudit.log",
+      "log_sha256": "7678bce0ef68f229b683fed7aeac0a2d0c9d0e9e5671aa403f3816fab29ef12e"
+    }
+  ],
+  "success": true
+}

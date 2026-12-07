@@ -1,0 +1,35 @@
+{
+  "upstream_commit": "5b4bee70a075a4f1dba88a9b869aadbfa67777b7",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "files": {
+    "tools/check.sh": "c55e2bb843b262dfffc4ec9d13a83c282bd6a21086fa1448fb13e394722b2b1a",
+    "tools/lint.py": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f",
+    "tools/oma_audit.lean": "d473a98797e10a52126c5960dcdd64c54fe1fb85124b8c4abecb6428d8da820f",
+    "tools/oma_stage.lean": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4",
+    "tools/proof_checkout.py": "138598dcd3775f86855808a73f195787438758b8ad52289a773706e3bde853b1",
+    "data/catalog.json": "c7302b2a3c6110f884b380a4d9b26743a9e88dd47e6b8e3829fd575f4083e015",
+    "data/placeholders.json": "98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50",
+    "data/extra.json": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a",
+    "data/extra2.json": "3cc27dfb3b289d7e5c9134dc07587d192578e73e7d4818effad85d75d97a1923",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "reductions/Erdos64.erdos_64.R4.lean": "89fde859c32e51253f799e7eed6c9a433184c9c0fcd3ffff3028e7fa7c8d5019",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.lean": "1ae71457d5e7facb95e4b5add54cc858c9e4ba25150083cb9125fc661b6f0ffc",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean": "60dce7059269664e24882349c8b493677ff8f25f4ca04b980a436a6e66ab991c",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean": "10881b546e994d961679b60b0b93e9213729fc1cd52731fee1a57748b3802646",
+    "tools/prooflen.py": "598722cd5a08e507ebcb471cf269f4a3af5cc799d2b794d668787c2cabc811b1",
+    "tools/large_proofs.txt": "7a9617c892e3ae0df7920a030c333b7e0b64b939b23035a7c17596a24b482c73"
+  },
+  "changed_data_or_auxiliary_since_round5": [],
+  "metadata_reused_after_429": true,
+  "metadata_source_commit": "5f807ac62f4f8ab6ca9b10b264741ec5f28dfd77",
+  "pin_validation": "Fresh public root API and all four current-main parent Git blobs match the exact frozen source; only unrelated metadata updates may be older.",
+  "current_public_root_catalog_fields_exact_match": {
+    "id": true,
+    "decl": true,
+    "module": true,
+    "file": true,
+    "kind": true,
+    "statement": true,
+    "lean": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": {
+    "source_sha256": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e",
+    "verdict": "flat-global-normal-form-verdict.json",
+    "verdict_sha256": "f85fb954e11dc4d43225c3cd3787e5ac90fe28889667c9145ea502a71980e1bc",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "c55e2bb843b262dfffc4ec9d13a83c282bd6a21086fa1448fb13e394722b2b1a",
+    "checker_manifest_sha256": "e849219921a7546dc58ea9786696cd355be2b8b56ad484d8f449f8bbbf74d158",
+    "checker_returncode": 0,
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "started_at": "2026-12-07T17:40:27.797712+00:00",
+    "finished_at": "2026-12-07T17:41:49.817546+00:00"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": {
+    "source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+    "verdict": "global-preserved-q1-verdict.json",
+    "verdict_sha256": "20b980f8b94d34b1fba8d43a45aa70c0e18c1264873c0a05d2a3a1f7974f9201",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "c55e2bb843b262dfffc4ec9d13a83c282bd6a21086fa1448fb13e394722b2b1a",
+    "checker_manifest_sha256": "e849219921a7546dc58ea9786696cd355be2b8b56ad484d8f449f8bbbf74d158",
+    "checker_returncode": 0,
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "dependency_source_hashes": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean": "10881b546e994d961679b60b0b93e9213729fc1cd52731fee1a57748b3802646",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.lean": "1ae71457d5e7facb95e4b5add54cc858c9e4ba25150083cb9125fc661b6f0ffc",
+      "reductions/Erdos64.erdos_64.R4.lean": "89fde859c32e51253f799e7eed6c9a433184c9c0fcd3ffff3028e7fa7c8d5019",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean": "60dce7059269664e24882349c8b493677ff8f25f4ca04b980a436a6e66ab991c",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e"
+    },
+    "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+    "started_at": "2026-12-07T17:41:49.977849+00:00",
+    "finished_at": "2026-12-07T17:43:30.272344+00:00"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean": {
+    "source_sha256": "ade5df4e65f844866d722df569e78f83b08d8e44549f66b3cc23afeecc8c6c91",
+    "verdict": "global-preserved-q2-verdict.json",
+    "verdict_sha256": "937417e77c4ca2a0449bf93db7efad8bea6cbff845bc50f2c35668a59fdff02b",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "c55e2bb843b262dfffc4ec9d13a83c282bd6a21086fa1448fb13e394722b2b1a",
+    "checker_manifest_sha256": "e849219921a7546dc58ea9786696cd355be2b8b56ad484d8f449f8bbbf74d158",
+    "checker_returncode": 0,
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "dependency_source_hashes": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean": "10881b546e994d961679b60b0b93e9213729fc1cd52731fee1a57748b3802646",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.lean": "1ae71457d5e7facb95e4b5add54cc858c9e4ba25150083cb9125fc661b6f0ffc",
+      "reductions/Erdos64.erdos_64.R4.lean": "89fde859c32e51253f799e7eed6c9a433184c9c0fcd3ffff3028e7fa7c8d5019",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean": "60dce7059269664e24882349c8b493677ff8f25f4ca04b980a436a6e66ab991c",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e"
+    },
+    "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+    "started_at": "2026-12-07T17:43:30.318098+00:00",
+    "finished_at": "2026-12-07T17:44:12.601867+00:00"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean": {
+    "source_sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+    "verdict": "global-preserved-unique-two-verdict.json",
+    "verdict_sha256": "6c699574f01e4b779a23ef2801fb8fb3569179779c4af73a0a75bc8696088a02",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "c55e2bb843b262dfffc4ec9d13a83c282bd6a21086fa1448fb13e394722b2b1a",
+    "checker_manifest_sha256": "e849219921a7546dc58ea9786696cd355be2b8b56ad484d8f449f8bbbf74d158",
+    "checker_returncode": 0,
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "dependency_source_hashes": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean": "10881b546e994d961679b60b0b93e9213729fc1cd52731fee1a57748b3802646",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.lean": "1ae71457d5e7facb95e4b5add54cc858c9e4ba25150083cb9125fc661b6f0ffc",
+      "reductions/Erdos64.erdos_64.R4.lean": "89fde859c32e51253f799e7eed6c9a433184c9c0fcd3ffff3028e7fa7c8d5019",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean": "60dce7059269664e24882349c8b493677ff8f25f4ca04b980a436a6e66ab991c",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e"
+    },
+    "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+    "started_at": "2026-12-07T17:44:12.654972+00:00",
+    "finished_at": "2026-12-07T17:44:52.863164+00:00"
+  }
+}

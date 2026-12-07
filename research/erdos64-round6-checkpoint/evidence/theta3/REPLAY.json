@@ -1,0 +1,21 @@
+{
+  "freshDirectory": "<round6>/theta3/fresh-replay-20261207-111533",
+  "leanVersion": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "checks": [
+    {
+      "module": "ThetaThreePublic",
+      "exitCode": 0,
+      "seconds": 20.992,
+      "sha256": "8fd5c6bffc2ec80286109dc55babe7becb1bc3a6d5da7e139e481a26c72b234f",
+      "log": "<round6>/theta3/fresh-replay-20261207-111533/ThetaThreePublic.log"
+    },
+    {
+      "module": "ThetaThreeStatementAudit",
+      "exitCode": 0,
+      "seconds": 7.773,
+      "sha256": "fbaaa04ef942d6e3570bb929319e98db9c25a90e312ee22505272833d865231a",
+      "log": "<round6>/theta3/fresh-replay-20261207-111533/ThetaThreeStatementAudit.log"
+    }
+  ],
+  "success": true
+}

@@ -1,0 +1,80 @@
+{
+  "status": "Kernel-checked theta3 uncovered-turn reduction; fully covered-turn case remains open",
+  "theorem": "ThetaThreeInline.theta_three_missing_data",
+  "conclusion": "Expanded clean theta5 witness OR actual C32",
+  "assumptions": [
+    "finite",
+    "cubic",
+    "vertex transitive",
+    "bipartite",
+    "no C4/6/8/10",
+    "original triple C12-support witness",
+    "expanded clean theta3",
+    "failure of ordered two-path C12 coverage"
+  ],
+  "unused_parent_assumptions": [
+    "no C16",
+    "connected",
+    "bridgeless",
+    "collar",
+    "maximal shared four-path",
+    "order constraints",
+    "central involution exclusion"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": {
+    "modularCompilation": true,
+    "freshPublicReplay": true,
+    "expandedPublicTypeAudit": true,
+    "strictFreshInlineReplay": true,
+    "expandedInlineTypeAudit": true,
+    "clientPublicSourceScan": true,
+    "clientInlineSourceScan": true
+  },
+  "replay": "REPLAY.json",
+  "inlineReplay": "INLINE-REPLAY.json",
+  "publicSourceAudit": "SOURCE-AUDIT.json",
+  "inlineSourceAudit": "INLINE-SOURCE-AUDIT.json",
+  "sourceHashes": {
+    "ThetaThreeMatching.lean": {
+      "bytes": 6469,
+      "sha256": "222e07668262fa3687934dfe47161a634dbe404c655d1b565e62ef2a38f06632"
+    },
+    "ThetaThreeGeometry.lean": {
+      "bytes": 10847,
+      "sha256": "49a5c84fb119d6db8d2a4528f0c38161fc9571b75b6c79d1af5bc2cffff8605d"
+    },
+    "ThetaThreeSelection.lean": {
+      "bytes": 16701,
+      "sha256": "7128c8c53a35d3ee3d2916f33391de11235b2b6a3a7e06f108c43975ef2c413a"
+    },
+    "ThetaThreeUncovered.lean": {
+      "bytes": 8533,
+      "sha256": "c1c2def220c59baf14ab026a8bbe154404cbe0c131de4791fff8f461520f1a1c"
+    },
+    "ThetaThreePublic.lean": {
+      "bytes": 113985,
+      "sha256": "8fd5c6bffc2ec80286109dc55babe7becb1bc3a6d5da7e139e481a26c72b234f"
+    },
+    "ThetaThreeStatementAudit.lean": {
+      "bytes": 2752,
+      "sha256": "fbaaa04ef942d6e3570bb929319e98db9c25a90e312ee22505272833d865231a"
+    },
+    "ThetaThreeInline.lean": {
+      "bytes": 111883,
+      "sha256": "01478d8c0218fe36454ab985492e5e5b6c4556b09cd5d731e256ec21247b5713"
+    },
+    "ThetaThreeInlineStatementAudit.lean": {
+      "bytes": 1195,
+      "sha256": "6c2b6589de0dc7d56b298e5c083e59aa34fcde88892e77614d5863c75b69e2da"
+    },
+    "FORMAL-RESULT.md": {
+      "bytes": 4626,
+      "sha256": "a2b7a038cb1b81eb97ea35411ca3c45728af1c1442d7302d11f34545e0f88420"
+    }
+  }
+}

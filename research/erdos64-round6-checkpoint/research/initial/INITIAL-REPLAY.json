@@ -1,0 +1,98 @@
+{
+  "dependency_replay_sha256": "81755dcb37d02a2d5932703395d0970df0342671d2121882b69f59e11c94f83e",
+  "dependency_replay": "<round6>/full-turns/BRIDGE-REPLAY.json",
+  "fresh_directory": "<round6>/initial-patch/fresh-replay-20261207T181052Z",
+  "strict": true,
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "dependency_modules": {
+    "FullTurnContactIntervals": {
+      "module": "FullTurnContactIntervals",
+      "exit_code": 0,
+      "seconds": 7.4135174580151215,
+      "source_bytes": 8327,
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "original_source": "<round6>/full-turns/FullTurnContactIntervals.lean",
+      "original_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnContactIntervals.log"
+    },
+    "FullTurnCoverageBridge": {
+      "module": "FullTurnCoverageBridge",
+      "exit_code": 0,
+      "seconds": 7.0851183329941705,
+      "source_bytes": 3115,
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "original_source": "<round6>/full-turns/FullTurnCoverageBridge.lean",
+      "original_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnCoverageBridge.log"
+    },
+    "FullTurnPatchBridge": {
+      "module": "FullTurnPatchBridge",
+      "exit_code": 0,
+      "seconds": 7.212526166986208,
+      "source_bytes": 6221,
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "original_source": "<round6>/full-turns/FullTurnPatchBridge.lean",
+      "original_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnPatchBridge.log"
+    },
+    "FullTurnWitnesses": {
+      "module": "FullTurnWitnesses",
+      "exit_code": 0,
+      "seconds": 7.774373583961278,
+      "source_bytes": 3201,
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "original_source": "<round6>/full-turns/FullTurnWitnesses.lean",
+      "original_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnWitnesses.log"
+    },
+    "ThetaPublic": {
+      "module": "ThetaPublic",
+      "exit_code": 0,
+      "seconds": 15.304004542005714,
+      "source_bytes": 33230,
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "original_source": "<repository>/.oma/erdos64-round5/overlap/ThetaPublic.lean",
+      "original_sha256": "8e48f44a762863dd58cf023534de293178edeb5f9eb960694b5675cc6905e7cd",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/ThetaPublic.log"
+    },
+    "ThetaSixNoFourth": {
+      "module": "ThetaSixNoFourth",
+      "exit_code": 0,
+      "seconds": 11.81484966602875,
+      "source_bytes": 10972,
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "original_source": "<repository>/.oma/erdos64-round5/overlap/ThetaSixNoFourth.lean",
+      "original_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/ThetaSixNoFourth.log"
+    }
+  },
+  "checks": [
+    {
+      "module": "ThetaTwoCoverage",
+      "source_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "exit_code": 0,
+      "seconds": 8.56255479104584,
+      "log": "<round6>/initial-patch/fresh-replay-20261207T181052Z/ThetaTwoCoverage.log",
+      "log_sha256": "5ea096920fdc21a66d190e8c22ef4192492d7fe451e9e949d51ef73513c2f030"
+    },
+    {
+      "module": "InitialThetaTwoPatch",
+      "source_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "exit_code": 0,
+      "seconds": 10.85645291605033,
+      "log": "<round6>/initial-patch/fresh-replay-20261207T181052Z/InitialThetaTwoPatch.log",
+      "log_sha256": "0a2e341693db4a13ed1585bf0fbc5261f471cf7780e9de28d3393681906951ea"
+    },
+    {
+      "module": "InitialThetaTwoStatementAudit",
+      "source_sha256": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+      "exit_code": 0,
+      "seconds": 7.389188750006724,
+      "log": "<round6>/initial-patch/fresh-replay-20261207T181052Z/InitialThetaTwoStatementAudit.log",
+      "log_sha256": "414efe014bc728c8a6e3091e0156577209de128529e0ffdd468602ff464e3ab1"
+    }
+  ],
+  "success": true
+}

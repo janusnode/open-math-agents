@@ -1,0 +1,110 @@
+{
+  "fresh_directory": "<round6>/full-turns/fresh-bridge-replay-20261207-115439",
+  "checks": [
+    {
+      "module": "ThetaPublic",
+      "exit_code": 0,
+      "seconds": 15.304004542005714,
+      "source_bytes": 33230,
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "original_source": "<repository>/.oma/erdos64-round5/overlap/ThetaPublic.lean",
+      "original_sha256": "8e48f44a762863dd58cf023534de293178edeb5f9eb960694b5675cc6905e7cd",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/ThetaPublic.log"
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "exit_code": 0,
+      "seconds": 11.81484966602875,
+      "source_bytes": 10972,
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "original_source": "<repository>/.oma/erdos64-round5/overlap/ThetaSixNoFourth.lean",
+      "original_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/ThetaSixNoFourth.log"
+    },
+    {
+      "module": "FullTurnPatchBridge",
+      "exit_code": 0,
+      "seconds": 7.212526166986208,
+      "source_bytes": 6221,
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "original_source": "<round6>/full-turns/FullTurnPatchBridge.lean",
+      "original_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnPatchBridge.log"
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "exit_code": 0,
+      "seconds": 7.4135174580151215,
+      "source_bytes": 8327,
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "original_source": "<round6>/full-turns/FullTurnContactIntervals.lean",
+      "original_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnContactIntervals.log"
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "exit_code": 0,
+      "seconds": 7.0851183329941705,
+      "source_bytes": 3115,
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "original_source": "<round6>/full-turns/FullTurnCoverageBridge.lean",
+      "original_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnCoverageBridge.log"
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "exit_code": 0,
+      "seconds": 7.0433464589877985,
+      "source_bytes": 7723,
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "original_source": "<round6>/full-turns/FullTurnPatternMerge.lean",
+      "original_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnPatternMerge.log"
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "exit_code": 0,
+      "seconds": 7.002300333988387,
+      "source_bytes": 5533,
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "original_source": "<round6>/full-turns/FullTurnEnumeration.lean",
+      "original_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnEnumeration.log"
+    },
+    {
+      "module": "FullTurnPruning",
+      "exit_code": 0,
+      "seconds": 8.30270004196791,
+      "source_bytes": 5705,
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "original_source": "<round6>/full-turns/FullTurnPruning.lean",
+      "original_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnPruning.log"
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "exit_code": 0,
+      "seconds": 7.02444608299993,
+      "source_bytes": 4817,
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "original_source": "<round6>/full-turns/FullTurnNatAdapter.lean",
+      "original_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnNatAdapter.log"
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "exit_code": 0,
+      "seconds": 7.774373583961278,
+      "source_bytes": 3201,
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "original_source": "<round6>/full-turns/FullTurnWitnesses.lean",
+      "original_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "log": "<round6>/full-turns/fresh-bridge-replay-20261207-115439/FullTurnWitnesses.log"
+    }
+  ],
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "LEAN_PATH": "<round6>/full-turns/fresh-bridge-replay-20261207-115439:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "success": true
+}

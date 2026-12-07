@@ -1,0 +1,41 @@
+{
+  "status": "Python finite closure only; no Lean port yet",
+  "files": {
+    "FIFTH-TURN-3_5-0.json": {
+      "sha256": "3a5ce7bceadd7f3f5285e57b12f7aad0d1243e7e7551052e0c8ea2a85a199647",
+      "bytes": 33551
+    },
+    "GAP-WALK-LAYER-2.json": {
+      "sha256": "fa1908c4e7f60c09441d1ddb1b392b3bb91e14462c23909d5ffd275951bb4baa",
+      "bytes": 643
+    },
+    "ITERATED-TURNS.json": {
+      "sha256": "64a973574be1df7385de18ade527b309d5b91b934cf61e6f679457b87d3be6cd",
+      "bytes": 88839
+    },
+    "SCOUT-REPORT.txt": {
+      "sha256": "e31e945480a7ae1f44497aeeca79851228483ed06078c2ea4d453063ea8aedd4",
+      "bytes": 8050
+    },
+    "SIMULTANEOUS-MIDDLE.json": {
+      "sha256": "6786b19921ad1f996174338e08b2ed2db1e43acfe90d79f46314a6ac4c029f38",
+      "bytes": 741274
+    },
+    "extend_turn.py": {
+      "sha256": "2b68b52f821e3dc12e1e23bbec1fe951565d4aef2704b6b88be89b7a15416ac3",
+      "bytes": 10142
+    },
+    "iterate_turns.py": {
+      "sha256": "6a7903bc2366be32f3f9c61d4954405eee7742782bac99c6b1b0826aa6013571",
+      "bytes": 5154
+    },
+    "simultaneous_middle.py": {
+      "sha256": "59ebd918a3818c06ae1276b199116c8c720d7c6e69aa1e48fbbb5fba9fd43414",
+      "bytes": 8466
+    },
+    "walk_extension_check.py": {
+      "sha256": "95d9ed3c4243e7dadd5beb55b66a3680c9d78ac0a866468b61fe369bddbbd121",
+      "bytes": 6045
+    }
+  }
+}

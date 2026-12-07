@@ -1,0 +1,188 @@
+{
+  "status": "pass: exact-source and statement review; fresh official full check remains root-owned",
+  "candidate": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+  "sha256": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e",
+  "bytes": 152013,
+  "baseline_sha256": "fc7ba86ffb270ee7676abd021b0ff6dacc9915fa73d263cebe5f8d806637e479",
+  "checks": {
+    "H1_H2_H4_byte_identical": true,
+    "H3_entire_original_prefix_byte_identical": true,
+    "H3_original_prefix_sha256": "cf15be076b3beb7e12e61b8b49d565d0c853ebc5644a79e4e64b1399bd337a68",
+    "H3_triple_and_failureUniqueTwo_preserved": true,
+    "H3_same_dyadic_conclusion_byte_identical": true,
+    "H3_only_addition": "    ((∀ u v w, G.Adj u v → G.Adj v w → u≠w →\n        ∃ C : (cycleGraph 12).Copy G, C 0=u ∧ C 1=v ∧ C 2=w) ∨\n      ∃ A B : (cycleGraph 12).Copy G,\n        (∀ i : Fin 12, A i ∈ Set.range B ↔ i.val≤5) ∧\n        (∀ i : Fin 12, i.val≤5 → A i=B i)) →\n",
+    "H3_body_characters": 1774,
+    "remaining_namespace_code_exact_after_reversing_only_H3_addition_and_main_branch": true,
+    "main_same_graph_and_all_original_arguments": true,
+    "main_coverage_branch_supplies_Or_inl": true,
+    "main_missing_branch_uses_only_generic_triple_missing_data_hypotheses": true,
+    "main_theta5_branch_supplies_Or_inr": true,
+    "main_C32_branch_closes_with_k_5": true,
+    "only_definitions": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "imports": [
+      "import OMAReductions.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1",
+      "import Mathlib"
+    ],
+    "forbidden_hits": [],
+    "lexical_scanner": "client-snapshot/tools/lint.py",
+    "lexical_scanner_sha256": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f",
+    "options": [
+      {
+        "name": "maxHeartbeats",
+        "value": "12000000",
+        "scoped": true
+      },
+      {
+        "name": "maxRecDepth",
+        "value": "1000000",
+        "scoped": true
+      },
+      {
+        "name": "maxHeartbeats",
+        "value": "12000000",
+        "scoped": true
+      },
+      {
+        "name": "maxRecDepth",
+        "value": "1000000",
+        "scoped": true
+      },
+      {
+        "name": "maxRecDepth",
+        "value": "100000",
+        "scoped": true
+      }
+    ],
+    "attributes": [],
+    "no_hash_commands_strings_NUL": true,
+    "snapshot_byte_identical": true,
+    "all_four_checker_manifest_sources_match": true
+  },
+  "embedded_sources": [
+    {
+      "source": "theta2/ThetaTwoInline.lean",
+      "source_sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+      "source_bytes": 24827,
+      "removed_lines": [
+        "import Mathlib",
+        "#print axioms theta_two_rich_data"
+      ],
+      "embedded_core_sha256": "7f56a7452a469e6a7742ec5f1fd01a945e08c9a2266f1118853bec3331ab5403",
+      "embedded_core_bytes": 24776,
+      "statement_sha256": "5bb232ae900639834028405b57108a7fe1bf2295d058e573d7152da38853eed3",
+      "byte_exact_after_authorized_line_removal": true,
+      "candidate_lines": [
+        25,
+        530
+      ]
+    },
+    {
+      "source": "theta3/ThetaTripleMissingInline.lean",
+      "source_sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40",
+      "source_bytes": 117740,
+      "removed_lines": [
+        "import Mathlib",
+        "#print axioms triple_missing_data"
+      ],
+      "embedded_core_sha256": "52dc637bdeb1b54833d71904d24ba23e562cd474a108f6aaeb4853c5f9fb796b",
+      "embedded_core_bytes": 117689,
+      "statement_sha256": "70396152841d3d28d4ceb66b2130b34e6e11a0be5b5c80f317b650acf33f0e1d",
+      "byte_exact_after_authorized_line_removal": true,
+      "candidate_lines": [
+        533,
+        3023
+      ]
+    }
+  ],
+  "prior_helper_replay_receipts_verified": [
+    {
+      "receipt": "theta2/THETA-TWO-INLINE-REPLAY.json",
+      "receipt_sha256": "fdb8b0232717ecbaceb796ba71051565a56bbffdfa8b69c6729f827becffec50",
+      "source_sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+      "strict": true,
+      "statement_audit_source_hash_verified": true,
+      "statement_audit_expanded_type_exact_up_to_binder_names_and_whitespace": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "receipt": "theta3/TRIPLE-REPLAY.json",
+      "receipt_sha256": "61e95ecf1f6f73234b105377d3cb65e2f608c475cf8c02285288f7f10e3750fb",
+      "source_sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40",
+      "strict": true,
+      "statement_audit_source_hash_verified": true,
+      "statement_audit_expanded_type_exact_up_to_binder_names_and_whitespace": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "unchanged_submitted_proofs": [
+    {
+      "name": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "byte_identical": true
+    },
+    {
+      "name": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "sha256": "ade5df4e65f844866d722df569e78f83b08d8e44549f66b3cc23afeecc8c6c91",
+      "byte_identical": true
+    },
+    {
+      "name": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+      "sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+      "byte_identical": true
+    }
+  ],
+  "proposed_local_publication_plan": {
+    "frozen_head": "4e235468f63ae96b2351d39b24b6a5c3e5417c5c",
+    "remote_head_reverified": false,
+    "frozen_source_SHA256_and_recorded_git_blob_ids_recomputed": 11,
+    "local_frozen_head_git_objects_available_without_lazy_fetch": false,
+    "old_files": 11,
+    "proposed_files": 10,
+    "proposed_reductions": 4,
+    "proofs_preserved_byte_for_byte": 6,
+    "removed_nested_candidate": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+    "changed_existing_paths": [
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean"
+    ],
+    "all_other_old_blob_hashes_match": true,
+    "all_reductions_import_only_merged_shared_parent_and_Mathlib": true,
+    "source_sha256": {
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean": "ade5df4e65f844866d722df569e78f83b08d8e44549f66b3cc23afeecc8c6c91",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "052cac7227a238f85ea1cfe072a5db39eee31c05c5f428b6e2ae0b8f8e31241e",
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8"
+    }
+  },
+  "mathematical_reading": [
+    "Coverage quantifies over every ordered nonbacktracking two-edge path in G and demands a C12 copy with exactly those vertices at indices 0,1,2.",
+    "The theta5 alternative is two injective C12 copies whose vertex intersection is exactly A[0..5], with the copies aligned there: a shared five-edge path and complementary seven-edge paths. It asserts no inducedness.",
+    "H3 keeps connectedness, bridgelessness, cubicity, transitivity, bipartiteness, all original cycle exclusions, coverage/collar/overlap/cardinality/automorphism premises, the original triple, and failure of UniqueTwo.",
+    "The generic helper assumes no theta3, no no-C16 premise, and no UniqueTwo premise; its conclusion is theta5 or actual C32.",
+    "The theta2 lemma is conditional auxiliary coverage/four-support data and is not used as a closure of the theta2 case."
+  ],
+  "limits": [
+    "This audit performs no network, Git lazy fetch, lease, publication, or candidate edit.",
+    "The full candidate official fresh kernel check is root-owned; this report does not substitute an old verdict for it.",
+    "The proposed ten-file delta is verified against frozen source files and their recorded public SHA256/blob IDs, not a newly observed remote head. The frozen-head Git objects are absent locally, and no lazy fetch was permitted.",
+    "No full theta2, theta5, coverage-regime, or Erdos64 solution is claimed; the Python redundancy search is not part of these exact embedded sources."
+  ]
+}

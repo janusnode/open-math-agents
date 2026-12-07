@@ -1,0 +1,21 @@
+{
+  "method": "Independent final C12 enumeration by adding single edges with exact girth.\n\nUnlike the scout enumerators this uses neither pair intersections nor\nshortest-C12 interval consistency nor an old-gap decomposition. Fresh\nvertices are introduced one at a time, with canonical consecutive names.\nEvery new edge to an old vertex is checked immediately against the actual\npartial union by BFS. A novel edge closes no cycle below 12 iff its endpoints\nhave distance at least 11 before insertion. This is an exact, monotone test.\n",
+  "states": [
+    {
+      "state": 1,
+      "turn": [
+        5,
+        4,
+        43
+      ],
+      "stats": {
+        "recursion_nodes": 62532,
+        "short_cycle_prunes": 180269,
+        "extensions": 4272,
+        "contains_C16": 4241,
+        "contains_C32": 31
+      },
+      "seconds": 113.24257170897909
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "freshDirectory": "<round6>/theta3/fresh-inline-replay-20261207-111948",
+  "strict": true,
+  "leanVersion": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "LEAN_PATH": "<round6>/theta3/fresh-inline-replay-20261207-111948:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "checks": [
+    {
+      "module": "ThetaThreeInline",
+      "exitCode": 0,
+      "seconds": 63.762,
+      "sha256": "01478d8c0218fe36454ab985492e5e5b6c4556b09cd5d731e256ec21247b5713",
+      "log": "<round6>/theta3/fresh-inline-replay-20261207-111948/ThetaThreeInline.log"
+    },
+    {
+      "module": "ThetaThreeInlineStatementAudit",
+      "exitCode": 0,
+      "seconds": 7.421,
+      "sha256": "6c2b6589de0dc7d56b298e5c083e59aa34fcde88892e77614d5863c75b69e2da",
+      "log": "<round6>/theta3/fresh-inline-replay-20261207-111948/ThetaThreeInlineStatementAudit.log"
+    }
+  ],
+  "success": true
+}

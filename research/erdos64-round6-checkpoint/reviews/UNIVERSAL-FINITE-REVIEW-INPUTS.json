@@ -1,0 +1,152 @@
+{
+  "note": "Observed source hashes; live files may continue changing. This review does not rerun Lean or certify live compilation.",
+  "inputs": [
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnPatchBridge.lean",
+      "sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "bytes": 6221,
+      "status": "frozen checkpoint",
+      "scope": "full source/interface reviewed, with helper implementations covered by prior strict replay"
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnContactIntervals.lean",
+      "sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "bytes": 8327,
+      "status": "frozen checkpoint",
+      "scope": "Exported assumptions and selected soundness proof paths reviewed; helper compilation rests on the frozen prior strict replay."
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnCoverageBridge.lean",
+      "sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "bytes": 3115,
+      "status": "frozen checkpoint",
+      "scope": "full source/interface reviewed, with helper implementations covered by prior strict replay"
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnPatternMerge.lean",
+      "sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "bytes": 7723,
+      "status": "frozen checkpoint",
+      "scope": "full source/interface reviewed, with helper implementations covered by prior strict replay"
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnEnumeration.lean",
+      "sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "bytes": 5533,
+      "status": "frozen checkpoint",
+      "scope": "full source/interface reviewed, with helper implementations covered by prior strict replay"
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnPruning.lean",
+      "sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "bytes": 5705,
+      "status": "frozen checkpoint",
+      "scope": "Exported assumptions and selected soundness proof paths reviewed; helper compilation rests on the frozen prior strict replay."
+    },
+    {
+      "path": "full-turns/checkpoint-bridge-20261207-115439/FullTurnNatAdapter.lean",
+      "sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "bytes": 4817,
+      "status": "frozen checkpoint",
+      "scope": "full source/interface reviewed, with helper implementations covered by prior strict replay"
+    },
+    {
+      "path": "full-turns/FullTurnPatternMerge.lean",
+      "sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "bytes": 8483,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface and soundness proof reviewed"
+    },
+    {
+      "path": "full-turns/FullTurnEnumeration.lean",
+      "sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "bytes": 6080,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface and soundness proof reviewed"
+    },
+    {
+      "path": "full-turns/FullTurnExecutablePrune.lean",
+      "sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "bytes": 6150,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface and soundness proof reviewed"
+    },
+    {
+      "path": "full-turns/FullTurnMetricPrune.lean",
+      "sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "bytes": 5312,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface and soundness proof reviewed"
+    },
+    {
+      "path": "full-turns/FullTurnCertificateConsumer.lean",
+      "sha256": "20b840910b686633825ac7911756bc56855d69143662557bfb31b8a109bee718",
+      "bytes": 6565,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface and soundness proof reviewed"
+    },
+    {
+      "path": "search-audit/FullTurnPatchData.lean",
+      "sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "bytes": 7444,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface reviewed"
+    },
+    {
+      "path": "search-audit/FullTurnNextPatch.lean",
+      "sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "bytes": 3353,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface reviewed"
+    },
+    {
+      "path": "search-audit/FullTurnRawNextChecks.lean",
+      "sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "bytes": 2586,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface reviewed"
+    },
+    {
+      "path": "raw-patch-bridge/FullTurnRawPatchBridge.lean",
+      "sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "bytes": 5589,
+      "status": "live observed source; no new compilation claim",
+      "scope": "current interface reviewed"
+    },
+    {
+      "path": "initial-patch/InitialThetaTwoPatch.lean",
+      "sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "bytes": 12766,
+      "status": "root frozen manifest",
+      "scope": "statement/normalization/domain proof reviewed"
+    },
+    {
+      "path": "initial-patch/InitialThetaTwoStatementAudit.lean",
+      "sha256": "eb027747ccc479a49dcbb8c9e9ca223e79e6021e1defd946570851195b409db6",
+      "bytes": 1239,
+      "status": "root frozen manifest",
+      "scope": "statement/normalization/domain proof reviewed"
+    },
+    {
+      "path": "rooted-patterns/FullTurnRootedPatterns.lean",
+      "sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "bytes": 3476,
+      "status": "root frozen manifest",
+      "scope": "statement/normalization/domain proof reviewed"
+    },
+    {
+      "path": "rooted-patterns/FullTurnRootedStatementAudit.lean",
+      "sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "bytes": 2081,
+      "status": "root frozen manifest",
+      "scope": "statement/normalization/domain proof reviewed"
+    },
+    {
+      "path": "initial-enumeration/InitialThetaTwoEnumeration.lean",
+      "sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "bytes": 3526,
+      "status": "root frozen manifest c481913650fe3a4625b2d1c5ba84b6637a3fcc1eb8e666fa895f273f4005ac67",
+      "scope": "Entire source reviewed; exact four-position root map, faces-OR-forced coverage and baseline contact membership."
+    }
+  ]
+}

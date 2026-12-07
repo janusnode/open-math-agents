@@ -1,0 +1,1 @@
+[batch] Erdos64: decagon factors, global C12 coverage and the theta5 frontier

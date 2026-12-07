@@ -1,0 +1,129 @@
+{
+  "kind": "supporting theorem; no full theta2/dyadic closure",
+  "success": true,
+  "strict_fresh_replay": {
+    "fresh_directory": "<round6>/theta2/fresh-replay-20261207-105911",
+    "strict": true,
+    "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "LEAN_PATH": "<round6>/theta2/fresh-replay-20261207-105911:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "checks": [
+      {
+        "module": "ThetaTwoPublic",
+        "exit_code": 0,
+        "seconds": 8.429,
+        "sha256": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+        "log": "<round6>/theta2/fresh-replay-20261207-105911/ThetaTwoPublic.log"
+      },
+      {
+        "module": "ThetaTwoStatementAudit",
+        "exit_code": 0,
+        "seconds": 6.703,
+        "sha256": "ebcf5c767d1125a369b7160c1fb09c74679e8601f81f04760c1e92c678ecf258",
+        "log": "<round6>/theta2/fresh-replay-20261207-105911/ThetaTwoStatementAudit.log"
+      }
+    ],
+    "success": true
+  },
+  "public_axioms": {
+    "ThetaSixNoFourth.copy_adj_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.copiesAt_card_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.incidence_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.turnSupport_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.neighborFinset_of_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.common_neighbor_of_missing_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.align_two_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.turnSupport_of_clean_theta_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.all_two_paths_of_clean_theta_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaTwoCoverage.four_supports_of_clean_theta_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_scanner": {
+    "source": "<round6>/theta2/ThetaTwoPublic.lean",
+    "sha256": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+    "bytes": 22435,
+    "scanner": "<repository>/.oma/erdos64-round5/client-snapshot/tools/lint.py",
+    "forbidden_hits": [],
+    "stripper_errors": [],
+    "hash_commands": [],
+    "options": [],
+    "attributes": [
+      "simp"
+    ],
+    "imports": [
+      "import Mathlib"
+    ],
+    "double_quotes_in_code": false,
+    "nul_bytes": false
+  },
+  "source_manifest": {
+    "bundle": "<round6>/theta2/ThetaTwoPublic.lean",
+    "sha256": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+    "reused_sources": {
+      "ThetaPublic.lean": "8e48f44a762863dd58cf023534de293178edeb5f9eb960694b5675cc6905e7cd",
+      "ThetaSixNoFourth.lean": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+    },
+    "helper_recipe": [
+      "Exact ThetaPublic slice def reindex to before private theorem align_edge.",
+      "Exact ThetaPublic CleanTheta definition to before the repeated-two-path theorem.",
+      "Exact ThetaSixNoFourth namespace start to before def interval, then close namespace."
+    ],
+    "modules": {
+      "ThetaTwoCoverage.lean": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "ThetaTwoFourSupports.lean": "efc266f07a05db4d5be5fe75133cacc236df67b1ff8fa5b9c9eb20045c3dd648"
+    },
+    "module_recipe": "Delete only import and #print lines; prepend module comment; preserve all other source bytes linewise."
+  },
+  "files": {
+    "ThetaTwoCoverage.lean": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+    "ThetaTwoFourSupports.lean": "efc266f07a05db4d5be5fe75133cacc236df67b1ff8fa5b9c9eb20045c3dd648",
+    "ThetaTwoPublic.lean": "2266e6980b725ef92a8476ee5b5a2abaf4189297d6b8d4c54bbfdcd6880b353b",
+    "ThetaTwoStatementAudit.lean": "ebcf5c767d1125a369b7160c1fb09c74679e8601f81f04760c1e92c678ecf258",
+    "bundle_theta_two.py": "accfeda76d15212a6d6c805959164443bc7f0ba1ea468a950a86314a988b0500",
+    "replay_theta_two.py": "fe7fb608e221542edcead95ba8da74e0892845f790446b9bd8b7eb423cf35cc3",
+    "audit_theta_two.py": "e41583bc8a6ea2dac28a6fc3009708fef38965c16dd734e59c4dbee9816997ee",
+    "diagnostic_k4.py": "32fb5ea62e7d5c7d114b4aabf92170ecf67a922ddc23f728ee244d80b1f375ab",
+    "K4-DIAGNOSTIC.json": "4b114ad246e4a7cbe3558ccc32742c6772a1a16f6bfb6a2756ea16233a89a3c1",
+    "REPORT.md": "dbd49ab18dd0606a02f7a42947a74a3e8db56b714980b90075411731d70b3b79"
+  }
+}

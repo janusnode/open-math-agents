@@ -1,0 +1,32 @@
+{
+  "status": "Bounded exact-prefix diagnostics only; full Raw0 certificate and transition remain UNVERIFIED",
+  "original_source_sha256": "c1122b61fc2474bfac481846fe41926b08267ac5f8aa1b66a7edf6c816091ca4",
+  "fast_build": "<round6>/full-turns/checkpoint-fast-20261207-123750/build",
+  "checks": [
+    {
+      "module": "Raw0NeighborsPrefix",
+      "status": "passed",
+      "exit_code": 0,
+      "limit_seconds": 60,
+      "seconds": 12.471589708002284,
+      "source_sha256": "b8d2ad66c23b8369f1519bbadb42d93b48b62102cb34b009355990b8898ecc24",
+      "log_sha256": "b98685b928956c5418b1d97ce52ef5c8014bc1c255058bd9f8e62d49ddb1823f",
+      "declarations": [
+        "raw0_neighbors_valid"
+      ]
+    },
+    {
+      "module": "Raw0OraclePrefix",
+      "status": "timeout",
+      "exit_code": null,
+      "limit_seconds": 120,
+      "seconds": 120.26906429202063,
+      "source_sha256": "f35418afe4c47e3bfa8bd4461f34f9f7a4684f26b435180dd18ea79118405b00",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "declarations": [
+        "raw0_neighbors_valid",
+        "raw0_oracle_valid"
+      ]
+    }
+  ]
+}

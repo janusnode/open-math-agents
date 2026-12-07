@@ -1,0 +1,543 @@
+{
+  "status": "Checked generic consumer components; whole theta2 closure unfinished",
+  "raw0_included": false,
+  "module_order": [
+    "FullTurnPatchBridge",
+    "ThetaPublic",
+    "ThetaSixNoFourth",
+    "FullTurnContactIntervals",
+    "FullTurnPatternMerge",
+    "FullTurnRootedPatterns",
+    "FullTurnEnumeration",
+    "EnumerationBenchmark",
+    "FullTurnNatAdapter",
+    "FullTurnWitnesses",
+    "FullTurnWitnessSemantics",
+    "FullTurnWitnessParser",
+    "FullTurnNextPatch",
+    "FullTurnNextParser",
+    "FullTurnPatchData",
+    "FullTurnRawCatalog",
+    "FullTurnRawNextChecks",
+    "FullTurnDecodedMilestone",
+    "FullTurnBackendIntegration",
+    "FullTurnCertificateConsumer",
+    "FullTurnCoverageBridge",
+    "FullTurnPruning",
+    "FullTurnExecutablePrune",
+    "FullTurnFastWitness",
+    "FullTurnMetricPrune",
+    "FullTurnHintInputs",
+    "FullTurnRawPatchBridge",
+    "FullTurnRawCertificate",
+    "FullTurnRawPatchStatementAudit",
+    "FullTurnRootedStatementAudit",
+    "ThetaTwoCoverage",
+    "InitialThetaTwoPatch",
+    "InitialThetaTwoEnumeration"
+  ],
+  "source_inventory": [
+    {
+      "module": "EnumerationBenchmark",
+      "path": "lean/EnumerationBenchmark.lean",
+      "bytes": 626,
+      "sha256": "8044204dec009b6e5f42dd50b3618105e46fdd34a64919e934a6fa5877a7c660",
+      "copied_from": "<round6>/full-turns/EnumerationBenchmark.lean"
+    },
+    {
+      "module": "FullTurnBackendIntegration",
+      "path": "lean/FullTurnBackendIntegration.lean",
+      "bytes": 502,
+      "sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnBackendIntegration.lean"
+    },
+    {
+      "module": "FullTurnCertificateConsumer",
+      "path": "lean/FullTurnCertificateConsumer.lean",
+      "bytes": 8084,
+      "sha256": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+      "copied_from": "<round6>/full-turns/FullTurnCertificateConsumer.lean"
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "path": "lean/FullTurnContactIntervals.lean",
+      "bytes": 8327,
+      "sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "copied_from": "<round6>/full-turns/FullTurnContactIntervals.lean"
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "path": "lean/FullTurnCoverageBridge.lean",
+      "bytes": 3115,
+      "sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "copied_from": "<round6>/full-turns/FullTurnCoverageBridge.lean"
+    },
+    {
+      "module": "FullTurnDecodedMilestone",
+      "path": "lean/FullTurnDecodedMilestone.lean",
+      "bytes": 1810,
+      "sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnDecodedMilestone.lean"
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "path": "lean/FullTurnEnumeration.lean",
+      "bytes": 6080,
+      "sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "copied_from": "<round6>/full-turns/FullTurnEnumeration.lean"
+    },
+    {
+      "module": "FullTurnExecutablePrune",
+      "path": "lean/FullTurnExecutablePrune.lean",
+      "bytes": 6150,
+      "sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "copied_from": "<round6>/full-turns/FullTurnExecutablePrune.lean"
+    },
+    {
+      "module": "FullTurnFastWitness",
+      "path": "lean/FullTurnFastWitness.lean",
+      "bytes": 5467,
+      "sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnFastWitness.lean"
+    },
+    {
+      "module": "FullTurnHintInputs",
+      "path": "lean/FullTurnHintInputs.lean",
+      "bytes": 1639,
+      "sha256": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+      "copied_from": "<round6>/full-turns/FullTurnHintInputs.lean"
+    },
+    {
+      "module": "FullTurnMetricPrune",
+      "path": "lean/FullTurnMetricPrune.lean",
+      "bytes": 5312,
+      "sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "copied_from": "<round6>/full-turns/FullTurnMetricPrune.lean"
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "path": "lean/FullTurnNatAdapter.lean",
+      "bytes": 4817,
+      "sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "copied_from": "<round6>/full-turns/FullTurnNatAdapter.lean"
+    },
+    {
+      "module": "FullTurnNextParser",
+      "path": "lean/FullTurnNextParser.lean",
+      "bytes": 3306,
+      "sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnNextParser.lean"
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "path": "lean/FullTurnNextPatch.lean",
+      "bytes": 3353,
+      "sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnNextPatch.lean"
+    },
+    {
+      "module": "FullTurnPatchBridge",
+      "path": "lean/FullTurnPatchBridge.lean",
+      "bytes": 6221,
+      "sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "copied_from": "<round6>/full-turns/FullTurnPatchBridge.lean"
+    },
+    {
+      "module": "FullTurnPatchData",
+      "path": "lean/FullTurnPatchData.lean",
+      "bytes": 7444,
+      "sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnPatchData.lean"
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "path": "lean/FullTurnPatternMerge.lean",
+      "bytes": 8483,
+      "sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "copied_from": "<round6>/full-turns/FullTurnPatternMerge.lean"
+    },
+    {
+      "module": "FullTurnPruning",
+      "path": "lean/FullTurnPruning.lean",
+      "bytes": 5705,
+      "sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "copied_from": "<round6>/full-turns/FullTurnPruning.lean"
+    },
+    {
+      "module": "FullTurnRawCatalog",
+      "path": "lean/FullTurnRawCatalog.lean",
+      "bytes": 48491,
+      "sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnRawCatalog.lean"
+    },
+    {
+      "module": "FullTurnRawCertificate",
+      "path": "lean/FullTurnRawCertificate.lean",
+      "bytes": 3850,
+      "sha256": "54cc83c2c74fd9683f14b3891e4f292d1d24bcd143e2966e754d0bbe567e7916",
+      "copied_from": "<round6>/full-turns/FullTurnRawCertificate.lean"
+    },
+    {
+      "module": "FullTurnRawNextChecks",
+      "path": "lean/FullTurnRawNextChecks.lean",
+      "bytes": 2586,
+      "sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnRawNextChecks.lean"
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "path": "lean/FullTurnRawPatchBridge.lean",
+      "bytes": 5589,
+      "sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "copied_from": "<round6>/raw-patch-bridge/FullTurnRawPatchBridge.lean"
+    },
+    {
+      "module": "FullTurnRawPatchStatementAudit",
+      "path": "lean/FullTurnRawPatchStatementAudit.lean",
+      "bytes": 1663,
+      "sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnRawPatchStatementAudit.lean"
+    },
+    {
+      "module": "FullTurnRootedPatterns",
+      "path": "lean/FullTurnRootedPatterns.lean",
+      "bytes": 3476,
+      "sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "copied_from": "<round6>/rooted-patterns/FullTurnRootedPatterns.lean"
+    },
+    {
+      "module": "FullTurnRootedStatementAudit",
+      "path": "lean/FullTurnRootedStatementAudit.lean",
+      "bytes": 2081,
+      "sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "copied_from": "<round6>/rooted-patterns/FullTurnRootedStatementAudit.lean"
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "path": "lean/FullTurnWitnessParser.lean",
+      "bytes": 5687,
+      "sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnWitnessParser.lean"
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "path": "lean/FullTurnWitnessSemantics.lean",
+      "bytes": 6701,
+      "sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/FullTurnWitnessSemantics.lean"
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "path": "lean/FullTurnWitnesses.lean",
+      "bytes": 3201,
+      "sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "copied_from": "<round6>/full-turns/FullTurnWitnesses.lean"
+    },
+    {
+      "module": "InitialThetaTwoEnumeration",
+      "path": "lean/InitialThetaTwoEnumeration.lean",
+      "bytes": 3526,
+      "sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "copied_from": "<round6>/initial-enumeration/InitialThetaTwoEnumeration.lean"
+    },
+    {
+      "module": "InitialThetaTwoPatch",
+      "path": "lean/InitialThetaTwoPatch.lean",
+      "bytes": 12766,
+      "sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "copied_from": "<round6>/initial-patch/InitialThetaTwoPatch.lean"
+    },
+    {
+      "module": "ThetaPublic",
+      "path": "lean/ThetaPublic.lean",
+      "bytes": 33230,
+      "sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/ThetaPublic.lean"
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "path": "lean/ThetaSixNoFourth.lean",
+      "bytes": 10972,
+      "sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "copied_from": "<round6>/search-audit/checkpoint-backend-20261207-123248/lean/ThetaSixNoFourth.lean"
+    },
+    {
+      "module": "ThetaTwoCoverage",
+      "path": "lean/ThetaTwoCoverage.lean",
+      "bytes": 13368,
+      "sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "copied_from": "<round6>/theta2/ThetaTwoCoverage.lean"
+    }
+  ],
+  "checks": [
+    {
+      "module": "FullTurnPatchBridge",
+      "exit_code": 0,
+      "seconds": 28.296323416987434,
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "log_sha256": "c56d85592ca4d26b359c2d2255f4f1f0baeb951da7efdb3b7c4f6271998eab1e",
+      "log": "build/FullTurnPatchBridge.log"
+    },
+    {
+      "module": "ThetaPublic",
+      "exit_code": 0,
+      "seconds": 18.780385999998543,
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "build/ThetaPublic.log"
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "exit_code": 0,
+      "seconds": 13.687016249983571,
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "log_sha256": "1e973caf28721039ad4b71da955acd652c2d09005b605a0ee54a5039645e6fa2",
+      "log": "build/ThetaSixNoFourth.log"
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "exit_code": 0,
+      "seconds": 8.724374333047308,
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "log_sha256": "65b5c06ec63e79a993e66bac2aabe80534c1c84dec49f905342b6d6dd12a284b",
+      "log": "build/FullTurnContactIntervals.log"
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "exit_code": 0,
+      "seconds": 7.899146915995516,
+      "source_sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "log_sha256": "a52efea24bb6e1ac997f7bd6715ff6bb994d4cc22747cd9bdc7e2d3ad7d477f7",
+      "log": "build/FullTurnPatternMerge.log"
+    },
+    {
+      "module": "FullTurnRootedPatterns",
+      "exit_code": 0,
+      "seconds": 9.485380250029266,
+      "source_sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "log_sha256": "e631601faadb7f249e17f70693d091437a3587040e02937f404e4905f58c4e94",
+      "log": "build/FullTurnRootedPatterns.log"
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "exit_code": 0,
+      "seconds": 8.200082624971401,
+      "source_sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "log_sha256": "abd8a79d539c4142bd1f245a3e65c8f99f690fee39c641808a1858e7cd0217c9",
+      "log": "build/FullTurnEnumeration.log"
+    },
+    {
+      "module": "EnumerationBenchmark",
+      "exit_code": 0,
+      "seconds": 60.87517733301502,
+      "source_sha256": "8044204dec009b6e5f42dd50b3618105e46fdd34a64919e934a6fa5877a7c660",
+      "log_sha256": "d329474b24c8f96bfc4e06d6524d95985468d1b64dbb8e7e9494ec70c5d95547",
+      "log": "build/EnumerationBenchmark.log"
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "exit_code": 0,
+      "seconds": 7.952425749972463,
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "log_sha256": "b06c38fb3ff45fa9fdff43f1e64abe71498aff1dba667627a8f3f880c40fc671",
+      "log": "build/FullTurnNatAdapter.log"
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "exit_code": 0,
+      "seconds": 7.898396708013024,
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "log_sha256": "9867ed955e7ea0ff20dd0c5144abfdcf6eed7031f0d3ca464184976cd9ec1640",
+      "log": "build/FullTurnWitnesses.log"
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "exit_code": 0,
+      "seconds": 8.395395166997332,
+      "source_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "log_sha256": "c07e138b54033a772c73317525d92040f2ee9d654f973a4b20a8506598dfcdf2",
+      "log": "build/FullTurnWitnessSemantics.log"
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "exit_code": 0,
+      "seconds": 8.811267833982129,
+      "source_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "log_sha256": "741c45beaaccc5c01f1d361c486ce30383b63b962f646d74165c940a75df9730",
+      "log": "build/FullTurnWitnessParser.log"
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "exit_code": 0,
+      "seconds": 7.5378098340006545,
+      "source_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "log_sha256": "a632b287238c8cd1cf7f0d391d1575e1ca7e2efc2ea5d26ae7f55e8c5402e842",
+      "log": "build/FullTurnNextPatch.log"
+    },
+    {
+      "module": "FullTurnNextParser",
+      "exit_code": 0,
+      "seconds": 7.651766041002702,
+      "source_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "log_sha256": "87fb86fe0781a9826f5ec4b811edac56d87b28ececf99b2685fdd7ebda14f0b0",
+      "log": "build/FullTurnNextParser.log"
+    },
+    {
+      "module": "FullTurnPatchData",
+      "exit_code": 0,
+      "seconds": 7.548076790990308,
+      "source_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "log_sha256": "c24fc75601bd658f9240243f2c162ae1feacba5094b252ab7415398b8aaf5fe2",
+      "log": "build/FullTurnPatchData.log"
+    },
+    {
+      "module": "FullTurnRawCatalog",
+      "exit_code": 0,
+      "seconds": 33.41704095801106,
+      "source_sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "log_sha256": "a79d34cb3d9b1ace37bec9fad23bc093b075a4cbc46533fc8f9a0834578a9ff9",
+      "log": "build/FullTurnRawCatalog.log"
+    },
+    {
+      "module": "FullTurnRawNextChecks",
+      "exit_code": 0,
+      "seconds": 44.37850183300907,
+      "source_sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "log_sha256": "c91f665aee33d21d2f7a43f970d4a453bd665f411624237dddc368c6e76cf82c",
+      "log": "build/FullTurnRawNextChecks.log"
+    },
+    {
+      "module": "FullTurnDecodedMilestone",
+      "exit_code": 0,
+      "seconds": 8.606217458029278,
+      "source_sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "log_sha256": "c3acdd545abca2f0abcddcc408b2711fdc9131c150ca9fef0024a7ed17ac500a",
+      "log": "build/FullTurnDecodedMilestone.log"
+    },
+    {
+      "module": "FullTurnBackendIntegration",
+      "exit_code": 0,
+      "seconds": 7.308069207996596,
+      "source_sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "log_sha256": "7634b2b3ff62068c6f639fff39b4e3cf7b0ae003385325596bc91470efcbb34c",
+      "log": "build/FullTurnBackendIntegration.log"
+    },
+    {
+      "module": "FullTurnCertificateConsumer",
+      "exit_code": 0,
+      "seconds": 7.110545250005089,
+      "source_sha256": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+      "log_sha256": "339c5983c81be1e6cfe755c72d18075f5634e68e90a3c7f56fe7e47f34e03631",
+      "log": "build/FullTurnCertificateConsumer.log"
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "exit_code": 0,
+      "seconds": 8.28898237500107,
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "log_sha256": "a10642c47fcb080b16a2885af9a6a574b58270060bc736918db263c0a0a1e191",
+      "log": "build/FullTurnCoverageBridge.log"
+    },
+    {
+      "module": "FullTurnPruning",
+      "exit_code": 0,
+      "seconds": 9.746997624984942,
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "log_sha256": "91480ee2d97c1435d7c6b6d0f49f90b3796eb74ffc72b1faa03a719919dde460",
+      "log": "build/FullTurnPruning.log"
+    },
+    {
+      "module": "FullTurnExecutablePrune",
+      "exit_code": 0,
+      "seconds": 7.644427834020462,
+      "source_sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "log_sha256": "9ffacbd18d918ff685de37d6bed0400d9e0102713be18e2bcfa923b11f396b63",
+      "log": "build/FullTurnExecutablePrune.log"
+    },
+    {
+      "module": "FullTurnFastWitness",
+      "exit_code": 0,
+      "seconds": 7.502684000006411,
+      "source_sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "log_sha256": "ae3c7e94d832d40fbdc2278ce12611f509a1d3bfe7f689374fb7524d15f8f00f",
+      "log": "build/FullTurnFastWitness.log"
+    },
+    {
+      "module": "FullTurnMetricPrune",
+      "exit_code": 0,
+      "seconds": 7.745504416991025,
+      "source_sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "log_sha256": "f3a0410d86552fd7e151652e6db572f4a396e13513f2edc43f868a43f4d74bd6",
+      "log": "build/FullTurnMetricPrune.log"
+    },
+    {
+      "module": "FullTurnHintInputs",
+      "exit_code": 0,
+      "seconds": 8.265774166968185,
+      "source_sha256": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "build/FullTurnHintInputs.log"
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "exit_code": 0,
+      "seconds": 7.783118582970928,
+      "source_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "log_sha256": "e30ebc4fabc7350cb4edd8b4f0cb35176cc4b03a6a95a9da62a3bb462df37993",
+      "log": "build/FullTurnRawPatchBridge.log"
+    },
+    {
+      "module": "FullTurnRawCertificate",
+      "exit_code": 0,
+      "seconds": 8.36467325000558,
+      "source_sha256": "54cc83c2c74fd9683f14b3891e4f292d1d24bcd143e2966e754d0bbe567e7916",
+      "log_sha256": "a8f6d79be9a6ddfb98a6ced1794545116b075107b7ae5d18769ca4eb577940b9",
+      "log": "build/FullTurnRawCertificate.log"
+    },
+    {
+      "module": "FullTurnRawPatchStatementAudit",
+      "exit_code": 0,
+      "seconds": 7.849693958996795,
+      "source_sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "log_sha256": "dce109d174109ef96813f0529fe34c3756b37c3a5177f44c0b0ecc2c721ff22f",
+      "log": "build/FullTurnRawPatchStatementAudit.log"
+    },
+    {
+      "module": "FullTurnRootedStatementAudit",
+      "exit_code": 0,
+      "seconds": 8.425472999981139,
+      "source_sha256": "b29366502b945807063457fe6900264b928e6b8319958f41e21feb17f53b1ac3",
+      "log_sha256": "7678bce0ef68f229b683fed7aeac0a2d0c9d0e9e5671aa403f3816fab29ef12e",
+      "log": "build/FullTurnRootedStatementAudit.log"
+    },
+    {
+      "module": "ThetaTwoCoverage",
+      "exit_code": 0,
+      "seconds": 8.090966459014453,
+      "source_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "log_sha256": "5ea096920fdc21a66d190e8c22ef4192492d7fe451e9e949d51ef73513c2f030",
+      "log": "build/ThetaTwoCoverage.log"
+    },
+    {
+      "module": "InitialThetaTwoPatch",
+      "exit_code": 0,
+      "seconds": 10.923987541988026,
+      "source_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "log_sha256": "0a2e341693db4a13ed1585bf0fbc5261f471cf7780e9de28d3393681906951ea",
+      "log": "build/InitialThetaTwoPatch.log"
+    },
+    {
+      "module": "InitialThetaTwoEnumeration",
+      "exit_code": 0,
+      "seconds": 8.432608291972429,
+      "source_sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "log_sha256": "a7b9527833ed82bc3d5b8c4d6cc0464b44ce843b3e4b7dc75d54aab2d3fdfdc0",
+      "log": "build/InitialThetaTwoEnumeration.log"
+    }
+  ],
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "LEAN_PATH": "<round6>/full-turns/checkpoint-fast-20261207-123750/build:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "success": true
+}

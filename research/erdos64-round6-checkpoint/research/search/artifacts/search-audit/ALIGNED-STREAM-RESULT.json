@@ -1,0 +1,138 @@
+{
+  "status": "Theta payloads aligned for Lean; next-patch placeholders remain; no completeness claim",
+  "files": [
+    {
+      "source": "WITNESS-STREAM-layer-0-0.txt",
+      "bytes": 2670,
+      "theta3": 0,
+      "theta5": 1,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-layer-0-1.txt",
+      "bytes": 2885,
+      "theta3": 0,
+      "theta5": 1,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-layer-0-2.txt",
+      "bytes": 1827,
+      "theta3": 0,
+      "theta5": 1,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-layer-0-3.txt",
+      "bytes": 1874,
+      "theta3": 3,
+      "theta5": 2,
+      "next_placeholders": 2
+    },
+    {
+      "source": "WITNESS-STREAM-layer-0-4.txt",
+      "bytes": 1831,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-layer-1-0.txt",
+      "bytes": 10902,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-layer-1-1.txt",
+      "bytes": 9596,
+      "theta3": 0,
+      "theta5": 1,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-layer-1-2.txt",
+      "bytes": 7035,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-layer-1-3.txt",
+      "bytes": 8487,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-layer-2-0.txt",
+      "bytes": 39718,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-layer-2-1.txt",
+      "bytes": 82460,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-seed-0.txt",
+      "bytes": 717,
+      "theta3": 3,
+      "theta5": 2,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-seed-1.txt",
+      "bytes": 693,
+      "theta3": 4,
+      "theta5": 0,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-seed-2.txt",
+      "bytes": 686,
+      "theta3": 1,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-seed-3.txt",
+      "bytes": 725,
+      "theta3": 2,
+      "theta5": 0,
+      "next_placeholders": 1
+    },
+    {
+      "source": "WITNESS-STREAM-seed-4.txt",
+      "bytes": 252,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-seed-5.txt",
+      "bytes": 242,
+      "theta3": 1,
+      "theta5": 0,
+      "next_placeholders": 2
+    },
+    {
+      "source": "WITNESS-STREAM-seed-6.txt",
+      "bytes": 252,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 0
+    },
+    {
+      "source": "WITNESS-STREAM-seed-7.txt",
+      "bytes": 167,
+      "theta3": 0,
+      "theta5": 0,
+      "next_placeholders": 1
+    }
+  ]
+}

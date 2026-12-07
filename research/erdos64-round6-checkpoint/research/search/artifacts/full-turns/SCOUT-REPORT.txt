@@ -1,0 +1,153 @@
+Theta2 / full-turn scout: phase report
+====================================
+
+Result and status
+-----------------
+The finite Python search closes the following proposed implication:
+
+  cubic + bipartite + girth >= 12 + full ordered two-path C12 coverage
+  + CleanTheta2 + no C16
+    ==> CleanTheta3 or CleanTheta5 or C32.
+
+This is NOT a Lean theorem yet.  The universal-to-finite reduction has a
+mathematical completeness argument below; its final finite checks currently
+run in ordinary Python.  There is no sorry, native_decide, new axiom, public
+submission, lease, or claimed solution.  No formal port has been started.
+
+The existing checked ThetaTwoCoverage theorem supplies full two-path
+coverage in the finite cubic vertex-transitive parent branch.  Therefore a
+formal port of this local implication would remove theta2 as an independent
+case, leaving theta3 and theta5.  No finiteness or transitivity is used in
+the extension search itself, and no support-count-uniformity step was needed.
+
+Initial simultaneous-middle classification
+-----------------------------------------
+Let A,B agree exactly on indices 0,1,2.  Cubic degree and inducedness give a
+third neighbor w of A1, outside BOTH displayed cycles.  Coverage supplies
+C0=A0,C1=A1,C2=w and D0=A2,D1=A1,D2=w.  They are distinct supports.
+
+Every distinct meeting pair of shortest C12s in maximum degree three has
+exactly one common path of length 1..6.  No C16 removes length4.  At A0,
+C must continue on either A's or B's long arm.  Swapping A,B lets us assume
+C meets A in length L in {2,3,5,6}, and B in length1.  At A2, D similarly
+has a long overlap M in {2,3,5,6} with either A or B.  C and D share the
+edge A1-w, and their exact overlap length c belongs to {1,2,3,5,6}.
+
+These are 4*2*4*5 = 160 cases, all explicitly constructed.  Exact pair
+support intersections are checked, including extra forced contacts caused
+by identifications across old cycles; inconsistent assignments are rejected.
+The full simple-cycle spectrum of each remaining union is computed.
+
+98 cases survive max-degree3, girth12, bipartiteness and noC16.
+93 also lack C32.  Eight of those avoid theta3/5 among ALL C12s in the union.
+Thus four displayed cycles alone do not force the conclusion.
+
+For opposite-arm attachments the generic core is a K3,3 subdivision.  Its
+edge lengths (rows 0,2,r; columns 1,p,q) are
+
+  [1, L-1, 11-M]
+  [1, 11-L, M-1]
+  [c, 12-L-c, 12-M-c].
+
+One six-branch cycle has length 48-2(L+M+c).  In the valid initial cases,
+it is C32 for (L,M,c)=(2,3,3),(2,5,1),(3,2,3),(3,3,2),(5,2,1).
+Same-arm cases and the other opposite-arm cases genuinely survive this step.
+
+Full-turn extension closure
+---------------------------
+Assume no theta3, no theta5, no C16 and no C32.  The eight initial cases
+are extended at an uncovered turn of an ALREADY degree3 old-union vertex.
+Thus its three actual neighbors are known, and full two-path coverage
+supplies a new C12 through the selected old ordered two-edge path.
+
+Eight initial patches -> six labelled fifth-cycle unions -> five graph
+isomorphism types.  The subsequent complete layers are:
+
+  five types -> four types -> two types -> zero types.
+
+The final two old patches have respectively:
+  7 C12 supports, 48 vertices, 10 degree3 vertices;
+  9 C12 supports, 51 vertices, 12 degree3 vertices.
+All other old vertices have degree2.  Both still have an uncovered turn
+at a degree3 vertex.  No new-third-neighbor assumption is made at any step.
+
+ITERATED-TURNS.json records every surviving state, selected turn, complete
+extension statistics, and all mixed C12s.  Isomorphism removal uses a WL
+hash only as a bucket and then exact networkx is_isomorphic, so hash
+collisions cannot remove a nonisomorphic state.
+
+Why ALL new-cycle contacts are covered
+-------------------------------------
+For any actual new C12 E covering a missing old turn, E cannot have the
+same support as any old C12: shortest C12s are induced, so that support's
+two neighbors at the turn vertex would already realize the missing turn.
+
+For EACH old C12, enumerate either an empty intersection or every oriented
+cyclic path of length1,2,6 in its support, positioned at every cyclic index
+of E.  Lengths3,5 are excluded by the global contradictory assumption;
+length4 is excluded by noC16.  These intervals are exact support contacts.
+There is no assumption that E meets only the cycles containing its turn.
+In particular every other old C12 can meet E or be disjoint, in every
+permitted position and direction.
+
+Simultaneous intervals must assign the same old vertex at each E index,
+must assign each old vertex at only one E index, and must include a vertex
+in EVERY old support containing it.  Any contact with the entire old union
+is therefore represented.  Only positions left unassigned after ALL old
+cycles are processed are fresh vertices; all such positions are distinct
+and outside the old union because E is an injective copy.
+
+The resulting minimal union embeds in the actual graph.  Extra actual
+edges are unnecessary: a short cycle, odd cycle, C16, C32, degree4, or
+theta3/5 found in the minimal union is already a contradiction in G.
+Conversely any actual extension induces one of the enumerated assignments.
+
+Two enumeration implementations are present: a direct recursive interval
+merger and a forward-checking pairwise CSP.  They produce exactly the same
+degree/girth-valid finite unions on all eight initial patches (counts
+26,26,26,26,8,6,8,4).  The CSP uses only a necessary girth pruning rule:
+if an E arc and an old shortest path have total length below12, the paths
+must coincide.  This includes cases with old contacts far from the turn.
+
+Independent final closure check WITHOUT interval classification
+----------------------------------------------------------------
+walk_extension_check.py independently enumerates new cycles as old-edge
+walks alternating with outside gaps.  At an old degree3 vertex no new
+edge is available; an old degree2 vertex permits at most one new incident
+edge.  Hence each outside gap has degree2 old endpoints and internally
+fresh vertices, and every gap is followed by an old edge.  Direct new
+edges between OLD vertices are included.  Every actual simple C12 has
+exactly this decomposition, so no pair-intersection theorem is assumed.
+
+On the final two patches this independent enumeration found:
+
+  2,834 girth-valid new-cycle unions: 2,808 contain C16; 26 contain C32.
+  4,272 girth-valid new-cycle unions: 4,241 contain C16; 31 contain C32.
+
+No theta3/5 filter is even needed for the new cycle in these final two
+checks.  GAP-WALK-LAYER-2.json records the independent totals.
+
+Cycle spectra are independently cross-checked: direct simple-cycle DFS
+and binary cycle-space enumeration agree on ALL 98 initial surviving
+four-cycle unions.  The cycle-space implementation enumerates every XOR
+of a spanning forest's fundamental-cycle basis, retaining exactly the
+connected 2-regular edge sets, hence includes all simple cycles.
+
+Recommendation
+--------------
+This is strong enough to justify a carefully bounded formal-port phase,
+subject to root review.  The target should be a reusable local theorem
+under full-two-path coverage, rather than redoing the VT incidence proof.
+Use the checked shortest-cycle intersection/inducedness lemmas to encode
+exact contacts, then generate explicit finite rejection witnesses (degree4,
+odd/short cycle, C16/C32, or theta3/5) and next-patch embeddings.  Python
+search output alone must not be promoted to a theorem.  A reflected checker
+or finite kernel-decide certificates can handle the ground finite data;
+do not rely on native_decide or untrusted search as a proof.
+
+For future scouts that stall at all old degree3 turns covered, root's
+suggested complete next step is valid: at an old degree2 vertex v with
+neighbors u,w, demand a new C12 containing edge u-v but excluding w.
+The third neighbor may lie ANYWHERE in the old union or outside it.  That
+case was not needed in the present closure and must not be simplified to
+an unjustified globally fresh-neighbor hypothesis.

@@ -1,0 +1,114 @@
+{
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": {
+    "source_sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+    "verdict": "cayley-555-or-556-proof-verdict.json",
+    "verdict_sha256": "8e5eb3654aa520661d143bbe2fd86ad0ebf8d98d0a601402d7b05e8f8a3daf16",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "0632959945bb0cb2a7a99f31b8a40792e9007eed12ce5b1c22900ad05c1e4b2a",
+    "checker_returncode": 0,
+    "started_at": "2026-12-07T16:02:24.763790+00:00",
+    "finished_at": "2026-12-07T16:03:10.994945+00:00",
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "verdict_path": ".oma/erdos64-round5/submission/cayley-555-or-556-proof-verdict.json",
+    "provenance": "fresh-current-checker"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": {
+    "source_sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+    "verdict_path": ".oma/erdos64-round4/submission/girth12-proof-verdict.json",
+    "verdict_sha256": "ba3706b6d75100e3ab632c7a2a344099cf1b90d509fb27f5dffa3ecad3603b6f",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": {
+    "source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+    "verdict_path": ".oma/erdos64-round4/submission/eight-covering-q1-verdict.json",
+    "verdict_sha256": "8d767e4e31b88c49478e42c8ffb1a9112848723e5e261c8f0d1d2163ed5d605e",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean": {
+    "source_sha256": "ade5df4e65f844866d722df569e78f83b08d8e44549f66b3cc23afeecc8c6c91",
+    "verdict_path": ".oma/erdos64-round4/submission/eight-covering-q2-verdict.json",
+    "verdict_sha256": "3e253c890f87ba0eb2bb4998ca0b2041de73862eb41f74bf97c40131b202740e",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean": {
+    "source_sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+    "verdict_path": ".oma/erdos64-round4/submission/eight-covering-unique-two-verdict.json",
+    "verdict_sha256": "8a8e9b66ea4c4560d81e4359bf74b3b375c2b7abc91c2bc6a452513d58da48a0",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean": {
+    "source_sha256": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+    "verdict": "cayley-555-or-556-reduction-verdict.json",
+    "verdict_sha256": "4755a6d7deac0baf8d6a9d22c0e6d93c100cfd08948d45ceb83aabe203355f0b",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "0632959945bb0cb2a7a99f31b8a40792e9007eed12ce5b1c22900ad05c1e4b2a",
+    "checker_returncode": 0,
+    "started_at": "2026-12-07T16:01:49.352032+00:00",
+    "finished_at": "2026-12-07T16:02:24.763055+00:00",
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "verdict_path": ".oma/erdos64-round5/submission/cayley-555-or-556-reduction-verdict.json",
+    "provenance": "fresh-current-checker"
+  },
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean": {
+    "source_sha256": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+    "verdict_path": ".oma/erdos64-round4/submission/girth12-reduction-verdict.json",
+    "verdict_sha256": "533d5e8c854038e45843975f1ed16c5c0e09dc20ece72f4b18b9db773e7dde8d",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": {
+    "source_sha256": "fc7ba86ffb270ee7676abd021b0ff6dacc9915fa73d263cebe5f8d806637e479",
+    "verdict_path": ".oma/erdos64-round4/submission/eight-covering-r2-verdict.json",
+    "verdict_sha256": "2ea457273393f454a0bb1ec2298ae4bd4cb987aee74140fde104e4690cc2e795",
+    "provenance": "retained-unchanged-previous-accepted",
+    "public_previous_head": "f8af481b0d137758dc0c11dd9e4b101a8680b870"
+  },
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean": {
+    "source_sha256": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+    "verdict": "decagon-q1-reduction-verdict.json",
+    "verdict_sha256": "d88a4b1fd2391e174b73ec6e5d5e77d039affbf8cd93bf9c03461aab787053dc",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "0632959945bb0cb2a7a99f31b8a40792e9007eed12ce5b1c22900ad05c1e4b2a",
+    "checker_returncode": 0,
+    "started_at": "2026-12-07T15:56:24.978027+00:00",
+    "finished_at": "2026-12-07T15:56:57.039892+00:00",
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "verdict_path": ".oma/erdos64-round5/submission/decagon-q1-reduction-verdict.json",
+    "provenance": "fresh-current-checker"
+  },
+  "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean": {
+    "source_sha256": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8",
+    "verdict": "decagon-q1-proof-verdict.json",
+    "verdict_sha256": "0a913297b8ba3cfea63adfe8d43f5f2d64443897cfd6bf8bf09c1dc791c33e84",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "0632959945bb0cb2a7a99f31b8a40792e9007eed12ce5b1c22900ad05c1e4b2a",
+    "checker_returncode": 0,
+    "started_at": "2026-12-07T15:56:57.041523+00:00",
+    "finished_at": "2026-12-07T15:57:16.994822+00:00",
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "verdict_path": ".oma/erdos64-round5/submission/decagon-q1-proof-verdict.json",
+    "provenance": "fresh-current-checker"
+  },
+  "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean": {
+    "source_sha256": "243c99367a21f4a2aacff2de9cf0d1e2922175ecb0c39ac54e8dce4609aa32ef",
+    "verdict": "dodecagon-theta-reduction-verdict.json",
+    "verdict_sha256": "8d6f0db44866e7d9a6bd84d6748f079afe0f192a2f5734b095db9c783e5b5b98",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_sha256": "0632959945bb0cb2a7a99f31b8a40792e9007eed12ce5b1c22900ad05c1e4b2a",
+    "checker_returncode": 0,
+    "started_at": "2026-12-07T16:23:10.583135+00:00",
+    "finished_at": "2026-12-07T16:24:44.401455+00:00",
+    "fresh_output": true,
+    "post_source_hash_verified": true,
+    "verdict_path": ".oma/erdos64-round5/submission/dodecagon-theta-reduction-verdict.json",
+    "provenance": "fresh-current-checker"
+  }
+}

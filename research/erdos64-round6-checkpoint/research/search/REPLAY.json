@@ -1,0 +1,469 @@
+{
+  "status": "Fresh partial backend replay; complete rejecting-leaf coverage is NOT established",
+  "success": true,
+  "fresh_directory": "<round6>/search-audit/fresh-backend-replay-20261207-122627",
+  "helper_checkpoint": "<round6>/full-turns/checkpoint-bridge-20261207-115439",
+  "LEAN_PATH": "<round6>/search-audit/fresh-backend-replay-20261207-122627:<repository>/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/.oma/formal-conjectures/.lake/build/lib/lean:<workspace>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "strict_warningAsError": true,
+  "checks": [
+    {
+      "module": "ThetaPublic",
+      "exit_code": 0,
+      "seconds": 15.995,
+      "source_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/ThetaPublic.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axiom_lines": [],
+      "original_unchanged": true
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "exit_code": 0,
+      "seconds": 12.812,
+      "source_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/ThetaSixNoFourth.log",
+      "log_sha256": "1e973caf28721039ad4b71da955acd652c2d09005b605a0ee54a5039645e6fa2",
+      "axiom_lines": [
+        "'ThetaSixNoFourth.interval_obstruction' depends on axioms: [propext]",
+        "'ThetaSixNoFourth.fourth_cycle_forces_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnPatchBridge",
+      "exit_code": 0,
+      "seconds": 7.005,
+      "source_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatchBridge.log",
+      "log_sha256": "c56d85592ca4d26b359c2d2255f4f1f0baeb951da7efdb3b7c4f6271998eab1e",
+      "axiom_lines": [
+        "'FullTurnCertificate.exists_exactContacts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.realize_injective' does not depend on any axioms",
+        "'FullTurnCertificate.extend_copy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.mem_old_cycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "exit_code": 0,
+      "seconds": 7.778,
+      "source_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnContactIntervals.log",
+      "log_sha256": "65b5c06ec63e79a993e66bac2aabe80534c1c84dec49f905342b6d6dd12a284b",
+      "axiom_lines": [
+        "'FullTurnCertificate.overlapPattern_card' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.oriented_overlap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.exactContacts_overlapPattern' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "exit_code": 0,
+      "seconds": 8.486,
+      "source_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnCoverageBridge.log",
+      "log_sha256": "a10642c47fcb080b16a2885af9a6a574b58270060bc736918db263c0a0a1e191",
+      "axiom_lines": [
+        "'FullTurnCertificate.extend_at_turn' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "exit_code": 0,
+      "seconds": 7.526,
+      "source_sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatternMerge.log",
+      "log_sha256": "a52efea24bb6e1ac997f7bd6715ff6bb994d4cc22747cd9bdc7e2d3ad7d477f7",
+      "axiom_lines": [
+        "'FullTurnCertificate.compatible_of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.merge_fits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.fits_univ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.fits_of_extends' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.fits_of_overlapPattern' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "exit_code": 0,
+      "seconds": 7.294,
+      "source_sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnEnumeration.log",
+      "log_sha256": "abd8a79d539c4142bd1f245a3e65c8f99f690fee39c641808a1858e7cd0217c9",
+      "axiom_lines": [
+        "'FullTurnCertificate.enumerateStates_complete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.enumerateContacts_complete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.unpruned_enumeration_complete' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnPruning",
+      "exit_code": 0,
+      "seconds": 8.614,
+      "source_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPruning.log",
+      "log_sha256": "91480ee2d97c1435d7c6b6d0f49f90b3796eb74ffc72b1faa03a719919dde460",
+      "axiom_lines": [
+        "'FullTurnCertificate.partial_degree_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.old_path_agrees_with_cycle_path' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.short_arc_metric_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "exit_code": 0,
+      "seconds": 7.083,
+      "source_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNatAdapter.log",
+      "log_sha256": "b06c38fb3ff45fa9fdff43f1e64abe71498aff1dba667627a8f3f880c40fc671",
+      "axiom_lines": [
+        "'FullTurnCertificate.natRealization_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.nat_extension_realization' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "exit_code": 0,
+      "seconds": 7.442,
+      "source_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnesses.log",
+      "log_sha256": "9867ed955e7ea0ff20dd0c5144abfdcf6eed7031f0d3ca464184976cd9ec1640",
+      "axiom_lines": [
+        "'FullTurnCertificate.opposite233Order_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.opposite233Order_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.cycle32_of_opposite233_copy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.cycle32_of_opposite233_extension' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "exit_code": 0,
+      "seconds": 8.12,
+      "source_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnessSemantics.log",
+      "log_sha256": "c07e138b54033a772c73317525d92040f2ee9d654f973a4b20a8506598dfcdf2",
+      "axiom_lines": [
+        "'FullTurnCertificate.cycle_contained' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.false_of_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.false_of_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.false_of_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.clean_theta_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "exit_code": 0,
+      "seconds": 7.363,
+      "source_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnessParser.log",
+      "log_sha256": "741c45beaaccc5c01f1d361c486ce30383b63b962f646d74165c940a75df9730",
+      "axiom_lines": [
+        "'FullTurnCertificate.false_of_valid_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.valid_of_checked_parsed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.false_of_checked_witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "exit_code": 0,
+      "seconds": 8.466,
+      "source_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNextPatch.log",
+      "log_sha256": "a632b287238c8cd1cf7f0d391d1575e1ca7e2efc2ea5d26ae7f55e8c5402e842",
+      "axiom_lines": [
+        "'FullTurnCertificate.copyOfLabelMap' does not depend on any axioms",
+        "'FullTurnCertificate.nextPatchCopy' depends on axioms: [propext, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnNextParser",
+      "exit_code": 0,
+      "seconds": 7.787,
+      "source_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNextParser.log",
+      "log_sha256": "87fb86fe0781a9826f5ec4b811edac56d87b28ececf99b2685fdd7ebda14f0b0",
+      "axiom_lines": [
+        "'FullTurnCertificate.next_valid_of_checked_parsed' depends on axioms: [propext, Quot.sound]",
+        "'FullTurnCertificate.checked_next_exists' depends on axioms: [propext, Quot.sound]",
+        "'FullTurnCertificate.target_copy_of_checked_next' depends on axioms: [propext, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnPatchData",
+      "exit_code": 0,
+      "seconds": 7.416,
+      "source_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatchData.log",
+      "log_sha256": "c24fc75601bd658f9240243f2c162ae1feacba5094b252ab7415398b8aaf5fe2",
+      "axiom_lines": [
+        "'FullTurnCertificate.boundedEdgeRealization' depends on axioms: [propext, Quot.sound]",
+        "'FullTurnCertificate.patchFaceCopy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.patchFaces_cover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.patchFace_missing_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.patchTurn_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnRawCatalog",
+      "exit_code": 0,
+      "seconds": 33.195,
+      "source_sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawCatalog.log",
+      "log_sha256": "a79d34cb3d9b1ace37bec9fad23bc093b075a4cbc46533fc8f9a0834578a9ff9",
+      "axiom_lines": [
+        "'FullTurnCertificate.rawPatches_positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnRawNextChecks",
+      "exit_code": 0,
+      "seconds": 45.364,
+      "source_sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawNextChecks.log",
+      "log_sha256": "c91f665aee33d21d2f7a43f970d4a453bd665f411624237dddc368c6e76cf82c",
+      "axiom_lines": [
+        "'FullTurnCertificate.rawNextCases_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.rawNext_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnDecodedMilestone",
+      "exit_code": 0,
+      "seconds": 8.854,
+      "source_sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnDecodedMilestone.log",
+      "log_sha256": "c3acdd545abca2f0abcddcc408b2711fdc9131c150ca9fef0024a7ed17ac500a",
+      "axiom_lines": [
+        "'FullTurnCertificate.auditedFinal_parse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.auditedFinal_check' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.auditedFinal_cycle32' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnFastWitness",
+      "exit_code": 0,
+      "seconds": 8.07,
+      "source_sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnFastWitness.log",
+      "log_sha256": "ae3c7e94d832d40fbdc2278ce12611f509a1d3bfe7f689374fb7524d15f8f00f",
+      "axiom_lines": [
+        "'FullTurnCertificate.witnessValid_of_by' depends on axioms: [propext]",
+        "'FullTurnCertificate.patchAdj_sound' depends on axioms: [propext, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnBackendIntegration",
+      "exit_code": 0,
+      "seconds": 7.158,
+      "source_sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnBackendIntegration.log",
+      "log_sha256": "7634b2b3ff62068c6f639fff39b4e3cf7b0ae003385325596bc91470efcbb34c",
+      "axiom_lines": [
+        "'FullTurnCertificate.auditedFinal_cycle32' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "exit_code": 0,
+      "seconds": 7.5,
+      "source_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawPatchBridge.log",
+      "log_sha256": "e30ebc4fabc7350cb4edd8b4f0cb35176cc4b03a6a95a9da62a3bb462df37993",
+      "axiom_lines": [
+        "'FullTurnCertificate.patchFaceFunctions_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.patchFaceFunctions_cover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FullTurnCertificate.rawPatch_extend_at_turn' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    },
+    {
+      "module": "FullTurnRawPatchStatementAudit",
+      "exit_code": 0,
+      "seconds": 8.314,
+      "source_sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14",
+      "log": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawPatchStatementAudit.log",
+      "log_sha256": "dce109d174109ef96813f0529fe34c3756b37c3a5177f44c0b0ecc2c721ff22f",
+      "axiom_lines": [
+        "'FullTurnCertificate.rawPatch_unpruned_extension' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "original_unchanged": true
+    }
+  ],
+  "source_map": [
+    {
+      "module": "ThetaPublic",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/ThetaPublic.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/ThetaPublic.lean",
+      "bytes": 33230,
+      "sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c"
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/ThetaSixNoFourth.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/ThetaSixNoFourth.lean",
+      "bytes": 10972,
+      "sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c"
+    },
+    {
+      "module": "FullTurnPatchBridge",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnPatchBridge.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatchBridge.lean",
+      "bytes": 6221,
+      "sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997"
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnContactIntervals.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnContactIntervals.lean",
+      "bytes": 8327,
+      "sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc"
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnCoverageBridge.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnCoverageBridge.lean",
+      "bytes": 3115,
+      "sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6"
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnPatternMerge.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatternMerge.lean",
+      "bytes": 7723,
+      "sha256": "488dbcb15be1538866fa2a474831b99d7250c25ec82ad6dc5e20a8e6119e63f4"
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnEnumeration.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnEnumeration.lean",
+      "bytes": 5533,
+      "sha256": "3b9d66300543dfc13790c0d03f2f278ad998a9a58637983d1f8e2ccbcfea05e7"
+    },
+    {
+      "module": "FullTurnPruning",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnPruning.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPruning.lean",
+      "bytes": 5705,
+      "sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b"
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnNatAdapter.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNatAdapter.lean",
+      "bytes": 4817,
+      "sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5"
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "original": "<round6>/full-turns/checkpoint-bridge-20261207-115439/FullTurnWitnesses.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnesses.lean",
+      "bytes": 3201,
+      "sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210"
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "original": "<round6>/search-audit/FullTurnWitnessSemantics.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnessSemantics.lean",
+      "bytes": 6701,
+      "sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5"
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "original": "<round6>/search-audit/FullTurnWitnessParser.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnWitnessParser.lean",
+      "bytes": 5687,
+      "sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d"
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "original": "<round6>/search-audit/FullTurnNextPatch.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNextPatch.lean",
+      "bytes": 3353,
+      "sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a"
+    },
+    {
+      "module": "FullTurnNextParser",
+      "original": "<round6>/search-audit/FullTurnNextParser.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnNextParser.lean",
+      "bytes": 3306,
+      "sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5"
+    },
+    {
+      "module": "FullTurnPatchData",
+      "original": "<round6>/search-audit/FullTurnPatchData.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnPatchData.lean",
+      "bytes": 7444,
+      "sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13"
+    },
+    {
+      "module": "FullTurnRawCatalog",
+      "original": "<round6>/search-audit/FullTurnRawCatalog.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawCatalog.lean",
+      "bytes": 48491,
+      "sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9"
+    },
+    {
+      "module": "FullTurnRawNextChecks",
+      "original": "<round6>/search-audit/FullTurnRawNextChecks.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawNextChecks.lean",
+      "bytes": 2586,
+      "sha256": "d7797968f36d450af5d213244df45292a9810bbb5aba12ded3de33b8a477b1ee"
+    },
+    {
+      "module": "FullTurnDecodedMilestone",
+      "original": "<round6>/search-audit/FullTurnDecodedMilestone.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnDecodedMilestone.lean",
+      "bytes": 1810,
+      "sha256": "dee1af41f25aade39b79d7a0c4da1895e56f9835c30c2f92b37741934399209f"
+    },
+    {
+      "module": "FullTurnFastWitness",
+      "original": "<round6>/search-audit/FullTurnFastWitness.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnFastWitness.lean",
+      "bytes": 5467,
+      "sha256": "f87b7380bda4c1b60181e2b1e01e755089460c12720ed3a92a19c0a1f313bc97"
+    },
+    {
+      "module": "FullTurnBackendIntegration",
+      "original": "<round6>/search-audit/FullTurnBackendIntegration.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnBackendIntegration.lean",
+      "bytes": 502,
+      "sha256": "6c3ddc5af7e7f4f432f420994d9b75635d5fdd99ad69906d188337adc955e87a"
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "original": "<round6>/raw-patch-bridge/FullTurnRawPatchBridge.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawPatchBridge.lean",
+      "bytes": 5589,
+      "sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741"
+    },
+    {
+      "module": "FullTurnRawPatchStatementAudit",
+      "original": "<round6>/raw-patch-bridge/FullTurnRawPatchStatementAudit.lean",
+      "snapshot": "<round6>/search-audit/fresh-backend-replay-20261207-122627/FullTurnRawPatchStatementAudit.lean",
+      "bytes": 1663,
+      "sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14"
+    }
+  ],
+  "source_lean_bytes": 181443
+}

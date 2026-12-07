@@ -1,0 +1,43 @@
+REBUILD / CHECK PROVENANCE
+
+1. python3 verify_packet.py performs offline integrity checks only.
+
+2. Obtain an already built Formal Conjectures checkout at 9097e2f90e66d2f6244209cb1c07f7120d17ec53, using Lean
+   leanprover/lean4:v4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Setup may require network; no dependencies
+   or compiled caches are shipped. Rebuild outputs must be OUTSIDE this packet.
+
+   python3 rebuild_lean.py --formal-conjectures /ABS/FORMAL --output /ABS/BUILD --group standalone
+   python3 rebuild_lean.py --formal-conjectures /ABS/FORMAL --output /ABS/BUILD --group editable
+   python3 rebuild_lean.py --formal-conjectures /ABS/FORMAL --output /ABS/BUILD --group research
+   python3 rebuild_lean.py --formal-conjectures /ABS/FORMAL --output /ABS/BUILD --group research --family search
+   python3 rebuild_lean.py --formal-conjectures /ABS/FORMAL --output /ABS/BUILD --group research --family consumer
+
+   REBUILD-PLAN.json is the exact source/module-root/import-search/output plan.
+   Every invocation includes -o. For example, from the pinned environment:
+   lake env lean -DwarningAsError=true --root=/ABS/PACKET/standalone/theta2 -o /ABS/BUILD/standalone/theta2/ThetaTwoPublic.olean /ABS/PACKET/standalone/theta2/ThetaTwoPublic.lean
+   The final ThetaTwo/triple-missing standalone/type-audit sources and frozen
+   research group use warnings-as-errors. The earlier intermediate
+   ThetaThreePublic and original editable modules may emit deprecation warnings;
+   their original bytes and exact earlier receipt are preserved. Separate module
+   roots keep original and rebuilt helper snapshots distinct. Each research
+   family has exactly one private output/import root; BASELINE and FAST versions
+   of identically named modules are never mixed. The driver resolves the pinned
+   Lean executable through lake, then invokes it directly with controlled
+   LEAN_PATH and explicit -o. Expected axioms are propext, Classical.choice and
+   Quot.sound only. Use --family to rebuild just one coherent frozen component.
+
+3. To reproduce official candidate checking, obtain an isolated checker checkout
+   at 5b4bee70a075a4f1dba88a9b869aadbfa67777b7. checker/tools/ holds the exact checker source
+   inputs and provenance/checker-manifest.json records all input hashes. Metadata
+   reused after HTTP429 came from 5f807ac62f4f8ab6ca9b10b264741ec5f28dfd77; fetch these
+   exact pinned files rather than silently substituting newer metadata. The
+   large catalogs are omitted. Copy parents/reductions/* to reductions/, then
+   candidates/ to their original relative paths. Check the four reductions
+   against the merged parents, then their dependent proof files under the
+   documented same-batch exception. Use tools/check.sh or tools/oma.sh check as
+   documented at that checker revision; no official checker is run by this packet.
+
+4. methods/original/ contains exact original scripts for provenance; they expect
+   the original repository layout. Use rebuild_lean.py for portable compilation.
+   Evidence reports are path-normalized copies with original hash accounting;
+   they record completed checks, not new checks performed during packaging.

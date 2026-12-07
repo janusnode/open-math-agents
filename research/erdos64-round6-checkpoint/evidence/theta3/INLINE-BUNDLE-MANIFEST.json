@@ -1,0 +1,49 @@
+{
+  "bundle": "ThetaThreeInline.lean",
+  "bytes": 111883,
+  "sha256": "01478d8c0218fe36454ab985492e5e5b6c4556b09cd5d731e256ec21247b5713",
+  "bases": [
+    {
+      "path": ".oma/erdos64-round5/overlap/ThetaInline.lean",
+      "sha256": "5370a1e6808eb5419b6b2c093eb2899a1f5124288a3765dad849101934448bf8"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta2/ThetaTwoInline.lean",
+      "sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69"
+    }
+  ],
+  "modules": [
+    {
+      "path": ".oma/erdos64-round4/girth12-q2/DodecagonArcs.lean",
+      "sha256": "5e4b6e3cab937f95a6b6b82921f57b021a016acdffeee590c581037ccf349e3c"
+    },
+    {
+      "path": ".oma/erdos64-round4/girth12-q2/ShortDetourCycle.lean",
+      "sha256": "9875a086c4c20483844ef70def1bba7d0cb7eef8047f12b1e086f7e6a2b19748"
+    },
+    {
+      "path": ".oma/erdos64-round4/girth12-q2/DodecagonSupport.lean",
+      "sha256": "744e9b11a32f067304b48f190c7fbb857757e8f1afebdb3ff221203041acb64e"
+    },
+    {
+      "path": ".oma/erdos64-round4/girth12-q2/CleanDodecagonChain.lean",
+      "sha256": "8f27468cb2d23606a1bf8a70495ca8322533b3b0c746f937d1d0d6e0ca9a3375"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeMatching.lean",
+      "sha256": "222e07668262fa3687934dfe47161a634dbe404c655d1b565e62ef2a38f06632"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeGeometry.lean",
+      "sha256": "49a5c84fb119d6db8d2a4528f0c38161fc9571b75b6c79d1af5bc2cffff8605d"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeSelection.lean",
+      "sha256": "7128c8c53a35d3ee3d2916f33391de11235b2b6a3a7e06f108c43975ef2c413a"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeUncovered.lean",
+      "sha256": "c1c2def220c59baf14ab026a8bbe154404cbe0c131de4791fff8f461520f1a1c"
+    }
+  ]
+}

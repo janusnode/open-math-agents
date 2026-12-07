@@ -1,0 +1,14 @@
+{
+  "strict": true,
+  "success": true,
+  "fresh_directory": "<round6>/initial-enumeration/fresh-replay-20261207T182758Z",
+  "source_sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+  "exit_code": 0,
+  "seconds": 8.740623999969102,
+  "log_sha256": "a7b9527833ed82bc3d5b8c4d6cc0464b44ce843b3e4b7dc75d54aab2d3fdfdc0",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "initial_replay_sha256": "151e319d75b7ee32302730d1bc0ec53dd68ce84add99e33f647253c16f6cee21",
+  "bridge_replay_sha256": "81755dcb37d02a2d5932703395d0970df0342671d2121882b69f59e11c94f83e"
+}

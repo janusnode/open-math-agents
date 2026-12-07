@@ -1,0 +1,10 @@
+Checked anchored overlap-pattern optimization
+=============================================
+
+FullTurnRootedPatterns.lean supplies the exact24 oriented patterns containing an arbitrary anchored contact (i,j). mem_rootedOverlapPatterns proves completeness for every OverlapRel pattern, and rootedOverlapPatterns_length is kernel-checked. The empty pattern cannot satisfy an anchor.
+
+anchoredOverlapPatterns takes an arbitrary proposed anchor and a supplied fallback domain. It uses the24-pattern domain only after testing the anchor against the recorded partial assignment; otherwise it retains the fallback. mem_anchoredOverlapPatterns proves every actual pattern survives for ANY proposed anchor, provided the fallback contained that actual pattern. No correctness or optimality of an anchor heuristic is assumed. This module imports only FullTurnPatternMerge and avoids a dependency cycle with the main enumerator.
+
+The separate statement audit expands both fields of Fits. It also proves rootedOverlapPatterns_valid and rootedOverlapPatterns_exact: candidate membership is equivalent to satisfying the anchored relation. This is a purely finite domain optimization, not a graph closure or completed whole-search certificate.
+
+Strict compilation and fresh owned outputs passed on Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474 and FormalConjectures9097e2f90e66d2f6244209cb1c07f7120d17ec53. ROOTED-REPLAY.json binds both source hashes and logs. The consumed immutable bridge replay receipt is preserved as DEPENDENCY-REPLAY.json; its freshly rebuilt dependencies and Mathlib alone were on the dependency path. Only subsets of propext, Classical.choice and Quot.sound occur in printed transitive axiom lists.

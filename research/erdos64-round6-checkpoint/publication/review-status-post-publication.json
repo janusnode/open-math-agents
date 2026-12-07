@@ -1,0 +1,12 @@
+{
+  "pr": 202097,
+  "state": "open",
+  "head": "0370e05c89aae09f04ef798abf7bb07922dc1c50",
+  "author": "janusnode",
+  "merged": false,
+  "changed_files": 10,
+  "title": "[batch] Erdos64: decagon factors, global C12 coverage and the theta5 frontier",
+  "updated_at": "2026-12-07T18:12:58Z",
+  "comments": [],
+  "claim": "Readback only; upstream review/merge/credit pending."
+}

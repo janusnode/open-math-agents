@@ -1,0 +1,33 @@
+{
+  "status": "checked baseline raw-patch universal bridge; complete finite theta2 closure unfinished",
+  "files": {
+    "FullTurnRawPatchBridge.lean": {
+      "bytes": 5589,
+      "sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741"
+    },
+    "FullTurnRawPatchStatementAudit.lean": {
+      "bytes": 1663,
+      "sha256": "a9f779eeb3d0afd2ea9cbefbc6fc466bcecaeb616531f69812832eb5c144fa14"
+    },
+    "compile_raw_bridge.py": {
+      "bytes": 853,
+      "sha256": "892ea8b209ae89cb817c1876d568b3d5d24efbb9c2184265d4f3c62573ccabd6"
+    },
+    "BACKEND-FRESH-REPLAY.json": {
+      "bytes": 32144,
+      "sha256": "505cde479c87b153b4a1bbadf1ca706f2e7abeb77ed35aa0968c02bc38dc805a"
+    },
+    "FullTurnRawPatchBridge.log": {
+      "bytes": 321,
+      "sha256": "e30ebc4fabc7350cb4edd8b4f0cb35176cc4b03a6a95a9da62a3bb462df37993"
+    },
+    "FullTurnRawPatchStatementAudit.log": {
+      "bytes": 109,
+      "sha256": "dce109d174109ef96813f0529fe34c3756b37c3a5177f44c0b0ecc2c721ff22f"
+    },
+    "RESULT.txt": {
+      "bytes": 2227,
+      "sha256": "886933659b1985d5ecf436631ce426b6052871795644527772d3b7f5b490c29f"
+    }
+  }
+}

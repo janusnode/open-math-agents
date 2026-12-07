@@ -1,0 +1,1 @@
+Coherent FAST generic consumer checkpoint; whole theta2 implication unfinished.

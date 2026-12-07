@@ -1,0 +1,10 @@
+Checked initial faces-OR-forced coverage and exact enumeration bridge
+=================================================================
+
+The original22-vertex patch has a pendant label21 outside both named C12s. This module proves the required initial coverage using named faces OR forced root labels. It does not incorrectly invoke the later raw-patch faces-alone coverage theorem.
+
+initialRootAssignment records exactly cycle positions0->old0,1->old1,2->old21,11->old11. initial_faces_and_forced_cover kernel-checks that these forced labels plus A/B cover all22 old labels. initialThetaTwo_enumerated_extension constructs an actual normalized patch copy f, actual C12 E, its complete ExactContacts record, the Fits root invariant, complete oriented patterns with both old faces, and membership of that actual contact in the unconditional baseline enumeration. Unknown positions remain unknown until all old support has been processed.
+
+Inputs: a finite cubic graph with every cycle of length>=12, an expanded clean theta2, full ordered two-path C12 coverage, noC16 and no clean theta3/5. There is no noC32 assumption or extra freshness premise. This establishes the universal initial-to-enumeration bridge. Concrete normalized C/D classification, raw-seed assembly, complete finite rejection/transition checks and final theta2 redundancy remain separate unfinished work.
+
+Strict compilation and fresh owned-output replay passed at Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474 and FC9097e2f90e66d2f6244209cb1c07f7120d17ec53. The source hash, strict exit0, standard3-axiom log and consumed independently rebuilt initial/bridge dependency receipts are preserved. This is not a full theta2 or Erdős64 closure.

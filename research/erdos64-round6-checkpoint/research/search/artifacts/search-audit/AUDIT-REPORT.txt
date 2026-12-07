@@ -1,0 +1,204 @@
+Theta2 full-turn closure: independent audit
+=========================================
+
+Conclusion and boundary
+-----------------------
+I found no mathematical completeness gap or finite countermodel in the
+scout's proposed local implication. The independently checked finite data
+supports beginning a bounded formal port. This remains a Python-only audit:
+neither the universal-to-finite reduction nor the finite closure has been
+proved in Lean by this audit. No theorem, publication, lease, or new goal
+was created. Only the search-audit directory was written.
+
+The proposed implication is cubic + bipartite + girth >= 12 + full ordered
+two-path C12 coverage + CleanTheta2 + no C16 => CleanTheta3 or CleanTheta5
+or C32. The finite search uses no transitivity, support-count uniformity,
+or completion assumption. Existing checked VT coverage lemmas remain the
+separate bridge from the parent problem to this local implication.
+
+Independent finite checks completed
+----------------------------------
+1. Every manifest file hash and byte length matched.
+
+2. audit.py reconstructs all 160 initial cases without importing scout
+   code and enumerates every simple cycle with a minimum-vertex DFS. It
+   reproduces all rejection categories, 98 valid/no-C16 cases, their full
+   spectra and C12 lists, and exactly eight seeds without C32/theta3/theta5.
+
+3. All 19 old patches (eight seeds, then five/four/two representatives)
+   passed independent checks of degree <= 3, bipartiteness, girth >= 12,
+   absence of C16/C32/theta3/theta5, complete C12-support lists, inducedness,
+   and actual single-path pair intersections. Every selected turn is an
+   actual old two-edge path, is absent from every old C12, and has its center
+   already of degree three. All 11 iterative states use full_turn_coverage;
+   support_count_uniformity and needs_new_third_neighbor are never used.
+
+4. All saved surviving extensions are actual injective C12s with the
+   specified ordered turn. Their edge unions equal the saved next patches.
+   Every raw survivor-to-representative step has an explicit vertex
+   bijection, separately checked to preserve the complete edge set.
+   AUDIT-RESULT.json saves 13 such exact maps: six initial raw survivors to
+   five representatives, five next raw survivors to four representatives,
+   and two final raw survivors to two representatives. NetworkX finds the
+   maps, but an ordinary exact bijection/edge-equality check validates them.
+   WL hashes have no authority to discard a graph. A hash collision would
+   only cause extra exact-isomorphism work in the scout code.
+
+5. Bounded differential enumeration compares the scout's direct interval
+   merger and CSP, using independent degree/bipartite/BFS-girth filters.
+   The complete valid labelled union sets agree on all eight seeds and all
+   five layer-zero representatives. Counts are respectively
+     26,26,26,26,8,6,8,4 and 102,110,78,78,76.
+   A deliberate cap of 100,000 reference candidates was reached at the first
+   layer-one state. The remaining six states were not differential-checked
+   against the unpruned reference enumerator. This is a declared bounded
+   checking limit, not a found discrepancy. ENUMERATOR-COMPARISON.json
+   records it explicitly.
+
+6. Independent direct simple-cycle DFS classifies every degree/girth/
+   bipartite-valid current-CSP union on all 17 nonfinal old patches. The
+   complete survivor sets equal the saved data, including all mixed C12s.
+   Each final current-CSP union is covered by the stronger independent
+   enumeration in the next paragraph.
+
+7. final_incremental.py independently enumerates the final two patches by
+   adding SINGLE EDGES. It imports no scout enumerator, uses no pairwise
+   intersection classification, and assumes no old-walk/gap decomposition.
+   Its partial new C12 is injective. At each step it considers every unused
+   old vertex reachable by an old edge or an admissible new edge, and one
+   canonical fresh vertex. New edges are rejected only by degree, the old
+   bipartition, or exact BFS: adding an absent edge with pre-insertion
+   endpoint distance <= 10 would create a cycle below 12. Canonical fresh
+   labels represent every choice outside the old union up to an injective
+   relabelling. The closing edge is checked by the same rules. Thus every
+   possible old contact, including direct new old-old edges, is retained.
+
+   State 0: 36,702 recursion nodes, 2,834 valid extensions,
+            2,808 contain C16 and 26 contain C32.
+   State 1: 62,532 recursion nodes, 4,272 valid extensions,
+            4,241 contain C16 and 31 contain C32.
+
+   Both exact totals match the scout. Every one of these 7,106 extensions
+   has an actual simple-cycle witness from independent DFS; injectivity and
+   every witness edge are checked again. No theta3/theta5 rejection is used.
+   Among these extensions, 1,809 and 2,824 respectively add a direct new
+   edge between old vertices; 2,742 and 4,272 respectively are disjoint from
+   at least one old C12 support. These are substantial exercised cases, not
+   merely options mentioned in an enumerator specification.
+
+   FINAL-INCREMENTAL-0.json (102,704 bytes) and
+   FINAL-INCREMENTAL-1.json (154,553 bytes) store the new C12 and its witness
+   as 6-bit ASCII vertex-label strings. They are ordinary Python-checked
+   certificates, not Lean certificates or a substitute for completeness.
+
+Mathematical completeness review
+-------------------------------
+Initial middle turns. The third neighbor w of the common middle vertex
+lies outside both original cycles by inducedness. Coverage supplies the
+two ordered turns using w. Their supports are distinct: inducedness at the
+middle vertex prevents either new support from also containing the other
+original endpoint. Cubic degree at either endpoint forces continuation
+along one of the two old arms. Swapping A/B normalizes the first arm choice.
+The other old intersection is exactly one edge. The C/D common path starts
+with the middle-w edge and cannot extend through the middle vertex because
+the two new cycles use different remaining neighbors there. The single-
+path pair-intersection theorem therefore yields precisely the 160 stated
+length/arm cases. Exact pair-support equality tests account for all further
+contacts; unassigned positions must be fresh outside the whole old union.
+
+Later turns. The chosen middle vertex already has three distinct old
+neighbors, so coverage supplies an actual new C12 through a known old turn.
+The new support cannot equal an old support: the old C12 is induced, hence
+would already realize the missing turn. A distinct meeting pair of C12s
+has a single common path; a vertex-only meeting is also impossible in degree
+three, since two two-element incident neighbor sets must share an edge.
+Under the contradictory absence of theta3/theta5 and C16, the exact
+intersection is empty or a path of length 1, 2, or 6. Every orientation and
+position on each old C12 is enumerated, including supports away from the
+chosen turn and empty intersections. An old vertex belonging to several
+supports must appear at the same new-cycle index in each selected pattern.
+The merger/CSP enforces precisely this, together with injectivity and one
+old vertex per index. After all old supports are processed, every remaining
+position is a distinct vertex outside the entire old union.
+
+CSP pruning. Partial degree pruning counts only already forced new
+incidences and is necessary. For old contacts u,v, let d be the shorter
+new-C12 arc length and s the length of an old shortest u-v path. If s+d<12,
+the two simple paths must coincide; otherwise their union contains a simple
+cycle below 12. It is therefore sound to require s=d and agreement at every
+already assigned position on that arc. The particular BFS shortest path
+chosen causes no omission under this strict inequality. The equality
+case s+d=12 is not pruned. Connectedness needed by the stored distance
+tables is inherited from the initial patch and every required-turn
+extension. No geodesic or induced-old-union assumption is added.
+
+Minimal unions. An actual extension induces one of these assignments and
+embeds the displayed minimal union injectively in the ambient graph.
+Additional ambient edges can be ignored. Every rejected degree violation,
+odd/short/simple C16/C32 cycle, or clean theta already occurs in this union
+and remains a contradiction in the ambient graph. In particular the search
+does not assume that old vertices have no undisplayed mutual edges: such
+an edge is allowed whenever it belongs to the new C12, and otherwise is
+unnecessary to the witness. No arbitrary cubic/VT completion is assumed.
+
+Compact certificate architecture and measured size
+--------------------------------------------------
+Use a proved generic exact-contact reduction and a proved recursive finite
+enumerator with necessary degree/girth pruning. Its result must cover every
+actual extension, not merely verify a list of successful search outputs.
+Each complete finite branch should carry either a locally checkable
+contradiction witness or an injective next-patch embedding. Verify local
+finite data with kernel decide only. Do not use native_decide, extra axioms,
+untrusted external execution, or a bare claim that Python was exhaustive.
+
+witness_sizing.py validates a real witness for every COMPLETE current-CSP
+leaf: degree4 uses a center and four distinct neighbors; short/odd/C16/C32
+rejections use actual injective cycle lists; theta rejections use two actual
+C12s with an exact common support path. The stream contains a type tag,
+length where needed, and 6-bit ASCII vertex labels. D need not be repeated
+because the deterministic branch enumerator supplies it. Next-patch leaves
+reserve 65 ASCII chars EACH as placeholders; these must be replaced with
+real edge/injection-checked embeddings before theorem use.
+
+Current representative complete-leaf counts:
+  seeds  [37,37,37,37,10,6,10,4] = 178;
+  layer0 [173,185,94,94,92] = 638;
+  layer1 [790,565,406,468] = 2,229;
+  layer2 [2405,4934] = 7,339.
+Total: 10,384 leaves, 173,019 ASCII witness bytes.
+
+Without isomorphism deduplication, transport the stored turns along the
+saved exact maps. The raw stage counts are 6 -> 5 -> 3 -> 0. Representative
+multiplicities are [2,1,1,1,1], [1,2,1,1], [2,1] in the three layers.
+This gives 13,527 complete leaves and 225,003 ASCII witness bytes, including
+the next-patch placeholders. These counts assume transported turns;
+re-running an unrelated label-dependent turn heuristic can change them.
+CERTIFICATE-SIZING.json and WITNESS-STREAM-*.txt give exact measured data.
+
+Flat literals can keep this data below roughly 250 KB of Lean source;
+term-per-number lists would add substantial unnecessary syntax. Existing
+roughly 220 KB helpers plus measured complete-leaf data leave a plausible
+path under 512 KB per source, or split by state/prefix into imported source
+modules. All decoding and local validation still require a proved checker
+and ordinary kernel reduction. Benchmark a small actual kernel-decide
+batch before choosing string/list/array representation or batch size.
+
+Crucial remaining certificate obligation: these witness streams DO NOT
+encode every rejected PARTIAL CSP branch. Either prove the CSP generator's
+completeness and the necessary-pruning lemmas once, or supply a checked
+finite branch-partition/pruning certificate. The measured complete-leaf
+stream alone is insufficient. No Lean runtime/performance claim has been
+checked in this audit.
+
+Files and reproducibility
+-------------------------
+  python3 .oma/erdos64-round6/search-audit/audit.py
+  python3 -B .oma/erdos64-round6/search-audit/compare_enumerators.py
+  python3 .oma/erdos64-round6/search-audit/final_incremental.py --state 0
+  python3 .oma/erdos64-round6/search-audit/final_incremental.py --state 1
+  python3 -B .oma/erdos64-round6/search-audit/witness_sizing.py
+
+The tools above write only into search-audit. The comparison script reads
+two scout candidate generators; all filters, cycle witnesses, exact edge
+checks, and the final single-edge enumerator are independent of scout
+implementations. Every result remains below the Lean trust boundary.

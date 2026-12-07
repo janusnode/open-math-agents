@@ -1,0 +1,44 @@
+{
+  "source": "<round6>/theta2/ThetaTwoInline.lean",
+  "sha256": "fff5e79a574658f5fa51fd924fe186aac032d5f5ecefdd2d7ed614ea84ccfb69",
+  "bytes": 24827,
+  "audit_commands_removed": [
+    "#print axioms theta_two_rich_data"
+  ],
+  "top_level_declarations": [
+    "lemma theta_two_rich_data {V : Type} [Fintype V]"
+  ],
+  "local_definitions": [
+    "DT_reindex",
+    "DT_reparam",
+    "DT_CleanTheta",
+    "NF_forward",
+    "TC_TurnSupport",
+    "TC_copiesAt",
+    "TC_copyEquiv"
+  ],
+  "scanner": "<repository>/.oma/erdos64-round5/client-snapshot/tools/lint.py",
+  "forbidden_hits": [],
+  "stripper_errors": [],
+  "hash_commands": [],
+  "options": [
+    {
+      "name": "maxHeartbeats",
+      "value": "12000000",
+      "scoped": true,
+      "allowed": true
+    },
+    {
+      "name": "maxRecDepth",
+      "value": "1000000",
+      "scoped": true,
+      "allowed": true
+    }
+  ],
+  "attributes": [],
+  "imports": [
+    "import Mathlib"
+  ],
+  "double_quotes_in_code": false,
+  "nul_bytes": false
+}
