@@ -1,0 +1,13 @@
+{
+  "module": "R8ArcPruneLiteralTheory",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 31.047890874906443,
+  "peak_rss_bytes": 6554910720,
+  "user_seconds": 38.2563,
+  "system_seconds": 6.83422,
+  "source_bytes": 165042,
+  "source_sha256": "2684405bb6dd6f81931ac3ebf7ca4c4ff145c7b0bf4720f31c27022c87a0f3ff",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "70b073c8b38610ef1edfeb942c1e72e6364ee6537410a2f9a62d9c35517f755e"
+}

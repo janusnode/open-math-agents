@@ -1,0 +1,53 @@
+{
+  "status": "Projection only; proof credit requires bound strict receipts",
+  "per_stage": [
+    {
+      "stage": 14,
+      "actual_whole_bytes": 24265,
+      "twochar_name_projection_bytes": 17690,
+      "job_literal_bytes": 2436,
+      "pool_literal_bytes": 6467,
+      "groups": 13,
+      "prefix_nodes": 7
+    },
+    {
+      "stage": 18,
+      "actual_whole_bytes": 21553,
+      "twochar_name_projection_bytes": 14252,
+      "job_literal_bytes": 1342,
+      "pool_literal_bytes": 2899,
+      "groups": 10,
+      "prefix_nodes": 9
+    },
+    {
+      "stage": 19,
+      "actual_whole_bytes": 38340,
+      "twochar_name_projection_bytes": 29057,
+      "job_literal_bytes": 6830,
+      "pool_literal_bytes": 10694,
+      "groups": 31,
+      "prefix_nodes": 7
+    },
+    {
+      "stage": 20,
+      "actual_whole_bytes": 60515,
+      "twochar_name_projection_bytes": 38802,
+      "job_literal_bytes": 9659,
+      "pool_literal_bytes": 10049,
+      "groups": 40,
+      "prefix_nodes": 37
+    },
+    {
+      "stage": 21,
+      "actual_whole_bytes": 125385,
+      "twochar_name_projection_bytes": 78259,
+      "job_literal_bytes": 16482,
+      "pool_literal_bytes": 26115,
+      "groups": 80,
+      "prefix_nodes": 90
+    }
+  ],
+  "actual_whole_bytes": 270058,
+  "twochar_name_projection_bytes": 178060,
+  "generic_actual_bytes": 6138
+}

@@ -1,0 +1,14 @@
+{
+  "status": "UNTRUSTED until fresh strict bound receipt",
+  "stage": 19,
+  "mode": "Cached",
+  "source": "Raw19CachedFast24Whole.lean",
+  "bytes": 54035,
+  "sha256": "3b588cc7d4d9aed2d96a70b51ad3768fb3415054899724510d5c4fd599af48ac",
+  "generic_sha256": "534e13e24757073c9ef124390a172c96820cb4b24362b7ac7ca77805f8b1647c",
+  "pool_import": "$REPO/.oma/erdos64-round8/packed/PoolInputs19.lean",
+  "pool_source_sha256": "c36993440acbbc532889a2cb792c845ce16b64b6094ea29bc3159862485820cc",
+  "pool_exactly_matches_prior_word_stage": true,
+  "all_job_data_unchanged": true,
+  "suffix_fold": "foldFastCompatible, proved equal to original foldEnumeration"
+}

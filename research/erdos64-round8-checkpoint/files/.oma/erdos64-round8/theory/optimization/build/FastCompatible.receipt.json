@@ -1,0 +1,13 @@
+{
+  "module": "FastCompatible",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.446446583024226,
+  "peak_rss_bytes": 5877219328,
+  "user_seconds": 2.9733039999999997,
+  "system_seconds": 3.764616,
+  "source_bytes": 3641,
+  "source_sha256": "51bc62d678fbb6f4dc719bee2e1bde56ec98d47592aaa97d91838b3c7c2b5388",
+  "log_sha256": "dd5c3f12775e7ac446c80f6ee96bfd1eb03affded4b9b71a3b4f17e5090a5bf6",
+  "output_sha256": "5bcae0328b4c014823bc025d49b364b8d6832fb0150ead1a17b00aae24508c2b"
+}

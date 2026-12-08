@@ -1,0 +1,13 @@
+{
+  "module": "Raw0ParityBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 15.91270758304745,
+  "peak_rss_bytes": 7570227200,
+  "user_seconds": 11.09044,
+  "system_seconds": 4.08869,
+  "source_bytes": 1512,
+  "source_sha256": "8e6dbdbe19fefe5c1a8ce9b65eddf12dd1aa81e50d190413a12265bd57125b32",
+  "log_sha256": "3596bfc8d2f67e6b1d9bb81ac4d7cb7a89af456e7e6b816ffc9c2cd262cfd00e",
+  "output_sha256": "c2f605439e3cb54de7638651c4cc4b25342f4c58ad33361144d141ea2df87292"
+}

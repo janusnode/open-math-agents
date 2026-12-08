@@ -1,0 +1,13 @@
+{
+  "module": "R8ArcPruneLiteralAudit",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.931936624925584,
+  "peak_rss_bytes": 5697781760,
+  "user_seconds": 2.905979,
+  "system_seconds": 4.8685279999999995,
+  "source_bytes": 371,
+  "source_sha256": "5b4d78b8740d9e8f4da3314c1b043eb02cd03ea6079740c2455df17aeec0bb16",
+  "log_sha256": "87ab1f1ff09eff6ce3cb7ad013cfc28d3d8e932470e7ad29be56187a9a823cd0",
+  "output_sha256": "8c568a5a7df76caf04eb81f2de0dcf4241be8f2d192615093b1201376398f016"
+}

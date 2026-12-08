@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnMetricPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.464649542002007,
+  "source_sha256": "defbc9bde97164b95a60f8e6cb90135e098e8ced012be7736585447df90d014b",
+  "dependency_output_sha256": [
+    "5e0d7d6209a90a4710bbc5f879d27d7ab30c61e620b581bbec0213005305bf05"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "d1bd24d7986a9e94e1150c70f4e83eb380bcdf1cdf1effdf92d983e21989f839"
+}

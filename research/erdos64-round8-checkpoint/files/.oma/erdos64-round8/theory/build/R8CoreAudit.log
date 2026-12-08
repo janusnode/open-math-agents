@@ -1,0 +1,22 @@
+'FullTurnCertificate.rawPatch_transitionWith_of_lengthFolded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transition_of_lengthEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.catalogue_excluded_of_local_closures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.closure_of_local_transition' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.girth_twelve_of_bipartite_and_four_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullTurnCertificate.initialThetaTwo_enumerated_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FullTurnCertificate.PureThetaTwoCoverageStatement : Prop :=
+∀ (V : Type) (G : SimpleGraph V) [inst : Fintype V] [inst_1 : DecidableRel G.Adj],
+  (∀ (v : V), G.degree v = 3) →
+    G.IsBipartite →
+      ¬(SimpleGraph.cycleGraph 4).IsContained G →
+        ¬(SimpleGraph.cycleGraph 6).IsContained G →
+          ¬(SimpleGraph.cycleGraph 8).IsContained G →
+            ¬(SimpleGraph.cycleGraph 10).IsContained G →
+              ¬(SimpleGraph.cycleGraph 16).IsContained G →
+                (∀ (x v y : V), G.Adj x v → G.Adj v y → x ≠ y → ∃ E, E 0 = x ∧ E 1 = v ∧ E 2 = y) →
+                  (∃ A B, (∀ (i : Fin 12), A i ∈ Set.range ⇑B ↔ ↑i ≤ 2) ∧ ∀ (i : Fin 12), ↑i ≤ 2 → A i = B i) →
+                    (¬∃ A B, (∀ (i : Fin 12), A i ∈ Set.range ⇑B ↔ ↑i ≤ 3) ∧ ∀ (i : Fin 12), ↑i ≤ 3 → A i = B i) →
+                      (¬∃ A B, (∀ (i : Fin 12), A i ∈ Set.range ⇑B ↔ ↑i ≤ 5) ∧ ∀ (i : Fin 12), ↑i ≤ 5 → A i = B i) →
+                        (SimpleGraph.cycleGraph 32).IsContained G

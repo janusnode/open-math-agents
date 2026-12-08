@@ -1,0 +1,12 @@
+{
+  "module": "GenericHopOracleSound",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.331701124960091,
+  "source_sha256": "f7f1afe69a2358d6df146a1f1a52147b9d2d21824ebc4cde966101c46509e05c",
+  "dependency_output_sha256": [
+    "5e0d7d6209a90a4710bbc5f879d27d7ab30c61e620b581bbec0213005305bf05"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "cfb727d1bb9574bfda7558a80d775aa84d32da04d7f11dde4d04db55745be9d2"
+}

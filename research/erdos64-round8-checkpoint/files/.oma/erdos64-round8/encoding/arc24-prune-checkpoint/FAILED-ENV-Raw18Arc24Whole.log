@@ -1,0 +1,82 @@
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:10:8: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:15:49: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:29:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:33:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:39:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:43:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:49:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:53:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:59:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:63:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:69:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:73:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:79:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:83:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:89:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:93:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:99:33: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:103:34: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:118:62: error: Tactic `decide` failed for proposition
+  raw18ChunkSupport0 = assignmentSupport raw18ChunkRoot
+because its `Decidable` instance
+  raw18ChunkSupport0.decidableEq (assignmentSupport raw18ChunkRoot)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match
+    (List.insert 21 (List.insert 22 [26])).isPerm
+      (List.filter (fun b => decide ((fun u => ∃ i, raw18ChunkRoot i = some u) b)) (List.finRange 44)),
+    true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:122:74: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:171: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:248: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:332: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:414: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:499: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:585: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:665: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:750: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:123:141: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:185:2: error: Tactic `decide` failed for proposition
+  assignmentEqBool raw18ChunkNode0.assignment raw18ChunkRoot = true
+because its `Decidable` instance
+  instDecidableEqBool (assignmentEqBool raw18ChunkNode0.assignment raw18ChunkRoot) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match assignmentEqBool raw18ChunkNode0.assignment raw18ChunkRoot, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:207:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:208:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:209:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:210:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:211:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:212:82: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:213:84: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:214:84: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:215:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:216:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:217:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:218:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:219:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:220:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:221:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:222:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:223:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:224:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:225:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:226:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:227:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:228:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:229:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:230:86: error: (kernel) unknown constant 'FullTurnCertificate.mkRawPatch'
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:260:138: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Whole.lean:262:66: error(lean.unknownIdentifier): Unknown constant `FullTurnCertificate.mkRawPatch`
+'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

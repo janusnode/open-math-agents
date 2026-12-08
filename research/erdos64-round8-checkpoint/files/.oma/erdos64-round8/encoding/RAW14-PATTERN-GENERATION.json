@@ -1,0 +1,463 @@
+{
+  "stage": 14,
+  "original_nodes": 1582,
+  "retained_prefix_nodes": 7,
+  "boundary_jobs": 149,
+  "check_groups": 40,
+  "leaves": 790,
+  "pool_entries": 195,
+  "pool_literal_bytes": 7471,
+  "job_entry_literal_bytes": 3194,
+  "source_bytes": 43382,
+  "whole_bytes": 43230,
+  "tree_source_sha256": "aeda257b19bec261dffe0b4826e0266b0a5725ba711b09928de98844defc45a5",
+  "source_sha256": {
+    "Raw14PackedContext.lean": "d4119947b1db6b2fe99facdc4f425fbe226bac51c3c5919a83d5a8b5997b7418",
+    "Raw14PackedData.lean": "336cf413c4b7fcc6200f532d18cf6278e3aa02ce9da9111d5a4b11a36fb3e7bc",
+    "Raw14PackedBindings.lean": "3395896b88bd576df76ae33a812e39a59ba8ce87d5f5d8e4b994cafa32d39493",
+    "Raw14PackedPrefixFacts.lean": "58c8afe4d2e81b0b5b79b8d1a5b4a17f36eb65848715f82843d136475332a5ad",
+    "Raw14PackedFacts.lean": "f6468814c33f926ae07b7997d4fd548aee2ffe55d76d2a7cd31319e59cefe58c",
+    "Raw14PackedTransition.lean": "dde2b34ce9cfbda5249e4807d33dd440e2b6049ba5da40081ff9a5940b74a2ba"
+  },
+  "whole_sha256": "23850585e10cf71e899275127f451feb6dae0e0fb03d3df5ea00e6affa59e00d",
+  "groups": [
+    {
+      "index": 0,
+      "parent": 0,
+      "depth": 0,
+      "children": [
+        1574
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "depth": 1,
+      "children": [
+        998,
+        1007,
+        1024,
+        1041
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        454,
+        471,
+        479,
+        559
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        595,
+        617,
+        632,
+        675
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        683,
+        705,
+        713,
+        728
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        743,
+        786,
+        822,
+        844
+      ]
+    },
+    {
+      "index": 6,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        859,
+        881,
+        889,
+        897
+      ]
+    },
+    {
+      "index": 7,
+      "parent": 2,
+      "depth": 2,
+      "children": [
+        905,
+        983
+      ]
+    },
+    {
+      "index": 8,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        4,
+        16,
+        25,
+        34
+      ]
+    },
+    {
+      "index": 9,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        43,
+        52,
+        61,
+        68
+      ]
+    },
+    {
+      "index": 10,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        77,
+        84,
+        93,
+        100
+      ]
+    },
+    {
+      "index": 11,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        109,
+        116,
+        125,
+        132
+      ]
+    },
+    {
+      "index": 12,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        141,
+        148,
+        155,
+        162
+      ]
+    },
+    {
+      "index": 13,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        169,
+        176,
+        183,
+        190
+      ]
+    },
+    {
+      "index": 14,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        197,
+        204,
+        211,
+        218
+      ]
+    },
+    {
+      "index": 15,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        225,
+        232,
+        239,
+        246
+      ]
+    },
+    {
+      "index": 16,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        253,
+        260,
+        267,
+        274
+      ]
+    },
+    {
+      "index": 17,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        281,
+        288,
+        295,
+        302
+      ]
+    },
+    {
+      "index": 18,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        309,
+        316,
+        323,
+        330
+      ]
+    },
+    {
+      "index": 19,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        337,
+        344,
+        351,
+        358
+      ]
+    },
+    {
+      "index": 20,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        365,
+        372,
+        379,
+        386
+      ]
+    },
+    {
+      "index": 21,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        393,
+        403,
+        413,
+        420
+      ]
+    },
+    {
+      "index": 22,
+      "parent": 3,
+      "depth": 3,
+      "children": [
+        427,
+        434,
+        444
+      ]
+    },
+    {
+      "index": 23,
+      "parent": 1050,
+      "depth": 1,
+      "children": [
+        1534,
+        1541,
+        1554,
+        1567
+      ]
+    },
+    {
+      "index": 24,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1242,
+        1248,
+        1254,
+        1280
+      ]
+    },
+    {
+      "index": 25,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1291,
+        1302,
+        1313,
+        1329
+      ]
+    },
+    {
+      "index": 26,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1335,
+        1341,
+        1347,
+        1353
+      ]
+    },
+    {
+      "index": 27,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1359,
+        1385,
+        1411,
+        1427
+      ]
+    },
+    {
+      "index": 28,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1438,
+        1449,
+        1455,
+        1461
+      ]
+    },
+    {
+      "index": 29,
+      "parent": 1051,
+      "depth": 2,
+      "children": [
+        1467,
+        1523
+      ]
+    },
+    {
+      "index": 30,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1053,
+        1060,
+        1065,
+        1070
+      ]
+    },
+    {
+      "index": 31,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1075,
+        1080,
+        1085,
+        1090
+      ]
+    },
+    {
+      "index": 32,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1095,
+        1100,
+        1105,
+        1110
+      ]
+    },
+    {
+      "index": 33,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1115,
+        1120,
+        1125,
+        1130
+      ]
+    },
+    {
+      "index": 34,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1135,
+        1140,
+        1145,
+        1150
+      ]
+    },
+    {
+      "index": 35,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1155,
+        1160,
+        1165,
+        1170
+      ]
+    },
+    {
+      "index": 36,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1175,
+        1180,
+        1185,
+        1190
+      ]
+    },
+    {
+      "index": 37,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1195,
+        1200,
+        1205,
+        1210
+      ]
+    },
+    {
+      "index": 38,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1215,
+        1220,
+        1225,
+        1230
+      ]
+    },
+    {
+      "index": 39,
+      "parent": 1052,
+      "depth": 3,
+      "children": [
+        1237
+      ]
+    }
+  ],
+  "prefix_ids": [
+    0,
+    1,
+    2,
+    3,
+    1050,
+    1051,
+    1052
+  ]
+}

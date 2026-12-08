@@ -1,0 +1,13 @@
+{
+  "module": "Raw0LiteralArcBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 48.15669462492224,
+  "peak_rss_bytes": 10854449152,
+  "user_seconds": 30.969603,
+  "system_seconds": 9.097345,
+  "source_bytes": 2990,
+  "source_sha256": "d42a1a2daf48140e313f0d1e2f55dbd15745f752165e8ba193d281dfa49335e0",
+  "log_sha256": "763b598b084298fabf09df19b26fc59fdfcb29ad1373a6a4443899e10dc8ef1a",
+  "output_sha256": "35cdfd905d1f1feee1ea1f1a45528353760fbe278c07929b55ba1743e140c655"
+}

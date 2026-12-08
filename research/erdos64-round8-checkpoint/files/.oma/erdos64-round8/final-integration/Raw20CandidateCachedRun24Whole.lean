@@ -1,0 +1,400 @@
+import RankInputs20
+import ParityPrune
+import PackedHybridCandidateRunCore
+import CandidateParity
+import CachedWordCore
+import PoolInputs20
+
+namespace FullTurnCertificate
+open SimpleGraph
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+abbrev raw20EdgeValues : List (ℕ×ℕ) := rawPatch20.target.edges
+theorem raw20_edge_values : rawPatch20.target.edges=raw20EdgeValues := rfl
+
+def raw20ChunkTargets : List NextTarget := []
+def raw20ChunkPrune : PartialState (Fin 48) → Bool :=
+  parityArcPrune (patchParityAnchor rawPatch20 rawPatch20_positive) raw20CompactLengthOracle
+def raw20ChunkRoot : Fin 12 → Option (Fin 48) := patchRootAssignment rawPatch20 rawPatch20_positive
+
+def raw20ChunkSupport0 : Finset (Fin 48) := {7,8,47}
+def raw20ChunkSupport1 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,47}
+def raw20ChunkSupport2 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,47}
+def raw20ChunkSupport3 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,47}
+def raw20ChunkSupport4 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,47}
+def raw20ChunkSupport5 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,47}
+def raw20ChunkSupport6 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,47}
+def raw20ChunkSupport7 : Finset (Fin 48) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47}
+
+def raw20ChunkFace0 : Fin 12 → Fin 48 := ![0,1,2,3,4,5,6,7,8,9,10,11]
+theorem raw20_chunk_face0_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,3,4,5,6,7,8,9,10,11]=raw20ChunkFace0 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,3,4,5,6,7,8,9,10,11] i).val=(raw20ChunkFace0 i).val) i
+def raw20ChunkRefFace0 : RefinementFace 48 :=
+  ⟨{0,1,2,3,4,5,6,7,8,9,10,11},raw20ChunkSupport1,raw20ChunkFace0⟩
+
+def raw20ChunkFace1 : Fin 12 → Fin 48 := ![0,1,2,12,13,14,15,16,17,18,19,20]
+theorem raw20_chunk_face1_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,12,13,14,15,16,17,18,19,20]=raw20ChunkFace1 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,12,13,14,15,16,17,18,19,20] i).val=(raw20ChunkFace1 i).val) i
+def raw20ChunkRefFace1 : RefinementFace 48 :=
+  ⟨{0,1,2,12,13,14,15,16,17,18,19,20},raw20ChunkSupport2,raw20ChunkFace1⟩
+
+def raw20ChunkFace2 : Fin 12 → Fin 48 := ![0,1,21,22,23,24,25,7,8,9,10,11]
+theorem raw20_chunk_face2_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [0,1,21,22,23,24,25,7,8,9,10,11]=raw20ChunkFace2 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [0,1,21,22,23,24,25,7,8,9,10,11] i).val=(raw20ChunkFace2 i).val) i
+def raw20ChunkRefFace2 : RefinementFace 48 :=
+  ⟨{0,1,7,8,9,10,11,21,22,23,24,25},raw20ChunkSupport3,raw20ChunkFace2⟩
+
+def raw20ChunkFace3 : Fin 12 → Fin 48 := ![0,11,10,32,31,30,29,28,27,26,19,20]
+theorem raw20_chunk_face3_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [0,11,10,32,31,30,29,28,27,26,19,20]=raw20ChunkFace3 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [0,11,10,32,31,30,29,28,27,26,19,20] i).val=(raw20ChunkFace3 i).val) i
+def raw20ChunkRefFace3 : RefinementFace 48 :=
+  ⟨{0,10,11,19,20,26,27,28,29,30,31,32},raw20ChunkSupport4,raw20ChunkFace3⟩
+
+def raw20ChunkFace4 : Fin 12 → Fin 48 := ![1,2,3,4,5,6,7,25,24,23,22,21]
+theorem raw20_chunk_face4_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [1,2,3,4,5,6,7,25,24,23,22,21]=raw20ChunkFace4 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [1,2,3,4,5,6,7,25,24,23,22,21] i).val=(raw20ChunkFace4 i).val) i
+def raw20ChunkRefFace4 : RefinementFace 48 :=
+  ⟨{1,2,3,4,5,6,7,21,22,23,24,25},raw20ChunkSupport5,raw20ChunkFace4⟩
+
+def raw20ChunkFace5 : Fin 12 → Fin 48 := ![2,3,40,39,38,37,36,35,34,33,13,12]
+theorem raw20_chunk_face5_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [2,3,40,39,38,37,36,35,34,33,13,12]=raw20ChunkFace5 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [2,3,40,39,38,37,36,35,34,33,13,12] i).val=(raw20ChunkFace5 i).val) i
+def raw20ChunkRefFace5 : RefinementFace 48 :=
+  ⟨{2,3,12,13,33,34,35,36,37,38,39,40},raw20ChunkSupport6,raw20ChunkFace5⟩
+
+def raw20ChunkFace6 : Fin 12 → Fin 48 := ![8,9,10,32,31,41,42,43,44,45,46,47]
+theorem raw20_chunk_face6_eq :
+    patchFaceFunction rawPatch20 rawPatch20_positive [8,9,10,32,31,41,42,43,44,45,46,47]=raw20ChunkFace6 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch20 rawPatch20_positive [8,9,10,32,31,41,42,43,44,45,46,47] i).val=(raw20ChunkFace6 i).val) i
+def raw20ChunkRefFace6 : RefinementFace 48 :=
+  ⟨{8,9,10,31,32,41,42,43,44,45,46,47},raw20ChunkSupport7,raw20ChunkFace6⟩
+
+def raw20ChunkPlan7 : List (RefinementFace 48) := []
+def raw20ChunkPlan6 : List (RefinementFace 48) := raw20ChunkRefFace6::raw20ChunkPlan7
+def raw20ChunkPlan5 : List (RefinementFace 48) := raw20ChunkRefFace5::raw20ChunkPlan6
+def raw20ChunkPlan4 : List (RefinementFace 48) := raw20ChunkRefFace4::raw20ChunkPlan5
+def raw20ChunkPlan3 : List (RefinementFace 48) := raw20ChunkRefFace3::raw20ChunkPlan4
+def raw20ChunkPlan2 : List (RefinementFace 48) := raw20ChunkRefFace2::raw20ChunkPlan3
+def raw20ChunkPlan1 : List (RefinementFace 48) := raw20ChunkRefFace1::raw20ChunkPlan2
+def raw20ChunkPlan0 : List (RefinementFace 48) := raw20ChunkRefFace0::raw20ChunkPlan1
+
+theorem raw20_chunk_root_support :
+    raw20ChunkSupport0=assignmentSupport raw20ChunkRoot := by decide +kernel
+theorem raw20_chunk_plan_valid : SupportPlanValid raw20ChunkSupport0 raw20ChunkPlan0 := by
+  decide +kernel
+theorem raw20_chunk_plan_faces :
+    raw20ChunkPlan0.map RefinementFace.face=patchFaceFunctions rawPatch20 rawPatch20_positive := by
+  change [raw20ChunkFace0,raw20ChunkFace1,raw20ChunkFace2,raw20ChunkFace3,raw20ChunkFace4,raw20ChunkFace5,raw20ChunkFace6] = [patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,3,4,5,6,7,8,9,10,11],patchFaceFunction rawPatch20 rawPatch20_positive [0,1,2,12,13,14,15,16,17,18,19,20],patchFaceFunction rawPatch20 rawPatch20_positive [0,1,21,22,23,24,25,7,8,9,10,11],patchFaceFunction rawPatch20 rawPatch20_positive [0,11,10,32,31,30,29,28,27,26,19,20],patchFaceFunction rawPatch20 rawPatch20_positive [1,2,3,4,5,6,7,25,24,23,22,21],patchFaceFunction rawPatch20 rawPatch20_positive [2,3,40,39,38,37,36,35,34,33,13,12],patchFaceFunction rawPatch20 rawPatch20_positive [8,9,10,32,31,41,42,43,44,45,46,47]]
+  simp only [raw20_chunk_face0_eq,raw20_chunk_face1_eq,raw20_chunk_face2_eq,raw20_chunk_face3_eq,raw20_chunk_face4_eq,raw20_chunk_face5_eq,raw20_chunk_face6_eq]
+  rfl
+
+end FullTurnCertificate
+
+namespace FullTurnCertificate
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+open SimpleGraph
+def raw20Word24Stage : HybridStage 48 := ⟨raw20EdgeValues,raw20ChunkTargets,cachedFoldLeaf (n:=48) raw20PooledWords raw20ChunkTargets raw20EdgeValues,(fun _ _ _ h => cachedFoldLeaf_sound raw20_pool_checked h),raw20ChunkPrune,9,(foldParityCandidates (cachedFoldLeaf raw20PooledWords raw20ChunkTargets raw20EdgeValues) (patchParityAnchor rawPatch20 rawPatch20_positive) raw20CompactLengthOracle),(foldParityCandidates_eq (cachedFoldLeaf raw20PooledWords raw20ChunkTargets raw20EdgeValues) (patchParityAnchor rawPatch20 rawPatch20_positive) raw20CompactLengthOracle)⟩
+def raw20Word24Context0 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport0,raw20ChunkRefFace0,raw20ChunkPlan1,packedAssignment 0xfffffffffffffef207⟩
+def raw20Word24Context1 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport1,raw20ChunkRefFace1,raw20ChunkPlan2,packedAssignment 0xfffffffffffffef207⟩
+def raw20Word24Context2 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport2,raw20ChunkRefFace2,raw20ChunkPlan3,packedAssignment 0xfffffffffffffef207⟩
+def raw20Word24Context23 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport3,raw20ChunkRefFace3,raw20ChunkPlan4,packedAssignment 0x67fffffffffffef207⟩
+def raw20Word24Context24 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67fffffffffffef207⟩
+def raw20Word24Context25 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67fffffffffffef207⟩
+def raw20Word24Context342 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67fffffdc6fffef207⟩
+def raw20Word24Context343 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67fffffdc6fffef207⟩
+def raw20Word24Context832 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67ffdc77fffffef207⟩
+def raw20Word24Context833 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67ffdc77fffffef207⟩
+def raw20Word24Context949 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67f6dc77fffffef207⟩
+def raw20Word24Context950 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67f6dc77fffffef207⟩
+def raw20Word24Context1162 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67ffda6ffffffef207⟩
+def raw20Word24Context1163 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67ffda6ffffffef207⟩
+def raw20Word24Context1244 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67ffdc6ffffffef207⟩
+def raw20Word24Context1245 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67ffdc6ffffffef207⟩
+def raw20Word24Context1375 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67f6dcfffffffef207⟩
+def raw20Word24Context1376 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67f6dcfffffffef207⟩
+def raw20Word24Context1537 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x67f6dafffffffef207⟩
+def raw20Word24Context1538 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x67f6dafffffffef207⟩
+def raw20Word24Context2966 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport1,raw20ChunkRefFace1,raw20ChunkPlan2,packedAssignment 0x1bfffffffffffef207⟩
+def raw20Word24Context2967 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport2,raw20ChunkRefFace2,raw20ChunkPlan3,packedAssignment 0x1bfffffffffffef207⟩
+def raw20Word24Context2968 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport3,raw20ChunkRefFace3,raw20ChunkPlan4,packedAssignment 0x1bfffffffffffef207⟩
+def raw20Word24Context2969 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x1bfffffffffffef207⟩
+def raw20Word24Context2970 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x1bfffffffffffef207⟩
+def raw20Word24Context3431 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x1bffdc77fffffef207⟩
+def raw20Word24Context3432 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x1bffdc77fffffef207⟩
+def raw20Word24Context3536 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x1bf6dc77fffffef207⟩
+def raw20Word24Context3537 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x1bf6dc77fffffef207⟩
+def raw20Word24Context3935 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x1bf6dcfffffffef207⟩
+def raw20Word24Context3936 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x1bf6dcfffffffef207⟩
+def raw20Word24Context4073 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport4,raw20ChunkRefFace4,raw20ChunkPlan5,packedAssignment 0x1bf6dafffffffef207⟩
+def raw20Word24Context4074 : PatternContext 48 := ⟨raw20Word24Stage,raw20ChunkSupport5,raw20ChunkRefFace5,raw20ChunkPlan6,packedAssignment 0x1bf6dafffffffef207⟩
+def raw20RunJobs0 : Fin 1 → List ℕ := ![[0x207]]
+def raw20RunJobs1 : Fin 17 → List ℕ := ![[0x40d46a30381c2e3f1cb0,0x1b946a30381c2e3f1cfe,0x671d1f8fe9cbc5e0cc663f28bf],[0x704b25130744e1901,0xe531093f,0xe52f0940,0x1c0e0964b25128984c1d0e89c4e3142,0xe53a0943],[0xdc6e0000000000381c0e070b85cc463394b,0x562c0000000000381cc463294c],[0x82c15f8fc7ebf4c463214e,0xa62f53c9e150a89a4d214f,0x1349a4d0d81,0xe472390d82],[0x10aa10e871184,0x10483098d,0xe673098e,0x5eaf53c9e150a89a4d2190,0x4120d04831191],[0x582c0000000000381c763c2999,0x763c00000763c199a,0x763c099c,0x7239099d,0x63ccda6d311c3],[0x18f0c09c4,0xcc72390dcf,0xcc46230dd0,0x67b419ed011d2,0xe07109db,0xe07109dc,0x723909de,0xe07109df],[0x3fa010200001fd008121e7,0x1cce6730dea,0x8c46230deb,0x299565b2e1211,0x1209048241212],[0x27c46230e1d,0x27c1a0d0e1e,0x225190a20,0x60464325a2d11a29,0x46231188c46231a2c],[0x6041209048241a2d,0x83213289480a0601810040256ab15caf3e38],[0x341a0d068341a0d068341a0d068341a0d3e39],[0xa8542a151bcde6f8230584c32e5f,0xa8542a151bcde6f8230584c32e60],[0x6836040d068341a0d226b,0xc08241209048241e6e],[0x158ac562c160341a0d068341a0d068341a0d068341a0d068341a0d627a],[0xa58ac562c1604424542b0140c050300c0803022894524934950c86627b],[0x28140a0502f97c03024844ebea84290c863ead],[0x535fcfe80c04b45a2d168b45a08848f279653280a0602818f279018100604512884f239147e11098ebc]]
+def raw20RunJobs2 : Fin 1 → List ℕ := ![[0x0]]
+def raw20RunJobs3 : Fin 1 → List ℕ := ![[0x207]]
+def raw20RunJobs4 : Fin 1 → List ℕ := ![[0x1c0e512900000070385c2ece6708040020c84ca2525d99]]
+def raw20RunJobs5 : Fin 6 → List ℕ := ![[0x43a2a07038582c000001c0e020c84ca252559d],[0x1c0e13098000007038845c05030140c030200c080201008e8601717cc8647ddb],[0x845c05030140c030200c080201008e8601717e6b3855dc],[0x1118c01c0e160b0000007038845c05030140c030200c080201008e8601717d7ebf8dde],[0xe070984c00000381c0a0601810040232190c86459ea],[0xa06018100402128944a2539eb]]
+def raw20RunJobs6 : Fin 5 → List ℕ := ![[0x42e6f390c00,0x2704b0,0x2704fe,0x2704bf,0x270501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xfa7d0943,0xa06094b,0x9c4e094c,0xa06094e],[0xa06094f,0x4332095a,0x4330095b,0xa8560981,0xa8560982,0xfa7d0984,0x2212098d,0x743a098e,0x22120990,0xb85c0991,0x9c4e0999,0xa655099c],[0xa655099d,0xb85c09c3,0x2e1709c4,0xba5e09cf,0x402009d0,0xb85c09d2,0x743a09db,0x9e5009dc,0x9e5009de,0x2e1709df,0x743a09ea,0x402009eb],[0x2e170a11,0xe070a12,0x40200a1d,0x108840a1e,0x2e170a20,0x2271a0a29,0x40200a2c,0xe070a2d,0x1c0e070e5f,0xe60],[0x47908840e6b,0x1c0e070e6e,0x436291b0e7a,0xe7b,0xead,0xebc]]
+def raw20RunJobs7 : Fin 2 → List ℕ := ![[0xa2520800,0x130415,0x19043c,0x20448,0x2e1709c4,0xe070a12,0x402009d0,0x5a2d0a1e,0x2e1709df,0x21f1609dc,0x402009eb,0xe070a2d,0xe070a5f],[0xa60,0xc2610a6b,0xe070a6e,0x221170a7a,0xa7b,0xaad,0xabc]]
+def raw20RunJobs8 : Fin 2 → List ℕ := ![[0x4a250800,0xc504b0,0x2504fe,0xc604bf,0x250501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xf87c0943,0xa06094b,0x984c094c,0xa06094e],[0xa06094f,0x4225095a,0x2c16095b,0x7a3d0981,0xf87c0984,0x2212098d,0x22120990,0x984c0999,0x2c16099c,0xa13,0xa3a]]
+def raw20RunJobs9 : Fin 2 → List ℕ := ![[0xb2590800,0xc504b0,0x2704fe,0xc604bf,0x270501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xf47a0943,0xa06094b,0x944a094c,0xa06094e],[0xa06094f,0x42ab095a,0x2c16095b,0x7a3d0981,0xf47a0984,0x2212098d,0x22120990,0x944a0999,0x2c16099c]]
+def raw20RunJobs10 : Fin 2 → List ℕ := ![[0x26d340800,0xcc04b0,0x2604fe,0xcd04bf,0x7e0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xa06094b,0xa06094e,0xa06094f,0x4c26095a],[0x2613095b,0x32190981,0x2212098d,0x22120990,0x2613099c,0xa13]]
+def raw20RunJobs11 : Fin 2 → List ℕ := ![[0x4a250800,0x2504b0,0x2604fe,0x2504bf,0x7e0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xa06094b,0xa06094e,0xa06094f,0x4c26095a],[0x2613095b,0x32190981,0x2212098d,0x22120990,0x2613099c,0xa13,0xa3a]]
+def raw20RunJobs12 : Fin 3 → List ℕ := ![[0xb2590800,0x12704b0,0xa904fe,0x12804bf,0x11c0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xf67b0943,0xa06094b,0x964b094c,0xa06094e],[0xa06094f,0x152a9095a,0xc261095b,0x188c40981,0x5a2d0982,0xf67b0984,0x2212098d,0x7038098e,0x22120990,0xb65b0991,0x964b0999,0xc261099c],[0x5a2d099d,0xb65b09c3,0xba5e09cf,0xb65b09d2,0x703809db,0x9e5009de,0x703809ea]]
+def raw20RunJobs13 : Fin 2 → List ℕ := ![[0xb2590800,0x12b04b0,0x12904fe,0x12c04bf,0x12a0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xa06094b,0xa06094e,0xa06094f,0x42ab095a],[0x42ab095b,0xa8560981,0xa8560982,0x2212098d,0x22120990,0xa655099c,0xa655099d,0xba5e09cf,0x9e5009de]]
+def raw20RunJobs14 : Fin 8 → List ℕ := ![[0x2063f08b0,0xdc3f08fe,0x1982c16185e0cc663f20bf,0x6a462291c6e491901,0xe53b093f,0xe4aa0940],[0x1a8d48c46229148e471b8dc92493142,0x20d060943,0x371b8c463114b,0x158b0c463114c,0xc463094e],[0x9048094f,0x12090480d81,0xd86c360d82,0x83c1d0e871184,0x154aa098d,0x10483098e,0x90480990,0x160b0763c1199],[0x1d8f0763c119a,0x763c099c,0x6c36099d,0xcc6c360dcf,0xcc44220dd0,0xe07109db,0xe07109dc,0x6c3609de],[0x160b059fd008119e7,0x1fd00810dea,0x8844220deb,0x27c44220e1d,0x27c180c0e1e,0x60464325a4d21a29],[0x44221108844221a2c,0x83213289480a0601810040256ab15caf3e38],[0x30180c06030180c06030180c06030180c3e39,0x6032040c06030180c226b],[0x158ac562c16030180c06030180c06030180c06030180c06030180c627a]]
+def raw20RunJobs15 : Fin 5 → List ℕ := ![[0x7c3e020c84ca2521d99,0x1f0f87c3e020c84d96cb259c,0x20c84c7c3e159d],[0x845c05030140c030200c080201008e8601717d80c04ddb],[0x845c05030140c030200c080201008e8601717d0a854ddc],[0xf87c05030140c030200c0802010087c601f17c7c3e4dde],[0xa0601810040256ab15caf29ea,0xa060181004020c060301829eb]]
+def raw20RunJobs16 : Fin 2 → List ℕ := ![[0x13098442411090643213098984c05030140c050300c08030200c080201008fccd133310a858629],[0x13098442411090643213098984c05030140c050300c08030200c080201008fc18130603018862c]]
+def raw20RunJobs17 : Fin 3 → List ℕ := ![[0x4827b3c0c00,0x2704b0,0x2704fe,0x2704bf,0x270501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0x14ea70943,0xa06094b,0x9249094c,0xa06094e],[0xa06094f,0x42a8095a,0x42a8095b,0xa8560981,0xa8560982,0x14ea70984,0x142a10985,0x2212098d,0x6e37098e,0x22120990,0x92490999,0xa655099c],[0xa655099d,0x142a109c6,0xba5e09cf,0x3e1f09d0,0x6e3709db,0x9e5009de,0x6e3709ea,0x3e1f09eb,0x3e1f0a1d,0x3e1f0a2c]]
+def raw20RunJobs18 : Fin 2 → List ℕ := ![[0x30180800,0x1804b0,0x1804fe,0x1804bf,0x180501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0x14aa50943,0xa06094b,0x8e47094c,0xa06094e],[0xa06094f,0x3018095a,0x2c16095b,0x7a3d0981,0x14aa50984,0x2212098d,0x22120990,0x8e470999,0x2c16099c]]
+def raw20RunJobs19 : Fin 2 → List ℕ := ![[0x160b0800,0xb04b0,0xb04fe,0xb04bf,0xb0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0x148a40943,0xa06094b,0x8a45094c,0xa06094e],[0xa06094f,0x160b095a,0x2c16095b,0x7a3d0981,0x148a40984,0x2212098d,0x22120990,0x8a450999,0x2c16099c]]
+def raw20RunJobs20 : Fin 3 → List ℕ := ![[0x160b0800,0xb04b0,0xb04fe,0xb04bf,0xb0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0x14ca60943,0xa06094b,0x8c46094c,0xa06094e],[0xa06094f,0x160b095a,0x160b095b,0x160b0981,0x5a2d0982,0x14ca60984,0x2212098d,0x6a35098e,0x22120990,0x8c460999,0x160b099c,0x5a2d099d],[0xba5e09cf,0x6a3509db,0x9e5009de,0x6a3509ea]]
+def raw20RunJobs21 : Fin 2 → List ℕ := ![[0x160b0800,0xb04b0,0xb04fe,0xb04bf,0xb0501,0x204bc,0x204cb,0x2050d,0x604093f,0x6040940,0x6040942,0xa06094b,0xa06094e,0xa06094f,0x160b095a],[0x160b095b,0x160b0981,0x160b0982,0x2212098d,0x22120990,0x160b099c,0x160b099d,0xba5e09cf,0x9e5009de]]
+def raw20ChunkNode4074 : AssignmentTree 48 := raw20Word24Context4074.node (raw20Word24Context4074.runTrees raw20RunJobs21)
+def raw20ChunkNode4073 : AssignmentTree 48 := raw20Word24Context4073.node [raw20ChunkNode4074]
+def raw20ChunkNode3936 : AssignmentTree 48 := raw20Word24Context3936.node (raw20Word24Context3936.runTrees raw20RunJobs20)
+def raw20ChunkNode3935 : AssignmentTree 48 := raw20Word24Context3935.node [raw20ChunkNode3936]
+def raw20ChunkNode3537 : AssignmentTree 48 := raw20Word24Context3537.node (raw20Word24Context3537.runTrees raw20RunJobs19)
+def raw20ChunkNode3536 : AssignmentTree 48 := raw20Word24Context3536.node [raw20ChunkNode3537]
+def raw20ChunkNode3432 : AssignmentTree 48 := raw20Word24Context3432.node (raw20Word24Context3432.runTrees raw20RunJobs18)
+def raw20ChunkNode3431 : AssignmentTree 48 := raw20Word24Context3431.node [raw20ChunkNode3432]
+def raw20ChunkNode2970 : AssignmentTree 48 := raw20Word24Context2970.node (raw20Word24Context2970.runTrees raw20RunJobs17)
+def raw20ChunkNode2969 : AssignmentTree 48 := raw20Word24Context2969.node [raw20ChunkNode2970]
+def raw20ChunkNode2968 : AssignmentTree 48 := raw20Word24Context2968.node (([raw20ChunkNode2969]++((raw20Word24Context2968.runTrees raw20RunJobs15)++[raw20ChunkNode3431]))++(([raw20ChunkNode3536]++(raw20Word24Context2968.runTrees raw20RunJobs16))++([raw20ChunkNode3935]++[raw20ChunkNode4073])))
+def raw20ChunkNode2967 : AssignmentTree 48 := raw20Word24Context2967.node [raw20ChunkNode2968]
+def raw20ChunkNode2966 : AssignmentTree 48 := raw20Word24Context2966.node ([raw20ChunkNode2967]++(raw20Word24Context2966.runTrees raw20RunJobs14))
+def raw20ChunkNode1538 : AssignmentTree 48 := raw20Word24Context1538.node (raw20Word24Context1538.runTrees raw20RunJobs13)
+def raw20ChunkNode1537 : AssignmentTree 48 := raw20Word24Context1537.node [raw20ChunkNode1538]
+def raw20ChunkNode1376 : AssignmentTree 48 := raw20Word24Context1376.node (raw20Word24Context1376.runTrees raw20RunJobs12)
+def raw20ChunkNode1375 : AssignmentTree 48 := raw20Word24Context1375.node [raw20ChunkNode1376]
+def raw20ChunkNode1245 : AssignmentTree 48 := raw20Word24Context1245.node (raw20Word24Context1245.runTrees raw20RunJobs11)
+def raw20ChunkNode1244 : AssignmentTree 48 := raw20Word24Context1244.node [raw20ChunkNode1245]
+def raw20ChunkNode1163 : AssignmentTree 48 := raw20Word24Context1163.node (raw20Word24Context1163.runTrees raw20RunJobs10)
+def raw20ChunkNode1162 : AssignmentTree 48 := raw20Word24Context1162.node [raw20ChunkNode1163]
+def raw20ChunkNode950 : AssignmentTree 48 := raw20Word24Context950.node (raw20Word24Context950.runTrees raw20RunJobs9)
+def raw20ChunkNode949 : AssignmentTree 48 := raw20Word24Context949.node [raw20ChunkNode950]
+def raw20ChunkNode833 : AssignmentTree 48 := raw20Word24Context833.node (raw20Word24Context833.runTrees raw20RunJobs8)
+def raw20ChunkNode832 : AssignmentTree 48 := raw20Word24Context832.node [raw20ChunkNode833]
+def raw20ChunkNode343 : AssignmentTree 48 := raw20Word24Context343.node (raw20Word24Context343.runTrees raw20RunJobs7)
+def raw20ChunkNode342 : AssignmentTree 48 := raw20Word24Context342.node [raw20ChunkNode343]
+def raw20ChunkNode25 : AssignmentTree 48 := raw20Word24Context25.node (raw20Word24Context25.runTrees raw20RunJobs6)
+def raw20ChunkNode24 : AssignmentTree 48 := raw20Word24Context24.node [raw20ChunkNode25]
+def raw20ChunkNode23 : AssignmentTree 48 := raw20Word24Context23.node ((([raw20ChunkNode24]++(raw20Word24Context23.runTrees raw20RunJobs4))++([raw20ChunkNode342]++((raw20Word24Context23.runTrees raw20RunJobs5)++[raw20ChunkNode832])))++(([raw20ChunkNode949]++[raw20ChunkNode1162])++([raw20ChunkNode1244]++([raw20ChunkNode1375]++[raw20ChunkNode1537]))))
+def raw20ChunkNode2 : AssignmentTree 48 := raw20Word24Context2.node ((raw20Word24Context2.runTrees raw20RunJobs2)++([raw20ChunkNode23]++(raw20Word24Context2.runTrees raw20RunJobs3)))
+def raw20ChunkNode1 : AssignmentTree 48 := raw20Word24Context1.node ([raw20ChunkNode2]++(raw20Word24Context1.runTrees raw20RunJobs1))
+def raw20ChunkNode0 : AssignmentTree 48 := raw20Word24Context0.node ([raw20ChunkNode1]++([raw20ChunkNode2966]++(raw20Word24Context0.runTrees raw20RunJobs0)))
+theorem raw20_chunk_root_eq : raw20ChunkNode0.assignment=raw20ChunkRoot := by
+  apply assignmentEqBool_sound
+  decide +kernel
+
+theorem raw20_chunk_children_0 : raw20Word24Context0.c raw20ChunkNode0.children=true := by decide +kernel
+theorem raw20_chunk_children_1 : raw20Word24Context1.c raw20ChunkNode1.children=true := by decide +kernel
+theorem raw20_chunk_children_2 : raw20Word24Context2.c raw20ChunkNode2.children=true := by decide +kernel
+theorem raw20_chunk_children_23 : raw20Word24Context23.c raw20ChunkNode23.children=true := by decide +kernel
+theorem raw20_chunk_children_24 : raw20Word24Context24.c raw20ChunkNode24.children=true := by decide +kernel
+theorem raw20_chunk_children_25 : raw20Word24Context25.c raw20ChunkNode25.children=true := by decide +kernel
+theorem raw20_chunk_children_342 : raw20Word24Context342.c raw20ChunkNode342.children=true := by decide +kernel
+theorem raw20_chunk_children_343 : raw20Word24Context343.c raw20ChunkNode343.children=true := by decide +kernel
+theorem raw20_chunk_children_832 : raw20Word24Context832.c raw20ChunkNode832.children=true := by decide +kernel
+theorem raw20_chunk_children_833 : raw20Word24Context833.c raw20ChunkNode833.children=true := by decide +kernel
+theorem raw20_chunk_children_949 : raw20Word24Context949.c raw20ChunkNode949.children=true := by decide +kernel
+theorem raw20_chunk_children_950 : raw20Word24Context950.c raw20ChunkNode950.children=true := by decide +kernel
+theorem raw20_chunk_children_1162 : raw20Word24Context1162.c raw20ChunkNode1162.children=true := by decide +kernel
+theorem raw20_chunk_children_1163 : raw20Word24Context1163.c raw20ChunkNode1163.children=true := by decide +kernel
+theorem raw20_chunk_children_1244 : raw20Word24Context1244.c raw20ChunkNode1244.children=true := by decide +kernel
+theorem raw20_chunk_children_1245 : raw20Word24Context1245.c raw20ChunkNode1245.children=true := by decide +kernel
+theorem raw20_chunk_children_1375 : raw20Word24Context1375.c raw20ChunkNode1375.children=true := by decide +kernel
+theorem raw20_chunk_children_1376 : raw20Word24Context1376.c raw20ChunkNode1376.children=true := by decide +kernel
+theorem raw20_chunk_children_1537 : raw20Word24Context1537.c raw20ChunkNode1537.children=true := by decide +kernel
+theorem raw20_chunk_children_1538 : raw20Word24Context1538.c raw20ChunkNode1538.children=true := by decide +kernel
+theorem raw20_chunk_children_2966 : raw20Word24Context2966.c raw20ChunkNode2966.children=true := by decide +kernel
+theorem raw20_chunk_children_2967 : raw20Word24Context2967.c raw20ChunkNode2967.children=true := by decide +kernel
+theorem raw20_chunk_children_2968 : raw20Word24Context2968.c raw20ChunkNode2968.children=true := by decide +kernel
+theorem raw20_chunk_children_2969 : raw20Word24Context2969.c raw20ChunkNode2969.children=true := by decide +kernel
+theorem raw20_chunk_children_2970 : raw20Word24Context2970.c raw20ChunkNode2970.children=true := by decide +kernel
+theorem raw20_chunk_children_3431 : raw20Word24Context3431.c raw20ChunkNode3431.children=true := by decide +kernel
+theorem raw20_chunk_children_3432 : raw20Word24Context3432.c raw20ChunkNode3432.children=true := by decide +kernel
+theorem raw20_chunk_children_3536 : raw20Word24Context3536.c raw20ChunkNode3536.children=true := by decide +kernel
+theorem raw20_chunk_children_3537 : raw20Word24Context3537.c raw20ChunkNode3537.children=true := by decide +kernel
+theorem raw20_chunk_children_3935 : raw20Word24Context3935.c raw20ChunkNode3935.children=true := by decide +kernel
+theorem raw20_chunk_children_3936 : raw20Word24Context3936.c raw20ChunkNode3936.children=true := by decide +kernel
+theorem raw20_chunk_children_4073 : raw20Word24Context4073.c raw20ChunkNode4073.children=true := by decide +kernel
+theorem raw20_chunk_children_4074 : raw20Word24Context4074.c raw20ChunkNode4074.children=true := by decide +kernel
+theorem raw20_run_checked_0 : ∀i : Fin 1,raw20Word24Context0.check (raw20RunJobs0 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw20_run_checked_1 : ∀i : Fin 17,raw20Word24Context1.check (raw20RunJobs1 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_2 : ∀i : Fin 1,raw20Word24Context2.check (raw20RunJobs2 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw20_run_checked_3 : ∀i : Fin 1,raw20Word24Context2.check (raw20RunJobs3 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw20_run_checked_4 : ∀i : Fin 1,raw20Word24Context23.check (raw20RunJobs4 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw20_run_checked_5 : ∀i : Fin 6,raw20Word24Context23.check (raw20RunJobs5 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_6 : ∀i : Fin 5,raw20Word24Context25.check (raw20RunJobs6 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_7 : ∀i : Fin 2,raw20Word24Context343.check (raw20RunJobs7 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_8 : ∀i : Fin 2,raw20Word24Context833.check (raw20RunJobs8 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_9 : ∀i : Fin 2,raw20Word24Context950.check (raw20RunJobs9 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_10 : ∀i : Fin 2,raw20Word24Context1163.check (raw20RunJobs10 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_11 : ∀i : Fin 2,raw20Word24Context1245.check (raw20RunJobs11 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_12 : ∀i : Fin 3,raw20Word24Context1376.check (raw20RunJobs12 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_13 : ∀i : Fin 2,raw20Word24Context1538.check (raw20RunJobs13 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_14 : ∀i : Fin 8,raw20Word24Context2966.check (raw20RunJobs14 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_15 : ∀i : Fin 5,raw20Word24Context2968.check (raw20RunJobs15 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_16 : ∀i : Fin 2,raw20Word24Context2968.check (raw20RunJobs16 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_17 : ∀i : Fin 3,raw20Word24Context2970.check (raw20RunJobs17 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_18 : ∀i : Fin 2,raw20Word24Context3432.check (raw20RunJobs18 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_19 : ∀i : Fin 2,raw20Word24Context3537.check (raw20RunJobs19 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_20 : ∀i : Fin 3,raw20Word24Context3936.check (raw20RunJobs20 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_run_checked_21 : ∀i : Fin 2,raw20Word24Context4074.check (raw20RunJobs21 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw20_chunk_evidence_4074 : raw20Word24Context4074.E raw20ChunkNode4074 :=
+  PatternContext.step (ctx:=raw20Word24Context4074) raw20_chunk_children_4074 (raw20Word24Context4074.runEvidence raw20_run_checked_21)
+theorem raw20_chunk_evidence_4073 : raw20Word24Context4073.E raw20ChunkNode4073 :=
+  PatternContext.step (ctx:=raw20Word24Context4073) raw20_chunk_children_4073 (refinementEvidence_singleton raw20_chunk_evidence_4074)
+theorem raw20_chunk_evidence_3936 : raw20Word24Context3936.E raw20ChunkNode3936 :=
+  PatternContext.step (ctx:=raw20Word24Context3936) raw20_chunk_children_3936 (raw20Word24Context3936.runEvidence raw20_run_checked_20)
+theorem raw20_chunk_evidence_3935 : raw20Word24Context3935.E raw20ChunkNode3935 :=
+  PatternContext.step (ctx:=raw20Word24Context3935) raw20_chunk_children_3935 (refinementEvidence_singleton raw20_chunk_evidence_3936)
+theorem raw20_chunk_evidence_3537 : raw20Word24Context3537.E raw20ChunkNode3537 :=
+  PatternContext.step (ctx:=raw20Word24Context3537) raw20_chunk_children_3537 (raw20Word24Context3537.runEvidence raw20_run_checked_19)
+theorem raw20_chunk_evidence_3536 : raw20Word24Context3536.E raw20ChunkNode3536 :=
+  PatternContext.step (ctx:=raw20Word24Context3536) raw20_chunk_children_3536 (refinementEvidence_singleton raw20_chunk_evidence_3537)
+theorem raw20_chunk_evidence_3432 : raw20Word24Context3432.E raw20ChunkNode3432 :=
+  PatternContext.step (ctx:=raw20Word24Context3432) raw20_chunk_children_3432 (raw20Word24Context3432.runEvidence raw20_run_checked_18)
+theorem raw20_chunk_evidence_3431 : raw20Word24Context3431.E raw20ChunkNode3431 :=
+  PatternContext.step (ctx:=raw20Word24Context3431) raw20_chunk_children_3431 (refinementEvidence_singleton raw20_chunk_evidence_3432)
+theorem raw20_chunk_evidence_2970 : raw20Word24Context2970.E raw20ChunkNode2970 :=
+  PatternContext.step (ctx:=raw20Word24Context2970) raw20_chunk_children_2970 (raw20Word24Context2970.runEvidence raw20_run_checked_17)
+theorem raw20_chunk_evidence_2969 : raw20Word24Context2969.E raw20ChunkNode2969 :=
+  PatternContext.step (ctx:=raw20Word24Context2969) raw20_chunk_children_2969 (refinementEvidence_singleton raw20_chunk_evidence_2970)
+theorem raw20_chunk_evidence_2968 : raw20Word24Context2968.E raw20ChunkNode2968 :=
+  PatternContext.step (ctx:=raw20Word24Context2968) raw20_chunk_children_2968 (refinementEvidence_append (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_2969) (refinementEvidence_append (raw20Word24Context2968.runEvidence raw20_run_checked_15) (refinementEvidence_singleton raw20_chunk_evidence_3431))) (refinementEvidence_append (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_3536) (raw20Word24Context2968.runEvidence raw20_run_checked_16)) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_3935) (refinementEvidence_singleton raw20_chunk_evidence_4073))))
+theorem raw20_chunk_evidence_2967 : raw20Word24Context2967.E raw20ChunkNode2967 :=
+  PatternContext.step (ctx:=raw20Word24Context2967) raw20_chunk_children_2967 (refinementEvidence_singleton raw20_chunk_evidence_2968)
+theorem raw20_chunk_evidence_2966 : raw20Word24Context2966.E raw20ChunkNode2966 :=
+  PatternContext.step (ctx:=raw20Word24Context2966) raw20_chunk_children_2966 (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_2967) (raw20Word24Context2966.runEvidence raw20_run_checked_14))
+theorem raw20_chunk_evidence_1538 : raw20Word24Context1538.E raw20ChunkNode1538 :=
+  PatternContext.step (ctx:=raw20Word24Context1538) raw20_chunk_children_1538 (raw20Word24Context1538.runEvidence raw20_run_checked_13)
+theorem raw20_chunk_evidence_1537 : raw20Word24Context1537.E raw20ChunkNode1537 :=
+  PatternContext.step (ctx:=raw20Word24Context1537) raw20_chunk_children_1537 (refinementEvidence_singleton raw20_chunk_evidence_1538)
+theorem raw20_chunk_evidence_1376 : raw20Word24Context1376.E raw20ChunkNode1376 :=
+  PatternContext.step (ctx:=raw20Word24Context1376) raw20_chunk_children_1376 (raw20Word24Context1376.runEvidence raw20_run_checked_12)
+theorem raw20_chunk_evidence_1375 : raw20Word24Context1375.E raw20ChunkNode1375 :=
+  PatternContext.step (ctx:=raw20Word24Context1375) raw20_chunk_children_1375 (refinementEvidence_singleton raw20_chunk_evidence_1376)
+theorem raw20_chunk_evidence_1245 : raw20Word24Context1245.E raw20ChunkNode1245 :=
+  PatternContext.step (ctx:=raw20Word24Context1245) raw20_chunk_children_1245 (raw20Word24Context1245.runEvidence raw20_run_checked_11)
+theorem raw20_chunk_evidence_1244 : raw20Word24Context1244.E raw20ChunkNode1244 :=
+  PatternContext.step (ctx:=raw20Word24Context1244) raw20_chunk_children_1244 (refinementEvidence_singleton raw20_chunk_evidence_1245)
+theorem raw20_chunk_evidence_1163 : raw20Word24Context1163.E raw20ChunkNode1163 :=
+  PatternContext.step (ctx:=raw20Word24Context1163) raw20_chunk_children_1163 (raw20Word24Context1163.runEvidence raw20_run_checked_10)
+theorem raw20_chunk_evidence_1162 : raw20Word24Context1162.E raw20ChunkNode1162 :=
+  PatternContext.step (ctx:=raw20Word24Context1162) raw20_chunk_children_1162 (refinementEvidence_singleton raw20_chunk_evidence_1163)
+theorem raw20_chunk_evidence_950 : raw20Word24Context950.E raw20ChunkNode950 :=
+  PatternContext.step (ctx:=raw20Word24Context950) raw20_chunk_children_950 (raw20Word24Context950.runEvidence raw20_run_checked_9)
+theorem raw20_chunk_evidence_949 : raw20Word24Context949.E raw20ChunkNode949 :=
+  PatternContext.step (ctx:=raw20Word24Context949) raw20_chunk_children_949 (refinementEvidence_singleton raw20_chunk_evidence_950)
+theorem raw20_chunk_evidence_833 : raw20Word24Context833.E raw20ChunkNode833 :=
+  PatternContext.step (ctx:=raw20Word24Context833) raw20_chunk_children_833 (raw20Word24Context833.runEvidence raw20_run_checked_8)
+theorem raw20_chunk_evidence_832 : raw20Word24Context832.E raw20ChunkNode832 :=
+  PatternContext.step (ctx:=raw20Word24Context832) raw20_chunk_children_832 (refinementEvidence_singleton raw20_chunk_evidence_833)
+theorem raw20_chunk_evidence_343 : raw20Word24Context343.E raw20ChunkNode343 :=
+  PatternContext.step (ctx:=raw20Word24Context343) raw20_chunk_children_343 (raw20Word24Context343.runEvidence raw20_run_checked_7)
+theorem raw20_chunk_evidence_342 : raw20Word24Context342.E raw20ChunkNode342 :=
+  PatternContext.step (ctx:=raw20Word24Context342) raw20_chunk_children_342 (refinementEvidence_singleton raw20_chunk_evidence_343)
+theorem raw20_chunk_evidence_25 : raw20Word24Context25.E raw20ChunkNode25 :=
+  PatternContext.step (ctx:=raw20Word24Context25) raw20_chunk_children_25 (raw20Word24Context25.runEvidence raw20_run_checked_6)
+theorem raw20_chunk_evidence_24 : raw20Word24Context24.E raw20ChunkNode24 :=
+  PatternContext.step (ctx:=raw20Word24Context24) raw20_chunk_children_24 (refinementEvidence_singleton raw20_chunk_evidence_25)
+theorem raw20_chunk_evidence_23 : raw20Word24Context23.E raw20ChunkNode23 :=
+  PatternContext.step (ctx:=raw20Word24Context23) raw20_chunk_children_23 (refinementEvidence_append (refinementEvidence_append (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_24) (raw20Word24Context23.runEvidence raw20_run_checked_4)) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_342) (refinementEvidence_append (raw20Word24Context23.runEvidence raw20_run_checked_5) (refinementEvidence_singleton raw20_chunk_evidence_832)))) (refinementEvidence_append (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_949) (refinementEvidence_singleton raw20_chunk_evidence_1162)) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_1244) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_1375) (refinementEvidence_singleton raw20_chunk_evidence_1537)))))
+theorem raw20_chunk_evidence_2 : raw20Word24Context2.E raw20ChunkNode2 :=
+  PatternContext.step (ctx:=raw20Word24Context2) raw20_chunk_children_2 (refinementEvidence_append (raw20Word24Context2.runEvidence raw20_run_checked_2) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_23) (raw20Word24Context2.runEvidence raw20_run_checked_3)))
+theorem raw20_chunk_evidence_1 : raw20Word24Context1.E raw20ChunkNode1 :=
+  PatternContext.step (ctx:=raw20Word24Context1) raw20_chunk_children_1 (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_2) (raw20Word24Context1.runEvidence raw20_run_checked_1))
+theorem raw20_chunk_evidence_0 : raw20Word24Context0.E raw20ChunkNode0 :=
+  PatternContext.step (ctx:=raw20Word24Context0) raw20_chunk_children_0 (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_1) (refinementEvidence_append (refinementEvidence_singleton raw20_chunk_evidence_2966) (raw20Word24Context0.runEvidence raw20_run_checked_0)))
+theorem raw20_chunked_transition {V : Type*} [Fintype V] {G : SimpleGraph V}
+    [DecidableRel G.Adj] (avoid : AvoidsWitnesses G) (cover : FullTurnCoverage G)
+    (f : (natEdgeGraph rawPatch20.target.vertexCount rawPatch20.target.edges).Copy G) :
+    ∃ index : ℕ,∃ target : NextTarget,raw20ChunkTargets[index]?=some target ∧
+      (natEdgeGraph target.vertexCount target.edges) ⊑ G := by
+  have hcert : RefinementEvidence raw20EdgeValues raw20ChunkTargets raw20ChunkPrune raw20ChunkSupport0 raw20ChunkPlan0 raw20ChunkNode0 := raw20_chunk_evidence_0
+  rw [←raw20_edge_values] at hcert
+  exact rawPatch_transition_of_parityArcEvidence avoid cover rawPatch20 rawPatch20_positive
+    raw20FastOracle raw20CompactLengthOracle
+    raw20_fast_oracle_valid raw20_compact_length_summary
+    raw20ChunkTargets raw20ChunkSupport0 raw20ChunkPlan0 raw20ChunkNode0
+    raw20_chunk_root_support raw20_chunk_root_eq raw20_chunk_plan_valid raw20_chunk_plan_faces hcert f
+
+#print axioms raw20_chunked_transition
+end FullTurnCertificate

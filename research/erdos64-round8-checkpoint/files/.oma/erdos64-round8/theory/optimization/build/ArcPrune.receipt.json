@@ -1,0 +1,10 @@
+{
+  "module": "ArcPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 12.456044374965131,
+  "source_bytes": 6856,
+  "source_sha256": "b7eb20cde67f28f9ef5415b36cf90103fc221471c798d8f3bf31b78148ba7ab6",
+  "log_sha256": "eab4f896fcafae4abb4cf86d888da83ac2048a7c1b6b9c1f89b050276741192f",
+  "output_sha256": "c503878628bac0c1bfb310a86b8e59345fbfc897db018b44a35ccbe610d45182"
+}

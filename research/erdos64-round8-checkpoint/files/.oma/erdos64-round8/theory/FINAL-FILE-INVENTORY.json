@@ -1,0 +1,2001 @@
+{
+  "status": "frozen file inventory; generated without Lean execution",
+  "frozen_at": "2026-12-08T01:24:56.202359+00:00",
+  "files": [
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/CORE-CHECK-RECEIPTS.json",
+      "bytes": 21195,
+      "sha256": "c1c6dd4c47b2850b808637ea6547034a39a5829a912bd8a31bef0820a9f81bc0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/CUT-LEDGER.json",
+      "bytes": 13786,
+      "sha256": "e07ebc6f2dfd1b7e06153b0c40392dea669609a763fed924b8cecb111a86fc3e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/DEFINITION-BINDING.json",
+      "bytes": 12970,
+      "sha256": "de602b25e72f029647d37a6477dbca28408307868ea99a10604dffc3b85d7eeb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/DELIVERY.json",
+      "bytes": 4069,
+      "sha256": "57840bd46320b1212cb6efa82bf5f4c1d71f898edbb88872f718517e58a7afa1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/FINAL-HANDOFF.json",
+      "bytes": 86010,
+      "sha256": "18d2b5ebfa5e8a4ca711cec8235ddba275c82d67a6b2158203367a7bc3b18261"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/FLAT-CHECK-RECEIPTS.json",
+      "bytes": 900,
+      "sha256": "03c819d3d790f75cdfb41c8c64944066cd495b1f3083bef922f9f274bc8917a0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/FLAT-CORE.json",
+      "bytes": 1353,
+      "sha256": "730f6f992dbaea827c2142f5849c57fc75d72d62d996993e8abad81db0144a66"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/NATIVE-PRESERVATION.json",
+      "bytes": 124685,
+      "sha256": "4c271394eb675057799b6ae7b985f31e211eb73e842ae1bd50b980f49fd6553d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/R8CoreAudit.lean",
+      "bytes": 510,
+      "sha256": "f7b306003e3d01f46a547912a10f38d00a853b35c8e033d42b1ee7683f044d93"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/R8GenericTheory.lean",
+      "bytes": 169677,
+      "sha256": "0e05e2f94af6a682c703d97218f6f2b83071a2a477e74e5d0b9de9597749a0f2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/SOURCE-MANIFEST.json",
+      "bytes": 20051,
+      "sha256": "fad6386c1f0fab8c5c7aacdeee59851dbd7544a85e261cb5a0f2f21604dc3701"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/BalancedLiteralLookup.check.json",
+      "bytes": 478,
+      "sha256": "c9a16d5903b5beb56b2e1f3e4d684d45aa544696affc4a1a5757e509be0a1f04"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/BalancedLiteralLookup.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/BalancedLiteralLookup.olean",
+      "bytes": 107240,
+      "sha256": "9b55a6640be9ccefc817016f2b0753104a10649a8a6b7c54bf7ce8de5210b806"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCatalogueClosure.check.json",
+      "bytes": 481,
+      "sha256": "ee46a426d5475907a17e0015f4064736acdd68b38348ada8c2baaf9ce74c8b52"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCatalogueClosure.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCatalogueClosure.olean",
+      "bytes": 111304,
+      "sha256": "ee7f4ad628f6ef74c1c860de0c0cf6cb4640f9776cd7f9b1c1cd14ace704fea1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCertificateConsumer.check.json",
+      "bytes": 627,
+      "sha256": "0c67f1c59267ec33321b15cdce2ced0c8fadcf0e1c975ebcb5a0b29cf1140907"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCertificateConsumer.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCertificateConsumer.olean",
+      "bytes": 229400,
+      "sha256": "eae0953e61a1f79a855d89bfaa22f685a9b41bf0566b191d9a6bda2861fbb819"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnContactIntervals.check.json",
+      "bytes": 553,
+      "sha256": "523c84736a264f5cc5fb8397d10efcd517b4a24dd7930462973703a17be22927"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnContactIntervals.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnContactIntervals.olean",
+      "bytes": 456232,
+      "sha256": "2a322be22a741459877cd8697d3d4ed84392d8e7ae417985b81e0d83bb878944"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCoverageBridge.check.json",
+      "bytes": 479,
+      "sha256": "35fda5a52343c2c54540f902676412c7601bdd2d6d312d305dccfc291bc8ddd6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCoverageBridge.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnCoverageBridge.olean",
+      "bytes": 146208,
+      "sha256": "5fb285146270d89ce242df3e278c3f093074e6d9444c0460d664d31454bb3013"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEfficientHints.check.json",
+      "bytes": 479,
+      "sha256": "7340e2d5a23c3c0a818539b0bee8574c4c8236fb8aa9ee04f7852cc0bb31f3d1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEfficientHints.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEfficientHints.olean",
+      "bytes": 43072,
+      "sha256": "d42c435e7a887b1e42c6aa76e0688a662f84263a88a83adc365734203f1e3496"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEnumeration.check.json",
+      "bytes": 548,
+      "sha256": "0c5afef580ecc7bd810ce7ffac408565a392ad5c26fc3603bd6123065061aef1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEnumeration.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnEnumeration.olean",
+      "bytes": 294064,
+      "sha256": "33b74a1b7fa3da75b19dd5485ac23ee458f551bad785621e6cb61a6ba4ee4a21"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnExecutablePrune.check.json",
+      "bytes": 480,
+      "sha256": "9cb50a6c6bdc0d7bfab0fd0fee3934099470ce6133848ffe2223e46f629e373c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnExecutablePrune.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnExecutablePrune.olean",
+      "bytes": 277080,
+      "sha256": "5e0d7d6209a90a4710bbc5f879d27d7ab30c61e620b581bbec0213005305bf05"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnFoldChecker.check.json",
+      "bytes": 620,
+      "sha256": "c10eb41568665c80a17ea2aff49d89a67a4b03c23ca9874deafe29193684f178"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnFoldChecker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnFoldChecker.olean",
+      "bytes": 368000,
+      "sha256": "e878d59847fc1a59ec4d4c06f94a61c64de4cda933486a6d29614f55b1212c38"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHintInputs.check.json",
+      "bytes": 619,
+      "sha256": "0bbd1ec6f6d6fbb48cdc61ec0952c159ec71dc9bea40306496c3f172cc913ce8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHintInputs.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHintInputs.olean",
+      "bytes": 28808,
+      "sha256": "d8e6d77283bdc176e94b7c6a09eb0d1a6dd15323419c2c662c83a5183849f9a9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHybridRefinement.check.json",
+      "bytes": 553,
+      "sha256": "5bc825ce428606790d9192d1f4a2c2a086b4dbd291e08a3768fe0cd8b40879e1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHybridRefinement.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnHybridRefinement.olean",
+      "bytes": 161560,
+      "sha256": "9d42bf0c3800b98a4a8f33359b66648832a9f5a29f91caa7f1b024ba16de7b65"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthCertificate.check.json",
+      "bytes": 555,
+      "sha256": "d44237c3431725365c2aa71aab09150b56e129c83588599c20909c438d9bffe7"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthCertificate.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthCertificate.olean",
+      "bytes": 267696,
+      "sha256": "c51732d283ba4d3eada2e7edd895dbbf6d1b0df2e924e1692ee365199c9c0fba"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthPrune.check.json",
+      "bytes": 476,
+      "sha256": "017c461efb3ed41fd6fd82bdaba514f495bb930bb6c8d13002508937abb79d0b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthPrune.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnLengthPrune.olean",
+      "bytes": 145616,
+      "sha256": "686b0145d42e8c8a2bf04752d5ab10891bf3e9683cef7fe3dc6089349a15ccd2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnMetricPrune.check.json",
+      "bytes": 476,
+      "sha256": "cf8cba7b4be388f6d6e6848dc83cb3a2514c82b7f51cbd4568ac8640d7da6e9a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnMetricPrune.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnMetricPrune.olean",
+      "bytes": 285312,
+      "sha256": "d1bd24d7986a9e94e1150c70f4e83eb380bcdf1cdf1effdf92d983e21989f839"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNatAdapter.check.json",
+      "bytes": 474,
+      "sha256": "c0901863202822c8afa9b046921f07a0c43ed1260afc723637735b1f58f1739f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNatAdapter.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNatAdapter.olean",
+      "bytes": 189512,
+      "sha256": "adc5c912d2a5f09c646e36f8bf522c817695cdc04fadfdda5b1b7bdc6083f199"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextParser.check.json",
+      "bytes": 475,
+      "sha256": "2f30390cc8f637a0b93fece2b3e21c91089a9b9ec0daab52ad11a6d063884daa"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextParser.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextParser.olean",
+      "bytes": 219872,
+      "sha256": "5ea3834e7ef15d7c52e5367cdf3c0a4babd88d19e657c295f9e87f5a50b8a667"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextPatch.check.json",
+      "bytes": 474,
+      "sha256": "06752bc9c4d1e5262bb3804105f229468bff24d0dcdb41615ce1cef83379dfb4"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextPatch.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnNextPatch.olean",
+      "bytes": 119248,
+      "sha256": "d157135a42cbd31d1bcff325bcd1b8421c1be18fe189873f307479b090fbdbaf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPackedLengths.check.json",
+      "bytes": 550,
+      "sha256": "3db7bb2605050e69736aa374e49faba50bdea87abe45a9fefb1d608b51e14358"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPackedLengths.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPackedLengths.olean",
+      "bytes": 21368,
+      "sha256": "434ec52b4ffbfdc30ee76be78a315ac2fdb4924dba74c1d1ba7c05daba63e5e8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchBridge.check.json",
+      "bytes": 402,
+      "sha256": "cf6cb266a2656acadaa0673a585c45b763317fbf75238c6ab0af3bc19a57628b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchBridge.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchBridge.olean",
+      "bytes": 282408,
+      "sha256": "152b950cc7ea2d523f4fbc31db5033011510484c5fbee8cd70f021a7e6a0b99b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchData.check.json",
+      "bytes": 474,
+      "sha256": "27c9331320006dcebd5b6ed413ed884d94332621d7411aae038da595b1172da5"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchData.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatchData.olean",
+      "bytes": 360616,
+      "sha256": "c774bd2c3f7e238fa9cd6b8c7b6cd23573c1cfa6151c8da606417acbb1110a67"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatternMerge.check.json",
+      "bytes": 477,
+      "sha256": "878d61eb0a35319e2adf4ee7f2887dc03c9e3b66361b2fa4561b0b80f2b45f99"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatternMerge.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPatternMerge.olean",
+      "bytes": 325992,
+      "sha256": "c2280a7665c67568d6dd72a0e9f6eb57221f8564dd7ab73fccf14f158593da6f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPruning.check.json",
+      "bytes": 472,
+      "sha256": "84ebe725b916d3438080a1ee567d2c0c745fd343e9d9e104c6af574f02ac4c6d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPruning.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnPruning.olean",
+      "bytes": 160928,
+      "sha256": "7dad9ba8f35510fedc1a57002faaa5cdd9114e591d680cf8f5c02d9b9eb1aa8f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRawPatchBridge.check.json",
+      "bytes": 623,
+      "sha256": "2e3978bccb5b1314258e1f72b9e2f723d4ef55eecd6f1d014e609cb095e73a00"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRawPatchBridge.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRawPatchBridge.olean",
+      "bytes": 407744,
+      "sha256": "3b5ae2556aeb9ecabda8d855e6771b6ccc9a5e5715c9733d823a2b293afb2678"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementSound.check.json",
+      "bytes": 478,
+      "sha256": "7c25670c7453c2746e54081464bebd00c85308a19a100fe189524eb5a844f458"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementSound.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementSound.olean",
+      "bytes": 219152,
+      "sha256": "f1ea90bc37dde28f6cbd5fd7471b9376499e6fe0841c2167fd07db41216cf05f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementTree.check.json",
+      "bytes": 479,
+      "sha256": "351a7abf8ba4b11a68f1ce9efa0cbadc93434a5b390fcc9bd55fec453bc5f963"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementTree.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRefinementTree.olean",
+      "bytes": 406152,
+      "sha256": "30ad54d4d635116c60579f645ef57db0b914087275259bceddbcf093ea0cff8f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRootedPatterns.check.json",
+      "bytes": 479,
+      "sha256": "5d34127d2af24f1a8e09aee33e8d1fd58d763f678cd43cff6b2059521fa3af94"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRootedPatterns.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnRootedPatterns.olean",
+      "bytes": 242768,
+      "sha256": "acbbc2c372b45c6329ec38476ade762f8a156d2e8d0acf755dd5f176cd57c871"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessParser.check.json",
+      "bytes": 478,
+      "sha256": "d679d9f4c7e545a8d55aa309550839f4f351f8013ea0299a716cb6523390eb33"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessParser.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessParser.olean",
+      "bytes": 600240,
+      "sha256": "15bcc14d2a538fbb52ffd398cc3eaf83647660ca70c33b9b344f725e3d353049"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessSemantics.check.json",
+      "bytes": 553,
+      "sha256": "2c9f60a07eaa1baba9bc29f87e6ec0cc3d36e855572e1e52950ebc88e5fa7685"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessSemantics.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnessSemantics.olean",
+      "bytes": 314360,
+      "sha256": "071bb513575f34a6861aaa7774715b98ee8472e92ee25bd4da6a0692379a0b34"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnesses.check.json",
+      "bytes": 474,
+      "sha256": "02b01bfbdd6bb8f171c459c779dd84c8a6d97c03c7ab55ee421c7a1b60ca1a7f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnesses.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/FullTurnWitnesses.olean",
+      "bytes": 33368,
+      "sha256": "be5ce078025e77f64953bed22dfc17f90c7cbdf0f225ad7499c620d23e871630"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopOracleSound.check.json",
+      "bytes": 478,
+      "sha256": "7c6616ce7dd54674ede0c369b3616c1adb5a26ccaf57b09bfc8ad2199169c551"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopOracleSound.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopOracleSound.olean",
+      "bytes": 338664,
+      "sha256": "cfb727d1bb9574bfda7558a80d775aa84d32da04d7f11dde4d04db55745be9d2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopRanks.check.json",
+      "bytes": 472,
+      "sha256": "b1d1a4c4a9c5e9ae80282aaf404adf5c3f35ec6daad3938e37fc0c86cb873b02"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopRanks.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/GenericHopRanks.olean",
+      "bytes": 262208,
+      "sha256": "fde99eaa5e3450986fe6dc922af871263f156421c64b74b30ad1572a201e9163"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoEnumeration.check.json",
+      "bytes": 555,
+      "sha256": "b0851e513cdf354ac28c2a934174464edf4921b98c5ed50e882d971dba87f6cf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoEnumeration.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoEnumeration.olean",
+      "bytes": 362816,
+      "sha256": "a0df901d61a554e25ef1e9ab8789dfc1a8c3fd6dcdd1f24da62bd7f40a1cc65f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoPatch.check.json",
+      "bytes": 621,
+      "sha256": "a2d53c34e8a329071a0abd08de7a627710686dfbdb9e62206ccad782eba86a6e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoPatch.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/InitialThetaTwoPatch.olean",
+      "bytes": 515008,
+      "sha256": "f94333d6b0c63313665090bee74b3fb10a8c427a9516376f2169927356983d39"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/PureThetaTwoStatement.check.json",
+      "bytes": 478,
+      "sha256": "5e61f315b3685fe590270d827a5fdd66f08243d3235cc300114ff606ffd3d478"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/PureThetaTwoStatement.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/PureThetaTwoStatement.olean",
+      "bytes": 122568,
+      "sha256": "a43edc840e34c063873d5399db699c702fdac12408cb91a8c4c9e1d301313f77"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8CoreAudit.log",
+      "bytes": 1798,
+      "sha256": "8495f4de8b93d7f224d3f189d11e4a111481e0c5f82dc1d1cfb5281477fdf137"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8CoreAudit.olean",
+      "bytes": 1400,
+      "sha256": "04cd45f3b6709daf382ddb66b6d631dd0f9711382a3bf56b9ef495e76a702693"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8GenericTheory.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8GenericTheory.olean",
+      "bytes": 7422184,
+      "sha256": "ced7003941bd9a35ea2e197e0722da18449e53bd304cfc5deade7787124a1cfb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8LocalClosure.check.json",
+      "bytes": 471,
+      "sha256": "0642d8915cbcf4ed191e643793fe0ff9687df0273eaac3d5c6f36f17791b641e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8LocalClosure.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8LocalClosure.olean",
+      "bytes": 17680,
+      "sha256": "5fcba6028d5d5588143542c46258a68059a4a2ba14f32d5959d134d89a16586e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaPublic.check.json",
+      "bytes": 395,
+      "sha256": "5a4b09c1187b63a60e5ee771160cebf8b18ab5c8d4e6a733b02f8d37061ec008"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaPublic.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaPublic.olean",
+      "bytes": 1411600,
+      "sha256": "25f4eda650862152e6c6be3c059b39fbabef6192a8d6544d0f38d271e3ef6d99"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaSixNoFourth.check.json",
+      "bytes": 472,
+      "sha256": "5f55016d47789d3b191783652c4f373cc9d68cb43241a1999e830937a2c6ad7e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaSixNoFourth.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaSixNoFourth.olean",
+      "bytes": 194664,
+      "sha256": "73080c8a3f24c0967288b011de78931443606edeaf6804968a89a6275fc0c5e8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaTwoCoverage.check.json",
+      "bytes": 473,
+      "sha256": "712f88818c28abfc0799e27d57be6f95e1315ffcc161092d61db2dcae8c5b7f2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaTwoCoverage.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/ThetaTwoCoverage.olean",
+      "bytes": 47560,
+      "sha256": "257059a7685527f1e82255c5e23b2f9bcec9bceded553aea3bcdf5479bebcfc9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build_theory.py",
+      "bytes": 6723,
+      "sha256": "02b329ea59eb4380c14d0498f14f52c4d2189637fc5fafc182900b3e7a01ab5b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/check_core.py",
+      "bytes": 2932,
+      "sha256": "bec10f8b29a86989f27bca2683a389ffa3a08cd8129309628d480b77ab41344c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/check_flat.py",
+      "bytes": 1759,
+      "sha256": "08e792bc4ae134dcb6e73667e4fea90a2dfda38885ee9435e675062ccb8266c7"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/FullTurnCheckedStages.lean",
+      "bytes": 4028,
+      "sha256": "3aedc08fa90584de646d6cc86b46e9c626aa2557301b47b8ff5ca21d218dbc15"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/FullTurnPureThetaTwo.lean",
+      "bytes": 1041,
+      "sha256": "45e05dab7140ff276f12a2cfb3acd04fb38377786c0983de77a52e6383083b23"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/FullTurnRawCatalogueOrder.lean",
+      "bytes": 2448,
+      "sha256": "5974a1dd495ef1302075b53558b48233f19c9a1dd10320b1ece416d3606e3cd1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/FullTurnThetaTwoComposition.lean",
+      "bytes": 1227,
+      "sha256": "de0d3c75831a751eb063c5ae9cb258b200feaf7db5673490729c7132b5dba845"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/InitialThetaTwoClassification.lean",
+      "bytes": 3467,
+      "sha256": "123672517edbe4fe6b1bebeb5627317b0b48a32d4593c692462cf472f859d6a1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/composition/PureThetaTwoStatement.lean",
+      "bytes": 1927,
+      "sha256": "4df46721071601d9847536ff4620032e91d2f1a93c8494c26941a5d1fc3c1f3a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/flatten_core.py",
+      "bytes": 670,
+      "sha256": "7dd8b8c2e89da8eaba9cd1debfff18193dee25a3c1c3db2eb4e216fadcf816eb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/BalancedLiteralLookup.lean",
+      "bytes": 413,
+      "sha256": "8db31113d746b31c65c4007cebdfa29278f8a2b2a59f0d65076bddb631888ca0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCatalogueClosure.lean",
+      "bytes": 1905,
+      "sha256": "8de7a64fe601ff212ba64f646f961896af79e09780e3b33235d40fbfafc119fe"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCertificateConsumer.lean",
+      "bytes": 7437,
+      "sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnContactIntervals.lean",
+      "bytes": 7586,
+      "sha256": "89d93eb5d4983daa6d8aada38396950df299e0a9797a3aa95e88cad41949d5ae"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCoverageBridge.lean",
+      "bytes": 2666,
+      "sha256": "233bfaab4785ada92fef39396baa185f74fbb808cf71f43fe77ecd5db9f36aa6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnEfficientHints.lean",
+      "bytes": 809,
+      "sha256": "83a354d577ee421f6aa759d946f71328fdafa5a7396a77dd001d747f32b373b1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnEnumeration.lean",
+      "bytes": 5269,
+      "sha256": "53110264ca3aeeff9fae12350a76cd36247297ce7401554759cce57cb2a64dee"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnExecutablePrune.lean",
+      "bytes": 5658,
+      "sha256": "ccddad452069e1b2f39ed45da53ebe4d5e46014c1032666fa410cf72d40b2233"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnFoldChecker.lean",
+      "bytes": 3916,
+      "sha256": "172463ba81a2945ad3ee892db99f361d7ce6b37304f10675fff6f48df1aa91ab"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnHintInputs.lean",
+      "bytes": 504,
+      "sha256": "b1878471063df9483e5ace08c8d2ee8dfd6e1d6a9cec8226432608eaae31c6e3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnHybridRefinement.lean",
+      "bytes": 6124,
+      "sha256": "df069c9dee075c81ee7435c6663cc88d6a814486a0d231116819e3e938927218"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnLengthCertificate.lean",
+      "bytes": 5195,
+      "sha256": "e8bea72d8882c713e66deb0e859b3832dd594ce24781d1b4a4f41eaf9bbf2d09"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnLengthPrune.lean",
+      "bytes": 2473,
+      "sha256": "59050915853bf648858afdc855443e6d19f2322331c8092702183401b4b6988f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnMetricPrune.lean",
+      "bytes": 3971,
+      "sha256": "defbc9bde97164b95a60f8e6cb90135e098e8ced012be7736585447df90d014b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNatAdapter.lean",
+      "bytes": 4210,
+      "sha256": "8d0101f4f1a85b427486f9c9da6f43adf44a47d4541b1807ba0a0cf13f30fa16"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNextParser.lean",
+      "bytes": 2947,
+      "sha256": "8cab0ba4a7b1d349f30fbb929807e10e31875028b80f1911cf3f38df6fd3d010"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNextPatch.lean",
+      "bytes": 3053,
+      "sha256": "36ee94b5ba6eff3afca5b42fac586baa4ed8bd69445a6809aadd6fee8a08a9da"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPackedLengths.lean",
+      "bytes": 288,
+      "sha256": "fb19b3c8398e29ea70174d1d42b8600679674288fc2dddc5e2b4463fd38103c0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatchBridge.lean",
+      "bytes": 4962,
+      "sha256": "3b1a2d6ac94ee60ca9589c50e8a7c56705ca292f27d7e0d40f11d27721b313bf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatchData.lean",
+      "bytes": 6169,
+      "sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatternMerge.lean",
+      "bytes": 7382,
+      "sha256": "351330038628aa5f7adaee156071fdd5ce9ddea2dac12ae83430625fd793a4e4"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPruning.lean",
+      "bytes": 2918,
+      "sha256": "676377d349f6f5ac893d3a6f97d4b411e9234f8cc8dc0308a0fd2d54d8ecd85e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRawPatchBridge.lean",
+      "bytes": 4933,
+      "sha256": "88e7d186855af4a8cf167262fc04f6b92691658950fbeba4aaec7e25a365f0e3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRefinementSound.lean",
+      "bytes": 3560,
+      "sha256": "2a4db72ca44072e71157f3e36f7140bf583ee0238f38109fb4a45a1ba912ef75"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRefinementTree.lean",
+      "bytes": 5149,
+      "sha256": "b8c6ee52d9372011ec2b4b8fe46298541dfcc474b8d9247e6fd5d80030efa390"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRootedPatterns.lean",
+      "bytes": 2837,
+      "sha256": "ab9926c7034a91934963691470584d0cd5242bd21cd2e4b50d6bbddb715f5bf2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnessParser.lean",
+      "bytes": 5226,
+      "sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnessSemantics.lean",
+      "bytes": 6350,
+      "sha256": "a8b7b3d314dfad0bdadfd5fdcce16d8e9a359551f67ffec274f9d06d4cc4b2be"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnesses.lean",
+      "bytes": 661,
+      "sha256": "5123c0bf0e396a1bc443395ecabcb0a45b00b586520ee29dd7f9a27ebc8c6fb3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/GenericHopOracleSound.lean",
+      "bytes": 6183,
+      "sha256": "f7f1afe69a2358d6df146a1f1a52147b9d2d21824ebc4cde966101c46509e05c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/GenericHopRanks.lean",
+      "bytes": 3053,
+      "sha256": "bca3669cd2d8f11228b2e61e79ce946bb06627afbd0708d68b82f7b196fd4ca6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/InitialThetaTwoEnumeration.lean",
+      "bytes": 3059,
+      "sha256": "b0ebf4b96135c29f6931d92277e4feb32c18e871c70f1c925c74e67537af05be"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/InitialThetaTwoPatch.lean",
+      "bytes": 11929,
+      "sha256": "5d3e4ff1a8aa1b271d7058fac02aefad6ee9593cca372ca0a2cba0ea66f36d18"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/PureThetaTwoStatement.lean",
+      "bytes": 1922,
+      "sha256": "3eb31c9090591525ed7647b5711736fc9938b106e731e83dfd8b53c2171bc635"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/R8LocalClosure.lean",
+      "bytes": 622,
+      "sha256": "a3cf5ca2d33efc7224c4fc1b820d10d14210dbd0d5932bcde818bbf2db045ac2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaPublic.lean",
+      "bytes": 26212,
+      "sha256": "7919f521f03735c718595a4bccbcdc371b258839bd1bdc6cbafb474f2a08cca4"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaSixNoFourth.lean",
+      "bytes": 2800,
+      "sha256": "83a4cb4e5783700eed7712c018504aa282919338499710f7a017ff88f24ab1dd"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaTwoCoverage.lean",
+      "bytes": 810,
+      "sha256": "97d5627765e75bed43775158eb4d6c05145d0de9c4e1ac9e1d3f6b6fec07b5c1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ARC-PROFILE.json",
+      "bytes": 13234,
+      "sha256": "b10cf46ce85fe3b27c1ad4579b8e54b76e19d57e9792e949c02aea056962d114"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ArcLengthMask.lean",
+      "bytes": 2228,
+      "sha256": "a49ce14fabf020e04144b5dee5e9c4d274ddfc1ef1ed3315bad1938a60472d64"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ArcPrune.lean",
+      "bytes": 6856,
+      "sha256": "b7eb20cde67f28f9ef5415b36cf90103fc221471c798d8f3bf31b78148ba7ab6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ArcPruneLiteral.lean",
+      "bytes": 7450,
+      "sha256": "a418eeede771c2426ce496fd40b28e861ad6a2c8a7c8d5e1f636743389365495"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/COORDINATE-GENERATION.json",
+      "bytes": 335,
+      "sha256": "293c098bd090805b97a4314c1a1d4b105075651553384404bf338008c5e49e22"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-PREFLIGHT-ALL22.json",
+      "bytes": 356912,
+      "sha256": "b35f09a34ed10dc7dd9413bf29524908b98a8af93d96a434fc9906443d37f1ad"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-00.json",
+      "bytes": 1953,
+      "sha256": "37cccf5c39a497b8ca91a5b7aba4bd2783b2bb5dd179395d569416d7c5bb4a4e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-01.json",
+      "bytes": 1953,
+      "sha256": "12ffa1e25eaddacd38405c61f8fe473f1f0f4bb2df320f7dc9416c78ada97f73"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-02.json",
+      "bytes": 1941,
+      "sha256": "920e515f67eafc8e5ae75125301b75e3d8ed02e5e2cc6d223366380c5c36dc85"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-03.json",
+      "bytes": 1953,
+      "sha256": "26802a13bea935c82d62bcab0bef017bf982c4389e44753212b35576b84888e3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-04.json",
+      "bytes": 1162,
+      "sha256": "bd80c2d7e4ee253a2fba252290c8be80658a8bd4dd315513bd538247282af360"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-05.json",
+      "bytes": 1064,
+      "sha256": "8064a19dda3556b1207fb7e144bfc77f284d867b52e7a70d8bb798aec003b820"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-06.json",
+      "bytes": 1167,
+      "sha256": "cb4847dcce44b37f68f4618dd469bbbdd5d65da1d172654587a696673ce5d170"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-07.json",
+      "bytes": 997,
+      "sha256": "149f7aeceb97fbe189c02d8ddc624ff81908cd6fa63899b70bcced95088e44db"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-08.json",
+      "bytes": 5178,
+      "sha256": "8b475b74b427658db7e4af8d3c0fa30f9eef16901e85412d4c42103bc932f905"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-09.json",
+      "bytes": 5535,
+      "sha256": "5603ba778a5980f97811f92dace4b594560fc024cc3d65a286530386e2559b88"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-10.json",
+      "bytes": 5182,
+      "sha256": "7a64926053e57b10c1869080be0da3f2c1270e412960c1ba1c12e0524e308744"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-11.json",
+      "bytes": 3108,
+      "sha256": "d0a4f16051beff27d168ca5a9182755a9f08ab5f9d0a05ec4990868c15abb09a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-12.json",
+      "bytes": 3108,
+      "sha256": "c61417a01a6c566999107bcc06b371383451aac269fded148e454b9f2dca700f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-13.json",
+      "bytes": 3041,
+      "sha256": "7ca77f608cf9059355883a88c7032ef3220e4a254522b4f145f7a04eb8b4d5cf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-14.json",
+      "bytes": 19470,
+      "sha256": "c444a12b6ff8c17471536b73d6460a1678905fa3b9633c6f6d9fa56081f52114"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-15.json",
+      "bytes": 12773,
+      "sha256": "e2722f78a987374218d7f4f642b3be4919f9b49efc6abc40b84948d0136e24bf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-16.json",
+      "bytes": 12775,
+      "sha256": "fff4e3f9902e627086a45f4675cb910fb9809e3bffa0864914250c3de7595e2a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-17.json",
+      "bytes": 9761,
+      "sha256": "03c3aad8c4eccbd8cf7d3e7011e56e009bb1247a275d9b2b8bb11074e69b4c80"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-18.json",
+      "bytes": 11627,
+      "sha256": "a873a056717d3b81e15dfa09d36a35f6077814ce3b1b66552558a39c4d58a65f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-19.json",
+      "bytes": 46406,
+      "sha256": "3d0d13176dbdbf7de49fa0ff6f5fed340a568cee1096a63d4dbb6d120ee30688"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-20.json",
+      "bytes": 46429,
+      "sha256": "bd7db22307dcb8533808bac3ccf6dae214184e58d93a7fa2cf12b10abc59cce3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CP-PARITY-STAGE-21.json",
+      "bytes": 84937,
+      "sha256": "c32cf34e848ec333f5bede025b19c3d49e187c32b88f3275dca9ca36dbad83d2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CandidateParity.lean",
+      "bytes": 5463,
+      "sha256": "d964d1bd0da3283682e9826f02cfd645cdaa42b738dee7d7abed959bfdc7d9a3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/CoordinateCache.lean",
+      "bytes": 14132,
+      "sha256": "ff31b195cf490d24885b8139ef335085ca7b1eb9caba616d9aed9881a1afc34a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCompatible.lean",
+      "bytes": 3641,
+      "sha256": "51bc62d678fbb6f4dc719bee2e1bde56ec98d47592aaa97d91838b3c7c2b5388"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCycle.lean",
+      "bytes": 6517,
+      "sha256": "8edb2e055473935331bdefb189a00f4bd14ac4ae6ad023fd929e1425ca804358"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCycleBits.lean",
+      "bytes": 4135,
+      "sha256": "9943ad65f9a1f555931d596fa96b49ae3bce749ffb7c7a03ab6966f596808c27"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ForcedCoordinateCache.lean",
+      "bytes": 3313,
+      "sha256": "830249a15631f58959820f6e86eab611779f26e70b98e10dab88cbcaba521c0e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/MatrixCompatiblePrototype.lean",
+      "bytes": 2176,
+      "sha256": "e22c8415966804b9a2a097eb108a251dc0d44cfa892254575805fb82dd3d26b5"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/NoDoublePrune.lean",
+      "bytes": 2800,
+      "sha256": "acab07c3a865309437d509062e9ff2cf11e376c5ec824466cdcea0ca89d36e59"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/NormalizedAcceptedFold.lean",
+      "bytes": 2415,
+      "sha256": "60f57679462539c92ef652e2ddfd443c2f97c61129b40aff736307b7769aad22"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/NormalizedArcPrune.lean",
+      "bytes": 1074,
+      "sha256": "22e31883e0dc01aa1bdc2dc4ac9fa9d10a4f4ebe0e7a6b8ed06f711a75432735"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/NormalizedAssignment.lean",
+      "bytes": 5394,
+      "sha256": "94144d0d538bc41c927b242ee14c4151afe29501361a8fa55d0b0d7d2ec941ce"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/OPTIMIZATION-DELIVERY.json",
+      "bytes": 19455,
+      "sha256": "0c9b16b4b1a667b689cd32695d596e2936c09b3142ae740d8396440eac6b2930"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-PREFLIGHT-ALL22.json",
+      "bytes": 355068,
+      "sha256": "13b53fe1464bb223a570dc0a7b4c6ef1fb945588cfa6ca5136331986eca1b895"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-00.json",
+      "bytes": 1884,
+      "sha256": "2c57afb8e7b372dd4649fc6216abe96663ace1c840cf6aa8bad211e9235ea944"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-01.json",
+      "bytes": 1884,
+      "sha256": "251913e40134e987feefd4d41d4279563e58e75c5e69fc731e35e188bc957099"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-02.json",
+      "bytes": 1872,
+      "sha256": "a2a438ba20996f5ca64684aa7d122c1b355183fe64c4c3e96acc7d7407e6589e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-03.json",
+      "bytes": 1884,
+      "sha256": "03eb461f7b8605391da71e8a608e0fadbe4f9a84cbc964139570e8723a8ca8f9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-04.json",
+      "bytes": 1089,
+      "sha256": "6369fd1219c99679c098d00089a3f98a9495d1e12e7f7939b5a670842c9a8d8a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-05.json",
+      "bytes": 991,
+      "sha256": "9e1bd7bc379ca358fe591899976e3eb1ef043057ed2f5b09600ba221d7c6c8db"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-06.json",
+      "bytes": 1097,
+      "sha256": "3b3085178318148b4c963ef73c8da2208385160c6c244e4f933ee1182cd12f20"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-07.json",
+      "bytes": 925,
+      "sha256": "085e820215c14579449a7d4e63e92d310e00c9b78c49706dbcf35b58e2bebd07"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-08.json",
+      "bytes": 5107,
+      "sha256": "cfadb8f897be5a9f278fab8214ec6e0604fe13d712fb620dab327b5415bf586d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-09.json",
+      "bytes": 5465,
+      "sha256": "bcf09d840c466956a6abea1d97473a1068477d71c7e4f26b8d9549f1c6b986a5"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-10.json",
+      "bytes": 5110,
+      "sha256": "17b9ec3b032fbe21eb32d61c03933d50a200d90a0f1cac54c4a5385ac6b2013b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-11.json",
+      "bytes": 3039,
+      "sha256": "6540283fd07a0ccf6d52d9376cb0b0bbe5b47ef869465b596a8c0390a19d137b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-12.json",
+      "bytes": 3039,
+      "sha256": "5daa4d9e676e39815dff9948d16daed77cdb51164ffd8d2afcee1d4656f89ee6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-13.json",
+      "bytes": 2970,
+      "sha256": "2a69c784456eec5d48d61ffe5904b9ab13cc275771bfb71584246715854870fa"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-14.json",
+      "bytes": 19400,
+      "sha256": "34c050deb49ec0b3f863b969c57788c5ffbf81f969589566b4be8b2e77c134eb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-15.json",
+      "bytes": 12702,
+      "sha256": "afb681e3f2e3a2699997d9f2ff5ba40d1cfa78a40655589a6ea08950715efda1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-16.json",
+      "bytes": 12706,
+      "sha256": "2f4261a3491aa074e816f6ae265507b9e96bc79d002f8c325f145de942613659"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-17.json",
+      "bytes": 9689,
+      "sha256": "56a0923941e3fb571888a0b84c6f3647478a60cc66bc13e985335de303918b6a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-18.json",
+      "bytes": 11556,
+      "sha256": "6771a38d25b29e13705e182dbc659df4987829e4663281ba0a1f4dc82c115599"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-19.json",
+      "bytes": 46335,
+      "sha256": "69c9110455f5c672cc78901f3436697ac6805611d6f69ee2fd61264211a18548"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-20.json",
+      "bytes": 46357,
+      "sha256": "68f2db6eb5743b2e73d6efba80ee02d631dd51dd7997ed3221a217c3eb2f8fef"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PARITY-STAGE-21.json",
+      "bytes": 84864,
+      "sha256": "77bd228fe3aae28cf994c189c805b222f266d2b0d3d6af41e064a6f36f740c45"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ParityPrune.lean",
+      "bytes": 8132,
+      "sha256": "391e7603b431f8c5d4fd54ff61366d291f9b3029b8dab3d295642fd661fedd84"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/PlainLengthPrune.lean",
+      "bytes": 5746,
+      "sha256": "3627d8ed32573da2cebca4bce7ffa7a55f3ab9f942bf73b6932aec6290f99ae8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/R8ArcPruneLiteralAudit.lean",
+      "bytes": 371,
+      "sha256": "5b4d78b8740d9e8f4da3314c1b043eb02cd03ea6079740c2455df17aeec0bb16"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/R8ArcPruneLiteralTheory.lean",
+      "bytes": 165042,
+      "sha256": "2684405bb6dd6f81931ac3ebf7ca4c4ff145c7b0bf4720f31c27022c87a0f3ff"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/R8ArcPruneLiteralTheory.manifest.json",
+      "bytes": 15486,
+      "sha256": "3a8ea3c0b7444e5b6eb356bb5eec13fc241a27c9cb38167dc70af8d1bfb1f331"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/R8PlainLengthPruneTheory.lean",
+      "bytes": 163335,
+      "sha256": "326f8993cc253e2fd1e2d08417259f74a4e345dae996a5a7aa0ba5086dbdda50"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/R8PlainLengthPruneTheory.manifest.json",
+      "bytes": 15490,
+      "sha256": "9b7103c2f389e5ce98783d00f0ebc21b6489aa0dc2941efddb03c8189f3ac7eb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0ArcBench.lean",
+      "bytes": 2929,
+      "sha256": "20b8b778b7b31bb7d683a9dea4ef63d25d953d31f425e9ee470271aa45c44f5d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0ArcMaskBench.lean",
+      "bytes": 1476,
+      "sha256": "aaff5ac66eded31e54f63bb902ba3fe1a4f4fa46724adf615543dbcbdd89bb2d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0DirectNormalizedPruneBench.lean",
+      "bytes": 4403,
+      "sha256": "c038dc723d82c99908b67150483d89e2142db0d4f787e7eb9e72535a37e82669"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0FastCompatibleBench.lean",
+      "bytes": 1411,
+      "sha256": "9ca7053f203d63be6fdacf6563340ca9e1c52998b159b16897a31b10bf97bc7e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0FastCoordinatesBench.lean",
+      "bytes": 1419,
+      "sha256": "c59ecb9eee87336bfb043ffa2261e871bc4848ae8e89fbbddccd8e6e5248e8b1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0FastCycleBench.lean",
+      "bytes": 4233,
+      "sha256": "7b1300578e6bd82bc63b79ea0967d181d1b701261f989484aa1dee6eabbb4315"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0ForcedCoordinatesBench.lean",
+      "bytes": 1439,
+      "sha256": "07381f6015ec5dcf4a616372397a8803eecbb2eb411bc2a2f09e45a4ae6df419"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0LiteralArcBench.lean",
+      "bytes": 2990,
+      "sha256": "d42a1a2daf48140e313f0d1e2f55dbd15745f752165e8ba193d281dfa49335e0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0MatrixPrototypeBench.lean",
+      "bytes": 635,
+      "sha256": "eb65c45b3cdd1ec6cb302532a920a504c5f01a0e61db05e82a0dcb69a1eb50d0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0NoDoublePruneBench.lean",
+      "bytes": 1408,
+      "sha256": "1acdc3378f07e608f4007901106dde71015fa19b5437a3771b7f8153d4f84abf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0NormalizedAcceptedBench.lean",
+      "bytes": 1471,
+      "sha256": "6e879625d62375937520d09093fdf1ff7e7ef1483cfbaeb25eccc8ef414303a9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0NormalizedPruneBench.lean",
+      "bytes": 4314,
+      "sha256": "5d1e3879195524145228c229b04642b15f21424f4840eca342bb08a0e71ece39"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0OldBench.lean",
+      "bytes": 3011,
+      "sha256": "ce987fd0bde9b0b45f22a974ea021654f25558c0fc578484c61821a9597cac2f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0ParityBench.lean",
+      "bytes": 1512,
+      "sha256": "8e6dbdbe19fefe5c1a8ce9b65eddf12dd1aa81e50d190413a12265bd57125b32"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0PlainLengthBench.lean",
+      "bytes": 2998,
+      "sha256": "555f7707a94e979d50aa8cee12b10c8d19babda0d750856fa3ed13e4ab246028"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0SetCompatibleBench.lean",
+      "bytes": 1411,
+      "sha256": "5eb72c5d90a79df1bc107af3ed4fd18456414c222a75208ea5cb652bc0e9b1ec"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/Raw0SetNoDoubleBench.lean",
+      "bytes": 1407,
+      "sha256": "46124e6af603dd3f2fe2313a7917ac23ac45b575792d70c8e1fa7503cafd6a18"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/SetNoDoublePrune.lean",
+      "bytes": 3053,
+      "sha256": "a30576f6085720fc95270dd183dca7ad8d78b7aa59e914b67e8003276b789372"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/SupportBitsCompatible.lean",
+      "bytes": 5480,
+      "sha256": "253015c7d15e1cd0096c108e9161034bc6adfd1c177f0d7372abc10989060f5c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/WitnessCache.lean",
+      "bytes": 3175,
+      "sha256": "df78c24a52185b5d5937fe36c0974841748a4a7b5518efbdb4fb3cf8279dacab"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcLengthMask.log",
+      "bytes": 174,
+      "sha256": "c172a4ef856943d8fd3d4095a3fd689c5214117a55df6c9eb1aaf3339dccc107"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcLengthMask.olean",
+      "bytes": 298360,
+      "sha256": "3d6fc9dbd261eae6d048b2b50b25ef45f8ada06030622ec7d7fdce6facff4ce6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcLengthMask.pid",
+      "bytes": 6,
+      "sha256": "41a67261ffdc7b47b1279e9550e1daf4358de8cc8505d5bc776160f26eb135a3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcLengthMask.receipt.json",
+      "bytes": 476,
+      "sha256": "95165eb269ba201ccbab2609a052aa71de2174ac64ff75d3c1b1bdff22eb633c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPrune.log",
+      "bytes": 326,
+      "sha256": "eab4f896fcafae4abb4cf86d888da83ac2048a7c1b6b9c1f89b050276741192f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPrune.olean",
+      "bytes": 303864,
+      "sha256": "c503878628bac0c1bfb310a86b8e59345fbfc897db018b44a35ccbe610d45182"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPrune.receipt.json",
+      "bytes": 382,
+      "sha256": "8362a5cb800ba0cf77c57c3f0c4b0d99dddca9f84c1088f96e4eee17a50536a9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPruneLiteral.log",
+      "bytes": 349,
+      "sha256": "4a94d7ee428bef5248c1f1271192d7f7d0d728f6bf8a293db47e9616b9f4175a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPruneLiteral.olean",
+      "bytes": 512200,
+      "sha256": "14dfd2a8ae025922a851f0ccd955f894bc5b76040eda6b6748d7ae31b5c18eb5"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ArcPruneLiteral.receipt.json",
+      "bytes": 479,
+      "sha256": "eff372be29fb466ac3fbfbcafadc0f149454cee570fc19d2feb25e024cdc8607"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CandidateParity.log",
+      "bytes": 211,
+      "sha256": "9bcb099a957a0a18e0fb5d4c59b4f37721c4c59734c2d8ad7ff4712a6e55ad89"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CandidateParity.olean",
+      "bytes": 367472,
+      "sha256": "40f1c98a9ec748f450ed1de84e9f9169f33842e54f9c8d410750bdcc1c1b1712"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CandidateParity.pid",
+      "bytes": 6,
+      "sha256": "ef32c4796268c0c0794e68320f2178c084fef15ab49f4e56c2efd4017a5c0661"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CandidateParity.receipt.json",
+      "bytes": 478,
+      "sha256": "78e5b4b2d05fa9e87259ac622185d57682840af2ed144142b07bf8a12f1456d8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CoordinateCache.log",
+      "bytes": 325,
+      "sha256": "728ad3e5f9c6fa0a6d8691ffe1e4503a17675bff13239bd7afaec95e8793ad0a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CoordinateCache.olean",
+      "bytes": 255032,
+      "sha256": "bd6a695fc3ff6368c4fe13a1ca80073a1733a08a3cd419425b36db3d04949234"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CoordinateCache.pid",
+      "bytes": 6,
+      "sha256": "14d40e23f1808dee25e0a5634360bd044d142d7e735968853635e65d1ce25ee7"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/CoordinateCache.receipt.json",
+      "bytes": 480,
+      "sha256": "0e6578dc84952441936792ba46a000486d7cf40c2807c3ae65058d7274294874"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCompatible.log",
+      "bytes": 207,
+      "sha256": "dd5c3f12775e7ac446c80f6ee96bfd1eb03affded4b9b71a3b4f17e5090a5bf6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCompatible.olean",
+      "bytes": 316736,
+      "sha256": "5bcae0328b4c014823bc025d49b364b8d6832fb0150ead1a17b00aae24508c2b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCompatible.pid",
+      "bytes": 6,
+      "sha256": "35c6e4ab2e88f8f19e890987534406b3636db9f0607c94d8052d9f96cd663789"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCompatible.receipt.json",
+      "bytes": 487,
+      "sha256": "f11f19f7969eb84189aed69de68533fe23ba8c87dd2a043fe9d92835e8564766"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycle.log",
+      "bytes": 302,
+      "sha256": "9164463f717db47b5f33c7413d0c2503a86c552acae8b45a96bd948f0dc633d9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycle.olean",
+      "bytes": 401776,
+      "sha256": "b8e7e437d59cf7a4c01f10fab94a24984b2fbd2b7d33b9d3acf6fadecbea4182"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycle.receipt.json",
+      "bytes": 472,
+      "sha256": "b24b3f3b21a49a4e0230931909e9370bc8a37d2650d740f0ad0e66b58c1b4f3f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycleBits.log",
+      "bytes": 306,
+      "sha256": "6895e8cf2cacb0c33c5fd610a9f5504504b71934145f07e1d6c1fc5cfcb15cbe"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycleBits.olean",
+      "bytes": 206352,
+      "sha256": "b678238f70c5d55051e9d1691096351ab002ae5550be1c1e40be25da405911a9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/FastCycleBits.receipt.json",
+      "bytes": 476,
+      "sha256": "79e1062aaa05c6c3fba50c7c5e3e3a91d36e1faa5186e299f02e317a11446213"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ForcedCoordinateCache.log",
+      "bytes": 220,
+      "sha256": "9cdbdca6dcbb7b0d28cbbc782296b689aa9d85c24b2ae17bf5e7f744cb59f9fe"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ForcedCoordinateCache.olean",
+      "bytes": 231912,
+      "sha256": "05443b6d817d638579e765522b1863c7d8ffcb454c656b5bb7293a858ff23909"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ForcedCoordinateCache.pid",
+      "bytes": 6,
+      "sha256": "425d9e41d0a4477ae7532a080dc0d6a7e1aed7cdd5f6a7f930b53f5fb513a5df"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ForcedCoordinateCache.receipt.json",
+      "bytes": 482,
+      "sha256": "fdb72515a13143e8b740ce079eb3e4258c4587d8a7d802ef5608b29fc1427f89"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/MatrixCompatiblePrototype.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/MatrixCompatiblePrototype.olean",
+      "bytes": 150464,
+      "sha256": "daa7bcb2e09d4a4a6d6148edaf6b4f9b847913dead5c2d8962b646dc5d58332b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/MatrixCompatiblePrototype.pid",
+      "bytes": 6,
+      "sha256": "d5993aaff939248f0a7556d5faebb4e056bee3bc991036a977aa3b0d02fd60b2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/MatrixCompatiblePrototype.receipt.json",
+      "bytes": 488,
+      "sha256": "2f24d52e41013a5eced7d6f5f8171a2eaf6c15cf3117fb4d168c7cea7b58fad2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NoDoublePrune.log",
+      "bytes": 198,
+      "sha256": "bb15c7bbe3df8803e4e2baf6836237c28b0477b42365a451ed73a246a1bbc6de"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NoDoublePrune.olean",
+      "bytes": 188528,
+      "sha256": "7592e944afbeac493ab0a24ecdf6fc698d7590c39a41dfb1b03bf777c40608c5"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NoDoublePrune.pid",
+      "bytes": 6,
+      "sha256": "97b4737239eb9c7c62c471c02fe3e644c19e906d7a6c797ff4985ff1a068671e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NoDoublePrune.receipt.json",
+      "bytes": 476,
+      "sha256": "103c0064cdc6002b926761589fe78814d4c83e7a7634d76c28b1b9c63402a268"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAcceptedFold.log",
+      "bytes": 217,
+      "sha256": "9afc8210f85748b80eae4c2d53ea013d568cb310e46a9934bae6c106ff426c9c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAcceptedFold.olean",
+      "bytes": 222104,
+      "sha256": "df863911ba28c1b6c68ccc149e87a168e97d142895d7a5353314a54f48b52b4f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAcceptedFold.pid",
+      "bytes": 6,
+      "sha256": "41753f806fa73bbf565fc19c51ca03d5cccf70164dcdbffd7c0acb53cca07d16"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAcceptedFold.receipt.json",
+      "bytes": 486,
+      "sha256": "fe68282a0df060ec5bac3dd479b8cddde267f1eecdf01fb7125c2d33cc054fbe"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedArcPrune.log",
+      "bytes": 206,
+      "sha256": "6dd34a473e13a6453c60fa01c857dbd6118a38622a21f595dd8348489e1809fb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedArcPrune.olean",
+      "bytes": 63440,
+      "sha256": "45d13883bd4a0efb3e7c18b059ec214c05df33e75ab6b8651556848cd7ce6287"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedArcPrune.receipt.json",
+      "bytes": 491,
+      "sha256": "269f12cd99b7129dba2eee903855b04ac67107c5a7a0147e5c67a78667d22765"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAssignment.log",
+      "bytes": 313,
+      "sha256": "b7966b4f51dc6cffd6c30b6d98ce28c23d92aa1190fefe47b092aca76592fb1c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAssignment.olean",
+      "bytes": 502976,
+      "sha256": "65aae2b9270f9e75f116ea32e868868208ae9645bd8a2ee816fc0a1e0a2fad0a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/NormalizedAssignment.receipt.json",
+      "bytes": 481,
+      "sha256": "06aadede866c073925c09bb8475b1bdbe6182df67dc642cddd541a25178887c8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ParityPrune.log",
+      "bytes": 445,
+      "sha256": "60b4177705d3534734a176b59ae0d523a3bbbdc8617a3787410a57f082604ebf"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ParityPrune.olean",
+      "bytes": 373216,
+      "sha256": "fe34e57cff63ef4694ece92103f2a96334d1e1588f2cb83cc8ad6279ba91a5fa"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ParityPrune.pid",
+      "bytes": 6,
+      "sha256": "c6a8141d4e14a09511c3a676f0ce4a139523cc4af9a310065c3c59e324486541"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/ParityPrune.receipt.json",
+      "bytes": 474,
+      "sha256": "f0e387fbc2cd1a8df836ff6c51d80b96c938268d8e5c74c2b281444becca6e21"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/PlainLengthPrune.log",
+      "bytes": 354,
+      "sha256": "d387057188d52fa61736b902c5d9f282f1d58f9838069be6d7d964979d39f2eb"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/PlainLengthPrune.olean",
+      "bytes": 180192,
+      "sha256": "bc46b6aae0aacd98db33d613b33ee807660407a9d7d68e12b88d6b0abd3bf049"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/PlainLengthPrune.receipt.json",
+      "bytes": 480,
+      "sha256": "9b2abe892709d7f6e63e8b71ac7955031ff2c00ef2f254a2327af2ca69bea188"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralAudit.log",
+      "bytes": 1557,
+      "sha256": "87ab1f1ff09eff6ce3cb7ad013cfc28d3d8e932470e7ad29be56187a9a823cd0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralAudit.olean",
+      "bytes": 1408,
+      "sha256": "8c568a5a7df76caf04eb81f2de0dcf4241be8f2d192615093b1201376398f016"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralAudit.receipt.json",
+      "bytes": 494,
+      "sha256": "023148f8e6cb5f4c2324486f0f69f8d8c900cc2c153d705e5f98877c30552338"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralTheory.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralTheory.olean",
+      "bytes": 7422120,
+      "sha256": "70b073c8b38610ef1edfeb942c1e72e6364ee6537410a2f9a62d9c35517f755e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/R8ArcPruneLiteralTheory.receipt.json",
+      "bytes": 487,
+      "sha256": "205740f42a57cb28f91a22572f1f3494786cac92f84080815f35646a6718c55f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcBench.log",
+      "bytes": 199,
+      "sha256": "6f3017e95f323f105cd85f3fb81e0da05cff545f772c50cb7d471205a91dd131"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcBench.olean",
+      "bytes": 144968,
+      "sha256": "c1938e431c2490ac9747dda2c18391ba64e8e821ea3a984786923bbce4b8d0ca"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcBench.receipt.json",
+      "bytes": 385,
+      "sha256": "0b0c2503cf3e40abc4fc200a32af4f6c7affac6efdc830a5e4045e2ce5a07008"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcMaskBench.log",
+      "bytes": 2032,
+      "sha256": "c5ccff3fa7116c1367bf74992840b125c75e4ea79dcb2fe5970a0f271ee4deff"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcMaskBench.pid",
+      "bytes": 6,
+      "sha256": "ef7f0833e8063515b249365c579b232d129b5797932f9fcf61c3a1ef80381a7b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ArcMaskBench.receipt.json",
+      "bytes": 418,
+      "sha256": "6f341b052b836e5636d58a41b71a98039a0621b036144c9735ec36ea9c977070"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0DirectNormalizedPruneBench.cancelled.json",
+      "bytes": 373,
+      "sha256": "9d01b516f6333078979816b9853941e64a155e63cb642ba29b2ff1cc7d0c114f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0DirectNormalizedPruneBench.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCompatibleBench.log",
+      "bytes": 223,
+      "sha256": "1ff3773a248230ffce965f2028ca9994807be8e9591c3a6fc89b4c8c6a2018aa"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCompatibleBench.olean",
+      "bytes": 24616,
+      "sha256": "cb11b88901a6ba191389610df4ca9b41fc7cf9293c5376fcbefe3583d29f9ad9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCompatibleBench.pid",
+      "bytes": 6,
+      "sha256": "fe24e3426240b29e465651c810a04d6649a474eb037896a8bd65d91c6e23f8d3"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCompatibleBench.receipt.json",
+      "bytes": 487,
+      "sha256": "ea3448412e4f9e78d4be81b32bcf8bb06e3a5de071e1c5f065f5a56715690f2b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCoordinatesBench.log",
+      "bytes": 225,
+      "sha256": "cd578910d4007e160fb822d55da208b95b572211c834f1f7c87c03a44a305f48"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCoordinatesBench.olean",
+      "bytes": 24632,
+      "sha256": "ad1562c5c166ba841abcc295d881959142b25e5b560275c7eaf63ec841c936c9"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCoordinatesBench.pid",
+      "bytes": 6,
+      "sha256": "b63cc6a5f710ef12858fc94e7737b887c3d5948ca8340c6eddecc8a91e92ed4f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCoordinatesBench.receipt.json",
+      "bytes": 487,
+      "sha256": "6c8d022f62cb66f6cc80806cb1ca2f11ca78961d8fdc221c69879c6917fd9214"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCycleBench.log",
+      "bytes": 213,
+      "sha256": "ca025f7d3bbb78bf1363db62c35132623af22d8fd34ca7753559053a9bcff8dd"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCycleBench.olean",
+      "bytes": 205008,
+      "sha256": "9124a2de140b7bfcdbfbf801cbf3fbaf703269b8094718253728fa061edb86c2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0FastCycleBench.receipt.json",
+      "bytes": 484,
+      "sha256": "3f66549c970de631cfe2ed6f82263166505d201b9c6c182cb6fccbed664f4e84"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ForcedCoordinatesBench.log",
+      "bytes": 229,
+      "sha256": "51904b07906401f1ff7917ccdb00440d485c37558727c78461d70d7052bce84c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ForcedCoordinatesBench.olean",
+      "bytes": 24648,
+      "sha256": "58c8b436b1e4e927688b8f66018514bdd672b89caaf4d1791fbb64dff030b74c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ForcedCoordinatesBench.pid",
+      "bytes": 6,
+      "sha256": "c82761ef9957ba6300215b6b126512853eef41b487658ccd71ddeb843a2864e8"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ForcedCoordinatesBench.receipt.json",
+      "bytes": 490,
+      "sha256": "bda5e1ca742bb31d1dc790506ef5cc331a709ad4e56a23f0e0a953bd5acf7e31"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0LiteralArcBench.log",
+      "bytes": 215,
+      "sha256": "763b598b084298fabf09df19b26fc59fdfcb29ad1373a6a4443899e10dc8ef1a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0LiteralArcBench.olean",
+      "bytes": 144992,
+      "sha256": "35cdfd905d1f1feee1ea1f1a45528353760fbe278c07929b55ba1743e140c655"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0LiteralArcBench.receipt.json",
+      "bytes": 484,
+      "sha256": "257de0e5d4f51a65ee9eaf432c08a940a7be964d6d35a8ed91ccaa036965ce6a"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0MatrixPrototypeBench.log",
+      "bytes": 111,
+      "sha256": "08c71e2b611d1f2e2336f0e92f31eac50c1a0dec74f7b9bcc580ab2272de64f6"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0MatrixPrototypeBench.olean",
+      "bytes": 12136,
+      "sha256": "83d53245a3d650ca6ca002022381c7d2919713c2d23476e18ab8732d557030b4"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0MatrixPrototypeBench.pid",
+      "bytes": 6,
+      "sha256": "fd5d44caa2225f4ae85aa2bc95fa02031e5f5dc3e2534e9f4e9a1f660ca051ee"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0MatrixPrototypeBench.receipt.json",
+      "bytes": 488,
+      "sha256": "e638bf9d731c7b7002b25d38d059bb465c9f6bd105bca5dbd019636e1dc01dc7"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NoDoublePruneBench.log",
+      "bytes": 223,
+      "sha256": "3c4880aade01f8b06acd6c059d9878a640d24061e4bfdce820e57d596b5303bd"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NoDoublePruneBench.olean",
+      "bytes": 24616,
+      "sha256": "795e46e53031491ae76f94d298ed212fb3683ca5502487946da986edfea29c88"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NoDoublePruneBench.pid",
+      "bytes": 6,
+      "sha256": "ab0e2c6690079a51c0651a0083c2f63adf3a9f218b781b43ff26c5dc779389ca"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NoDoublePruneBench.receipt.json",
+      "bytes": 487,
+      "sha256": "8eda2d707a05ba8c0e1f4ec72d9051a57887f81e18031163107ff4f320c4a719"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedAcceptedBench.log",
+      "bytes": 231,
+      "sha256": "9a69f631d9957a4c044df9df256598427b305ce506c6a1abbc4824da2603d20c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedAcceptedBench.olean",
+      "bytes": 26176,
+      "sha256": "2f502bd6b55f5c58ad31d139decc2a49f6a97fea43a3ecc4e4aa6b84d6fb821c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedAcceptedBench.pid",
+      "bytes": 6,
+      "sha256": "0adf59d86dea4ed2a05e1708fd8cc35402ffacaf6d3d3d4f424e41f9dbb7b73c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedAcceptedBench.receipt.json",
+      "bytes": 492,
+      "sha256": "eeba42ac9f887e30d920f512d1f4ad9cdec421fa954d8a31f83d35d7194917c1"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedPruneBench.log",
+      "bytes": 1259,
+      "sha256": "3baa63fa158242d5b564397ac871cf4a9c7e73e54124e83925359c51cb0b382c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedPruneBench.receipt.json",
+      "bytes": 437,
+      "sha256": "8ff860f593d189bbd5641f73e3e510e4d5bb7149d49028702daf5d3dfe11a898"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0OldBench.log",
+      "bytes": 199,
+      "sha256": "e65ffb87c440401c13c96972384e649f2a5af509c38aee6839f750de1ee3ce59"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0OldBench.olean",
+      "bytes": 145416,
+      "sha256": "6d80825b13ea4e1a0bfdbe04a569950ef162187484c8d46f35419ef9282504e2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0OldBench.receipt.json",
+      "bytes": 476,
+      "sha256": "0e0bbcc8b2e56222ba5f8fc518a5a432cbdbe4adf77953dc7ca44b34a0200b49"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ParityBench.log",
+      "bytes": 104,
+      "sha256": "3596bfc8d2f67e6b1d9bb81ac4d7cb7a89af456e7e6b816ffc9c2cd262cfd00e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ParityBench.olean",
+      "bytes": 25144,
+      "sha256": "c2f605439e3cb54de7638651c4cc4b25342f4c58ad33361144d141ea2df87292"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ParityBench.pid",
+      "bytes": 6,
+      "sha256": "57b0b6e9d92fd4bc08b7815550a1976f95e51560eb66843c409a7deceb728559"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0ParityBench.receipt.json",
+      "bytes": 477,
+      "sha256": "5adb011beefdac859db3816fc33e0f4b55defb2752d0c9f52e2cf4e3808b0b3d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0PlainLengthBench.log",
+      "bytes": 217,
+      "sha256": "289a2a4c259bf64579b88a9e0b0f27985dbc37e3d17e30fb6f5dbfbacc394d4e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0PlainLengthBench.olean",
+      "bytes": 145016,
+      "sha256": "fd7d74a4487a07f9be75bf6eafd83f215aa4980bd23081e12fd616d05861471c"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0PlainLengthBench.receipt.json",
+      "bytes": 486,
+      "sha256": "03099fdd6eb422ecc86feebc75e606dc3305cf612a7d6d7b018db3939f8ad576"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0SetCompatibleBench.log",
+      "bytes": 221,
+      "sha256": "2f93dffcac74de22bd21339c846d0c6abc8981b34531dd3e6f7e789e2b72df90"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0SetCompatibleBench.olean",
+      "bytes": 24624,
+      "sha256": "b4a27fe2dfa259eff7d7e0744598429eb33c2fad29551f94c5106a9253b7696e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0SetCompatibleBench.pid",
+      "bytes": 6,
+      "sha256": "dd7136b33921fe6d3752859ff43a722a2f43982e2a99b77843d137c35166ba8b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/Raw0SetCompatibleBench.receipt.json",
+      "bytes": 487,
+      "sha256": "bf536f7b15c670051aa5507e1e3e154829b92ad1521e4da9bfe5090ac8784ee2"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/SupportBitsCompatible.log",
+      "bytes": 306,
+      "sha256": "6605b90d84fa91ca72645b3ee95b6377de693deadeef6654c5ae6da602b5c046"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/SupportBitsCompatible.olean",
+      "bytes": 371200,
+      "sha256": "8fa2d441638978edaa1843d320d9a4750086c358853bd4477fef63d55a4ccf2d"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/SupportBitsCompatible.pid",
+      "bytes": 6,
+      "sha256": "ea02d8e4080b0bd5c69d4d1bd710d2aa3efc5f2437613f9de849d94dbe48724f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/SupportBitsCompatible.receipt.json",
+      "bytes": 484,
+      "sha256": "3b0c1dd0c48a1f2096bb78de2e0549d61382ec021ccb2584ebbc26e8b265284f"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/WitnessCache.log",
+      "bytes": 231,
+      "sha256": "b6078c6885a2f3a24ee8487f685e74315d9324fc1fae11e6f341192c414af075"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/WitnessCache.olean",
+      "bytes": 95360,
+      "sha256": "466da39d3ea89bf115b3c4ad30e57328b8433e3adedf8787bf71f8b3411fc488"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build/WitnessCache.receipt.json",
+      "bytes": 475,
+      "sha256": "353e6e06ce0f45229a8d68e4f4409dddbebbb009663d3553f50ab65efb5320b0"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/build_pruned_core.py",
+      "bytes": 2173,
+      "sha256": "07ae174a1b352e188d72e95e096701a17fab7c54d4f281a91d2620d306b1073e"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/compile.py",
+      "bytes": 2452,
+      "sha256": "c46266b1c609465d4b1b15b86c53a157ca266eafea055ef96ae98c55eb79c696"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/generate_coordinate_cache.py",
+      "bytes": 4772,
+      "sha256": "554f12bfab4aac02cf6a049877be7a9fdce76bd181fff5d356dfd04edafb68fd"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/generate_literal_arc.py",
+      "bytes": 2194,
+      "sha256": "bd4e0133e829053f030450500a4beb1b1b05311a081009c536da082173abc0ce"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/preflight_candidate_parity.py",
+      "bytes": 5314,
+      "sha256": "f60bc308e60a248cb31e96a280fc89305ecb0ecc95a59359ca80c5d1dd087dc7"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/preflight_parity.py",
+      "bytes": 4803,
+      "sha256": "69e4b2b72fe646c1e8d8203793dcef94959683877ef41178867f089a383b9850"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/profile_arcs.py",
+      "bytes": 3837,
+      "sha256": "a87b5b1ab0b295a3a1c5b34db16b2591f477ab0d7a9d9878912cb8985220cf4b"
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/templates/FullTurnCheckedStages.lean",
+      "bytes": 4028,
+      "sha256": "3aedc08fa90584de646d6cc86b46e9c626aa2557301b47b8ff5ca21d218dbc15"
+    }
+  ]
+}

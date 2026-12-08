@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnRefinementTree",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.978278541995678,
+  "source_sha256": "b8c6ee52d9372011ec2b4b8fe46298541dfcc474b8d9247e6fd5d80030efa390",
+  "dependency_output_sha256": [
+    "e878d59847fc1a59ec4d4c06f94a61c64de4cda933486a6d29614f55b1212c38"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "30ad54d4d635116c60579f645ef57db0b914087275259bceddbcf093ea0cff8f"
+}

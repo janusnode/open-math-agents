@@ -1,0 +1,13 @@
+{
+  "module": "FullTurnEnumeration",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.266520457982551,
+  "source_sha256": "53110264ca3aeeff9fae12350a76cd36247297ce7401554759cce57cb2a64dee",
+  "dependency_output_sha256": [
+    "c2280a7665c67568d6dd72a0e9f6eb57221f8564dd7ab73fccf14f158593da6f",
+    "acbbc2c372b45c6329ec38476ade762f8a156d2e8d0acf755dd5f176cd57c871"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "33b74a1b7fa3da75b19dd5485ac23ee458f551bad785621e6cb61a6ba4ee4a21"
+}

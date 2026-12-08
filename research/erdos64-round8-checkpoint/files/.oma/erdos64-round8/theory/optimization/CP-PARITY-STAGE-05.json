@@ -1,0 +1,52 @@
+{
+  "stage": 5,
+  "anchor": 0,
+  "n": 26,
+  "anchor_row_all_some": true,
+  "anchor_row_max": 6,
+  "bfs_max": 6,
+  "rank_row_matches_bfs": true,
+  "old_stats": {
+    "nodes": 24,
+    "leaves": 6,
+    "candidate_slots": 5478,
+    "compatible": 23,
+    "length_rejects": 0,
+    "degree_rejects": 0
+  },
+  "new_stats": {
+    "nodes": 24,
+    "leaves": 6,
+    "candidate_slots": 5478,
+    "compatible": 23,
+    "parity_rejects": 0,
+    "length_rejects": 0,
+    "candidate_parity_rejects": 2592,
+    "compatibility_checks": 2886
+  },
+  "remaining_tags": {
+    "C": 3,
+    "N": 2,
+    "T": 1
+  },
+  "removed_tags": {},
+  "selected_old_leaf_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ordered_keys": [
+    "B0K.........",
+    "B0KJ........",
+    "B0KJIHGF....",
+    "B0K........A",
+    "B0KJ.......A",
+    "B0KJIHGF...A"
+  ],
+  "seconds": 0.0030599579913541675,
+  "rank_source_sha256": "b1e07728d5ec769f4911ab0b4c5026eef72e48ddb1b2b736d19cad1ea065ac59",
+  "old_stream_metadata_sha256": "e3957f99c43cda15e963b4b48aaa63c3202f9157a8fa2466c0d07f69f4f1e72e"
+}

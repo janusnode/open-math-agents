@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnLengthPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.643417250015773,
+  "source_sha256": "59050915853bf648858afdc855443e6d19f2322331c8092702183401b4b6988f",
+  "dependency_output_sha256": [
+    "d1bd24d7986a9e94e1150c70f4e83eb380bcdf1cdf1effdf92d983e21989f839"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "686b0145d42e8c8a2bf04752d5ab10891bf3e9683cef7fe3dc6089349a15ccd2"
+}

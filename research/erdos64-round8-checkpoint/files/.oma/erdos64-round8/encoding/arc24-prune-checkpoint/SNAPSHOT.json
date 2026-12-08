@@ -1,0 +1,38 @@
+[
+  {
+    "original": ".oma/erdos64-round8/theory/optimization/ArcPrune.lean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/ArcPrune.lean",
+    "bytes": 6856,
+    "sha256": "b7eb20cde67f28f9ef5415b36cf90103fc221471c798d8f3bf31b78148ba7ab6"
+  },
+  {
+    "original": ".oma/erdos64-round8/theory/optimization/build/ArcPrune.olean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/ArcPrune.olean",
+    "bytes": 303864,
+    "sha256": "c503878628bac0c1bfb310a86b8e59345fbfc897db018b44a35ccbe610d45182"
+  },
+  {
+    "original": ".oma/erdos64-round8/packed/RankInputs18.lean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/RankInputs18.lean",
+    "bytes": 3124,
+    "sha256": "722d232cb83733bb1fed3aa5e4ecf9519246a69b7e11623ce4eb8b1e04b1bd83"
+  },
+  {
+    "original": ".oma/erdos64-round8/packed/build/RankInputs18.olean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/RankInputs18.olean",
+    "bytes": 113624,
+    "sha256": "7df4817730572e38a3aa0eb0d1d5f90b4a6dfffc749e89e3cc05f33f0bc4a734"
+  },
+  {
+    "original": ".oma/erdos64-round8/packed/PooledSixCore.lean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/PooledSixCore.lean",
+    "bytes": 3803,
+    "sha256": "936b7379fa186f9de971ea58f514d5121b5b84489edd5ba10deab090ae5beee0"
+  },
+  {
+    "original": ".oma/erdos64-round8/packed/build/PooledSixCore.olean",
+    "snapshot": ".oma/erdos64-round8/encoding/arc24-prune-checkpoint/PooledSixCore.olean",
+    "bytes": 147600,
+    "sha256": "be7d5952b6884971d00fd6d1e5dca1d86c7c7ab4a7eda290e1402176d2664e0f"
+  }
+]

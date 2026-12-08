@@ -1,0 +1,23 @@
+{
+  "module": "PackedHybridCandidateRunCore",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.492312040994875,
+  "limit": 90,
+  "source_sha256": "ddaf2fb11b7ec022d96ec50b17a6f2d0df8ea9cdf12cc0da389e6420ca5b881d",
+  "log_sha256": "679ed099ee6e3199a954a288c231e8227487f939a5f2d1a0357b69123c49bae9",
+  "olean_sha256": "d48575a4830eda40cbe041b2e3bbe822de44556cd859541e4ea773e5da5d6270",
+  "command": [
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-DwarningAsError=true",
+    "-R",
+    "$REPO/.oma/erdos64-round8/final-integration",
+    "-o",
+    "$REPO/.oma/erdos64-round8/final-integration/build/PackedHybridCandidateRunCore.olean",
+    "$REPO/.oma/erdos64-round8/final-integration/PackedHybridCandidateRunCore.lean"
+  ],
+  "cwd": "$REPO/.oma/formal-conjectures",
+  "LEAN_PATH": "$REPO/.oma/erdos64-round8/final-integration/build:$REPO/.oma/erdos64-round8/packed/build:$REPO/.oma/erdos64-round8/theory/optimization/build:$REPO/.oma/erdos64-round7/encoding/build:$REPO/.oma/erdos64-round7/timeout/build:$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/build:$REPO/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/build/lib/lean:$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "output": "'FullTurnCertificate.supportPlan_supportAfter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.refinementEvidence_of_foldEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.refinementEvidence_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.PatternContext.evidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.PatternContext.step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.PatternContext.runEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "peak_rss_bytes": 5880758272
+}

@@ -1,0 +1,218 @@
+{
+  "status": "V5 immutable source binding; generated ground facts require individual strict receipts. This is not an all-five checked claim.",
+  "source_files": [
+    {
+      "path": ".oma/erdos64-round8/encoding/PackedSixHybrid.lean",
+      "bytes": 6138,
+      "sha256": "9390b24158b86900c7d833d236ae61295f6023f2ee94fb7845eaa7e127946b12",
+      "imports": [
+        "PooledSixCore",
+        "FullTurnHybridRefinement"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/Raw14SixWhole.lean",
+      "bytes": 24265,
+      "sha256": "4872326722f07934ac9a5a6ecf86d80ffee40ed35d906b44e379316d0e93a811",
+      "imports": [
+        "Raw14FastInputs",
+        "Raw14CompactLengthInputs",
+        "PackedSixHybrid"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/Raw18SixWhole.lean",
+      "bytes": 21553,
+      "sha256": "c56e80e14e49d2118169681f7de45ab7bcf7d8e5cfd8fbb24890d1e6919122e8",
+      "imports": [
+        "Raw18FastInputs",
+        "Raw18CompactLengthInputs",
+        "PackedSixHybrid"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/Raw19SixWhole.lean",
+      "bytes": 38340,
+      "sha256": "dfe3a4b79b04e863368d489f1e6987fc151b6d5e85eb02974cc980134dde01ea",
+      "imports": [
+        "Raw19FastInputs",
+        "Raw19CompactLengthInputs",
+        "PackedSixHybrid"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/Raw20SixWhole.lean",
+      "bytes": 60515,
+      "sha256": "649942c678dda7aea21fa9f5f752c19552f21df322912122bdcf9a9b2ef5a033",
+      "imports": [
+        "Raw20FastInputs",
+        "Raw20CompactLengthInputs",
+        "PackedSixHybrid"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/Raw21SixWhole.lean",
+      "bytes": 125385,
+      "sha256": "69f35bf56efae192b293747d16b5be24b568adf47869a8f1a7e080660d5ab315",
+      "imports": [
+        "Raw21FastInputs",
+        "Raw21CompactLengthInputs",
+        "PackedSixHybrid"
+      ],
+      "double_quote_count": 0,
+      "single_quote_count": 0,
+      "forbidden_source_tokens": []
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/generate_six_pattern.py",
+      "bytes": 7688,
+      "sha256": "dfcee8e14f76b7c842bf3048543d12829847670f0910efe00985b9b92ca2d37c",
+      "imports": [
+        "os"
+      ],
+      "double_quote_count": null,
+      "single_quote_count": null,
+      "forbidden_source_tokens": null
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/generate_arc_pattern.py",
+      "bytes": 1853,
+      "sha256": "645293bed2ca2227f1acca6ccc4903c697788c3c1b5eac176f0ca5564245ce2d",
+      "imports": [
+        "hashlib,json,re,sys"
+      ],
+      "double_quote_count": null,
+      "single_quote_count": null,
+      "forbidden_source_tokens": null
+    },
+    {
+      "path": ".oma/erdos64-round8/encoding/compile.py",
+      "bytes": 2195,
+      "sha256": "6ac08203f7148695cbac789bc0163cf6474e1fd7a45c0473d8489b845f2b1a92",
+      "imports": [
+        "hashlib,json,os,resource,subprocess,sys,time"
+      ],
+      "double_quote_count": null,
+      "single_quote_count": null,
+      "forbidden_source_tokens": null
+    }
+  ],
+  "stages": [
+    {
+      "stage": 14,
+      "original_nodes": 1582,
+      "retained_prefix_nodes": 7,
+      "boundary_jobs": 149,
+      "check_groups": 13,
+      "leaves": 790,
+      "pool_entries": 195,
+      "IDbits": 8,
+      "group_leaf_limit": 96,
+      "max_group_leaves": 96,
+      "pool_literal_bytes": 6467,
+      "job_entry_literal_bytes": 2436,
+      "whole_bytes": 24265,
+      "whole_sha256": "4872326722f07934ac9a5a6ecf86d80ffee40ed35d906b44e379316d0e93a811",
+      "tree_source_sha256": "aeda257b19bec261dffe0b4826e0266b0a5725ba711b09928de98844defc45a5"
+    },
+    {
+      "stage": 18,
+      "original_nodes": 774,
+      "retained_prefix_nodes": 9,
+      "boundary_jobs": 96,
+      "check_groups": 10,
+      "leaves": 468,
+      "pool_entries": 84,
+      "IDbits": 7,
+      "group_leaf_limit": 96,
+      "max_group_leaves": 95,
+      "pool_literal_bytes": 2899,
+      "job_entry_literal_bytes": 1342,
+      "whole_bytes": 21553,
+      "whole_sha256": "c56e80e14e49d2118169681f7de45ab7bcf7d8e5cfd8fbb24890d1e6919122e8",
+      "tree_source_sha256": "75ca891e88892cf5289f5240142f78ec2bb27ef01c3d92f7824959ef51766a14"
+    },
+    {
+      "stage": 19,
+      "original_nodes": 5358,
+      "retained_prefix_nodes": 7,
+      "boundary_jobs": 280,
+      "check_groups": 31,
+      "leaves": 2427,
+      "pool_entries": 367,
+      "IDbits": 9,
+      "group_leaf_limit": 96,
+      "max_group_leaves": 96,
+      "pool_literal_bytes": 10694,
+      "job_entry_literal_bytes": 6830,
+      "whole_bytes": 38340,
+      "whole_sha256": "dfe3a4b79b04e863368d489f1e6987fc151b6d5e85eb02974cc980134dde01ea",
+      "tree_source_sha256": "9bb475343bfb44f555729b5a2fe2e803ac280c26f0095ed6fa3396257e9323eb"
+    },
+    {
+      "stage": 20,
+      "original_nodes": 4783,
+      "retained_prefix_nodes": 37,
+      "boundary_jobs": 793,
+      "check_groups": 40,
+      "leaves": 2427,
+      "pool_entries": 337,
+      "IDbits": 9,
+      "group_leaf_limit": 96,
+      "max_group_leaves": 96,
+      "pool_literal_bytes": 10049,
+      "job_entry_literal_bytes": 9659,
+      "whole_bytes": 60515,
+      "whole_sha256": "649942c678dda7aea21fa9f5f752c19552f21df322912122bdcf9a9b2ef5a033",
+      "tree_source_sha256": "1e8d8b9252908a3428d8f4f00f3ac7667f3042f35d88bfd967eba1e9d4dc11d3"
+    },
+    {
+      "stage": 21,
+      "original_nodes": 6606,
+      "retained_prefix_nodes": 90,
+      "boundary_jobs": 767,
+      "check_groups": 80,
+      "leaves": 4966,
+      "pool_entries": 845,
+      "IDbits": 10,
+      "group_leaf_limit": 96,
+      "max_group_leaves": 96,
+      "pool_literal_bytes": 26115,
+      "job_entry_literal_bytes": 16482,
+      "whole_bytes": 125385,
+      "whole_sha256": "69f35bf56efae192b293747d16b5be24b568adf47869a8f1a7e080660d5ab315",
+      "tree_source_sha256": "8343db377985eafc04a7bb2b5ad8fd9d1e20f2b9bd848600adc2017d1114588d"
+    }
+  ],
+  "pool_core": {
+    "path": ".oma/erdos64-round8/packed/PooledSixCore.lean",
+    "bytes": 3803,
+    "sha256": "936b7379fa186f9de971ea58f514d5121b5b84489edd5ba10deab090ae5beee0"
+  },
+  "pins": {
+    "lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "job_layout": {
+    "bits_0_to_9": "overlap pattern index, zero means none; other indices decode t,s,flip,k modulo finite bounds",
+    "bits_10_to_15": "number of witness IDs, maximum 48 in this data",
+    "bits_16_up": "little-endian witness IDs using per-stage IDbits"
+  },
+  "soundness": "Every mapped child assignment and exact child order is independently checked by checkRefinementChildren. Every suffix independently checks exhaustive foldEnumeration with sixFoldLeaf against actual extension edges. Partial none remains unknown. SupportPlanValid and Fits are unchanged."
+}

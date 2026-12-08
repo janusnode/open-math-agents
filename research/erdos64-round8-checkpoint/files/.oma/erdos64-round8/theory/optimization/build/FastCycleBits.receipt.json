@@ -1,0 +1,13 @@
+{
+  "module": "FastCycleBits",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.533174499985762,
+  "peak_rss_bytes": 5871665152,
+  "user_seconds": 3.010925,
+  "system_seconds": 4.504304,
+  "source_bytes": 4135,
+  "source_sha256": "9943ad65f9a1f555931d596fa96b49ae3bce749ffb7c7a03ab6966f596808c27",
+  "log_sha256": "6895e8cf2cacb0c33c5fd610a9f5504504b71934145f07e1d6c1fc5cfcb15cbe",
+  "output_sha256": "b678238f70c5d55051e9d1691096351ab002ae5550be1c1e40be25da405911a9"
+}

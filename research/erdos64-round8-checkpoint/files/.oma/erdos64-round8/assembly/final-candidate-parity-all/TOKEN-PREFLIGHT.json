@@ -1,0 +1,17 @@
+{
+  "status": "passed frozen-client source token preflight",
+  "ok": true,
+  "source": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/H2.lean",
+  "source_bytes": 479496,
+  "source_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+  "linter": "$REPO/.oma/erdos64-round7/client-snapshot/tools/lint.py",
+  "linter_sha256": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f",
+  "banned_regex_count": 49,
+  "required_import": "OMAReductions.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2",
+  "imports": [
+    "import OMAReductions.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2",
+    "import Mathlib"
+  ],
+  "errors": [],
+  "scope": "Source token, option, attribute, size, UTF-8 and import preflight only; no exact-target or kernel/axiom verdict."
+}

@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnNatAdapter",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.64759862498613,
+  "source_sha256": "8d0101f4f1a85b427486f9c9da6f43adf44a47d4541b1807ba0a0cf13f30fa16",
+  "dependency_output_sha256": [
+    "152b950cc7ea2d523f4fbc31db5033011510484c5fbee8cd70f021a7e6a0b99b"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "adc5c912d2a5f09c646e36f8bf522c817695cdc04fadfdda5b1b7bdc6083f199"
+}

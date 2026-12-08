@@ -1,0 +1,23 @@
+{
+  "module": "RankInputs9",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 11.07101945800241,
+  "limit": 240,
+  "source_sha256": "5c19641a0b1eaa09acf20b26bf21aee8620422c9d5cb995c6d9f183066e8f789",
+  "log_sha256": "8e6557e9db43d98a124cc44b7f4986b4061b2abcf04991c693a55db71fd4b2e8",
+  "olean_sha256": "caece717db94e8e01f6b3522c443a13f685217479d24193b999ecd9ef0c518a2",
+  "command": [
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-DwarningAsError=true",
+    "-R",
+    "$REPO/.oma/erdos64-round8/packed",
+    "-o",
+    "$REPO/.oma/erdos64-round8/packed/build/RankInputs9.olean",
+    "$REPO/.oma/erdos64-round8/packed/RankInputs9.lean"
+  ],
+  "cwd": "$REPO/.oma/formal-conjectures",
+  "LEAN_PATH": "$REPO/.oma/erdos64-round8/packed/build:$REPO/.oma/erdos64-round7/encoding/build:$REPO/.oma/erdos64-round7/timeout/build:$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/build:$REPO/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/build/lib/lean:$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "output": "'FullTurnCertificate.raw9_ranks_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "peak_rss_bytes": 6541246464
+}

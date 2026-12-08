@@ -1,0 +1,13 @@
+{
+  "module": "Raw0NoDoublePruneBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 18.406249250052497,
+  "peak_rss_bytes": 7902183424,
+  "user_seconds": 13.344705,
+  "system_seconds": 4.212813,
+  "source_bytes": 1408,
+  "source_sha256": "1acdc3378f07e608f4007901106dde71015fa19b5437a3771b7f8153d4f84abf",
+  "log_sha256": "3c4880aade01f8b06acd6c059d9878a640d24061e4bfdce820e57d596b5303bd",
+  "output_sha256": "795e46e53031491ae76f94d298ed212fb3683ca5502487946da986edfea29c88"
+}

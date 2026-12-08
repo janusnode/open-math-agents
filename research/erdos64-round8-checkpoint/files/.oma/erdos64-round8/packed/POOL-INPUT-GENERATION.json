@@ -1,0 +1,160 @@
+{
+  "status": "generated, not checked",
+  "stages": [
+    {
+      "stage": 0,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage0.lean",
+      "input_sha256": "c8fa0dd89d1c33f244c542a37e39426f2e436d6ef9ba86e882679106f388d382",
+      "bytes": 1158,
+      "sha256": "7bd0a08532c4063e4d289af1902e3172706bdfdf382afa4b52db01048370a95c"
+    },
+    {
+      "stage": 1,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage1.lean",
+      "input_sha256": "e29b740f3b291f8eee0840c5e4f9c36b8febb3453f1bbd55913abea2a4a3e09b",
+      "bytes": 1057,
+      "sha256": "6809f4bf795d22a87c7c940787891c97484d11bbbba30aeb26259d8d0c9df5c1"
+    },
+    {
+      "stage": 2,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage2.lean",
+      "input_sha256": "785166ac23cfa941d6e235bdd346ce27aa29c19183a17e0a87b7d1abe3d0c1f2",
+      "bytes": 1151,
+      "sha256": "2fc0dd8983967c30fed22260703099d126b818e83a2f3249b41e7abb62cd6a26"
+    },
+    {
+      "stage": 3,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage3.lean",
+      "input_sha256": "7902e5ab0b0bbe2e1d98d694b9bd192f775b82ac4bbe49071440da371b3ac437",
+      "bytes": 1214,
+      "sha256": "63a3b026cd0131ab86c8c503d2c74e9f512a3e396b99d47ca174a5027e1416d2"
+    },
+    {
+      "stage": 4,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage4.lean",
+      "input_sha256": "c197f62b980e8ea3beb9385187dd7bbb2f8c406af063bc1dbc19ea5ccf65baf0",
+      "bytes": 713,
+      "sha256": "0acc4ad15920f4795ee62c3785cf5850538751b596181f1369d692d02d9e7a6f"
+    },
+    {
+      "stage": 5,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage5.lean",
+      "input_sha256": "91460cdb3866cff82de560156051491582b02aa9f9749f650c99844837493cfc",
+      "bytes": 603,
+      "sha256": "461fa107c76558674db8398a210e9bb5230e853d3cca54cf04e8a57d1a195e72"
+    },
+    {
+      "stage": 6,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage6.lean",
+      "input_sha256": "6769c0bd7b3aa3a62b3b13cb6ea3047e451a7425de7fabc86e1e90d41b80b0e0",
+      "bytes": 713,
+      "sha256": "4077df56f8f92126a848358c392210295fb9d800bf501ec445a1f7084e3c22d3"
+    },
+    {
+      "stage": 7,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage7.lean",
+      "input_sha256": "55103c0e68bd6ec5bf0bad62c8d1a28c033ee002b6660ab79669ac0ce39d720e",
+      "bytes": 530,
+      "sha256": "06c65ba84477d9c3c69f5308e989c4f2b00551ea660271613c11dfbe55b20aa3"
+    },
+    {
+      "stage": 8,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage8.lean",
+      "input_sha256": "b98d8cacd63266854f99f6a5e0f627f155f753a54a2fd49e2f7295ebc02ab4c0",
+      "bytes": 2502,
+      "sha256": "a8280cc06ece057b4da89c0ac866be43f2e8d14376cbf4a8cfc959f318aeea74"
+    },
+    {
+      "stage": 9,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage9.lean",
+      "input_sha256": "3423806a6351453cb286830e8dbd8320e0299afc71b3997d3a3cae25869bb5c6",
+      "bytes": 2570,
+      "sha256": "ae4a58ced17b3bcdfd5a5028198f4dee7a9ac33580f8005c6b01ef1a37fbea0b"
+    },
+    {
+      "stage": 10,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage10.lean",
+      "input_sha256": "bedf51badbfb7b29b56905f524efc356acf16a5883754d9e5d1e5a8f7b45adac",
+      "bytes": 2425,
+      "sha256": "68b10f69838f6d48a422d9dea1a8c5c47405145a2117bd66b9274d18fb84d6f3"
+    },
+    {
+      "stage": 11,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage11.lean",
+      "input_sha256": "087df40a7234f9bd69f35b904d17f931e2e0b54eea88167109add641e2bebda3",
+      "bytes": 1823,
+      "sha256": "348a99d8d5632aad5c657db04ce9704f7cd44de181fdad794be64a9a20f8770f"
+    },
+    {
+      "stage": 12,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage12.lean",
+      "input_sha256": "2fa7bdd84f34d7680b00891c8dea1d4defdde9e58e4d73d86a8f6f4e4a2a3588",
+      "bytes": 1935,
+      "sha256": "071e1378b58eaed6dffcf6841e302c6715d165d618c658ce4d2d327eac5c2208"
+    },
+    {
+      "stage": 13,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage13.lean",
+      "input_sha256": "80e4e4b2935b5a81f3d82f232e04e8cd32055cc6326efeb50cc986f5ed0fbdbc",
+      "bytes": 1720,
+      "sha256": "f94fcff60972d59fc36c004eb9b3c468fb9a6969dbfd5ed86fbeb4d7340524be"
+    },
+    {
+      "stage": 14,
+      "input": "$REPO/.oma/erdos64-round8/encoding/Raw14Word24Whole.lean",
+      "input_sha256": "da48ead9c4ed4c137c396ec485d49e47c59af46cfc762f3d76d6228a9de00523",
+      "bytes": 6767,
+      "sha256": "ccaab1dc73815a2c3047ffcb242a356b00a89aff20fbeffa1920e89de44f435e"
+    },
+    {
+      "stage": 15,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage15.lean",
+      "input_sha256": "72ac8aefbfadf668501dc83be27a37a37ea9f8db26b6644284f69bb8b0b45f34",
+      "bytes": 5346,
+      "sha256": "86907697bb6e4127691ce5274890d425a8b40132b444584f7bcdd883d06a7f15"
+    },
+    {
+      "stage": 16,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage16.lean",
+      "input_sha256": "04e8805a2d1b690ce37da09efcf3663cdf10aa36daf416c67434604585aaaf3e",
+      "bytes": 5878,
+      "sha256": "58f1c8b3a9cdbe25b8ab6b76c206705c3365e2bd09aed6ff6f3336ec46db3182"
+    },
+    {
+      "stage": 17,
+      "input": "$REPO/.oma/erdos64-round8/packed/CachedStage17.lean",
+      "input_sha256": "c701af78448625cb3e6f34d8f8a1f24db086f51941b71c5521a618ab1a08d25e",
+      "bytes": 4415,
+      "sha256": "1e6d4946241247ba6fd0cfc901735db2c665afae7eee4cbc228d2eaa56e4dfad"
+    },
+    {
+      "stage": 18,
+      "input": "$REPO/.oma/erdos64-round8/encoding/Raw18Word24Whole.lean",
+      "input_sha256": "3fe459a0894c99140609501652c9e93b073797297942900819eff0f67823ec54",
+      "bytes": 3199,
+      "sha256": "f2feac05d0f4f1ef7cca046b63411cfaa9c1e3befbaca6db8fa437375512de0d"
+    },
+    {
+      "stage": 19,
+      "input": "$REPO/.oma/erdos64-round8/encoding/Raw19Word24Whole.lean",
+      "input_sha256": "9568c71fde0b96acbff3ee506d6d539afc363e6245d94e36be22f7511b43a7bf",
+      "bytes": 10994,
+      "sha256": "c36993440acbbc532889a2cb792c845ce16b64b6094ea29bc3159862485820cc"
+    },
+    {
+      "stage": 20,
+      "input": "$REPO/.oma/erdos64-round8/encoding/Raw20Word24Whole.lean",
+      "input_sha256": "ab1ab73b69a50fbaf09d78c562a0a982d2241c7370d03f12c79a5a8b9093a82c",
+      "bytes": 10349,
+      "sha256": "c0bfcc3765eee9b0ef03f876a6259d4b1b0c3e2eec0990af1d07127d4c0317b4"
+    },
+    {
+      "stage": 21,
+      "input": "$REPO/.oma/erdos64-round8/encoding/Raw21Word24Whole.lean",
+      "input_sha256": "ba8a62551101f6158f4f781a1352daf6bbbc9382f67af84c513dab42c0083657",
+      "bytes": 26415,
+      "sha256": "76d8df59d0d84a2d78ba2bede513ca0d66ac10c5e4021ea1010d972108b3522d"
+    }
+  ],
+  "total_bytes": 93477
+}

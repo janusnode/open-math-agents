@@ -1,0 +1,14 @@
+{
+  "module": "FullTurnRawPatchBridge",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.404384875029791,
+  "source_sha256": "88e7d186855af4a8cf167262fc04f6b92691658950fbeba4aaec7e25a365f0e3",
+  "dependency_output_sha256": [
+    "c774bd2c3f7e238fa9cd6b8c7b6cd23573c1cfa6151c8da606417acbb1110a67",
+    "5fb285146270d89ce242df3e278c3f093074e6d9444c0460d664d31454bb3013",
+    "33b74a1b7fa3da75b19dd5485ac23ee458f551bad785621e6cb61a6ba4ee4a21"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "3b5ae2556aeb9ecabda8d855e6771b6ccc9a5e5715c9733d823a2b293afb2678"
+}

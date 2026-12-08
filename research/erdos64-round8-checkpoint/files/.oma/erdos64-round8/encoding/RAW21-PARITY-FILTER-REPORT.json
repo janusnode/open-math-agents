@@ -1,0 +1,18 @@
+{
+  "stage": 21,
+  "status": "UNTRUSTED data; all leaf indices/keys exactly match independent parity preflight",
+  "old_nodes": 6606,
+  "new_nodes": 4124,
+  "old_leaves": 4966,
+  "new_leaves": 2820,
+  "old_prefix": 90,
+  "new_prefix": 72,
+  "old_jobs": 767,
+  "new_jobs": 511,
+  "groups": 137,
+  "empty_prefix_ids": [],
+  "old_pool_IDs_preserved": true,
+  "target_order_unchanged": true,
+  "tree_sha256": "937771c61fc603056cca062149156ce90dd3ddfa0d7213221ec270df9239e9f2",
+  "job_meta_sha256": "5c00df9fceca9e034ab0cd8e1a86ea24e0394efab32152daf7ee2739b63fd87e"
+}

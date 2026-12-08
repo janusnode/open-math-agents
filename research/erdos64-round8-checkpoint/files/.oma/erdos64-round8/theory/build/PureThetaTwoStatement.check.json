@@ -1,0 +1,12 @@
+{
+  "module": "PureThetaTwoStatement",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.977480874978937,
+  "source_sha256": "3eb31c9090591525ed7647b5711736fc9938b106e731e83dfd8b53c2171bc635",
+  "dependency_output_sha256": [
+    "5fb285146270d89ce242df3e278c3f093074e6d9444c0460d664d31454bb3013"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "a43edc840e34c063873d5399db699c702fdac12408cb91a8c4c9e1d301313f77"
+}

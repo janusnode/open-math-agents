@@ -1,0 +1,16 @@
+$REPO/.oma/erdos64-round8/encoding/Raw18CachedRun24Whole.lean:174:14: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+$REPO/.oma/erdos64-round8/encoding/Raw18CachedRun24Whole.lean:177:14: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+$REPO/.oma/erdos64-round8/encoding/Raw18CachedRun24Whole.lean:212:53: error: expected token
+$REPO/.oma/erdos64-round8/encoding/Raw18CachedRun24Whole.lean:212:6: error: Application type mismatch: The argument
+  natEdgeGraph target.vertexCount target.edges
+has type
+  SimpleGraph (Fin target.vertexCount)
+but is expected to have type
+  Prop
+in the application
+  raw18ChunkTargets[index]? = some target ∧ natEdgeGraph target.vertexCount target.edges
+'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

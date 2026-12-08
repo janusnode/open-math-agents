@@ -1,0 +1,10 @@
+{
+  "status": "generated; finite table equality and generic proofs require strict checks",
+  "patterns": 865,
+  "positions_per_pattern": 12,
+  "coordinate_nibbles": 10380,
+  "packed_bits": 41520,
+  "literal_bytes": 10382,
+  "source_bytes": 14132,
+  "source_sha256": "ff31b195cf490d24885b8139ef335085ca7b1eb9caba616d9aed9881a1afc34a"
+}

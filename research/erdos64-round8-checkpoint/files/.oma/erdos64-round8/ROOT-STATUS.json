@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-08T00:40:33.871466+00:00",
+  "goal": "active4m noreserve; packageexactpuretheta2H2\u2264524288B, strictcheck andsubmitjanusnode",
+  "new_submission": false,
+  "old_public_native": "c3ef86b5d60f8a31991fd5bd38ba77f876d77a1a immutable R7 completeproof",
+  "primary_pr": 202097,
+  "primary_head": "0e81ff763afe1f7838acd0693fa178094155241a",
+  "checked_new": [
+    "all22RankInputs derivedhop/ranks",
+    "all22PoolInputs directword cachedwitnessvalidity",
+    "minimizednumericcatalog+initialdata",
+    "LiteralArcTheory165042B",
+    "FastCycle/FastCycleBits",
+    "EdgeBitCache+Subset",
+    "PackedWordLeaf+CachedWordCore+LightCachedCore",
+    "FastCompatible exactBoolandfold",
+    "CoordinateCache865x12 exacttableandfold"
+  ],
+  "source_preview": {
+    "bytes": 477058,
+    "path": "assembly/frozen-preview-477058/",
+    "status": "manglequery+tokenpreflightpass; nofinalaliases/binder/wholeproofcheck"
+  },
+  "main_candidate": "Current485KB Run24-v2 whole native running; upcoming parity + SupportBits + grouped Run source for runtime improvement",
+  "benchmarks": {
+    "ArcRaw0": 44.39,
+    "WordRaw0": 33.94,
+    "CachedRaw0": 28.25,
+    "LightRaw0": 30.48,
+    "FastCompatibleCachedRaw0": 18.11,
+    "Word18": 240.66,
+    "Arc18": 347.37
+  },
+  "negative_experiments": [
+    "normalizeprunebefore/accepted state slower",
+    "synchronous defProp/PLift no memorywin",
+    "uniform24nativecut source+120KB too large",
+    "CoordinateCache megaNat proof passed but benchmark slower; do not select",
+    "NoDoublePrune no measured win"
+  ],
+  "agents": {
+    "encoding": "leaf-parametricPackedHybridCore, CachedFast18benchmark, nextCoordinatesHybrid adapter",
+    "theory": "FastCompatible+CoordinateCache combinedRaw0benchmark; normalizersfrozennegative",
+    "assembly": "frozen477KBpreview+fastselectivenamequery+scopedoptions/inliner tools ready"
+  },
+  "owned_root_sessions": {
+    "heartbeat": 59314,
+    "coordinates_stage0": "see latest toolcall"
+  },
+  "lease": "active exactroot janusnode checker; heartbeat240s; PLAN1805092 PROGRESS1807714; neverprintassignmenttoken",
+  "next": [
+    "finishCoordinatesStage0 andagentbenchmarks",
+    "freeze winningalgorithms",
+    "all22newcompacttransitions",
+    "assembledexactH2+type/axes/currentofficialchecker",
+    "publish10thfileexistingPRsafeCAS andreadback",
+    "portablepublicsource/checkpoint then stopheartbeat/releaseownleasehonestly"
+  ],
+  "new_current_candidate": {
+    "path": "assembly/provisional-cached-run24-v2/H2.lean",
+    "bytes": 485776,
+    "sha256": "d165aa23792e11fdf54e73df07f57be5d7cace70f917be852898f49892585705",
+    "static_lint": "passed",
+    "whole_native": "running noerrors throughfirstgraphstages",
+    "pid": 45918
+  },
+  "parity": {
+    "generic_actualG_soundness": "strict passed",
+    "all22preflight_leaves_old": 13603,
+    "all22preflight_leaves_new": 8904,
+    "new_source": "theory/optimization/ParityPrune.lean",
+    "new17generated": "packed/ParityStage{i}.lean",
+    "new5generator": "encodingagent in progress",
+    "no_new_graph_premise": true
+  }
+}

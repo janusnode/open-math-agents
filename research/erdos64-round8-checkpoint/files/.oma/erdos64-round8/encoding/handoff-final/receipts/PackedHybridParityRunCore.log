@@ -1,0 +1,6 @@
+'FullTurnCertificate.supportPlan_supportAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.refinementEvidence_of_foldEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.refinementEvidence_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.PatternContext.evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.PatternContext.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.PatternContext.runEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

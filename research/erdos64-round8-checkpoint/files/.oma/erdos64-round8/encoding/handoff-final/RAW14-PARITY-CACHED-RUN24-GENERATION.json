@@ -1,0 +1,98 @@
+{
+  "stage": 14,
+  "status": "UNTRUSTED until fresh strict kernel check; necessary parity prune, exact old pool IDs retained",
+  "source": "Raw14CachedFast24Whole.lean",
+  "source_sha256": "1699503f6cd89d459f561e26384576f55d1d5b757304180a5c7e63cb0b6c667b",
+  "output": "Raw14ParityCachedRun24Whole.lean",
+  "output_sha256": "f55a04745d1091187b28da9ff4594b27aff8fccc12d4721615546a7e0e6a4345",
+  "bytes": 16250,
+  "prior_bytes": 25078,
+  "generic_sha256": "a3066eb172798109ea9a439c046ac671a48ab927697cb564d723c85939463483",
+  "runs": 7,
+  "prior_groups": 32,
+  "max_cases_per_run": 12,
+  "max_leaf_chunk_unchanged": 42,
+  "run_data": [
+    {
+      "index": 0,
+      "parent": 0,
+      "prior_group_ids": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "prior_group_ids": [
+        1
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 2,
+      "prior_group_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 3,
+      "prior_group_ids": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 1050,
+      "prior_group_ids": [
+        23
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 1051,
+      "prior_group_ids": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "index": 6,
+      "parent": 1052,
+      "prior_group_ids": [
+        29,
+        30,
+        31
+      ]
+    }
+  ],
+  "pre_parity_whole_sha256": "7d9d61653ba4e74e86f5602bebc8dc7651b4623dbcd6b9d87066fb145de662bc",
+  "all_filtered_job_words_and_order_exactly_preserved": true,
+  "filtered_metadata_sha256": "c665d5671e2f220b87b5e21edec2ebd2d0b627eceed55ad0870663e97826ff5b",
+  "old_leaf_count": 790,
+  "new_leaf_count": 642,
+  "pool_ids_preserved": true,
+  "target_order_unchanged": true
+}

@@ -1,0 +1,23 @@
+{
+  "module": "CachedWordCore",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.094611541018821,
+  "limit": 120,
+  "source_sha256": "8f4b38fb1180705299f97f5bc146455b721c6895c417aaa02aa3e0f439ec3169",
+  "log_sha256": "2a637c26d8b14bee4fe8f2a1c6c3796f8c176bc32acf164152f777c4abe12b6a",
+  "olean_sha256": "1d7506c6c6d964143a6d02d83399e269326844187c11fe0b3f972e1151f249cd",
+  "command": [
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-DwarningAsError=true",
+    "-R",
+    "$REPO/.oma/erdos64-round8/packed",
+    "-o",
+    "$REPO/.oma/erdos64-round8/packed/build/CachedWordCore.olean",
+    "$REPO/.oma/erdos64-round8/packed/CachedWordCore.lean"
+  ],
+  "cwd": "$REPO/.oma/formal-conjectures",
+  "LEAN_PATH": "$REPO/.oma/erdos64-round8/packed/build:$REPO/.oma/erdos64-round8/theory/optimization/build:$REPO/.oma/erdos64-round7/encoding/build:$REPO/.oma/erdos64-round7/timeout/build:$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/build:$REPO/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/build/lib/lean:$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "output": "'FullTurnCertificate.cachedFoldLeaf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.rawPatch_transition_of_cachedWord' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "peak_rss_bytes": 5874155520
+}

@@ -1,0 +1,12 @@
+{
+  "module": "R8LocalClosure",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.438143792038318,
+  "source_sha256": "a3cf5ca2d33efc7224c4fc1b820d10d14210dbd0d5932bcde818bbf2db045ac2",
+  "dependency_output_sha256": [
+    "ee7f4ad628f6ef74c1c860de0c0cf6cb4640f9776cd7f9b1c1cd14ace704fea1"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "5fcba6028d5d5588143542c46258a68059a4a2ba14f32d5959d134d89a16586e"
+}

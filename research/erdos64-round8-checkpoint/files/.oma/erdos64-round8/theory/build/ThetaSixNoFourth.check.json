@@ -1,0 +1,12 @@
+{
+  "module": "ThetaSixNoFourth",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.24851987499278,
+  "source_sha256": "83a4cb4e5783700eed7712c018504aa282919338499710f7a017ff88f24ab1dd",
+  "dependency_output_sha256": [
+    "25f4eda650862152e6c6be3c059b39fbabef6192a8d6544d0f38d271e3ef6d99"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "73080c8a3f24c0967288b011de78931443606edeaf6804968a89a6275fc0c5e8"
+}

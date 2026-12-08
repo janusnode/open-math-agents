@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "modules": [
+    {
+      "module": "R8GenericTheory",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 23.836947250005323,
+      "source_bytes": 169677,
+      "source_sha256": "0e05e2f94af6a682c703d97218f6f2b83071a2a477e74e5d0b9de9597749a0f2",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "ced7003941bd9a35ea2e197e0722da18449e53bd304cfc5deade7787124a1cfb"
+    },
+    {
+      "module": "R8CoreAudit",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.428488042030949,
+      "source_bytes": 510,
+      "source_sha256": "f7b306003e3d01f46a547912a10f38d00a853b35c8e033d42b1ee7683f044d93",
+      "log_sha256": "8495f4de8b93d7f224d3f189d11e4a111481e0c5f82dc1d1cfb5281477fdf137",
+      "output_sha256": "04cd45f3b6709daf382ddb66b6d631dd0f9711382a3bf56b9ef495e76a702693"
+    }
+  ]
+}

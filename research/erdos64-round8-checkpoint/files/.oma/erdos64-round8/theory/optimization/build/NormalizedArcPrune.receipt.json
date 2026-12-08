@@ -1,0 +1,13 @@
+{
+  "module": "NormalizedArcPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.986940708011389,
+  "peak_rss_bytes": 5860343808,
+  "user_seconds": 2.667569,
+  "system_seconds": 3.5933450000000002,
+  "source_bytes": 1074,
+  "source_sha256": "22e31883e0dc01aa1bdc2dc4ac9fa9d10a4f4ebe0e7a6b8ed06f711a75432735",
+  "log_sha256": "6dd34a473e13a6453c60fa01c857dbd6118a38622a21f595dd8348489e1809fb",
+  "output_sha256": "45d13883bd4a0efb3e7c18b059ec214c05df33e75ab6b8651556848cd7ce6287"
+}

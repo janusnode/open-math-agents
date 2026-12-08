@@ -1,0 +1,616 @@
+{
+  "status": "all38minimized generic core modules strictly kernel checked;5binding composition modules await concrete stage/data integration",
+  "native_inventory": "$REPO/.oma/erdos64-round7/closure/NATIVE-SOURCE-INVENTORY.json",
+  "native_inventory_sha256": "2ef78c3013aef43fc0ef8fe466dd9e1e122fff6ed10f750edfb3ee70149604f8",
+  "core_order": [
+    "FullTurnPatchBridge",
+    "ThetaPublic",
+    "ThetaSixNoFourth",
+    "FullTurnContactIntervals",
+    "FullTurnPatternMerge",
+    "FullTurnRootedPatterns",
+    "FullTurnEnumeration",
+    "FullTurnNatAdapter",
+    "FullTurnWitnesses",
+    "FullTurnWitnessSemantics",
+    "FullTurnWitnessParser",
+    "FullTurnNextPatch",
+    "FullTurnNextParser",
+    "FullTurnPatchData",
+    "FullTurnCertificateConsumer",
+    "FullTurnCatalogueClosure",
+    "FullTurnCoverageBridge",
+    "ThetaTwoCoverage",
+    "InitialThetaTwoPatch",
+    "InitialThetaTwoEnumeration",
+    "FullTurnRawPatchBridge",
+    "FullTurnPruning",
+    "FullTurnExecutablePrune",
+    "FullTurnMetricPrune",
+    "FullTurnHintInputs",
+    "FullTurnEfficientHints",
+    "GenericHopOracleSound",
+    "FullTurnLengthPrune",
+    "BalancedLiteralLookup",
+    "FullTurnPackedLengths",
+    "GenericHopRanks",
+    "FullTurnFoldChecker",
+    "FullTurnLengthCertificate",
+    "FullTurnRefinementTree",
+    "FullTurnRefinementSound",
+    "FullTurnHybridRefinement",
+    "PureThetaTwoStatement",
+    "R8LocalClosure"
+  ],
+  "composition_order": [
+    "InitialThetaTwoClassification",
+    "FullTurnRawCatalogueOrder",
+    "FullTurnThetaTwoComposition",
+    "FullTurnCheckedStages",
+    "FullTurnPureThetaTwo"
+  ],
+  "source_bytes": 183372,
+  "core_bytes": 171161,
+  "composition_bytes": 12211,
+  "modules": [
+    {
+      "module": "FullTurnPatchBridge",
+      "folder": "lean",
+      "source_bytes": 4962,
+      "source_sha256": "3b1a2d6ac94ee60ca9589c50e8a7c56705ca292f27d7e0d40f11d27721b313bf",
+      "native_bytes": 6221,
+      "native_sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "imports": [
+        "Mathlib"
+      ],
+      "changed": true
+    },
+    {
+      "module": "ThetaPublic",
+      "folder": "lean",
+      "source_bytes": 26212,
+      "source_sha256": "7919f521f03735c718595a4bccbcdc371b258839bd1bdc6cbafb474f2a08cca4",
+      "native_bytes": 33230,
+      "native_sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "imports": [
+        "Mathlib"
+      ],
+      "changed": true
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "folder": "lean",
+      "source_bytes": 2800,
+      "source_sha256": "83a4cb4e5783700eed7712c018504aa282919338499710f7a017ff88f24ab1dd",
+      "native_bytes": 10972,
+      "native_sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "imports": [
+        "ThetaPublic"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "folder": "lean",
+      "source_bytes": 7586,
+      "source_sha256": "89d93eb5d4983daa6d8aada38396950df299e0a9797a3aa95e88cad41949d5ae",
+      "native_bytes": 8327,
+      "native_sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "imports": [
+        "FullTurnPatchBridge",
+        "ThetaSixNoFourth"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "folder": "lean",
+      "source_bytes": 7382,
+      "source_sha256": "351330038628aa5f7adaee156071fdd5ce9ddea2dac12ae83430625fd793a4e4",
+      "native_bytes": 8483,
+      "native_sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "imports": [
+        "FullTurnContactIntervals"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnRootedPatterns",
+      "folder": "lean",
+      "source_bytes": 2837,
+      "source_sha256": "ab9926c7034a91934963691470584d0cd5242bd21cd2e4b50d6bbddb715f5bf2",
+      "native_bytes": 3476,
+      "native_sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "imports": [
+        "FullTurnPatternMerge"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "folder": "lean",
+      "source_bytes": 5269,
+      "source_sha256": "53110264ca3aeeff9fae12350a76cd36247297ce7401554759cce57cb2a64dee",
+      "native_bytes": 6080,
+      "native_sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "imports": [
+        "FullTurnPatternMerge",
+        "FullTurnRootedPatterns"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "folder": "lean",
+      "source_bytes": 4210,
+      "source_sha256": "8d0101f4f1a85b427486f9c9da6f43adf44a47d4541b1807ba0a0cf13f30fa16",
+      "native_bytes": 4817,
+      "native_sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "imports": [
+        "FullTurnPatchBridge"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "folder": "lean",
+      "source_bytes": 661,
+      "source_sha256": "5123c0bf0e396a1bc443395ecabcb0a45b00b586520ee29dd7f9a27ebc8c6fb3",
+      "native_bytes": 3201,
+      "native_sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "imports": [
+        "FullTurnPatchBridge"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "folder": "lean",
+      "source_bytes": 6350,
+      "source_sha256": "a8b7b3d314dfad0bdadfd5fdcce16d8e9a359551f67ffec274f9d06d4cc4b2be",
+      "native_bytes": 6701,
+      "native_sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "imports": [
+        "FullTurnWitnesses",
+        "ThetaPublic"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "folder": "lean",
+      "source_bytes": 5226,
+      "source_sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f",
+      "native_bytes": 5687,
+      "native_sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "imports": [
+        "FullTurnWitnessSemantics"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "folder": "lean",
+      "source_bytes": 3053,
+      "source_sha256": "36ee94b5ba6eff3afca5b42fac586baa4ed8bd69445a6809aadd6fee8a08a9da",
+      "native_bytes": 3353,
+      "native_sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "imports": [
+        "FullTurnWitnessParser"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnNextParser",
+      "folder": "lean",
+      "source_bytes": 2947,
+      "source_sha256": "8cab0ba4a7b1d349f30fbb929807e10e31875028b80f1911cf3f38df6fd3d010",
+      "native_bytes": 3306,
+      "native_sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "imports": [
+        "FullTurnNextPatch"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnPatchData",
+      "folder": "lean",
+      "source_bytes": 6169,
+      "source_sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8",
+      "native_bytes": 7444,
+      "native_sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "imports": [
+        "FullTurnNextParser"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnCertificateConsumer",
+      "folder": "lean",
+      "source_bytes": 7437,
+      "source_sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c",
+      "native_bytes": 8084,
+      "native_sha256": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+      "imports": [
+        "FullTurnEnumeration",
+        "FullTurnNatAdapter",
+        "FullTurnPatchData"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnCatalogueClosure",
+      "folder": "lean",
+      "source_bytes": 1905,
+      "source_sha256": "8de7a64fe601ff212ba64f646f961896af79e09780e3b33235d40fbfafc119fe",
+      "native_bytes": 3427,
+      "native_sha256": "d64616b72abe1851cb6d1d3f8b8ca7f1bfec69671a3f475912716a1e297a9875",
+      "imports": [
+        "FullTurnCertificateConsumer"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "folder": "lean",
+      "source_bytes": 2666,
+      "source_sha256": "233bfaab4785ada92fef39396baa185f74fbb808cf71f43fe77ecd5db9f36aa6",
+      "native_bytes": 3115,
+      "native_sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "imports": [
+        "FullTurnContactIntervals"
+      ],
+      "changed": true
+    },
+    {
+      "module": "ThetaTwoCoverage",
+      "folder": "lean",
+      "source_bytes": 810,
+      "source_sha256": "97d5627765e75bed43775158eb4d6c05145d0de9c4e1ac9e1d3f6b6fec07b5c1",
+      "native_bytes": 13368,
+      "native_sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2",
+      "imports": [
+        "ThetaSixNoFourth"
+      ],
+      "changed": true
+    },
+    {
+      "module": "InitialThetaTwoPatch",
+      "folder": "lean",
+      "source_bytes": 11929,
+      "source_sha256": "5d3e4ff1a8aa1b271d7058fac02aefad6ee9593cca372ca0a2cba0ea66f36d18",
+      "native_bytes": 12766,
+      "native_sha256": "2f90dcdfaaf35c587e2059d57d10c448ea398b4facd453d49fe548699b39a5d1",
+      "imports": [
+        "FullTurnCoverageBridge",
+        "FullTurnWitnesses",
+        "ThetaTwoCoverage"
+      ],
+      "changed": true
+    },
+    {
+      "module": "InitialThetaTwoEnumeration",
+      "folder": "lean",
+      "source_bytes": 3059,
+      "source_sha256": "b0ebf4b96135c29f6931d92277e4feb32c18e871c70f1c925c74e67537af05be",
+      "native_bytes": 3526,
+      "native_sha256": "04ae9d3f1359de24fb8a41d47058c3e3b3149bbcecc67a51e7f2263ad1c59557",
+      "imports": [
+        "InitialThetaTwoPatch",
+        "FullTurnEnumeration"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "folder": "lean",
+      "source_bytes": 4933,
+      "source_sha256": "88e7d186855af4a8cf167262fc04f6b92691658950fbeba4aaec7e25a365f0e3",
+      "native_bytes": 5589,
+      "native_sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "imports": [
+        "FullTurnPatchData",
+        "FullTurnCoverageBridge",
+        "FullTurnEnumeration"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnPruning",
+      "folder": "lean",
+      "source_bytes": 2918,
+      "source_sha256": "676377d349f6f5ac893d3a6f97d4b411e9234f8cc8dc0308a0fd2d54d8ecd85e",
+      "native_bytes": 5705,
+      "native_sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "imports": [
+        "FullTurnPatternMerge"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnExecutablePrune",
+      "folder": "lean",
+      "source_bytes": 5658,
+      "source_sha256": "ccddad452069e1b2f39ed45da53ebe4d5e46014c1032666fa410cf72d40b2233",
+      "native_bytes": 6150,
+      "native_sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "imports": [
+        "FullTurnPruning"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnMetricPrune",
+      "folder": "lean",
+      "source_bytes": 3971,
+      "source_sha256": "defbc9bde97164b95a60f8e6cb90135e098e8ced012be7736585447df90d014b",
+      "native_bytes": 5312,
+      "native_sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnHintInputs",
+      "folder": "lean",
+      "source_bytes": 504,
+      "source_sha256": "b1878471063df9483e5ace08c8d2ee8dfd6e1d6a9cec8226432608eaae31c6e3",
+      "native_bytes": 1639,
+      "native_sha256": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+      "imports": [
+        "FullTurnMetricPrune",
+        "FullTurnPatchData",
+        "FullTurnEnumeration"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnEfficientHints",
+      "folder": "lean",
+      "source_bytes": 809,
+      "source_sha256": "83a354d577ee421f6aa759d946f71328fdafa5a7396a77dd001d747f32b373b1",
+      "native_bytes": 1199,
+      "native_sha256": "5da597dcc832c9e8e3ed3f114942220f402f6308c2c55a0bb520abb79dea56eb",
+      "imports": [
+        "FullTurnHintInputs"
+      ],
+      "changed": true
+    },
+    {
+      "module": "GenericHopOracleSound",
+      "folder": "lean",
+      "source_bytes": 6183,
+      "source_sha256": "f7f1afe69a2358d6df146a1f1a52147b9d2d21824ebc4cde966101c46509e05c",
+      "native_bytes": 7864,
+      "native_sha256": "fabbff2bd66a9f7d9b9fa6e4a821cc1347be60ae6ec935a18565dffb2bb8c1eb",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnLengthPrune",
+      "folder": "lean",
+      "source_bytes": 2473,
+      "source_sha256": "59050915853bf648858afdc855443e6d19f2322331c8092702183401b4b6988f",
+      "native_bytes": 3748,
+      "native_sha256": "254f199a37a02b0f210355cc5a3dc08f4811d84984d05261532ffe9877067e9e",
+      "imports": [
+        "FullTurnMetricPrune"
+      ],
+      "changed": true
+    },
+    {
+      "module": "BalancedLiteralLookup",
+      "folder": "lean",
+      "source_bytes": 413,
+      "source_sha256": "8db31113d746b31c65c4007cebdfa29278f8a2b2a59f0d65076bddb631888ca0",
+      "native_bytes": 2062,
+      "native_sha256": "8fba156c761bca94abc6a1e85278be816dc3afde21b0eaceb40f1ab17a55b86b",
+      "imports": [
+        "FullTurnHintInputs"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnPackedLengths",
+      "folder": "lean",
+      "source_bytes": 288,
+      "source_sha256": "fb19b3c8398e29ea70174d1d42b8600679674288fc2dddc5e2b4463fd38103c0",
+      "native_bytes": 488,
+      "native_sha256": "fe68a1c9fe484c759ec2a401368c2abe072c171f57f27fb570f7e340d816478a",
+      "imports": [
+        "FullTurnLengthPrune",
+        "BalancedLiteralLookup"
+      ],
+      "changed": true
+    },
+    {
+      "module": "GenericHopRanks",
+      "folder": "lean",
+      "source_bytes": 3053,
+      "source_sha256": "bca3669cd2d8f11228b2e61e79ce946bb06627afbd0708d68b82f7b196fd4ca6",
+      "native_bytes": 3681,
+      "native_sha256": "18fafeadca83d87eae47793f71d4025a560b84b60be818afc6d5dfceed45dc35",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnFoldChecker",
+      "folder": "lean",
+      "source_bytes": 3916,
+      "source_sha256": "172463ba81a2945ad3ee892db99f361d7ce6b37304f10675fff6f48df1aa91ab",
+      "native_bytes": 5951,
+      "native_sha256": "7bf57cf1a5694de5b2c39f80b776c742f0aa68aa1e8b4d5dacbcb7ac1322aace",
+      "imports": [
+        "FullTurnCertificateConsumer",
+        "FullTurnRawPatchBridge",
+        "FullTurnHintInputs"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnLengthCertificate",
+      "folder": "lean",
+      "source_bytes": 5195,
+      "source_sha256": "e8bea72d8882c713e66deb0e859b3832dd594ce24781d1b4a4f41eaf9bbf2d09",
+      "native_bytes": 6914,
+      "native_sha256": "fb70cf8191175b1cd7cca10c5d7d97f7c9d24e06e3bfdf7631599c51042d84d9",
+      "imports": [
+        "FullTurnLengthPrune",
+        "FullTurnFoldChecker"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnRefinementTree",
+      "folder": "lean",
+      "source_bytes": 5149,
+      "source_sha256": "b8c6ee52d9372011ec2b4b8fe46298541dfcc474b8d9247e6fd5d80030efa390",
+      "native_bytes": 5588,
+      "native_sha256": "1d166a3c8a201810eec0cc0de918f40aa74d95386bfca1e81512f6ac31ea0a73",
+      "imports": [
+        "FullTurnFoldChecker"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnRefinementSound",
+      "folder": "lean",
+      "source_bytes": 3560,
+      "source_sha256": "2a4db72ca44072e71157f3e36f7140bf583ee0238f38109fb4a45a1ba912ef75",
+      "native_bytes": 3613,
+      "native_sha256": "dbb7833a486162c02dcc33940148055338507b02aec5c399730bbf59ce2bbc52",
+      "imports": [
+        "FullTurnRefinementTree"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnHybridRefinement",
+      "folder": "lean",
+      "source_bytes": 6124,
+      "source_sha256": "df069c9dee075c81ee7435c6663cc88d6a814486a0d231116819e3e938927218",
+      "native_bytes": 6489,
+      "native_sha256": "0a04dba70f78ed2ac0e440d3486d79b86508f115b97a849a9c0bc7f4283f3f01",
+      "imports": [
+        "FullTurnRefinementSound",
+        "FullTurnLengthCertificate"
+      ],
+      "changed": true
+    },
+    {
+      "module": "PureThetaTwoStatement",
+      "folder": "lean",
+      "source_bytes": 1922,
+      "source_sha256": "3eb31c9090591525ed7647b5711736fc9938b106e731e83dfd8b53c2171bc635",
+      "native_bytes": 2150,
+      "native_sha256": "e4ed31dc9feab00e8db0233fb6c06b805a8d5ff51df57e4962f832f1eaa4bcb8",
+      "imports": [
+        "FullTurnCoverageBridge"
+      ],
+      "changed": true
+    },
+    {
+      "module": "R8LocalClosure",
+      "folder": "lean",
+      "source_bytes": 622,
+      "source_sha256": "a3cf5ca2d33efc7224c4fc1b820d10d14210dbd0d5932bcde818bbf2db045ac2",
+      "native_bytes": null,
+      "native_sha256": null,
+      "imports": [
+        "FullTurnCatalogueClosure"
+      ],
+      "changed": true
+    },
+    {
+      "module": "InitialThetaTwoClassification",
+      "folder": "composition",
+      "source_bytes": 3467,
+      "source_sha256": "123672517edbe4fe6b1bebeb5627317b0b48a32d4593c692462cf472f859d6a1",
+      "native_bytes": 4715,
+      "native_sha256": "c69a9dc28bea4622aa116c911f9fcd6b11906088b9c1f36c2c4f961884cb21fe",
+      "imports": [
+        "InitialThetaTwoClassificationData"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnRawCatalogueOrder",
+      "folder": "composition",
+      "source_bytes": 2448,
+      "source_sha256": "5974a1dd495ef1302075b53558b48233f19c9a1dd10320b1ece416d3606e3cd1",
+      "native_bytes": 2908,
+      "native_sha256": "cfd7aa40d6ae9c26272da146f6a71ed348f62b78283390cd87ccd18ff3b82877",
+      "imports": [
+        "FullTurnCatalogueClosure",
+        "FullTurnRawCatalog",
+        "InitialThetaTwoClassification"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnThetaTwoComposition",
+      "folder": "composition",
+      "source_bytes": 1227,
+      "source_sha256": "de0d3c75831a751eb063c5ae9cb258b200feaf7db5673490729c7132b5dba845",
+      "native_bytes": 3362,
+      "native_sha256": "e8def59533f225378ca0b708333be1b7e3bfdd71352ba3ba5103c5210da5cd26",
+      "imports": [
+        "FullTurnRawCatalogueOrder"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnCheckedStages",
+      "folder": "composition",
+      "source_bytes": 4028,
+      "source_sha256": "3aedc08fa90584de646d6cc86b46e9c626aa2557301b47b8ff5ca21d218dbc15",
+      "native_bytes": 14608,
+      "native_sha256": "32a1b3318e0e1d01543f1f853afbb789b4bb420f4e6f8afed45153bcb3eebe82",
+      "imports": [
+        "FullTurnThetaTwoComposition",
+        "R8LocalClosure",
+        "Raw0Transition",
+        "Raw1Transition",
+        "Raw2Transition",
+        "Raw3Transition",
+        "Raw4Transition",
+        "Raw5Transition",
+        "Raw6Transition",
+        "Raw7Transition",
+        "Raw8Transition",
+        "Raw9Transition",
+        "Raw10Transition",
+        "Raw11Transition",
+        "Raw12Transition",
+        "Raw13Transition",
+        "Raw14Transition",
+        "Raw15Transition",
+        "Raw16Transition",
+        "Raw17Transition",
+        "Raw18Transition",
+        "Raw19Transition",
+        "Raw20Transition",
+        "Raw21Transition"
+      ],
+      "changed": true
+    },
+    {
+      "module": "FullTurnPureThetaTwo",
+      "folder": "composition",
+      "source_bytes": 1041,
+      "source_sha256": "45e05dab7140ff276f12a2cfb3acd04fb38377786c0983de77a52e6383083b23",
+      "native_bytes": 1767,
+      "native_sha256": "f258a3f5666c79a889adec315b078a84480e60e54d9365483b2821ea9096a429",
+      "imports": [
+        "FullTurnCheckedStages",
+        "PureThetaTwoStatement"
+      ],
+      "changed": true
+    }
+  ]
+}

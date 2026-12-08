@@ -1,0 +1,13 @@
+{
+  "module": "Raw0NormalizedAcceptedBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 33.31502624996938,
+  "peak_rss_bytes": 10954620928,
+  "user_seconds": 27.558523,
+  "system_seconds": 4.735235,
+  "source_bytes": 1471,
+  "source_sha256": "6e879625d62375937520d09093fdf1ff7e7ef1483cfbaeb25eccc8ef414303a9",
+  "log_sha256": "9a69f631d9957a4c044df9df256598427b305ce506c6a1abbc4824da2603d20c",
+  "output_sha256": "2f502bd6b55f5c58ad31d139decc2a49f6a97fea43a3ecc4e4aa6b84d6fb821c"
+}

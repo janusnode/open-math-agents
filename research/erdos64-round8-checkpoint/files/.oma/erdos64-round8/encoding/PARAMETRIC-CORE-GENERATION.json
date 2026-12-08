@@ -1,0 +1,10 @@
+{
+  "source": "PackedHybridCore.lean",
+  "bytes": 7214,
+  "sha256": "b787d79b7dd1f21f0039a12bf38f1fd3f5acd5db977bd7dd3034185c5ce89910",
+  "imports": [
+    "FullTurnHybridRefinement"
+  ],
+  "status": "UNTRUSTED until strict receipt",
+  "API": "HybridStage fields edges,targets,leaf,leaf_sound,prune,bits. runHybridFold + runHybridFold_eq form the single replacement point for a proved normalization-equivalent enumerator."
+}

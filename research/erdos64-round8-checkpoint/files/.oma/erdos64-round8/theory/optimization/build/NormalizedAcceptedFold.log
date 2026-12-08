@@ -1,0 +1,2 @@
+'FullTurnCertificate.normalizeAssignmentDirect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.foldNormalizedAccepted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

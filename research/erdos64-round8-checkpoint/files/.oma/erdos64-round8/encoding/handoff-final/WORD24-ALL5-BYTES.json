@@ -1,0 +1,33 @@
+{
+  "status": "Source projection only; fresh checks required",
+  "stages": [
+    {
+      "stage": 14,
+      "actual_bytes": 31426,
+      "twochar_projection": 20685
+    },
+    {
+      "stage": 18,
+      "actual_bytes": 26293,
+      "twochar_projection": 16203
+    },
+    {
+      "stage": 19,
+      "actual_bytes": 64610,
+      "twochar_projection": 40056
+    },
+    {
+      "stage": 20,
+      "actual_bytes": 81571,
+      "twochar_projection": 47249
+    },
+    {
+      "stage": 21,
+      "actual_bytes": 160714,
+      "twochar_projection": 91926
+    }
+  ],
+  "actual_total": 364614,
+  "twochar_total": 216119,
+  "generic_actual_bytes": 6144
+}

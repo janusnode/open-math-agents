@@ -1,0 +1,751 @@
+{
+  "status": "Assembly-ready source family; only stage18 has fresh strict proof credit. Entire final artifact requires fresh strict checking.",
+  "family": "CachedWordCore callback; leaf-parametric HybridStage; foldFastCompatible; literalArcPrune; original native cuts with24leaf group budget",
+  "generic_core": {
+    "module": "PackedHybridFastCore",
+    "path": "$REPO/.oma/erdos64-round8/encoding/PackedHybridFastCore.lean",
+    "sha256": "534e13e24757073c9ef124390a172c96820cb4b24362b7ac7ca77805f8b1647c",
+    "strict_receipt": "$REPO/.oma/erdos64-round8/encoding/build/PackedHybridFastCore.json",
+    "actual_dependency_closure": "$REPO/.oma/erdos64-round8/encoding/PackedHybridFastCore-DEPENDENCIES.json",
+    "dependency_closure_sha256": "d0119e3d78d650159df87e9157d831f6e59cc640c7fc23368d72aeaa3711e69e"
+  },
+  "stage_order": [
+    "Raw14CachedFast24Whole",
+    "Raw18CachedFast24Whole",
+    "Raw19CachedFast24Whole",
+    "Raw20CachedFast24Whole",
+    "Raw21CachedFast24Whole"
+  ],
+  "stages": [
+    {
+      "stage": 14,
+      "module": "Raw14CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw14CachedFast24Whole.lean",
+      "bytes": 25078,
+      "sha256": "1699503f6cd89d459f561e26384576f55d1d5b757304180a5c7e63cb0b6c667b",
+      "strict_checked": false,
+      "receipt": null,
+      "ground_suffix_checks": 38,
+      "prefix_checks": 7,
+      "boundary_jobs": 149,
+      "leaves": 790,
+      "max_group_leaves": 46,
+      "missing_root_integration_aliases": [
+        "raw14NextTargets := raw14ChunkTargets",
+        "raw14_transition := raw14_chunked_transition"
+      ]
+    },
+    {
+      "stage": 18,
+      "module": "Raw18CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw18CachedFast24Whole.lean",
+      "bytes": 23513,
+      "sha256": "a090bfccee919d38623a8bb8215e0540804a2db7e1197483a135c3c22ebb4708",
+      "strict_checked": true,
+      "receipt": "$REPO/.oma/erdos64-round8/encoding/build/Raw18CachedFast24Whole.json",
+      "ground_suffix_checks": 26,
+      "prefix_checks": 9,
+      "boundary_jobs": 96,
+      "leaves": 468,
+      "max_group_leaves": 24,
+      "missing_root_integration_aliases": [
+        "raw18NextTargets := raw18ChunkTargets",
+        "raw18_transition := raw18_chunked_transition"
+      ]
+    },
+    {
+      "stage": 19,
+      "module": "Raw19CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw19CachedFast24Whole.lean",
+      "bytes": 54035,
+      "sha256": "3b588cc7d4d9aed2d96a70b51ad3768fb3415054899724510d5c4fd599af48ac",
+      "strict_checked": false,
+      "receipt": null,
+      "ground_suffix_checks": 125,
+      "prefix_checks": 7,
+      "boundary_jobs": 280,
+      "leaves": 2427,
+      "max_group_leaves": 41,
+      "missing_root_integration_aliases": [
+        "raw19NextTargets := raw19ChunkTargets",
+        "raw19_transition := raw19_chunked_transition"
+      ]
+    },
+    {
+      "stage": 20,
+      "module": "Raw20CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw20CachedFast24Whole.lean",
+      "bytes": 71641,
+      "sha256": "1af02f6d358174a4ae792cedf3f946e30819fb7d34110cb8cbf2464b6a46ac32",
+      "strict_checked": false,
+      "receipt": null,
+      "ground_suffix_checks": 112,
+      "prefix_checks": 37,
+      "boundary_jobs": 793,
+      "leaves": 2427,
+      "max_group_leaves": 48,
+      "missing_root_integration_aliases": [
+        "raw20NextTargets := raw20ChunkTargets",
+        "raw20_transition := raw20_chunked_transition"
+      ]
+    },
+    {
+      "stage": 21,
+      "module": "Raw21CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw21CachedFast24Whole.lean",
+      "bytes": 134718,
+      "sha256": "e06823b95c2649e56cdeddd5114764cc9c858b75b89db91d93bf8356cc0bfe37",
+      "strict_checked": false,
+      "receipt": null,
+      "ground_suffix_checks": 197,
+      "prefix_checks": 90,
+      "boundary_jobs": 767,
+      "leaves": 4966,
+      "max_group_leaves": 48,
+      "missing_root_integration_aliases": [
+        "raw21NextTargets := raw21ChunkTargets",
+        "raw21_transition := raw21_chunked_transition"
+      ]
+    }
+  ],
+  "ordered_sources": [
+    {
+      "module": "FullTurnPatchBridge",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnPatchBridge.lean",
+      "bytes": 6221,
+      "sha256": "b10b198596eceec1a57755628e4a9330a54e2db032cdf7b25da8987181b5d997",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "ThetaPublic",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/ThetaPublic.lean",
+      "bytes": 33230,
+      "sha256": "6b3d1081a4c2a6dc3f1352b79e7ce2a930772cffba491e899f145148e3a3e75c",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/ThetaSixNoFourth.lean",
+      "bytes": 10972,
+      "sha256": "2a36fe2cd12eb27cc5417df6a13d495b80e57558530e7e984102c7c288320b9c",
+      "imports": [
+        "ThetaPublic"
+      ]
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnContactIntervals.lean",
+      "bytes": 8327,
+      "sha256": "a3cb74cf1382267d1c2b543d45ba53a24615d8707196fca802b8ca7a7991f0dc",
+      "imports": [
+        "FullTurnPatchBridge",
+        "ThetaSixNoFourth"
+      ]
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnPatternMerge.lean",
+      "bytes": 8483,
+      "sha256": "8952c1ffd90b760f930c4747786dec3de0ab4eebf433d9a39b383ec76e436ccb",
+      "imports": [
+        "FullTurnContactIntervals"
+      ]
+    },
+    {
+      "module": "FullTurnPruning",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnPruning.lean",
+      "bytes": 5705,
+      "sha256": "108bdcd38813daf73776e8e252f89005ab2365e366911821223a0359358acc9b",
+      "imports": [
+        "FullTurnPatternMerge"
+      ]
+    },
+    {
+      "module": "FullTurnExecutablePrune",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnExecutablePrune.lean",
+      "bytes": 6150,
+      "sha256": "26f06d83937aa1513dca8c92725a19d69818ae446cf5445d7db2e912c998372b",
+      "imports": [
+        "FullTurnPruning"
+      ]
+    },
+    {
+      "module": "FullTurnMetricPrune",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnMetricPrune.lean",
+      "bytes": 5312,
+      "sha256": "aa2fab3ecdb4a9e88f1491c93daf7443c8653c90ce1aebd55fd0c4949413ff5f",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ]
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnWitnesses.lean",
+      "bytes": 3201,
+      "sha256": "bc10f221f2af94d4723d3906da5f1e575bcf791893bf24e12cbbe2fca0a52210",
+      "imports": [
+        "FullTurnPatchBridge"
+      ]
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnWitnessSemantics.lean",
+      "bytes": 6701,
+      "sha256": "9193dbaba59f43914276df11e8a0e42157fc9fc3358c79ac039d71d32f91e1b5",
+      "imports": [
+        "FullTurnWitnesses",
+        "ThetaPublic"
+      ]
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnWitnessParser.lean",
+      "bytes": 5687,
+      "sha256": "7097c8eb919b3c6ffed7f2a4770ae584e6900de42646fc82b2f67d3eb7ca7b9d",
+      "imports": [
+        "FullTurnWitnessSemantics"
+      ]
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnNextPatch.lean",
+      "bytes": 3353,
+      "sha256": "75220a7e8eb7f5750ae0b8d36b7e4be1e9db7f362a7986936dbcbd8736cacb6a",
+      "imports": [
+        "FullTurnWitnessParser"
+      ]
+    },
+    {
+      "module": "FullTurnNextParser",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnNextParser.lean",
+      "bytes": 3306,
+      "sha256": "1ced6283e6aea62d59764400f6bfdfa1e5a12b413c30c3309544f7b82c8edbf5",
+      "imports": [
+        "FullTurnNextPatch"
+      ]
+    },
+    {
+      "module": "FullTurnPatchData",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnPatchData.lean",
+      "bytes": 7444,
+      "sha256": "6e4d816b36d8d59b0bca5f8913bdcbc312a91bc64a1d5860b648881e465a4d13",
+      "imports": [
+        "FullTurnNextParser"
+      ]
+    },
+    {
+      "module": "FullTurnRootedPatterns",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnRootedPatterns.lean",
+      "bytes": 3476,
+      "sha256": "75eac3e136d39cdd89f968470e36f20c817c4c6681c6feeae427a575b54dfe6e",
+      "imports": [
+        "FullTurnPatternMerge"
+      ]
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnEnumeration.lean",
+      "bytes": 6080,
+      "sha256": "292872b28c3815de9898df1c11a6dd1a9d713cec99191644e07669030f505c88",
+      "imports": [
+        "FullTurnPatternMerge",
+        "FullTurnRootedPatterns"
+      ]
+    },
+    {
+      "module": "FullTurnHintInputs",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnHintInputs.lean",
+      "bytes": 1639,
+      "sha256": "d5700344ced41b16dafc5c614fe046292772b0b1e424265cf71e908a628b25b1",
+      "imports": [
+        "FullTurnMetricPrune",
+        "FullTurnPatchData",
+        "FullTurnEnumeration"
+      ]
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnNatAdapter.lean",
+      "bytes": 4817,
+      "sha256": "fc1a20a20d3d2868e63b60d2cb9e053f0600442d1741dc1839fa471b08021ce5",
+      "imports": [
+        "FullTurnPatchBridge"
+      ]
+    },
+    {
+      "module": "FullTurnCertificateConsumer",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnCertificateConsumer.lean",
+      "bytes": 8084,
+      "sha256": "5a170d3a6d44d1a5bcaff6705c75b7d1ba265a0e0b0f8f405ee2040db7de2c94",
+      "imports": [
+        "FullTurnEnumeration",
+        "FullTurnNatAdapter",
+        "FullTurnPatchData"
+      ]
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnCoverageBridge.lean",
+      "bytes": 3115,
+      "sha256": "ad8362809dc587276527768a5b228c962bff6f3442cf8d918f428a59cb385df6",
+      "imports": [
+        "FullTurnContactIntervals"
+      ]
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnRawPatchBridge.lean",
+      "bytes": 5589,
+      "sha256": "fd1b56e59ceaf2333eaaf2b78abe0d607043effc0ee1658f53fbb23db7617741",
+      "imports": [
+        "FullTurnPatchData",
+        "FullTurnCoverageBridge",
+        "FullTurnEnumeration"
+      ]
+    },
+    {
+      "module": "FullTurnRawFastCertificate",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnRawFastCertificate.lean",
+      "bytes": 4760,
+      "sha256": "d5622a199621c06670f8c5f80bb761428c8581f432ce7ea7d785fdd1a41ce914",
+      "imports": [
+        "FullTurnHintInputs",
+        "FullTurnCertificateConsumer",
+        "FullTurnRawPatchBridge"
+      ]
+    },
+    {
+      "module": "FullTurnEfficientHints",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnEfficientHints.lean",
+      "bytes": 1199,
+      "sha256": "5da597dcc832c9e8e3ed3f114942220f402f6308c2c55a0bb520abb79dea56eb",
+      "imports": [
+        "FullTurnRawFastCertificate"
+      ]
+    },
+    {
+      "module": "FullTurnRawCatalog",
+      "path": "$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/lean/FullTurnRawCatalog.lean",
+      "bytes": 48491,
+      "sha256": "c4bcd3430458e75c1e644a06772fa3a221feed36126e000067a64132a80bd0e9",
+      "imports": [
+        "FullTurnPatchData"
+      ]
+    },
+    {
+      "module": "GenericHopOracleSound",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/GenericHopOracleSound.lean",
+      "bytes": 7864,
+      "sha256": "fabbff2bd66a9f7d9b9fa6e4a821cc1347be60ae6ec935a18565dffb2bb8c1eb",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ]
+    },
+    {
+      "module": "GenericHopRanks",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/GenericHopRanks.lean",
+      "bytes": 3681,
+      "sha256": "18fafeadca83d87eae47793f71d4025a560b84b60be818afc6d5dfceed45dc35",
+      "imports": [
+        "FullTurnExecutablePrune"
+      ]
+    },
+    {
+      "module": "FullTurnFusedChecker",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnFusedChecker.lean",
+      "bytes": 3068,
+      "sha256": "8340b94dc87331b35b7f2717406b37ac56c51f4a4720bebc23981d8ccc6ae28e",
+      "imports": [
+        "FullTurnRawFastCertificate"
+      ]
+    },
+    {
+      "module": "FullTurnFastCompatibility",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnFastCompatibility.lean",
+      "bytes": 3408,
+      "sha256": "412521f50b232918205cd7dd85f44821094af9d4102a8c715dabec4d0067d01f",
+      "imports": [
+        "FullTurnFusedChecker"
+      ]
+    },
+    {
+      "module": "FullTurnPruneOrder",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnPruneOrder.lean",
+      "bytes": 627,
+      "sha256": "52c821b2c057691fd98442b9c5895dfda5e0b8974946614f570453595286c8db",
+      "imports": [
+        "FullTurnFastCompatibility"
+      ]
+    },
+    {
+      "module": "FullTurnLengthPrune",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnLengthPrune.lean",
+      "bytes": 3748,
+      "sha256": "254f199a37a02b0f210355cc5a3dc08f4811d84984d05261532ffe9877067e9e",
+      "imports": [
+        "FullTurnPruneOrder"
+      ]
+    },
+    {
+      "module": "PackedHintCore",
+      "path": "$REPO/.oma/erdos64-round8/packed/PackedHintCore.lean",
+      "bytes": 833,
+      "sha256": "2af958cb5d19237359a27e2d972ce0dd33e8f6f9c6bcd3f13f9f65357f7439de",
+      "imports": [
+        "FullTurnEfficientHints",
+        "FullTurnRawCatalog",
+        "GenericHopOracleSound",
+        "GenericHopRanks",
+        "FullTurnLengthPrune"
+      ]
+    },
+    {
+      "module": "DerivedRankHop",
+      "path": "$REPO/.oma/erdos64-round8/packed/DerivedRankHop.lean",
+      "bytes": 2513,
+      "sha256": "1383a334f2549146aeb2ab22851070447c758ba0a1d58d16545c701f655d6dc6",
+      "imports": [
+        "PackedHintCore"
+      ]
+    },
+    {
+      "module": "RankInputs14",
+      "path": "$REPO/.oma/erdos64-round8/packed/RankInputs14.lean",
+      "bytes": 3842,
+      "sha256": "4d04638b6e5a6e71c0569f9d9e9c6d477203778d0ddbe96ba82fbbcece42943e",
+      "imports": [
+        "DerivedRankHop"
+      ]
+    },
+    {
+      "module": "FullTurnFoldChecker",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnFoldChecker.lean",
+      "bytes": 5951,
+      "sha256": "7bf57cf1a5694de5b2c39f80b776c742f0aa68aa1e8b4d5dacbcb7ac1322aace",
+      "imports": [
+        "FullTurnRawFastCertificate"
+      ]
+    },
+    {
+      "module": "FullTurnRefinementTree",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnRefinementTree.lean",
+      "bytes": 5588,
+      "sha256": "1d166a3c8a201810eec0cc0de918f40aa74d95386bfca1e81512f6ac31ea0a73",
+      "imports": [
+        "FullTurnFoldChecker"
+      ]
+    },
+    {
+      "module": "FullTurnRefinementSound",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnRefinementSound.lean",
+      "bytes": 3613,
+      "sha256": "dbb7833a486162c02dcc33940148055338507b02aec5c399730bbf59ce2bbc52",
+      "imports": [
+        "FullTurnRefinementTree"
+      ]
+    },
+    {
+      "module": "FullTurnLengthCertificate",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnLengthCertificate.lean",
+      "bytes": 6914,
+      "sha256": "fb70cf8191175b1cd7cca10c5d7d97f7c9d24e06e3bfdf7631599c51042d84d9",
+      "imports": [
+        "FullTurnLengthPrune",
+        "FullTurnFoldChecker"
+      ]
+    },
+    {
+      "module": "FullTurnHybridRefinement",
+      "path": "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/lean/FullTurnHybridRefinement.lean",
+      "bytes": 6489,
+      "sha256": "0a04dba70f78ed2ac0e440d3486d79b86508f115b97a849a9c0bc7f4283f3f01",
+      "imports": [
+        "FullTurnRefinementSound",
+        "FullTurnLengthCertificate"
+      ]
+    },
+    {
+      "module": "ArcPruneLiteral",
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/ArcPruneLiteral.lean",
+      "bytes": 7450,
+      "sha256": "a418eeede771c2426ce496fd40b28e861ad6a2c8a7c8d5e1f636743389365495",
+      "imports": [
+        "FullTurnHybridRefinement"
+      ]
+    },
+    {
+      "module": "FastCompatible",
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCompatible.lean",
+      "bytes": 3641,
+      "sha256": "51bc62d678fbb6f4dc719bee2e1bde56ec98d47592aaa97d91838b3c7c2b5388",
+      "imports": [
+        "FullTurnFoldChecker"
+      ]
+    },
+    {
+      "module": "PackedHybridFastCore",
+      "path": "$REPO/.oma/erdos64-round8/encoding/PackedHybridFastCore.lean",
+      "bytes": 7286,
+      "sha256": "534e13e24757073c9ef124390a172c96820cb4b24362b7ac7ca77805f8b1647c",
+      "imports": [
+        "FullTurnHybridRefinement",
+        "FastCompatible"
+      ]
+    },
+    {
+      "module": "PooledSixCore",
+      "path": "$REPO/.oma/erdos64-round8/encoding/arc24-prune-checkpoint/PooledSixCore.lean",
+      "bytes": 3803,
+      "sha256": "936b7379fa186f9de971ea58f514d5121b5b84489edd5ba10deab090ae5beee0",
+      "imports": [
+        "FullTurnFoldChecker",
+        "FullTurnLengthCertificate"
+      ]
+    },
+    {
+      "module": "PackedWordLeaf",
+      "path": "$REPO/.oma/erdos64-round8/packed/PackedWordLeaf.lean",
+      "bytes": 2913,
+      "sha256": "e0da650d7ec10d92aea49e1e7c1023fbd1cc83cdcea25ad9b46e83783c040234",
+      "imports": [
+        "PooledSixCore"
+      ]
+    },
+    {
+      "module": "FastCycle",
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCycle.lean",
+      "bytes": 6517,
+      "sha256": "8edb2e055473935331bdefb189a00f4bd14ac4ae6ad023fd929e1425ca804358",
+      "imports": [
+        "FullTurnCertificateConsumer"
+      ]
+    },
+    {
+      "module": "EdgeBitCache",
+      "path": "$REPO/.oma/erdos64-round8/packed/EdgeBitCache.lean",
+      "bytes": 2080,
+      "sha256": "b7a2317516b3bfb54c7f6c93af8fdd36c34ca9a340adffd2da6db18a907dddb0",
+      "imports": [
+        "FullTurnWitnessSemantics"
+      ]
+    },
+    {
+      "module": "FastCycleBits",
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/FastCycleBits.lean",
+      "bytes": 4135,
+      "sha256": "9943ad65f9a1f555931d596fa96b49ae3bce749ffb7c7a03ab6966f596808c27",
+      "imports": [
+        "FastCycle",
+        "EdgeBitCache"
+      ]
+    },
+    {
+      "module": "WordFoldCore",
+      "path": "$REPO/.oma/erdos64-round8/packed/WordFoldCore.lean",
+      "bytes": 2188,
+      "sha256": "23d2ed4532fd9f8ce5d26d51f953a93188b6e0b08cb13a524f3b9e0ce263971b",
+      "imports": [
+        "PackedWordLeaf",
+        "FastCycleBits",
+        "EdgeBitCache",
+        "ArcPruneLiteral"
+      ]
+    },
+    {
+      "module": "PackedWordCachedSound",
+      "path": "$REPO/.oma/erdos64-round8/packed/PackedWordCachedSound.lean",
+      "bytes": 1455,
+      "sha256": "bfe0478525af3e0604a02222326bffe6ee335976f32bcee966ad1c3722104cc5",
+      "imports": [
+        "PackedWordLeaf"
+      ]
+    },
+    {
+      "module": "WitnessCache",
+      "path": "$REPO/.oma/erdos64-round8/theory/optimization/WitnessCache.lean",
+      "bytes": 3175,
+      "sha256": "df78c24a52185b5d5937fe36c0974841748a4a7b5518efbdb4fb3cf8279dacab",
+      "imports": [
+        "FullTurnCertificateConsumer"
+      ]
+    },
+    {
+      "module": "EdgeBitSubset",
+      "path": "$REPO/.oma/erdos64-round8/packed/EdgeBitSubset.lean",
+      "bytes": 1707,
+      "sha256": "86a5c746e50bf873f6495534c70032813cc7aaabd407600698b6281691b47905",
+      "imports": [
+        "EdgeBitCache"
+      ]
+    },
+    {
+      "module": "CachedWordCore",
+      "path": "$REPO/.oma/erdos64-round8/packed/CachedWordCore.lean",
+      "bytes": 4093,
+      "sha256": "8f4b38fb1180705299f97f5bc146455b721c6895c417aaa02aa3e0f439ec3169",
+      "imports": [
+        "WordFoldCore",
+        "PackedWordCachedSound",
+        "WitnessCache",
+        "EdgeBitSubset"
+      ]
+    },
+    {
+      "module": "PoolInputs14",
+      "path": "$REPO/.oma/erdos64-round8/packed/PoolInputs14.lean",
+      "bytes": 6767,
+      "sha256": "ccaab1dc73815a2c3047ffcb242a356b00a89aff20fbeffa1920e89de44f435e",
+      "imports": [
+        "CachedWordCore"
+      ]
+    },
+    {
+      "module": "Raw14CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw14CachedFast24Whole.lean",
+      "bytes": 25078,
+      "sha256": "1699503f6cd89d459f561e26384576f55d1d5b757304180a5c7e63cb0b6c667b",
+      "imports": [
+        "RankInputs14",
+        "ArcPruneLiteral",
+        "PackedHybridFastCore",
+        "CachedWordCore",
+        "PoolInputs14"
+      ]
+    },
+    {
+      "module": "RankInputs18",
+      "path": "$REPO/.oma/erdos64-round8/encoding/arc24-prune-checkpoint/RankInputs18.lean",
+      "bytes": 3124,
+      "sha256": "722d232cb83733bb1fed3aa5e4ecf9519246a69b7e11623ce4eb8b1e04b1bd83",
+      "imports": [
+        "DerivedRankHop"
+      ]
+    },
+    {
+      "module": "PoolInputs18",
+      "path": "$REPO/.oma/erdos64-round8/packed/PoolInputs18.lean",
+      "bytes": 3199,
+      "sha256": "f2feac05d0f4f1ef7cca046b63411cfaa9c1e3befbaca6db8fa437375512de0d",
+      "imports": [
+        "CachedWordCore"
+      ]
+    },
+    {
+      "module": "Raw18CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw18CachedFast24Whole.lean",
+      "bytes": 23513,
+      "sha256": "a090bfccee919d38623a8bb8215e0540804a2db7e1197483a135c3c22ebb4708",
+      "imports": [
+        "RankInputs18",
+        "ArcPruneLiteral",
+        "PackedHybridFastCore",
+        "CachedWordCore",
+        "PoolInputs18"
+      ]
+    },
+    {
+      "module": "RankInputs19",
+      "path": "$REPO/.oma/erdos64-round8/packed/RankInputs19.lean",
+      "bytes": 3522,
+      "sha256": "9d91ed4c1cde99c69d79745bfe6e7bc694e9a439ef6d7e1bed6ab2dc4e72a3b9",
+      "imports": [
+        "DerivedRankHop"
+      ]
+    },
+    {
+      "module": "PoolInputs19",
+      "path": "$REPO/.oma/erdos64-round8/packed/PoolInputs19.lean",
+      "bytes": 10994,
+      "sha256": "c36993440acbbc532889a2cb792c845ce16b64b6094ea29bc3159862485820cc",
+      "imports": [
+        "CachedWordCore"
+      ]
+    },
+    {
+      "module": "Raw19CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw19CachedFast24Whole.lean",
+      "bytes": 54035,
+      "sha256": "3b588cc7d4d9aed2d96a70b51ad3768fb3415054899724510d5c4fd599af48ac",
+      "imports": [
+        "RankInputs19",
+        "ArcPruneLiteral",
+        "PackedHybridFastCore",
+        "CachedWordCore",
+        "PoolInputs19"
+      ]
+    },
+    {
+      "module": "RankInputs20",
+      "path": "$REPO/.oma/erdos64-round8/packed/RankInputs20.lean",
+      "bytes": 3522,
+      "sha256": "4a3b7c70a780090fe6c228bfefbb014b1397af53e005aeb0196ecbc6dd275a14",
+      "imports": [
+        "DerivedRankHop"
+      ]
+    },
+    {
+      "module": "PoolInputs20",
+      "path": "$REPO/.oma/erdos64-round8/packed/PoolInputs20.lean",
+      "bytes": 10349,
+      "sha256": "c0bfcc3765eee9b0ef03f876a6259d4b1b0c3e2eec0990af1d07127d4c0317b4",
+      "imports": [
+        "CachedWordCore"
+      ]
+    },
+    {
+      "module": "Raw20CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw20CachedFast24Whole.lean",
+      "bytes": 71641,
+      "sha256": "1af02f6d358174a4ae792cedf3f946e30819fb7d34110cb8cbf2464b6a46ac32",
+      "imports": [
+        "RankInputs20",
+        "ArcPruneLiteral",
+        "PackedHybridFastCore",
+        "CachedWordCore",
+        "PoolInputs20"
+      ]
+    },
+    {
+      "module": "RankInputs21",
+      "path": "$REPO/.oma/erdos64-round8/packed/RankInputs21.lean",
+      "bytes": 3842,
+      "sha256": "143db6562c3bc3e53fd6a838fa8e2bb559d690fc9d79ea82ec3423e43c61fc03",
+      "imports": [
+        "DerivedRankHop"
+      ]
+    },
+    {
+      "module": "PoolInputs21",
+      "path": "$REPO/.oma/erdos64-round8/packed/PoolInputs21.lean",
+      "bytes": 26415,
+      "sha256": "76d8df59d0d84a2d78ba2bede513ca0d66ac10c5e4021ea1010d972108b3522d",
+      "imports": [
+        "CachedWordCore"
+      ]
+    },
+    {
+      "module": "Raw21CachedFast24Whole",
+      "path": "$REPO/.oma/erdos64-round8/encoding/Raw21CachedFast24Whole.lean",
+      "bytes": 134718,
+      "sha256": "e06823b95c2649e56cdeddd5114764cc9c858b75b89db91d93bf8356cc0bfe37",
+      "imports": [
+        "RankInputs21",
+        "ArcPruneLiteral",
+        "PackedHybridFastCore",
+        "CachedWordCore",
+        "PoolInputs21"
+      ]
+    }
+  ],
+  "ordered_source_bytes": 690643,
+  "Mathlib_external_pin": {
+    "lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "root_integration": "Use root minimized generic core/catalog/input sources where their binding is already established; ordered_sources records actual current modular source dependencies, not a size-minimized final artifact."
+}

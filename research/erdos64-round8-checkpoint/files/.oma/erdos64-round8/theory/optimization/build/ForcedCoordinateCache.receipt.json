@@ -1,0 +1,13 @@
+{
+  "module": "ForcedCoordinateCache",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 10.678170457948,
+  "peak_rss_bytes": 6467944448,
+  "user_seconds": 5.982776,
+  "system_seconds": 4.001216,
+  "source_bytes": 3313,
+  "source_sha256": "830249a15631f58959820f6e86eab611779f26e70b98e10dab88cbcaba521c0e",
+  "log_sha256": "9cdbdca6dcbb7b0d28cbbc782296b689aa9d85c24b2ae17bf5e7f744cb59f9fe",
+  "output_sha256": "05443b6d817d638579e765522b1863c7d8ffcb454c656b5bb7293a858ff23909"
+}

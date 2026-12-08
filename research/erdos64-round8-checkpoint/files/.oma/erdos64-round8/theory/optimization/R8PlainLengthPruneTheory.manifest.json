@@ -1,0 +1,258 @@
+{
+  "status": "additional source pruning; independent strict flat check required",
+  "variant": "PlainLengthPrune",
+  "flat_module": "R8PlainLengthPruneTheory",
+  "source_bytes": 163335,
+  "source_sha256": "326f8993cc253e2fd1e2d08417259f74a4e345dae996a5a7aa0ba5086dbdda50",
+  "omitted_modules": [
+    "BalancedLiteralLookup",
+    "FullTurnEfficientHints",
+    "FullTurnHintInputs",
+    "FullTurnLengthCertificate",
+    "FullTurnPackedLengths"
+  ],
+  "additional_cuts": [
+    "FullTurnExecutablePrune.section Degree",
+    "FullTurnHybridRefinement.rawPatch_transition_of_lengthEvidence"
+  ],
+  "parts": [
+    {
+      "module": "FullTurnPatchBridge",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatchBridge.lean",
+      "input_sha256": "3b1a2d6ac94ee60ca9589c50e8a7c56705ca292f27d7e0d40f11d27721b313bf",
+      "selected_source_bytes": 4947,
+      "selected_source_sha256": "646b952ccada9ff55265df14cffa2608d2a3894c70c00c71e90c93838a403db4"
+    },
+    {
+      "module": "ThetaPublic",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaPublic.lean",
+      "input_sha256": "7919f521f03735c718595a4bccbcdc371b258839bd1bdc6cbafb474f2a08cca4",
+      "selected_source_bytes": 26197,
+      "selected_source_sha256": "32d06482b4f022e45137d3a940af1f47cd52a1b08a2b4bac4265ec8ba2e0eca7"
+    },
+    {
+      "module": "ThetaSixNoFourth",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaSixNoFourth.lean",
+      "input_sha256": "83a4cb4e5783700eed7712c018504aa282919338499710f7a017ff88f24ab1dd",
+      "selected_source_bytes": 2781,
+      "selected_source_sha256": "49dca596c7d6ce07def223503dd0d3fc573a6846a57589f03735b46feac363ab"
+    },
+    {
+      "module": "FullTurnContactIntervals",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnContactIntervals.lean",
+      "input_sha256": "89d93eb5d4983daa6d8aada38396950df299e0a9797a3aa95e88cad41949d5ae",
+      "selected_source_bytes": 7535,
+      "selected_source_sha256": "6bc5b161d2ff020d22c1bfb498763271dd233151690f4deb5905ad5bbfeaf0fa"
+    },
+    {
+      "module": "FullTurnPatternMerge",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatternMerge.lean",
+      "input_sha256": "351330038628aa5f7adaee156071fdd5ce9ddea2dac12ae83430625fd793a4e4",
+      "selected_source_bytes": 7350,
+      "selected_source_sha256": "41b690aaeda7ccf91556e7858a9c9a2e508e7f5bb935d79b2f36e993e35ce193"
+    },
+    {
+      "module": "FullTurnRootedPatterns",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRootedPatterns.lean",
+      "input_sha256": "ab9926c7034a91934963691470584d0cd5242bd21cd2e4b50d6bbddb715f5bf2",
+      "selected_source_bytes": 2809,
+      "selected_source_sha256": "c67a9b8e522caaf5d9176087cb554d94747c97cbd9c3542817f17c45ff95c748"
+    },
+    {
+      "module": "FullTurnEnumeration",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnEnumeration.lean",
+      "input_sha256": "53110264ca3aeeff9fae12350a76cd36247297ce7401554759cce57cb2a64dee",
+      "selected_source_bytes": 5211,
+      "selected_source_sha256": "9abc6a44a72d50d7b8eb3c52c8425278b4b998b39194b2da6cfd66572a0202c6"
+    },
+    {
+      "module": "FullTurnNatAdapter",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNatAdapter.lean",
+      "input_sha256": "8d0101f4f1a85b427486f9c9da6f43adf44a47d4541b1807ba0a0cf13f30fa16",
+      "selected_source_bytes": 4183,
+      "selected_source_sha256": "ffd6a5cee7afa802f23ddc4bf08561f708c139033cc56e9e68c63bbdbe1b822a"
+    },
+    {
+      "module": "FullTurnWitnesses",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnesses.lean",
+      "input_sha256": "5123c0bf0e396a1bc443395ecabcb0a45b00b586520ee29dd7f9a27ebc8c6fb3",
+      "selected_source_bytes": 634,
+      "selected_source_sha256": "ff11d6a7ce89f6cd172e28ae0949a35752a57a5a8dc0786633d0afb7befdf822"
+    },
+    {
+      "module": "FullTurnWitnessSemantics",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnessSemantics.lean",
+      "input_sha256": "a8b7b3d314dfad0bdadfd5fdcce16d8e9a359551f67ffec274f9d06d4cc4b2be",
+      "selected_source_bytes": 6306,
+      "selected_source_sha256": "c7c2f8237121052db3010fe491f771063200c2fc7f8b9c18312f1d13e07c8b15"
+    },
+    {
+      "module": "FullTurnWitnessParser",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnWitnessParser.lean",
+      "input_sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f",
+      "selected_source_bytes": 5194,
+      "selected_source_sha256": "30466f00c24a19e6ec383fd08bbc9bc54807a03228cde83cfc39c4e89136e416"
+    },
+    {
+      "module": "FullTurnNextPatch",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNextPatch.lean",
+      "input_sha256": "36ee94b5ba6eff3afca5b42fac586baa4ed8bd69445a6809aadd6fee8a08a9da",
+      "selected_source_bytes": 3024,
+      "selected_source_sha256": "bb77648c8e691c9b964d38a3da707a3ccb6eb185c1ea21fee524e6f9fbbc9f26"
+    },
+    {
+      "module": "FullTurnNextParser",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnNextParser.lean",
+      "input_sha256": "8cab0ba4a7b1d349f30fbb929807e10e31875028b80f1911cf3f38df6fd3d010",
+      "selected_source_bytes": 2922,
+      "selected_source_sha256": "72c8930d27ed11c11f9f46a65f2c8e94cbc335c61e537b17dd90fdeb508bafba"
+    },
+    {
+      "module": "FullTurnPatchData",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPatchData.lean",
+      "input_sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8",
+      "selected_source_bytes": 6143,
+      "selected_source_sha256": "662a23155d053622674c28becb0fec435117e043f586ad809715def599066160"
+    },
+    {
+      "module": "FullTurnCertificateConsumer",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCertificateConsumer.lean",
+      "input_sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c",
+      "selected_source_bytes": 7359,
+      "selected_source_sha256": "64a8a92d181ef14c5d5a14a7aa5d1918bc69fc87c3e2f8f7edc43b11307358cf"
+    },
+    {
+      "module": "FullTurnCatalogueClosure",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCatalogueClosure.lean",
+      "input_sha256": "8de7a64fe601ff212ba64f646f961896af79e09780e3b33235d40fbfafc119fe",
+      "selected_source_bytes": 1870,
+      "selected_source_sha256": "e523984d322f4905480a1526b5f842838f7cf4366cbc7ea05fd4ba8d8d727cb6"
+    },
+    {
+      "module": "FullTurnCoverageBridge",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnCoverageBridge.lean",
+      "input_sha256": "233bfaab4785ada92fef39396baa185f74fbb808cf71f43fe77ecd5db9f36aa6",
+      "selected_source_bytes": 2634,
+      "selected_source_sha256": "9a113ea7de1a21889fbe994cdec23be9ba6cab55a2caa8cca8ce81416de06a15"
+    },
+    {
+      "module": "ThetaTwoCoverage",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/ThetaTwoCoverage.lean",
+      "input_sha256": "97d5627765e75bed43775158eb4d6c05145d0de9c4e1ac9e1d3f6b6fec07b5c1",
+      "selected_source_bytes": 786,
+      "selected_source_sha256": "fbb308010ca857d6ee027870e5414cc8084ef5f902b76d0f5f98c27ff00ee3f3"
+    },
+    {
+      "module": "InitialThetaTwoPatch",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/InitialThetaTwoPatch.lean",
+      "input_sha256": "5d3e4ff1a8aa1b271d7058fac02aefad6ee9593cca372ca0a2cba0ea66f36d18",
+      "selected_source_bytes": 11850,
+      "selected_source_sha256": "90ead38683f4ad890c5ff603eed528fc8aa194e07491feccd28dda76933d948f"
+    },
+    {
+      "module": "InitialThetaTwoEnumeration",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/InitialThetaTwoEnumeration.lean",
+      "input_sha256": "b0ebf4b96135c29f6931d92277e4feb32c18e871c70f1c925c74e67537af05be",
+      "selected_source_bytes": 3004,
+      "selected_source_sha256": "0cf5b564054c7f01c5f975132c3991520fd9a3fad711613ae7fd918cf99b5aaf"
+    },
+    {
+      "module": "FullTurnRawPatchBridge",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRawPatchBridge.lean",
+      "input_sha256": "88e7d186855af4a8cf167262fc04f6b92691658950fbeba4aaec7e25a365f0e3",
+      "selected_source_bytes": 4851,
+      "selected_source_sha256": "264349dc69179a1b51080ff77660f8e7be5c60c4204c4991b1fd7f105ee5582d"
+    },
+    {
+      "module": "FullTurnPruning",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnPruning.lean",
+      "input_sha256": "676377d349f6f5ac893d3a6f97d4b411e9234f8cc8dc0308a0fd2d54d8ecd85e",
+      "selected_source_bytes": 2890,
+      "selected_source_sha256": "240e2fafb4671ffb67a755fb7ba0da97db6a5379a35cba630fafac1ae5874931"
+    },
+    {
+      "module": "FullTurnExecutablePrune",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnExecutablePrune.lean",
+      "input_sha256": "ccddad452069e1b2f39ed45da53ebe4d5e46014c1032666fa410cf72d40b2233",
+      "selected_source_bytes": 3062,
+      "selected_source_sha256": "342b85501fd45d22e5de7219bbdec5e44c93992c243701b8c7382521636843ba"
+    },
+    {
+      "module": "FullTurnMetricPrune",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnMetricPrune.lean",
+      "input_sha256": "defbc9bde97164b95a60f8e6cb90135e098e8ced012be7736585447df90d014b",
+      "selected_source_bytes": 3940,
+      "selected_source_sha256": "d7341e22f7ea1f30bef443fb18215c330ab89e160bb85ed33c92c8f85f982442"
+    },
+    {
+      "module": "GenericHopOracleSound",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/GenericHopOracleSound.lean",
+      "input_sha256": "f7f1afe69a2358d6df146a1f1a52147b9d2d21824ebc4cde966101c46509e05c",
+      "selected_source_bytes": 6152,
+      "selected_source_sha256": "11ce28f1b22254c546fd11a38162e2ab1447fe5bd936bb63d2ba4f14444bff55"
+    },
+    {
+      "module": "FullTurnLengthPrune",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnLengthPrune.lean",
+      "input_sha256": "59050915853bf648858afdc855443e6d19f2322331c8092702183401b4b6988f",
+      "selected_source_bytes": 2446,
+      "selected_source_sha256": "7cc0c04760a6dd039c98147bdd415852df1f66b7d0e6d15edf1a053e3d76a1a0"
+    },
+    {
+      "module": "GenericHopRanks",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/GenericHopRanks.lean",
+      "input_sha256": "bca3669cd2d8f11228b2e61e79ce946bb06627afbd0708d68b82f7b196fd4ca6",
+      "selected_source_bytes": 3022,
+      "selected_source_sha256": "d026b54ce3fbfb2bf5896c536e33872f283e1f1e0865933d42c7072e5cbb08b6"
+    },
+    {
+      "module": "FullTurnFoldChecker",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnFoldChecker.lean",
+      "input_sha256": "172463ba81a2945ad3ee892db99f361d7ce6b37304f10675fff6f48df1aa91ab",
+      "selected_source_bytes": 3825,
+      "selected_source_sha256": "4719e204b98e2d4b75a85e56deb04f8062e47b6e2c9066973eb9ccb5435ca6bd"
+    },
+    {
+      "module": "FullTurnRefinementTree",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRefinementTree.lean",
+      "input_sha256": "b8c6ee52d9372011ec2b4b8fe46298541dfcc474b8d9247e6fd5d80030efa390",
+      "selected_source_bytes": 5122,
+      "selected_source_sha256": "bf2ac9631fee52db9569b3a8f53186cc5a538a8e0465623bc43cc47303235dc4"
+    },
+    {
+      "module": "FullTurnRefinementSound",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnRefinementSound.lean",
+      "input_sha256": "2a4db72ca44072e71157f3e36f7140bf583ee0238f38109fb4a45a1ba912ef75",
+      "selected_source_bytes": 3530,
+      "selected_source_sha256": "3d75ca55a46b639b5c7c24a74f71b38857235b31f6bff5d9fd881f12c69159e3"
+    },
+    {
+      "module": "FullTurnHybridRefinement",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/FullTurnHybridRefinement.lean",
+      "input_sha256": "df069c9dee075c81ee7435c6663cc88d6a814486a0d231116819e3e938927218",
+      "selected_source_bytes": 3694,
+      "selected_source_sha256": "95b84483d0ed4f9d139040782d84487298338a16a6a4f53fe561e1db8756288e"
+    },
+    {
+      "module": "PureThetaTwoStatement",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/PureThetaTwoStatement.lean",
+      "input_sha256": "3eb31c9090591525ed7647b5711736fc9938b106e731e83dfd8b53c2171bc635",
+      "selected_source_bytes": 1892,
+      "selected_source_sha256": "da7064193b2fb5594637752f82b57f05f5c79859514affb8d3ec90d433f2b7a8"
+    },
+    {
+      "module": "R8LocalClosure",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/lean/R8LocalClosure.lean",
+      "input_sha256": "a3cf5ca2d33efc7224c4fc1b820d10d14210dbd0d5932bcde818bbf2db045ac2",
+      "selected_source_bytes": 590,
+      "selected_source_sha256": "876323b97175478d6568d576646ca444d21988e3a822acfcbac83cf2610d365d"
+    },
+    {
+      "module": "PlainLengthPrune",
+      "input_path": "$REPO/.oma/erdos64-round8/theory/optimization/PlainLengthPrune.lean",
+      "input_sha256": "3627d8ed32573da2cebca4bce7ffa7a55f3ab9f942bf73b6932aec6290f99ae8",
+      "selected_source_bytes": 5565,
+      "selected_source_sha256": "bc6f8b885bead5411b9567469cef6fcec9d58611f324a38725727daa03d258b4"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnPatternMerge",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.928948416025378,
+  "source_sha256": "351330038628aa5f7adaee156071fdd5ce9ddea2dac12ae83430625fd793a4e4",
+  "dependency_output_sha256": [
+    "2a322be22a741459877cd8697d3d4ed84392d8e7ae417985b81e0d83bb878944"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "c2280a7665c67568d6dd72a0e9f6eb57221f8564dd7ab73fccf14f158593da6f"
+}

@@ -1,0 +1,41 @@
+{
+  "module": "Raw18CompactFacts0",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 27.910495250020176,
+  "limit": 300,
+  "source_sha256": "8296c3d604f9174ad63a70d2b06dbefa871ffd567098ea7cfd4fb719f075e5dc",
+  "log_sha256": "8cb3a1c43bfe874c882ad07040314db54d48257c8fdec491aa3ee1f2f28e3cf6",
+  "output_sha256": "b63fd6f69212bc09b29c0494ab0fdf4be97f1a02ef0feb7c296c7d71bc9bd932",
+  "maxrss_raw": 9676324864,
+  "command": [
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-DwarningAsError=true",
+    "-R",
+    "$REPO/.oma/erdos64-round8/encoding",
+    "-o",
+    "$REPO/.oma/erdos64-round8/encoding/build/Raw18CompactFacts0.olean",
+    "$REPO/.oma/erdos64-round8/encoding/Raw18CompactFacts0.lean"
+  ],
+  "cwd": "$REPO/.oma/formal-conjectures",
+  "LEAN_PATH": [
+    "$REPO/.oma/erdos64-round8/encoding/build",
+    "$REPO/.oma/erdos64-round7/encoding/checkpoint-pooled-20261207-200739/build",
+    "$REPO/.oma/erdos64-round7/initial/chunked/build",
+    "$REPO/.oma/erdos64-round7/timeout/hybrid-api-freeze/build",
+    "$REPO/.oma/erdos64-round7/timeout/build",
+    "$REPO/.oma/erdos64-round7/distance",
+    "$REPO/.oma/erdos64-round7/timeout/frozen-build",
+    "$REPO/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean",
+    "$REPO/.oma/formal-conjectures/.lake/build/lib/lean",
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "previous_head": "accdfe97ccff642aa16cb4e69bc7cba4c378163a",
+  "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+  "tree": "8980bdabbc4f042c477eadcacaf237e142c22c69",
+  "source_bytes_unchanged": true,
+  "source_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+  "purpose": "Empty fast-forward commit to request fresh PR indexing; no source bytes changed"
+}

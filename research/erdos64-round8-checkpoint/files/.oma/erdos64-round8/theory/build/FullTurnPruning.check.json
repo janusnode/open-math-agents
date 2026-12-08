@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnPruning",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.517255416954868,
+  "source_sha256": "676377d349f6f5ac893d3a6f97d4b411e9234f8cc8dc0308a0fd2d54d8ecd85e",
+  "dependency_output_sha256": [
+    "c2280a7665c67568d6dd72a0e9f6eb57221f8564dd7ab73fccf14f158593da6f"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "7dad9ba8f35510fedc1a57002faaa5cdd9114e591d680cf8f5c02d9b9eb1aa8f"
+}

@@ -1,0 +1,1 @@
+theorem OMA.solution : OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2.H2 := FullTurnCertificate.pure_theta_two_coverage_statement

@@ -1,0 +1,5 @@
+FullTurnCertificate.raw18_six_actualG_type_audit.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V}
+  [DecidableRel G.Adj] (avoid : AvoidsWitnesses G) (cover : FullTurnCoverage G)
+  (f : (natEdgeGraph rawPatch18.target.vertexCount rawPatch18.target.edges).Copy G) :
+  ∃ index target, raw18ChunkTargets[index]? = some target ∧ natEdgeGraph target.vertexCount target.edges ⊑ G
+'FullTurnCertificate.raw18_six_actualG_type_audit' depends on axioms: [propext, Classical.choice, Quot.sound]

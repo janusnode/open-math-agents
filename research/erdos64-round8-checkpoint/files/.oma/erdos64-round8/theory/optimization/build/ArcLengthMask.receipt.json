@@ -1,0 +1,13 @@
+{
+  "module": "ArcLengthMask",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.590686082956381,
+  "peak_rss_bytes": 5883314176,
+  "user_seconds": 2.956857,
+  "system_seconds": 3.984542,
+  "source_bytes": 2228,
+  "source_sha256": "a49ce14fabf020e04144b5dee5e9c4d274ddfc1ef1ed3315bad1938a60472d64",
+  "log_sha256": "c172a4ef856943d8fd3d4095a3fd689c5214117a55df6c9eb1aaf3339dccc107",
+  "output_sha256": "3d6fc9dbd261eae6d048b2b50b25ef45f8ada06030622ec7d7fdce6facff4ce6"
+}

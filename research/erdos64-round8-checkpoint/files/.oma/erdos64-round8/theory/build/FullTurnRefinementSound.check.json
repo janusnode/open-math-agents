@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnRefinementSound",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.2026654999936,
+  "source_sha256": "2a4db72ca44072e71157f3e36f7140bf583ee0238f38109fb4a45a1ba912ef75",
+  "dependency_output_sha256": [
+    "30ad54d4d635116c60579f645ef57db0b914087275259bceddbcf093ea0cff8f"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "f1ea90bc37dde28f6cbd5fd7471b9376499e6fe0841c2167fd07db41216cf05f"
+}

@@ -1,0 +1,3 @@
+'FullTurnCertificate.normalizeAssignment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.normalizeAssignmentDigits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.foldNormalized_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

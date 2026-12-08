@@ -1,0 +1,13 @@
+{
+  "module": "NormalizedAcceptedFold",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.5664019589312375,
+  "peak_rss_bytes": 5873418240,
+  "user_seconds": 2.981673,
+  "system_seconds": 3.853136,
+  "source_bytes": 2415,
+  "source_sha256": "60f57679462539c92ef652e2ddfd443c2f97c61129b40aff736307b7769aad22",
+  "log_sha256": "9afc8210f85748b80eae4c2d53ea013d568cb310e46a9934bae6c106ff426c9c",
+  "output_sha256": "df863911ba28c1b6c68ccc149e87a168e97d142895d7a5353314a54f48b52b4f"
+}

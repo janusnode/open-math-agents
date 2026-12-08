@@ -1,0 +1,14 @@
+{
+  "module": "InitialThetaTwoPatch",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 10.52655725000659,
+  "source_sha256": "5d3e4ff1a8aa1b271d7058fac02aefad6ee9593cca372ca0a2cba0ea66f36d18",
+  "dependency_output_sha256": [
+    "5fb285146270d89ce242df3e278c3f093074e6d9444c0460d664d31454bb3013",
+    "be5ce078025e77f64953bed22dfc17f90c7cbdf0f225ad7499c620d23e871630",
+    "257059a7685527f1e82255c5e23b2f9bcec9bceded553aea3bcdf5479bebcfc9"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "f94333d6b0c63313665090bee74b3fb10a8c427a9516376f2169927356983d39"
+}

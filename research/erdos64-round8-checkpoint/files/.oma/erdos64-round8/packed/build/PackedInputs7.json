@@ -1,0 +1,22 @@
+{
+  "module": "PackedInputs7",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 13.829161333036609,
+  "limit": 240,
+  "source_sha256": "941450ac811900b9ac76f2be8b3a0d83d74f61b37266c5c5efae0d889687a16a",
+  "log_sha256": "c7f4b30c5bfdb9f28716429b43c9545576def4a28721c0b7c735eb1219ff3639",
+  "olean_sha256": "94342cd287bb5ded5ff0cfbbf00041c87487a298c0647874c800bdd71c74f702",
+  "command": [
+    "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-DwarningAsError=true",
+    "-R",
+    "$REPO/.oma/erdos64-round8/packed",
+    "-o",
+    "$REPO/.oma/erdos64-round8/packed/build/PackedInputs7.olean",
+    "$REPO/.oma/erdos64-round8/packed/PackedInputs7.lean"
+  ],
+  "cwd": "$REPO/.oma/formal-conjectures",
+  "LEAN_PATH": "$REPO/.oma/erdos64-round8/packed/build:$REPO/.oma/erdos64-round7/encoding/build:$REPO/.oma/erdos64-round7/timeout/build:$REPO/.oma/erdos64-round6/full-turns/checkpoint-fast-20261207-123750/build:$REPO/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:$REPO/.oma/formal-conjectures/.lake/build/lib/lean:$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "output": "'FullTurnCertificate.raw7_fast_oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.raw7_fast_neighbors_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FullTurnCertificate.raw7_compact_length_summary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

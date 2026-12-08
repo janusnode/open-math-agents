@@ -1,0 +1,12 @@
+{
+  "module": "ThetaTwoCoverage",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.341945749998558,
+  "source_sha256": "97d5627765e75bed43775158eb4d6c05145d0de9c4e1ac9e1d3f6b6fec07b5c1",
+  "dependency_output_sha256": [
+    "73080c8a3f24c0967288b011de78931443606edeaf6804968a89a6275fc0c5e8"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "257059a7685527f1e82255c5e23b2f9bcec9bceded553aea3bcdf5479bebcfc9"
+}

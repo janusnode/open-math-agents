@@ -1,0 +1,3 @@
+'FullTurnCertificate.cachedPatternCoordinate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.cachedPatternAssignment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.foldFastCoordinates_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

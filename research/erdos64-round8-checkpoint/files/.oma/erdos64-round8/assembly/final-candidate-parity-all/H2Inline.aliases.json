@@ -1,0 +1,651 @@
+{
+  "aliases_removed": [
+    {
+      "declaration": "raw0FastOracle",
+      "body": "rankBundleOracle raw0Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw0CompactLengthOracle",
+      "body": "packedRanks raw0Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw0_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw0_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw0_compact_length_summary",
+      "body": "rankBundle_length_summary raw0_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw1FastOracle",
+      "body": "rankBundleOracle raw1Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw1CompactLengthOracle",
+      "body": "packedRanks raw1Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw1_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw1_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw1_compact_length_summary",
+      "body": "rankBundle_length_summary raw1_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw2FastOracle",
+      "body": "rankBundleOracle raw2Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw2CompactLengthOracle",
+      "body": "packedRanks raw2Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw2_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw2_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw2_compact_length_summary",
+      "body": "rankBundle_length_summary raw2_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw3FastOracle",
+      "body": "rankBundleOracle raw3Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw3CompactLengthOracle",
+      "body": "packedRanks raw3Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw3_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw3_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw3_compact_length_summary",
+      "body": "rankBundle_length_summary raw3_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw4FastOracle",
+      "body": "rankBundleOracle raw4Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw4CompactLengthOracle",
+      "body": "packedRanks raw4Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw4_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw4_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw4_compact_length_summary",
+      "body": "rankBundle_length_summary raw4_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw5FastOracle",
+      "body": "rankBundleOracle raw5Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw5CompactLengthOracle",
+      "body": "packedRanks raw5Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw5_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw5_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw5_compact_length_summary",
+      "body": "rankBundle_length_summary raw5_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw6FastOracle",
+      "body": "rankBundleOracle raw6Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw6CompactLengthOracle",
+      "body": "packedRanks raw6Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw6_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw6_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw6_compact_length_summary",
+      "body": "rankBundle_length_summary raw6_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw7FastOracle",
+      "body": "rankBundleOracle raw7Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw7CompactLengthOracle",
+      "body": "packedRanks raw7Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw7_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw7_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw7_compact_length_summary",
+      "body": "rankBundle_length_summary raw7_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw8FastOracle",
+      "body": "rankBundleOracle raw8Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw8CompactLengthOracle",
+      "body": "packedRanks raw8Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw8_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw8_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw8_compact_length_summary",
+      "body": "rankBundle_length_summary raw8_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw9FastOracle",
+      "body": "rankBundleOracle raw9Ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw9CompactLengthOracle",
+      "body": "packedRanks raw9Ranks.ranks",
+      "removed_bytes": 97
+    },
+    {
+      "declaration": "raw9_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw9_ranks_valid",
+      "removed_bytes": 175
+    },
+    {
+      "declaration": "raw9_compact_length_summary",
+      "body": "rankBundle_length_summary raw9_ranks_valid",
+      "removed_bytes": 144
+    },
+    {
+      "declaration": "raw10FastOracle",
+      "body": "rankBundleOracle raw10Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw10CompactLengthOracle",
+      "body": "packedRanks raw10Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw10_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw10_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw10_compact_length_summary",
+      "body": "rankBundle_length_summary raw10_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw11FastOracle",
+      "body": "rankBundleOracle raw11Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw11CompactLengthOracle",
+      "body": "packedRanks raw11Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw11_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw11_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw11_compact_length_summary",
+      "body": "rankBundle_length_summary raw11_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw12FastOracle",
+      "body": "rankBundleOracle raw12Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw12CompactLengthOracle",
+      "body": "packedRanks raw12Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw12_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw12_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw12_compact_length_summary",
+      "body": "rankBundle_length_summary raw12_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw13FastOracle",
+      "body": "rankBundleOracle raw13Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw13CompactLengthOracle",
+      "body": "packedRanks raw13Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw13_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw13_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw13_compact_length_summary",
+      "body": "rankBundle_length_summary raw13_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw14FastOracle",
+      "body": "rankBundleOracle raw14Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw14CompactLengthOracle",
+      "body": "packedRanks raw14Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw14_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw14_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw14_compact_length_summary",
+      "body": "rankBundle_length_summary raw14_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw15FastOracle",
+      "body": "rankBundleOracle raw15Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw15CompactLengthOracle",
+      "body": "packedRanks raw15Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw15_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw15_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw15_compact_length_summary",
+      "body": "rankBundle_length_summary raw15_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw16FastOracle",
+      "body": "rankBundleOracle raw16Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw16CompactLengthOracle",
+      "body": "packedRanks raw16Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw16_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw16_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw16_compact_length_summary",
+      "body": "rankBundle_length_summary raw16_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw17FastOracle",
+      "body": "rankBundleOracle raw17Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw17CompactLengthOracle",
+      "body": "packedRanks raw17Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw17_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw17_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw17_compact_length_summary",
+      "body": "rankBundle_length_summary raw17_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw18FastOracle",
+      "body": "rankBundleOracle raw18Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw18CompactLengthOracle",
+      "body": "packedRanks raw18Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw18_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw18_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw18_compact_length_summary",
+      "body": "rankBundle_length_summary raw18_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw19FastOracle",
+      "body": "rankBundleOracle raw19Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw19CompactLengthOracle",
+      "body": "packedRanks raw19Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw19_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw19_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw19_compact_length_summary",
+      "body": "rankBundle_length_summary raw19_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw20FastOracle",
+      "body": "rankBundleOracle raw20Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw20CompactLengthOracle",
+      "body": "packedRanks raw20Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw20_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw20_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw20_compact_length_summary",
+      "body": "rankBundle_length_summary raw20_ranks_valid",
+      "removed_bytes": 148
+    },
+    {
+      "declaration": "raw21FastOracle",
+      "body": "rankBundleOracle raw21Ranks",
+      "removed_bytes": 101
+    },
+    {
+      "declaration": "raw21CompactLengthOracle",
+      "body": "packedRanks raw21Ranks.ranks",
+      "removed_bytes": 99
+    },
+    {
+      "declaration": "raw21_fast_oracle_valid",
+      "body": "rankBundle_oracle_valid raw21_ranks_valid",
+      "removed_bytes": 180
+    },
+    {
+      "declaration": "raw21_compact_length_summary",
+      "body": "rankBundle_length_summary raw21_ranks_valid",
+      "removed_bytes": 148
+    }
+  ],
+  "reference_replacements": {
+    "raw0FastOracle": 1,
+    "raw0CompactLengthOracle": 2,
+    "raw0_fast_oracle_valid": 1,
+    "raw0_compact_length_summary": 1,
+    "raw1FastOracle": 1,
+    "raw1CompactLengthOracle": 2,
+    "raw1_fast_oracle_valid": 1,
+    "raw1_compact_length_summary": 1,
+    "raw2FastOracle": 1,
+    "raw2CompactLengthOracle": 2,
+    "raw2_fast_oracle_valid": 1,
+    "raw2_compact_length_summary": 1,
+    "raw3FastOracle": 1,
+    "raw3CompactLengthOracle": 2,
+    "raw3_fast_oracle_valid": 1,
+    "raw3_compact_length_summary": 1,
+    "raw4FastOracle": 1,
+    "raw4CompactLengthOracle": 2,
+    "raw4_fast_oracle_valid": 1,
+    "raw4_compact_length_summary": 1,
+    "raw5FastOracle": 1,
+    "raw5CompactLengthOracle": 2,
+    "raw5_fast_oracle_valid": 1,
+    "raw5_compact_length_summary": 1,
+    "raw6FastOracle": 1,
+    "raw6CompactLengthOracle": 2,
+    "raw6_fast_oracle_valid": 1,
+    "raw6_compact_length_summary": 1,
+    "raw7FastOracle": 1,
+    "raw7CompactLengthOracle": 2,
+    "raw7_fast_oracle_valid": 1,
+    "raw7_compact_length_summary": 1,
+    "raw8FastOracle": 1,
+    "raw8CompactLengthOracle": 2,
+    "raw8_fast_oracle_valid": 1,
+    "raw8_compact_length_summary": 1,
+    "raw9FastOracle": 1,
+    "raw9CompactLengthOracle": 2,
+    "raw9_fast_oracle_valid": 1,
+    "raw9_compact_length_summary": 1,
+    "raw10FastOracle": 1,
+    "raw10CompactLengthOracle": 2,
+    "raw10_fast_oracle_valid": 1,
+    "raw10_compact_length_summary": 1,
+    "raw11FastOracle": 1,
+    "raw11CompactLengthOracle": 2,
+    "raw11_fast_oracle_valid": 1,
+    "raw11_compact_length_summary": 1,
+    "raw12FastOracle": 1,
+    "raw12CompactLengthOracle": 2,
+    "raw12_fast_oracle_valid": 1,
+    "raw12_compact_length_summary": 1,
+    "raw13FastOracle": 1,
+    "raw13CompactLengthOracle": 2,
+    "raw13_fast_oracle_valid": 1,
+    "raw13_compact_length_summary": 1,
+    "raw14FastOracle": 1,
+    "raw14CompactLengthOracle": 4,
+    "raw14_fast_oracle_valid": 1,
+    "raw14_compact_length_summary": 1,
+    "raw15FastOracle": 1,
+    "raw15CompactLengthOracle": 2,
+    "raw15_fast_oracle_valid": 1,
+    "raw15_compact_length_summary": 1,
+    "raw16FastOracle": 1,
+    "raw16CompactLengthOracle": 2,
+    "raw16_fast_oracle_valid": 1,
+    "raw16_compact_length_summary": 1,
+    "raw17FastOracle": 1,
+    "raw17CompactLengthOracle": 2,
+    "raw17_fast_oracle_valid": 1,
+    "raw17_compact_length_summary": 1,
+    "raw18FastOracle": 1,
+    "raw18CompactLengthOracle": 4,
+    "raw18_fast_oracle_valid": 1,
+    "raw18_compact_length_summary": 1,
+    "raw19FastOracle": 1,
+    "raw19CompactLengthOracle": 4,
+    "raw19_fast_oracle_valid": 1,
+    "raw19_compact_length_summary": 1,
+    "raw20FastOracle": 1,
+    "raw20CompactLengthOracle": 4,
+    "raw20_fast_oracle_valid": 1,
+    "raw20_compact_length_summary": 1,
+    "raw21FastOracle": 1,
+    "raw21CompactLengthOracle": 4,
+    "raw21_fast_oracle_valid": 1,
+    "raw21_compact_length_summary": 1
+  },
+  "alias_mapping": {
+    "raw0FastOracle": "(rankBundleOracle raw0Ranks)",
+    "raw0CompactLengthOracle": "(packedRanks raw0Ranks.ranks)",
+    "raw0_fast_oracle_valid": "(rankBundle_oracle_valid raw0_ranks_valid)",
+    "raw0_compact_length_summary": "(rankBundle_length_summary raw0_ranks_valid)",
+    "raw1FastOracle": "(rankBundleOracle raw1Ranks)",
+    "raw1CompactLengthOracle": "(packedRanks raw1Ranks.ranks)",
+    "raw1_fast_oracle_valid": "(rankBundle_oracle_valid raw1_ranks_valid)",
+    "raw1_compact_length_summary": "(rankBundle_length_summary raw1_ranks_valid)",
+    "raw2FastOracle": "(rankBundleOracle raw2Ranks)",
+    "raw2CompactLengthOracle": "(packedRanks raw2Ranks.ranks)",
+    "raw2_fast_oracle_valid": "(rankBundle_oracle_valid raw2_ranks_valid)",
+    "raw2_compact_length_summary": "(rankBundle_length_summary raw2_ranks_valid)",
+    "raw3FastOracle": "(rankBundleOracle raw3Ranks)",
+    "raw3CompactLengthOracle": "(packedRanks raw3Ranks.ranks)",
+    "raw3_fast_oracle_valid": "(rankBundle_oracle_valid raw3_ranks_valid)",
+    "raw3_compact_length_summary": "(rankBundle_length_summary raw3_ranks_valid)",
+    "raw4FastOracle": "(rankBundleOracle raw4Ranks)",
+    "raw4CompactLengthOracle": "(packedRanks raw4Ranks.ranks)",
+    "raw4_fast_oracle_valid": "(rankBundle_oracle_valid raw4_ranks_valid)",
+    "raw4_compact_length_summary": "(rankBundle_length_summary raw4_ranks_valid)",
+    "raw5FastOracle": "(rankBundleOracle raw5Ranks)",
+    "raw5CompactLengthOracle": "(packedRanks raw5Ranks.ranks)",
+    "raw5_fast_oracle_valid": "(rankBundle_oracle_valid raw5_ranks_valid)",
+    "raw5_compact_length_summary": "(rankBundle_length_summary raw5_ranks_valid)",
+    "raw6FastOracle": "(rankBundleOracle raw6Ranks)",
+    "raw6CompactLengthOracle": "(packedRanks raw6Ranks.ranks)",
+    "raw6_fast_oracle_valid": "(rankBundle_oracle_valid raw6_ranks_valid)",
+    "raw6_compact_length_summary": "(rankBundle_length_summary raw6_ranks_valid)",
+    "raw7FastOracle": "(rankBundleOracle raw7Ranks)",
+    "raw7CompactLengthOracle": "(packedRanks raw7Ranks.ranks)",
+    "raw7_fast_oracle_valid": "(rankBundle_oracle_valid raw7_ranks_valid)",
+    "raw7_compact_length_summary": "(rankBundle_length_summary raw7_ranks_valid)",
+    "raw8FastOracle": "(rankBundleOracle raw8Ranks)",
+    "raw8CompactLengthOracle": "(packedRanks raw8Ranks.ranks)",
+    "raw8_fast_oracle_valid": "(rankBundle_oracle_valid raw8_ranks_valid)",
+    "raw8_compact_length_summary": "(rankBundle_length_summary raw8_ranks_valid)",
+    "raw9FastOracle": "(rankBundleOracle raw9Ranks)",
+    "raw9CompactLengthOracle": "(packedRanks raw9Ranks.ranks)",
+    "raw9_fast_oracle_valid": "(rankBundle_oracle_valid raw9_ranks_valid)",
+    "raw9_compact_length_summary": "(rankBundle_length_summary raw9_ranks_valid)",
+    "raw10FastOracle": "(rankBundleOracle raw10Ranks)",
+    "raw10CompactLengthOracle": "(packedRanks raw10Ranks.ranks)",
+    "raw10_fast_oracle_valid": "(rankBundle_oracle_valid raw10_ranks_valid)",
+    "raw10_compact_length_summary": "(rankBundle_length_summary raw10_ranks_valid)",
+    "raw11FastOracle": "(rankBundleOracle raw11Ranks)",
+    "raw11CompactLengthOracle": "(packedRanks raw11Ranks.ranks)",
+    "raw11_fast_oracle_valid": "(rankBundle_oracle_valid raw11_ranks_valid)",
+    "raw11_compact_length_summary": "(rankBundle_length_summary raw11_ranks_valid)",
+    "raw12FastOracle": "(rankBundleOracle raw12Ranks)",
+    "raw12CompactLengthOracle": "(packedRanks raw12Ranks.ranks)",
+    "raw12_fast_oracle_valid": "(rankBundle_oracle_valid raw12_ranks_valid)",
+    "raw12_compact_length_summary": "(rankBundle_length_summary raw12_ranks_valid)",
+    "raw13FastOracle": "(rankBundleOracle raw13Ranks)",
+    "raw13CompactLengthOracle": "(packedRanks raw13Ranks.ranks)",
+    "raw13_fast_oracle_valid": "(rankBundle_oracle_valid raw13_ranks_valid)",
+    "raw13_compact_length_summary": "(rankBundle_length_summary raw13_ranks_valid)",
+    "raw14FastOracle": "(rankBundleOracle raw14Ranks)",
+    "raw14CompactLengthOracle": "(packedRanks raw14Ranks.ranks)",
+    "raw14_fast_oracle_valid": "(rankBundle_oracle_valid raw14_ranks_valid)",
+    "raw14_compact_length_summary": "(rankBundle_length_summary raw14_ranks_valid)",
+    "raw15FastOracle": "(rankBundleOracle raw15Ranks)",
+    "raw15CompactLengthOracle": "(packedRanks raw15Ranks.ranks)",
+    "raw15_fast_oracle_valid": "(rankBundle_oracle_valid raw15_ranks_valid)",
+    "raw15_compact_length_summary": "(rankBundle_length_summary raw15_ranks_valid)",
+    "raw16FastOracle": "(rankBundleOracle raw16Ranks)",
+    "raw16CompactLengthOracle": "(packedRanks raw16Ranks.ranks)",
+    "raw16_fast_oracle_valid": "(rankBundle_oracle_valid raw16_ranks_valid)",
+    "raw16_compact_length_summary": "(rankBundle_length_summary raw16_ranks_valid)",
+    "raw17FastOracle": "(rankBundleOracle raw17Ranks)",
+    "raw17CompactLengthOracle": "(packedRanks raw17Ranks.ranks)",
+    "raw17_fast_oracle_valid": "(rankBundle_oracle_valid raw17_ranks_valid)",
+    "raw17_compact_length_summary": "(rankBundle_length_summary raw17_ranks_valid)",
+    "raw18FastOracle": "(rankBundleOracle raw18Ranks)",
+    "raw18CompactLengthOracle": "(packedRanks raw18Ranks.ranks)",
+    "raw18_fast_oracle_valid": "(rankBundle_oracle_valid raw18_ranks_valid)",
+    "raw18_compact_length_summary": "(rankBundle_length_summary raw18_ranks_valid)",
+    "raw19FastOracle": "(rankBundleOracle raw19Ranks)",
+    "raw19CompactLengthOracle": "(packedRanks raw19Ranks.ranks)",
+    "raw19_fast_oracle_valid": "(rankBundle_oracle_valid raw19_ranks_valid)",
+    "raw19_compact_length_summary": "(rankBundle_length_summary raw19_ranks_valid)",
+    "raw20FastOracle": "(rankBundleOracle raw20Ranks)",
+    "raw20CompactLengthOracle": "(packedRanks raw20Ranks.ranks)",
+    "raw20_fast_oracle_valid": "(rankBundle_oracle_valid raw20_ranks_valid)",
+    "raw20_compact_length_summary": "(rankBundle_length_summary raw20_ranks_valid)",
+    "raw21FastOracle": "(rankBundleOracle raw21Ranks)",
+    "raw21CompactLengthOracle": "(packedRanks raw21Ranks.ranks)",
+    "raw21_fast_oracle_valid": "(rankBundle_oracle_valid raw21_ranks_valid)",
+    "raw21_compact_length_summary": "(rankBundle_length_summary raw21_ranks_valid)"
+  },
+  "stages": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "input_bytes": 628223,
+  "output_bytes": 618183,
+  "bytes_saved": 10040
+}

@@ -1,0 +1,10 @@
+{
+  "status": "UNTRUSTED until strict bound receipt",
+  "source": "Raw18LightPrefixOnly.lean",
+  "source_sha256": "91d155a34d4872c6d5943b78ca197b9f35b06d1d96ccd502e9a8f307fb84b1aa",
+  "output": "Raw18LightFastPrefixOnly.lean",
+  "output_sha256": "94befc15bb42a685cc282c815b352a4dfc65a85cd77e674ae146bd3ccab858e5",
+  "bytes": 16008,
+  "generic_sha256": "6447377ee86548e96c0526d46155ed63199ccfd9191f4afe5656fa7367779405",
+  "transformation": "only generic import switched; generic prefix checker is proved equal to native checkRefinementChildren"
+}

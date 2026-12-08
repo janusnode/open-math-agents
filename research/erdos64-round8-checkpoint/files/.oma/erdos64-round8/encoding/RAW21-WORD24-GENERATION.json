@@ -1,0 +1,13 @@
+{
+  "stage": 21,
+  "status": "UNTRUSTED until strict bound receipt",
+  "leaf_group_limit": 24,
+  "source_bytes": 160714,
+  "source_sha256": "ba8a62551101f6158f4f781a1352daf6bbbc9382f67af84c513dab42c0083657",
+  "imports": [
+    "RankInputs21",
+    "ArcPruneLiteral",
+    "PackedWordHybrid"
+  ],
+  "generic_sha256": "b8ebf4d63f84a0dd4ffd5856a8f54a18db30df4cc6596775f98a10ca4c933eb8"
+}

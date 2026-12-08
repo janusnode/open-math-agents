@@ -1,0 +1,14 @@
+{
+  "module": "FullTurnFoldChecker",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.667422625003383,
+  "source_sha256": "172463ba81a2945ad3ee892db99f361d7ce6b37304f10675fff6f48df1aa91ab",
+  "dependency_output_sha256": [
+    "eae0953e61a1f79a855d89bfaa22f685a9b41bf0566b191d9a6bda2861fbb819",
+    "3b5ae2556aeb9ecabda8d855e6771b6ccc9a5e5715c9733d823a2b293afb2678",
+    "d8e6d77283bdc176e94b7c6a09eb0d1a6dd15323419c2c662c83a5183849f9a9"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "e878d59847fc1a59ec4d4c06f94a61c64de4cda933486a6d29614f55b1212c38"
+}

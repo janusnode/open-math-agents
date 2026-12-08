@@ -1,0 +1,230 @@
+{
+  "stage": 20,
+  "status": "UNTRUSTED until fresh strict kernel check; necessary parity prune, exact old pool IDs retained",
+  "source": "Raw20CachedFast24Whole.lean",
+  "source_sha256": "1af02f6d358174a4ae792cedf3f946e30819fb7d34110cb8cbf2464b6a46ac32",
+  "output": "Raw20ParityCachedRun24Whole.lean",
+  "output_sha256": "e71d61ec3cdd2ed1ce145a50aa9e69e14f21cabb7bb9822700a59ab81e000f23",
+  "bytes": 41596,
+  "prior_bytes": 71641,
+  "generic_sha256": "a3066eb172798109ea9a439c046ac671a48ab927697cb564d723c85939463483",
+  "runs": 22,
+  "prior_groups": 74,
+  "max_cases_per_run": 17,
+  "max_leaf_chunk_unchanged": 35,
+  "run_data": [
+    {
+      "index": 0,
+      "parent": 0,
+      "prior_group_ids": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "prior_group_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 2,
+      "prior_group_ids": [
+        18
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 2,
+      "prior_group_ids": [
+        19
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 23,
+      "prior_group_ids": [
+        20
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 23,
+      "prior_group_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "index": 6,
+      "parent": 25,
+      "prior_group_ids": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "index": 7,
+      "parent": 343,
+      "prior_group_ids": [
+        32,
+        33
+      ]
+    },
+    {
+      "index": 8,
+      "parent": 833,
+      "prior_group_ids": [
+        34,
+        35
+      ]
+    },
+    {
+      "index": 9,
+      "parent": 950,
+      "prior_group_ids": [
+        36,
+        37
+      ]
+    },
+    {
+      "index": 10,
+      "parent": 1163,
+      "prior_group_ids": [
+        38,
+        39
+      ]
+    },
+    {
+      "index": 11,
+      "parent": 1245,
+      "prior_group_ids": [
+        40,
+        41
+      ]
+    },
+    {
+      "index": 12,
+      "parent": 1376,
+      "prior_group_ids": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "index": 13,
+      "parent": 1538,
+      "prior_group_ids": [
+        45,
+        46
+      ]
+    },
+    {
+      "index": 14,
+      "parent": 2966,
+      "prior_group_ids": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "index": 15,
+      "parent": 2968,
+      "prior_group_ids": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "index": 16,
+      "parent": 2968,
+      "prior_group_ids": [
+        60,
+        61
+      ]
+    },
+    {
+      "index": 17,
+      "parent": 2970,
+      "prior_group_ids": [
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "index": 18,
+      "parent": 3432,
+      "prior_group_ids": [
+        65,
+        66
+      ]
+    },
+    {
+      "index": 19,
+      "parent": 3537,
+      "prior_group_ids": [
+        67,
+        68
+      ]
+    },
+    {
+      "index": 20,
+      "parent": 3936,
+      "prior_group_ids": [
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "index": 21,
+      "parent": 4074,
+      "prior_group_ids": [
+        72,
+        73
+      ]
+    }
+  ],
+  "pre_parity_whole_sha256": "31c65a85bc50b56057b3bda7fe8c4ff6def54dbad5dcd9b86286231945f6f09c",
+  "all_filtered_job_words_and_order_exactly_preserved": true,
+  "filtered_metadata_sha256": "8fc8b7e16d96e18348bb1f688f4c5e516fd603f9fb616d3f48edb45cb143ca57",
+  "old_leaf_count": 2427,
+  "new_leaf_count": 1537,
+  "pool_ids_preserved": true,
+  "target_order_unchanged": true
+}

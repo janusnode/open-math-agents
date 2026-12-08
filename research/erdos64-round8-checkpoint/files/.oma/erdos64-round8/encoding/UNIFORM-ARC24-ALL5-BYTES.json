@@ -1,0 +1,52 @@
+{
+  "status": "UNTRUSTED source projection only",
+  "stages": [
+    {
+      "stage": 14,
+      "actual_bytes": 34702,
+      "twochar_projection": 21439,
+      "prefix": 9,
+      "jobs": 169,
+      "groups": 40,
+      "max_group_leaves": 24
+    },
+    {
+      "stage": 18,
+      "actual_bytes": 27329,
+      "twochar_projection": 16189,
+      "prefix": 9,
+      "jobs": 96,
+      "groups": 26,
+      "max_group_leaves": 24
+    },
+    {
+      "stage": 19,
+      "actual_bytes": 96371,
+      "twochar_projection": 50414,
+      "prefix": 41,
+      "jobs": 528,
+      "groups": 142,
+      "max_group_leaves": 24
+    },
+    {
+      "stage": 20,
+      "actual_bytes": 118383,
+      "twochar_projection": 59251,
+      "prefix": 75,
+      "jobs": 1094,
+      "groups": 134,
+      "max_group_leaves": 24
+    },
+    {
+      "stage": 21,
+      "actual_bytes": 328278,
+      "twochar_projection": 151240,
+      "prefix": 281,
+      "jobs": 2418,
+      "groups": 290,
+      "max_group_leaves": 24
+    }
+  ],
+  "twochar_projection_total": 298533,
+  "actual_total": 605063
+}

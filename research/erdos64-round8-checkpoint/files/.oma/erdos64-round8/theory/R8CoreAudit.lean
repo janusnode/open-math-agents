@@ -1,0 +1,8 @@
+import R8GenericTheory
+#print axioms FullTurnCertificate.rawPatch_transitionWith_of_lengthFolded
+#print axioms FullTurnCertificate.rawPatch_transition_of_lengthEvidence
+#print axioms FullTurnCertificate.catalogue_excluded_of_local_closures
+#print axioms FullTurnCertificate.closure_of_local_transition
+#print axioms FullTurnCertificate.girth_twelve_of_bipartite_and_four_exclusions
+#print axioms FullTurnCertificate.initialThetaTwo_enumerated_extension
+#print FullTurnCertificate.PureThetaTwoCoverageStatement

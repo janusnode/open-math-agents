@@ -1,0 +1,13 @@
+{
+  "module": "FullTurnWitnessSemantics",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.101135624980088,
+  "source_sha256": "a8b7b3d314dfad0bdadfd5fdcce16d8e9a359551f67ffec274f9d06d4cc4b2be",
+  "dependency_output_sha256": [
+    "be5ce078025e77f64953bed22dfc17f90c7cbdf0f225ad7499c620d23e871630",
+    "25f4eda650862152e6c6be3c059b39fbabef6192a8d6544d0f38d271e3ef6d99"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "071bb513575f34a6861aaa7774715b98ee8472e92ee25bd4da6a0692379a0b34"
+}

@@ -1,0 +1,6 @@
+import R8ArcPruneLiteralTheory
+#print axioms FullTurnCertificate.rawPatch_transition_of_literalArcFolded
+#print axioms FullTurnCertificate.rawPatch_transition_of_literalArcEvidence
+#print axioms FullTurnCertificate.initialThetaTwo_enumerated_extension
+#print axioms FullTurnCertificate.closure_of_local_transition
+#print FullTurnCertificate.PureThetaTwoCoverageStatement

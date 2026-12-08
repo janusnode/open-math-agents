@@ -1,0 +1,42 @@
+{
+  "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+  "base": "675eaff1e7dab0e39b249a02a71fd8a3d2633c45",
+  "tree": "8980bdabbc4f042c477eadcacaf237e142c22c69",
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+  "source_sha256": {
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb"
+  },
+  "git_blobs": {
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": "2b109d182118db31dc9889e4fb8c52392c81290a",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean": "c39a98e0d498f473352d3b1467846ca6d9a07e6f",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean": "a9b73784b830df9960ffb10369c4919428b66d33"
+  },
+  "verified_at": "2026-12-08T02:25:05.419644+00:00",
+  "author": "janusnode",
+  "files": 10,
+  "merged": false,
+  "description_verified": true,
+  "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+  "body_sha256": "e6c62f7bc3a7751b04a5592e791db39c70b22086b4f39ea30ad8072377c2fc9c",
+  "verification_method": "Public immutable commit/tree, exact ten-file tree diff and git blob bindings; H2 blob bytes independently fetched and hashed",
+  "files_api_error": null,
+  "local_official_check_accepted": true,
+  "ci_acceptance_verified": false,
+  "site_credit_verified": false
+}

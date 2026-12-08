@@ -1,0 +1,13 @@
+{
+  "module": "SupportBitsCompatible",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.890736042056233,
+  "peak_rss_bytes": 5876252672,
+  "user_seconds": 3.072262,
+  "system_seconds": 4.052455,
+  "source_bytes": 5480,
+  "source_sha256": "253015c7d15e1cd0096c108e9161034bc6adfd1c177f0d7372abc10989060f5c",
+  "log_sha256": "6605b90d84fa91ca72645b3ee95b6377de693deadeef6654c5ae6da602b5c046",
+  "output_sha256": "8fa2d441638978edaa1843d320d9a4750086c358853bd4477fef63d55a4ccf2d"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Raw0NormalizedPruneBench",
+  "status": "failed",
+  "exit_code": 1,
+  "seconds": 42.80880745803006,
+  "peak_rss_bytes": 13494468608,
+  "user_seconds": 37.220278,
+  "system_seconds": 4.6758939999999996,
+  "source_bytes": 4314,
+  "source_sha256": "5d1e3879195524145228c229b04642b15f21424f4840eca342bb08a0e71ece39",
+  "log_sha256": "3baa63fa158242d5b564397ac871cf4a9c7e73e54124e83925359c51cb0b382c",
+  "output_sha256": null
+}

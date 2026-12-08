@@ -1,0 +1,12 @@
+{
+  "module": "BalancedLiteralLookup",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.845238625013735,
+  "source_sha256": "8db31113d746b31c65c4007cebdfa29278f8a2b2a59f0d65076bddb631888ca0",
+  "dependency_output_sha256": [
+    "d8e6d77283bdc176e94b7c6a09eb0d1a6dd15323419c2c662c83a5183849f9a9"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "9b55a6640be9ccefc817016f2b0753104a10649a8a6b7c54bf7ce8de5210b806"
+}

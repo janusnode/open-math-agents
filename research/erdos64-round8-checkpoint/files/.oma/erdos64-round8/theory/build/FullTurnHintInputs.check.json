@@ -1,0 +1,14 @@
+{
+  "module": "FullTurnHintInputs",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.137425416032784,
+  "source_sha256": "b1878471063df9483e5ace08c8d2ee8dfd6e1d6a9cec8226432608eaae31c6e3",
+  "dependency_output_sha256": [
+    "d1bd24d7986a9e94e1150c70f4e83eb380bcdf1cdf1effdf92d983e21989f839",
+    "c774bd2c3f7e238fa9cd6b8c7b6cd23573c1cfa6151c8da606417acbb1110a67",
+    "33b74a1b7fa3da75b19dd5485ac23ee458f551bad785621e6cb61a6ba4ee4a21"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "d8e6d77283bdc176e94b7c6a09eb0d1a6dd15323419c2c662c83a5183849f9a9"
+}

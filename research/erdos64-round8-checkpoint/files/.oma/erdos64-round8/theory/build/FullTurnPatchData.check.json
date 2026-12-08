@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnPatchData",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.661929916997906,
+  "source_sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8",
+  "dependency_output_sha256": [
+    "5ea3834e7ef15d7c52e5367cdf3c0a4babd88d19e657c295f9e87f5a50b8a667"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "c774bd2c3f7e238fa9cd6b8c7b6cd23573c1cfa6151c8da606417acbb1110a67"
+}

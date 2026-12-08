@@ -1,0 +1,43 @@
+{
+  "source_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+  "snapshot_at": "2026-12-08T01:45:25.447337+00:00",
+  "status": "running snapshot; final acceptance is separate",
+  "processes": [
+    {
+      "pid": 49041,
+      "parent": 49026,
+      "rss_bytes": 3768320,
+      "elapsed": "01:35",
+      "command": "bash"
+    },
+    {
+      "pid": 49105,
+      "parent": 49041,
+      "rss_bytes": 1867776,
+      "elapsed": "01:29",
+      "command": "bash"
+    },
+    {
+      "pid": 49106,
+      "parent": 49105,
+      "rss_bytes": 15319040,
+      "elapsed": "01:29",
+      "command": "Python"
+    },
+    {
+      "pid": 49107,
+      "parent": 49106,
+      "rss_bytes": 697647104,
+      "elapsed": "01:29",
+      "command": "lake"
+    },
+    {
+      "pid": 49127,
+      "parent": 49107,
+      "rss_bytes": 9569878016,
+      "elapsed": "01:28",
+      "command": "lean"
+    }
+  ],
+  "total_rss_snapshot_bytes": 10288480256
+}

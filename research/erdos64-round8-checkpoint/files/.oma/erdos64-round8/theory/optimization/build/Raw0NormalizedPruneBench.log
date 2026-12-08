@@ -1,0 +1,18 @@
+$REPO/.oma/erdos64-round8/theory/optimization/Raw0NormalizedPruneBench.lean:60:70: error: Type mismatch: After simplification, term
+  raw0_normalized_checked
+ has type
+  @Eq (Option (List ℕ))
+    (foldEnumeration (arcBenchPooledLeaf raw0PooledWords raw0NextTargets rawPatch0.target.edges)
+      (literalArcPrune raw0CompactLengthOracle) (assignmentSupport (patchRootAssignment rawPatch0 rawPatch0_positive))
+      (patchRootAssignment rawPatch0 rawPatch0_positive) (patchFaceFunctions rawPatch0 rawPatch0_positive)
+      raw0PooledIds)
+    (some [])
+but is expected to have type
+  @Eq (Option (List ℕ))
+    (foldEnumeration (arcBenchPooledLeaf raw0PooledWords raw0NextTargets rawPatch0.target.edges)
+      (literalArcPrune raw0CompactLengthOracle) (assignmentSupport (patchRootAssignment rawPatch0 rawPatch0_positive))
+      (patchRootAssignment rawPatch0 rawPatch0_positive) (patchFaceFunctions rawPatch0 rawPatch0_positive)
+      raw0PooledIds)
+    (some [])
+'FullTurnCertificate.raw0_normalized_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw0_normalized_transition' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

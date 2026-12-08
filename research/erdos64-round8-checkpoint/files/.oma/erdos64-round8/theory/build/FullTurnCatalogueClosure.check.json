@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnCatalogueClosure",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.084576833003666,
+  "source_sha256": "8de7a64fe601ff212ba64f646f961896af79e09780e3b33235d40fbfafc119fe",
+  "dependency_output_sha256": [
+    "eae0953e61a1f79a855d89bfaa22f685a9b41bf0566b191d9a6bda2861fbb819"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "ee7f4ad628f6ef74c1c860de0c0cf6cb4640f9776cd7f9b1c1cd14ace704fea1"
+}

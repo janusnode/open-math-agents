@@ -1,0 +1,1268 @@
+[
+  {
+    "path": "files/.oma/erdos64-round8/FINALIZATION-STATE.json",
+    "original_sha256": "22dc08042f2f5fda622232a7535d7b2c2dad690d560249a011b0691b5d778a20",
+    "public_sha256": "03aecbdf982b691e38ee0f23c12cef01ecdcf54fb7a0a314b536f6abe52adf6a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/H2Assembled.assembly.json",
+    "original_sha256": "f390e7a3318a2440f2fed34ca97933b64edc83b2a7d8ebc1b10c8a4f2e24503c",
+    "public_sha256": "ef2fbb79a0236ca160ad2dd4940f06bd6d078c67534755ddb7763bae60955032",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/H2Mangled.names.json",
+    "original_sha256": "07d2f2a44b3cbb6cc02c4379b141b58ef21bf458f6df4b66c62f42756254d1dd",
+    "public_sha256": "10bc8c00796bf5af09df413a4af923129a49752fd1532db801236287afc12466",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/INPUT-PACKET.json",
+    "original_sha256": "3a71b4a984b1712c3859a4db52e0afce33ef19d14c315e80cf67b98615197f06",
+    "public_sha256": "953397581c5e72b9b6450a921f205e042807b39cc29d419baa3904f85fd9b5c2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/PARTS.json",
+    "original_sha256": "4d0c60f064816becf121921a0c87cf7d91dbca9d617f925a00f20681de22b33c",
+    "public_sha256": "1cee332f3b6830608588c26ec4a3d953c00f5e60e1b7ff50ca94341720558613",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/SELECTIVE-NAMES.json",
+    "original_sha256": "17948f13700ef10acbc6f39a3770f8b64187d004e1b4f25f97abbdea5b1814de",
+    "public_sha256": "fb91a989b78e1d34bacef3c05ac5ce0d1b22a48fb283fb269c91904b2b7d71f1",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/SOURCE-LEDGER.json",
+    "original_sha256": "966593f9b6e726e25830ad843aebcb4ffa7e1d993464b9e3c0c96697844f2eb3",
+    "public_sha256": "c9be2f6330d1e33b4b5fd40dede8acf4e1f40533dab0aec35e6004f3c08e1f09",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/final-candidate-parity-all/TOKEN-PREFLIGHT.json",
+    "original_sha256": "a6a792f11018ad36b5e06d23c9727d1e399d1a0284fa3240cf438622e9be082e",
+    "public_sha256": "b3f0cd1270fccefcfb8a3ee59120a606d0fae679f70d4f8ffbbb4b0da661ac83",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/provisional-cached-run24-v2/NATIVE-PROFILE-RECEIPT.json",
+    "original_sha256": "14dd091ef5c066baa4981a0d6625da0878868a45c052a5ebc8e07236a97df50b",
+    "public_sha256": "1513050fc9b403dd7e4ae377fd984f8b62a0fbef2d8580362ffe72e445ae02e3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/provisional-cached-run24-v2/SOURCE-LEDGER.json",
+    "original_sha256": "60b21bfb8f86028d9295446ffe9fed8fe8f076097ec445ec00238387a1137573",
+    "public_sha256": "c1fd94c1a27f8753cb16e2be1f1f6e133e62925f217b80e546f3f1aa8089c7ca",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/assembly/provisional-cached-run24-v2/build/H2NativeCheck.stdout.log",
+    "original_sha256": "060e7a0069b462e9e804b6d9240c3588887e50fd60410fce4abc5dca3b89007f",
+    "public_sha256": "3261bda3347be790ab298de4684b79678811f48c69239c575e1ade75284b5002",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/CACHED-FAST24-FAMILY.json",
+    "original_sha256": "3107ad841fab368cac2a1b4b472b03879d2ecd3409774402c3eda5b742f6634c",
+    "public_sha256": "f4e2a67d98ff44e96d1e6dbe2bfddfb4b12f8de73c9c47f2cc57dd92580fba13",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/CACHED-RUN24-FAMILY.json",
+    "original_sha256": "86494548d04477008a57661c1074c4741350388451bf8eceeff5c467d10983e5",
+    "public_sha256": "769994626a17e4a9aa021abffe90c0e88d15ce99b2d8f2dd999ed4904e4f1f99",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/PackedHybridFastCore-DEPENDENCIES.json",
+    "original_sha256": "d0119e3d78d650159df87e9157d831f6e59cc640c7fc23368d72aeaa3711e69e",
+    "public_sha256": "a01f0045e5c465e028a37e8f56c12c96e6da039be49c75702a471d599820152e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/PackedHybridParityRunCore-DEPENDENCIES.json",
+    "original_sha256": "e3f27759c6ae2b5e7f3350e5af6ffa12fbaa265bef9675a7645698a7baf1e60d",
+    "public_sha256": "3afb82f655b8464ffed66ac1b3a9ce3011e0d194d18a63d42222f4c7675feeae",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/PackedHybridRunCore-DEPENDENCIES.json",
+    "original_sha256": "35bd339ac5303ead3da6fa0244ccd423481c639c18627c4e177b1aee04a50f16",
+    "public_sha256": "3bfea85987230188211d0090a338e7d9d35f9eaf356e21afd42e14107f0882a3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW14-ARC-GENERATION.json",
+    "original_sha256": "8b7c10de96303ef81ae2501d2ab0971acdf905a25e640fbdf6fc658f8d4f6e24",
+    "public_sha256": "84bdc845175bcbd3653c36d1249638ef729d64b3887015395e547d5304a68ebb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW14-CACHED-FAST24-GENERATION.json",
+    "original_sha256": "474d9f094676d6af6cc03799151adc38abc344158a337229b07f402e7204b878",
+    "public_sha256": "6c5a70fab25f6e84afcfeab86fb10d3806f7fee5b221137a28d9d2f77fc33624",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW18-ARC-GENERATION.json",
+    "original_sha256": "e2e4f46a9bca560ff998661729544dbb52c05049bcaddbfa69eb23e3dd8f2694",
+    "public_sha256": "baea1493f8b71f1cbd741b1530e6fd3b40ae85ace3b876cc9c6a8fac9d7776eb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW18-CACHED-FAST24-GENERATION.json",
+    "original_sha256": "c847cf23438c66a66f053efc31889a7bb603854d08f842201c33862e48621ceb",
+    "public_sha256": "6c20a4ee2e4d7596f849e9419179ec95dc804b32812d830405ca0118e5c6b132",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW18-LIGHT-FAST24-GENERATION.json",
+    "original_sha256": "55da548a1970cd31ccddc8fd973b6f87efcd623fb22a8ef4590213050e266127",
+    "public_sha256": "3449a82ae760287bb6cadc21258b1c7073a0a3963012ea7d04e64b917254c779",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW19-ARC-GENERATION.json",
+    "original_sha256": "99b900fe8d8c5b57c73f9de824c9b51c7d348fe0a4fb94b076295e40650aedc8",
+    "public_sha256": "ed673b42dff604a959ad376a481743d5c400b3d0622c3cb35f765965e0cb6c03",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW19-CACHED-FAST24-GENERATION.json",
+    "original_sha256": "3d188b5c29073f0ea433e5bdae0d5e07c3c1da2458ba5ac2932e3e37bd0fc64b",
+    "public_sha256": "39c1c190010bee36aa4efc8a9fdd4f5d345cce626bf9df0f1c911d4ef6477a0d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW20-ARC-GENERATION.json",
+    "original_sha256": "fb1d46395eb0edf2f01dfd6c76319344f178c81aa7a7e7f8f25191dfce7f8e9a",
+    "public_sha256": "92b98646eed0894c193bd3487d4eadffac40dafd4bc159a3d0ef4208384cb0bc",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW20-CACHED-FAST24-GENERATION.json",
+    "original_sha256": "063032289574964c3b85241ee648662e7707651e228a17d972f9c9bbb645b2c2",
+    "public_sha256": "be7bac484a2b7e6a5210347099ff1c63b15ba9607dbe701544eacc13599a5212",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW21-ARC-GENERATION.json",
+    "original_sha256": "845a78a4e102aff3e291febb46a35aaf1dbfa1d02a90564a6e5696403c2f0aef",
+    "public_sha256": "73b25f4f6344cf86e50c9283b8a33e4694272666b9a1e3585c3d69653897f74a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/RAW21-CACHED-FAST24-GENERATION.json",
+    "original_sha256": "cc557ed55e980d6e69053a8febf3539ecd9ca821cfcea6ac60e9514c8562ed4b",
+    "public_sha256": "75ba7368d7b958494bf7a49b981bec1d4ee4ab48b8dfedd99972fe9accd1da63",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18Arc24Lift-DEPENDENCIES.json",
+    "original_sha256": "5fd6de7cd56bada0d2d663d4b07494d5c6af07fb8beb123990fc3448e841020f",
+    "public_sha256": "d4701476228c9c341ea4325e951f5ae39695b861127c02abe9aeaa5a06f0de31",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18Arc24Whole-DEPENDENCIES.json",
+    "original_sha256": "9ace67e11cf65197d8e9393466fdebc531ca2cee676c80477eb7529ee5fe92dd",
+    "public_sha256": "48859e2ca2fe39a1afcc0f31c72f57b92e68088b1f2d1d910bbf4c394b39bcee",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18CachedFast24Whole-DEPENDENCIES.json",
+    "original_sha256": "f8beb4c9ac3a7f137ed23d90fc866bcd3e02862ff20c03b8e8ae97dd888ef782",
+    "public_sha256": "e7c95d19e9666abd4187794dac92cc9866f672fe561cd80ab935e0c7af3f771c",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18CachedRun24Whole-DEPENDENCIES.json",
+    "original_sha256": "0433e53bd00d974e829f1d624113a130d582afab9a5013014c5f4cb939f251a0",
+    "public_sha256": "a2cb006a19f6a0e155977bcee0f9471d655f8ab5359ae671dbe6311d3f104653",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18LightFast24Whole-DEPENDENCIES.json",
+    "original_sha256": "ddf27f0f0c7502fecaaffe9f3836faac5c5d0e62c8112bb9e5fcd9b779b5ba1e",
+    "public_sha256": "24f42f1acf7ec7d1dbce1076066368c66c99574760602b10853b9a5029af43eb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18PackedWhole-DEPENDENCIES.json",
+    "original_sha256": "f156c02ca30cea818d407b627cef683ee52124a7afc4e1cb9009454596a71ee8",
+    "public_sha256": "74fba0e158ce1c1d421a15a93a01b7345f8e073de4d8a8e4e8cf0113df05c14b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18ParityCachedRun24Whole-DEPENDENCIES.json",
+    "original_sha256": "ecf7ab060d33833a60ecaf14ae4744598a6730f799d9a2d7d93748e89cf503a6",
+    "public_sha256": "9a00ea275fb2b21877c73bd14679307f6d7e59de4dfa72a7d6828dfc99641703",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18SixWhole-DEPENDENCIES.json",
+    "original_sha256": "949de2f2f3d161a67098dbbd26a478d2864a37ac67fac51ea1cb8efae6a9b9f4",
+    "public_sha256": "b027281278822ddfb4d8d78ed6649173befe394f5d12ae3b0971780397eb606e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/Raw18Word24Whole-DEPENDENCIES.json",
+    "original_sha256": "42e9b56808ae4ae449d2d433125b39bad1a510bca341f0372aaee3044dc8ee7e",
+    "public_sha256": "0d416f60f59f66ceb4dda9b5f9b11079adf7aa4fa44204a03d554bb6519afd9c",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/arc24-prune-checkpoint/FAILED-ENV-Raw18Arc24Whole.json",
+    "original_sha256": "640493cd8d775919f5cfd45f4f21d069831ea1cc56a40f319b8431d92ebdc565",
+    "public_sha256": "8bfe893b7df9158d23ede0347905bb9b896a7c5a0a8797b21686ca0a97cda5c5",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/arc24-prune-checkpoint/FAILED-ENV-Raw18Arc24Whole.log",
+    "original_sha256": "41833bcea7a18f189880a20206462275381189a4fffc86361706b5e81f5ded96",
+    "public_sha256": "f7395897d2749dbd703f22369b2fbc2c4b415a4e922e758e28b1bb46d8b08034",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/ArcEnvironmentProbe.json",
+    "original_sha256": "de473993669dc489b5254546a4c226d3e33501961c52ab618b89104ef19b90fd",
+    "public_sha256": "0e6aca704e8ad6c9c71afda846161d66eb7172f6d2e35b7e22c82a181727ceb0",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/FastRefinementChildren.json",
+    "original_sha256": "e47ca94ffebcde48d5c4b5fef9dd488c2374659883562000004717ecef9f2595",
+    "public_sha256": "6b036863c732f9e2f1a7f6dae36942e35f68727b53f77492a6de82325d240f6f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybrid.json",
+    "original_sha256": "1f6a3f1b36ba6d418422a5c65dedfd5cfabe6d0a2bc99dc6512e0a8acb30a7da",
+    "public_sha256": "dd6848d2a77ef71806fecf32250cd1e2103656b31e654953f176c3e9e169b52d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybridCore.json",
+    "original_sha256": "537fb0c6bf7069000f9035941f489843747adcbed61075168f4da4b172a2ebcf",
+    "public_sha256": "361fb7d9183b648d9011939351da02821ac8353043ee2d7f429a87c3721f91b9",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybridFastCore.json",
+    "original_sha256": "11fab0486c4c9a18fceb35597c2044d763e8881212dbdbf7d8d54e8dfc14f41d",
+    "public_sha256": "b3a2a1c79ab8c290e46739e822f0deb8a907f8c1aeae65b677c27083efdc5dcb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybridFullFastCore.json",
+    "original_sha256": "0dcc08195a171d1929673e3289d9d0cd40101611b39dc668e6810e48df40fdbd",
+    "public_sha256": "d105de658fbaccd1fd55fece1338e71a5ca433d8496b24eae97e6e12c5f07631",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybridParityRunCore.json",
+    "original_sha256": "f3327fe0da7be0432093bb1b5d847db5b072d740ac4d81fb00ee4a27dc33a1a4",
+    "public_sha256": "a5b6c965c10a5443ca83d1ee1a057624b2d2d964a29beee8908d2f1cea725430",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedHybridRunCore.json",
+    "original_sha256": "88b716a625a6866a21cf9f83b2452d45c5b96b817c57d4a3a7bef531c5306f93",
+    "public_sha256": "5d3a0732a6b39574683bbb8cae4a510e0cd5a38e6288740ca05a8d532ca7db6e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedSixHybrid.json",
+    "original_sha256": "60f12960406a64206c21e1c348d76e35a86074099fc025f7e332b20bb71e26f1",
+    "public_sha256": "7f419cd6382eb2778d5a7c1d08baf8c69f3c3de55e17a7adec21e70cdb6a0cbf",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/PackedWordHybrid.json",
+    "original_sha256": "0b1961f43ad0d87c968285c7fa15ae8e8b798f30f3aded4199bb9e4d6607e3bd",
+    "public_sha256": "55b4d951319e051176209fe800995a00a3491f98193e089ed31acc0a47aceb06",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18Arc24Lift.json",
+    "original_sha256": "1fa00822361f5d4c45f0703239cfff1ce79113071d07698c9d6f54b220072287",
+    "public_sha256": "e65bda83984c6dc6e5bbd6fdd8cebf846a7a5bfce270bc2ccc74fa353a59b675",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18Arc24Sync.json",
+    "original_sha256": "cecc008c8ed473d04d4a231adbd3d81a58618b102fa12b6febf9f316a24eaa03",
+    "public_sha256": "04cb48a4c3298f321a308114d5b434f0faaf5f8de4057cf65711df5d3cf8f1d4",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18Arc24Sync.log",
+    "original_sha256": "c46ad7126c9e8d33d5dfa3b28eb498df61497b604357cfa2803735d0d830a7dd",
+    "public_sha256": "e4ac0289a074349a38a95d96a1e50aa1a43ef4c489a5917b1acaf2afd81cc493",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18Arc24Whole.json",
+    "original_sha256": "4e1a195c72673ad358498388e4367af0268b979229b7fcd7024dbd3850878d38",
+    "public_sha256": "c749786fc30310c254160bfabfc4a0aadd5036757c76c692b326072f3e253276",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CachedFast24Whole.json",
+    "original_sha256": "bbf15fada6ae2381342124f15b1e4b3e258779374051b980139130caddf86d46",
+    "public_sha256": "8514c1778f6aff9b50fecae215907d324d53f5e75a3668dac53efa940145c26f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CachedRun24Whole.json",
+    "original_sha256": "5d1f3e7c37ce37785698df1b54616cab57107791fc02611ae32389128895dda4",
+    "public_sha256": "d5a9c06dcef456ccb14e04b8d8b17260ab61075d3cdee1927c8b5772fe03a4a3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CompactBindings.json",
+    "original_sha256": "661b1068a036f513921a19d9682822d8a7bcc361b1e254c802735ccc970b5e2f",
+    "public_sha256": "642338a11f24c7ecd59a770a6be0e83e456091849fdfc7c475f3ddf1f2950b00",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CompactContext.json",
+    "original_sha256": "7bce0dd36da791b52a03b493f6351e4cbfc897810ea33a5c68148243b356e588",
+    "public_sha256": "ce5e5d22faab3b190badf8e4d4d40be8fcf0ef4f45457a147c19b309713729f6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CompactData.json",
+    "original_sha256": "45549f0becd99e8533420deb1ce0eb096ae6321484791943b6b7417113d09edd",
+    "public_sha256": "12cd4ab6a0736b76f09140bb15e942cde97647d8c2509786fb419432b75f3a9a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18CompactFacts0.json",
+    "original_sha256": "559ad28d526e5dc4a4c1386f9059b9fb9539f443643c80e72be757576afe9f86",
+    "public_sha256": "30f025942913a3318d0afae25cdd6228f84fcb97f2b83a58b11bf18fc050d47e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18LightFast24Whole.json",
+    "original_sha256": "48c01df022519ce49c42a27206f4f62d0b9867e8f7b5d5613362f97e9b022b5d",
+    "public_sha256": "5bea8eb7d861a6db375cf7c1ae87cc07d303690711106f4b3ce51cae1d60840f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18LightFastPrefixOnly.json",
+    "original_sha256": "3ec07473e974eac28c888005feefc43af820dea79c4b19cb605c3d198a71bd8d",
+    "public_sha256": "1731fff064d994de502929def187d5caa3b40d45648c2ee0387833b39d871da9",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18LightPrefixOnly.json",
+    "original_sha256": "53c99406b6f9672fd20a06b6aa5d22201dda03bbf4ee144a44b1410a65bffa13",
+    "public_sha256": "4bf4583ce42e58015ddd1728ecefe4aba2b1d22171eaed93157b102d50ecb86a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18PackedWhole.json",
+    "original_sha256": "994df8398478f25cf9383790c941e5761766d969badf29877d7df43802c6844d",
+    "public_sha256": "fa91d3dbd71454a4a1e4f39fbdf37cad7ac634c3f5d94de7e322b555b160d4d6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18ParityCachedRun24Whole.json",
+    "original_sha256": "70ff928cdc5fd5f708044e5e465966352e8a2a2e839b741e1c65038bffcb5483",
+    "public_sha256": "507f6734bc6e8a148023936f402f8cc8924a6e55bc4a3b78f0fb7b76062ed9b6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18SixAudit.json",
+    "original_sha256": "2a1eac3a00bb89457a3066436d82e776aa31fecabf757f1688bc02c2f01b0741",
+    "public_sha256": "9572038f2fb10b9b2117b294d2d3991f964b533c5b053f80be1fd02ef919f695",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18SixWhole.json",
+    "original_sha256": "f5fda92ccc600bd08d163b4fced3fad49106b6e66e6ff08a6a785a148fd7c6d8",
+    "public_sha256": "edc2cfdf7525503137c8e366d80ca24e9ba5ccb9df098347d346108a8c4064f2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/build/Raw18Word24Whole.json",
+    "original_sha256": "79d6e2afc47d0d9886fade86878f93010b72881f8493cf4f7ac3f90116e87f6e",
+    "public_sha256": "c04a2ab222a449535292a67efd79b9f36fdc80b03657e6b12cb114d46dac7468",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/CACHED-FAST24-FAMILY.json",
+    "original_sha256": "3107ad841fab368cac2a1b4b472b03879d2ecd3409774402c3eda5b742f6634c",
+    "public_sha256": "f4e2a67d98ff44e96d1e6dbe2bfddfb4b12f8de73c9c47f2cc57dd92580fba13",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/CACHED-RUN24-FAMILY.json",
+    "original_sha256": "86494548d04477008a57661c1074c4741350388451bf8eceeff5c467d10983e5",
+    "public_sha256": "769994626a17e4a9aa021abffe90c0e88d15ce99b2d8f2dd999ed4904e4f1f99",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/PackedHybridFastCore-DEPENDENCIES.json",
+    "original_sha256": "d0119e3d78d650159df87e9157d831f6e59cc640c7fc23368d72aeaa3711e69e",
+    "public_sha256": "a01f0045e5c465e028a37e8f56c12c96e6da039be49c75702a471d599820152e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/PackedHybridParityRunCore-DEPENDENCIES.json",
+    "original_sha256": "e3f27759c6ae2b5e7f3350e5af6ffa12fbaa265bef9675a7645698a7baf1e60d",
+    "public_sha256": "3afb82f655b8464ffed66ac1b3a9ce3011e0d194d18a63d42222f4c7675feeae",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/PackedHybridRunCore-DEPENDENCIES.json",
+    "original_sha256": "35bd339ac5303ead3da6fa0244ccd423481c639c18627c4e177b1aee04a50f16",
+    "public_sha256": "3bfea85987230188211d0090a338e7d9d35f9eaf356e21afd42e14107f0882a3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/Raw18CachedRun24Whole-DEPENDENCIES.json",
+    "original_sha256": "0433e53bd00d974e829f1d624113a130d582afab9a5013014c5f4cb939f251a0",
+    "public_sha256": "a2cb006a19f6a0e155977bcee0f9471d655f8ab5359ae671dbe6311d3f104653",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/Raw18ParityCachedRun24Whole-DEPENDENCIES.json",
+    "original_sha256": "ecf7ab060d33833a60ecaf14ae4744598a6730f799d9a2d7d93748e89cf503a6",
+    "public_sha256": "9a00ea275fb2b21877c73bd14679307f6d7e59de4dfa72a7d6828dfc99641703",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/FastRefinementChildren.json",
+    "original_sha256": "e47ca94ffebcde48d5c4b5fef9dd488c2374659883562000004717ecef9f2595",
+    "public_sha256": "6b036863c732f9e2f1a7f6dae36942e35f68727b53f77492a6de82325d240f6f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridCore.json",
+    "original_sha256": "537fb0c6bf7069000f9035941f489843747adcbed61075168f4da4b172a2ebcf",
+    "public_sha256": "361fb7d9183b648d9011939351da02821ac8353043ee2d7f429a87c3721f91b9",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridFastCore.json",
+    "original_sha256": "11fab0486c4c9a18fceb35597c2044d763e8881212dbdbf7d8d54e8dfc14f41d",
+    "public_sha256": "b3a2a1c79ab8c290e46739e822f0deb8a907f8c1aeae65b677c27083efdc5dcb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridFullFastCore.json",
+    "original_sha256": "0dcc08195a171d1929673e3289d9d0cd40101611b39dc668e6810e48df40fdbd",
+    "public_sha256": "d105de658fbaccd1fd55fece1338e71a5ca433d8496b24eae97e6e12c5f07631",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridParityRunCore.json",
+    "original_sha256": "f3327fe0da7be0432093bb1b5d847db5b072d740ac4d81fb00ee4a27dc33a1a4",
+    "public_sha256": "a5b6c965c10a5443ca83d1ee1a057624b2d2d964a29beee8908d2f1cea725430",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridRunCore.json",
+    "original_sha256": "88b716a625a6866a21cf9f83b2452d45c5b96b817c57d4a3a7bef531c5306f93",
+    "public_sha256": "5d3a0732a6b39574683bbb8cae4a510e0cd5a38e6288740ca05a8d532ca7db6e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/Raw18CachedFast24Whole.json",
+    "original_sha256": "bbf15fada6ae2381342124f15b1e4b3e258779374051b980139130caddf86d46",
+    "public_sha256": "8514c1778f6aff9b50fecae215907d324d53f5e75a3668dac53efa940145c26f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/Raw18CachedRun24Whole.json",
+    "original_sha256": "5d1f3e7c37ce37785698df1b54616cab57107791fc02611ae32389128895dda4",
+    "public_sha256": "d5a9c06dcef456ccb14e04b8d8b17260ab61075d3cdee1927c8b5772fe03a4a3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/handoff-final/receipts/Raw18ParityCachedRun24Whole.json",
+    "original_sha256": "70ff928cdc5fd5f708044e5e465966352e8a2a2e839b741e1c65038bffcb5483",
+    "public_sha256": "507f6734bc6e8a148023936f402f8cc8924a6e55bc4a3b78f0fb7b76062ed9b6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/run-prototype-audit/FAILED-HYGIENE-Raw18CachedRun24Whole.json",
+    "original_sha256": "b3eaf335687a14978e62991973fbaa851de106b1f7e6f37a3d18076f29064d34",
+    "public_sha256": "8aa12526bb4fae4e5b2bd23b4c0bbd9dbc4d9529ec30b99fb81eac375a8638f8",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/encoding/run-prototype-audit/FAILED-HYGIENE-Raw18CachedRun24Whole.log",
+    "original_sha256": "bcd98be47ff338e8fa20162d2637cf4f9ad2b2d251a4e3aacb2252b274e9ef4c",
+    "public_sha256": "c7dba5aa730a28c936cd0bafdac2c2d00b4dfae48026e22c366fc0b31131b53b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/final-integration/build/CandidateParityCachedCore.json",
+    "original_sha256": "15741cf67faaf33c77e4d93a7da9666560de95ae74e70d33fdf0c3466f7f1462",
+    "public_sha256": "6fd9a5b3fc81c1712d85b505be61ac9eafc873d40de4edac8439df4b89949fce",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/final-integration/build/PackedHybridCandidateRunCore.json",
+    "original_sha256": "8943de56a7f2e7f6601c770b7ad4fbad966be3273b4462914455b8b8512e4746",
+    "public_sha256": "8d6213029a29e7386e8de30dfe9d47ae2047edddf952647ade25206a94a9e53f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/OBSOLETE-BENCHMARK-STOP.json",
+    "original_sha256": "7fa8e3bdc7e64b815870cbb758524f5ac6452e92c46721f47b00ebb9dddc6656",
+    "public_sha256": "d57c36038180a476c6ca81f365da771856c426eb268d727e03b429f6a93d8a5d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/POOL-INPUT-GENERATION.json",
+    "original_sha256": "3d35c8fd7ba21c806a7d05e0ad9e2c8f7e22540e576791a9d7ca0120d9cb7890",
+    "public_sha256": "4f731825aa912c540dfa7303f7f307daa35c20f5cf39e14d810cf86f9b2ea1b6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ArcSixCore.json",
+    "original_sha256": "7b59ca5b58847a51e3b6157273e1c4560f973d2373c21c583d13e5879707d6a9",
+    "public_sha256": "27e245cdef83cdb4d9691356d34dab0c85f88c69efbd05b71b9300f63e89a957",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ArcStage0.json",
+    "original_sha256": "16988ca73a24a42d3eedf74633f0a3a56bb7f0499e99fd208dfe85adfafe5b44",
+    "public_sha256": "39adf2f2ddd7c13c02d6320a0ab41aba64379fd6535f328c132675bb3b82b932",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/CachedStage0.json",
+    "original_sha256": "c53131bfffc723f627303089a09c3fda62bdd21319defe179b096326e6869a98",
+    "public_sha256": "2ace2a07c9e78830fb8f09374d00bebc5914d0338909a04de86905a41f0295c8",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/CachedWordCore.json",
+    "original_sha256": "06ddf89d2e22437fe8d80a789c4a22bbf47137387b9bbdfae6ead9af82a3723b",
+    "public_sha256": "63a0691ceaf3ad1dd2b78231885d10ecc66606e4e85140381e3ea9f79782e8a2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/CompactInputs0.json",
+    "original_sha256": "9ec93d0b737e385ede22c14821c7fc4ea0ea09d0ace2b67a758d44d88eb05856",
+    "public_sha256": "56918036b98366696a1ec8698c39339461840fd63bd53236aea2197ec647d6b4",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/CoordinatesCachedCore.json",
+    "original_sha256": "298dc6a476cb4f58ccf845de65f5c980fe0e358580dfc09eab1a4ec9f4ed0345",
+    "public_sha256": "ac3bed656531f29077d92e44bf32003d48502cf63fb936e59186ecaf9711d184",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/CoordinatesStage0.json",
+    "original_sha256": "00e8669a42cf9dae8f61f13e8e1a9e99107e6ed7d14dfa8d4ac04960f25eda00",
+    "public_sha256": "c85dbe671363fec663a93c3d364967e443ce5f818a158e03f1836cd1072b7b6a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/DerivedRankHop.json",
+    "original_sha256": "6f820d7aef1ae928450d841e6bfcab378f8df35faf6087a23593071188a5d29a",
+    "public_sha256": "6fea9b29f66b25cf4ba74edf317c41408330652bad887ec10cd02bdfbd0af966",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/EdgeBitCache.json",
+    "original_sha256": "c80fc9dbe14acdf497bf112bc113ef4cdb18e3848ff0e456455f21fa55282e3e",
+    "public_sha256": "f115f42c52221046fe5f8c1205f54b3d511eba6cb4bffa8e492962e3b36cf990",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/EdgeBitSubset.json",
+    "original_sha256": "bfa37b2b80a566a3e38aafe8bfbfa64cbc058a0af8a425da930cb9c41cb96f4b",
+    "public_sha256": "df990c9184abe98aa04331f168f0d15b3c9690f5240e3be1a2709f6a31aeb281",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/FastCachedCore.json",
+    "original_sha256": "05eeb69089eefbf8d8306a4a26323db34079c566931c019cd16e921d2ec65c50",
+    "public_sha256": "e808383a1a0f37ab3516886951bd526288b7f5bae184e1ca500165410191a802",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/LightCachedCore.json",
+    "original_sha256": "3e4c092edecddcead5cd80fe9680429d7b29b2f13ca84e8be6c549f081837f03",
+    "public_sha256": "17cd4c3082ea7436f71e50bb90bf97e605c355228760c167baa23cee5a00a7ae",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/LightStage0.json",
+    "original_sha256": "8c569319fa8d1c69c59f84f032d4c21db7e7c3444f7908cebbd09260b2c61eac",
+    "public_sha256": "6f93861f958ffcaea5d8ccdb60dad49b0ad52beb8e31bc67d49f64d7bb0c925c",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/NeighborEdgeCache.json",
+    "original_sha256": "739cfdec574da6e8e02a5082e5f484e05fdfcf3f59e40e0465f41ee57db77386",
+    "public_sha256": "62c6d6a9b2d873df3278204720f504cee812995687db3f630c0b3687ab7879d5",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedHintBundle.json",
+    "original_sha256": "f98c5132f832d2d5bb13a39fac7aca0b8c27dc20f7da3c40c07ea7441fd7c729",
+    "public_sha256": "8fedc7583ac214bacf140ed19a09bf8f95d497e37217ca2b79a6f02dae411266",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedHintCore.json",
+    "original_sha256": "b72374c73709480f295427761d44844b8ece07230ee4a73baf0d81d213aa61cc",
+    "public_sha256": "e2d8f6a5b2bdf57ad81149d7e84d10c28c5251b5a0fccd10bbfbda00b7856b76",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs0.json",
+    "original_sha256": "eeb7d7afb831b58b5c26152823909fcb12fdddaa0deb015b978040b1284568f3",
+    "public_sha256": "60cbafc7e01512faf026e8af64ed903be02efc5baa27d21eb7070a7be9110927",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs1.json",
+    "original_sha256": "abedabd971b147fc29335dcd6683645d7525093b02a9a8b5b47b8b73db7c9467",
+    "public_sha256": "10fff2730668a81f0519a893a6dac8b93c44cf10cff4e71411cf2ca5dfb0b47e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs10.json",
+    "original_sha256": "c0cb1d3311aae6eb510f5aad06dac987cf1dde01b4d7096ea8e8462432ebd31a",
+    "public_sha256": "7756f51390fbee791c489f9b940f3c471efc9fff03ae78da480bc26e3a221e87",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs11.json",
+    "original_sha256": "7bab52dad87c4995d71a8e882168e6fc4b4ca04cc79a87f193327a5e1380ce63",
+    "public_sha256": "e2c4a811db27d78092803461cf556c79a0ba2db9abf21436d8dc49d8d35fe909",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs12.json",
+    "original_sha256": "a7e07ca21711a2ee00ffe0d18fefe022147e73d5738f708178c6ac83b1c4577d",
+    "public_sha256": "5e9059a4269aaeaa2b8fcfe7423f1086727b7af9ed7f7c69fe8fb16152184149",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs13.json",
+    "original_sha256": "bcc5198a2a34ea3aaa468fbc939f735cd0e4bf2c8dd40b288697d784be09e649",
+    "public_sha256": "369e859b565bab12cb67d345155851f9f938ae47743dd82b1307661a92eac66b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs14.json",
+    "original_sha256": "3d6eb82e94371538cfebf75dd9b5a260737d361105eb909fba5d2fb80ce83d5c",
+    "public_sha256": "f82e8c3bbada668a4077475a01dad39e9bf4beffce783968a5972f295423c638",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs15.json",
+    "original_sha256": "93989404055732b13b1a12e7d5ce9488cb41d25f78bffcb7665c9615ffa1dd3b",
+    "public_sha256": "edf6c9de57448f704230bfe82b3d7e0fce5e5ff59958b63d43e648abcbece1c9",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs16.json",
+    "original_sha256": "116d2675408dad591f8662b03a2f00867ab15ae1867c17d0f8c702190efc60da",
+    "public_sha256": "fe715acdf17d9aa5c6345837dfbfb7ad28aae14ae53c2e81bfc936058a985a62",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs17.json",
+    "original_sha256": "3f25122a5fe631e07bec61248a3fcd3d5ae6aaad7d8ffe646e4a565f02359ef6",
+    "public_sha256": "c59dde7a33599490288f49f4f1079856cf03b29e6ad4a509a564e0e13dac2cdc",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs18.json",
+    "original_sha256": "3a060b0930ea8da84bc2b589f0c5012fcbd9eb8c06a5242891ec6b9ce9e8f7b9",
+    "public_sha256": "5fa190e9016f9eb9f7385975d4a463d27ea762bac1b1917b93c144e67c445b7a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs19.json",
+    "original_sha256": "f3b58940fb5c6233991a5acb90a926666828f00b72bc3e5a089598276e1524b0",
+    "public_sha256": "2401bf9e15e1e711f2b9bc3f23817a6732a923dcbf6ac90f2667db74a8105941",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs2.json",
+    "original_sha256": "dc0e63d46c2ea861412858d9f16b0ea142137f720203c95d55774d20a4b60734",
+    "public_sha256": "1629b6269731c1d1da2467f68d18a037a5a70f4aeed56f5b35084384df38b355",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs20.json",
+    "original_sha256": "2d222e8e835814da81d65eb9bb3c103c8b916110a728f530fe001f6261bc421d",
+    "public_sha256": "58e675216e91cf4a99fb0988b41c5c43a5b085fabcb81a4c19c2b00f10039c70",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs21.json",
+    "original_sha256": "cc2aa7c9268c82acffd84ae32ee68ef39798287eedb2fca9a626a8e45373d3e1",
+    "public_sha256": "3aeca86cfe48713d11a675afd3fa5a0266aac8e07b2214caaba1f2a38e5747bd",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs3.json",
+    "original_sha256": "1ac877b1165855a40e8ae0e996a21f94bd7b6f053a7cef8331aa5522f76ecd10",
+    "public_sha256": "931665156b10f9e8156b61077a108e57c4f5995f5bd91a78c65ff8bf268e57c0",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs4.json",
+    "original_sha256": "c21627f46d0e4a9488b7a01a5fe7f13faf2289ef7f7a7512f8357ac8924d2b11",
+    "public_sha256": "09992379551c6fc816caf83457a37a87548632532889983d9e5439d3c47e52bb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs5.json",
+    "original_sha256": "c1520593bfc706a7d39304807a4b589924fbb3489ba025f798cf12ead5933c05",
+    "public_sha256": "97b7d3c84e3e8bedf68c3f155242983b41974f7b25790b992f5d5c42822df9d2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs6.json",
+    "original_sha256": "b71e6c394edba1fafbf589928aece61da75ff82dfff22eb2e6081217c51e81d5",
+    "public_sha256": "c710c75b49b836e1d998438eb6f34f1779028a7ad5c21244bd792826f97c4bac",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs7.json",
+    "original_sha256": "87e2a029f805b3b44e8c2e89ba9dec06cf5b38c2d15ea664b4b68be067d4c52f",
+    "public_sha256": "5ddb27f520b130b077d114b23ced8e60393ece270b7d9f5e484cd9d6407c7077",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs8.json",
+    "original_sha256": "c1df2fecc05da8f672885c2de869b9c632a685bda24e503f67b7d10d752e50a5",
+    "public_sha256": "d7812db6c0052ec31007d4dba16d0d9a1e9b393183cfc68869642b70c3bcea13",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedInputs9.json",
+    "original_sha256": "a816fd5ba41c7d4a87f536ce050eb3efaaa6ee616c8143be9a483d11c16e75e4",
+    "public_sha256": "c85ef0eb4562aa0946d16c31366806f4652142280c4a9981b34c9fb0f7351513",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedWordCachedSound.json",
+    "original_sha256": "20883232155809c434284b920c75d98266ebca24eb6a490b5a7c13954b147de6",
+    "public_sha256": "5589447d1801ebd3438a17ace1fe0c4e6d67ac54d812de7d5d3fb0aec0ebfda3",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PackedWordLeaf.json",
+    "original_sha256": "e4ef0190bd9c41f276080917a6079196c1fde57864c0c25b07f5b510a155da26",
+    "public_sha256": "28b2c82882b97d648bfe1f5bd198814dc16e30b2f880f51ed6723db854f51520",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ParityCachedCore.json",
+    "original_sha256": "bc1117496fe5719f3ffef573d7b089b43d82462d47aff243f34aaf08c40c148f",
+    "public_sha256": "78b030c536d39af676d1fde66571331daad3674e839b719c4bf00f34cc2b80a4",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ParityStage0.json",
+    "original_sha256": "e40a553068e12a8dea12272104693202efebd1cd60d562249671ca2879ce0081",
+    "public_sha256": "a5f2dc15f350e4c11fe774443a93295bae3fb0ef98ee258a47888251a8f3ec21",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ParityStage15.json",
+    "original_sha256": "8529e8168d46c223639947a6875267fa128a7b81901a9459aa13311d27b37505",
+    "public_sha256": "5b5b30267dcd3edc35c6811e46ec50e2086148b9fba9431f271dc529aca3506f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs0.json",
+    "original_sha256": "79f3fa8cb2ea3aa6bf892cef52d3257570423d9726a58d7d5df7f368dc230b2e",
+    "public_sha256": "9027084fbf34e4a3e82f8200de8848dbe9076de61c6df177be2b3bddf2b4e86c",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs1.json",
+    "original_sha256": "eb71ec4c9635b49687b90b96fe0a261e2b48a47ed76c227ddf8db896229f27ea",
+    "public_sha256": "ab38cda8a64de08edeb64c40222a14a8d9104462c25c8339b32f72d81c81dcf8",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs10.json",
+    "original_sha256": "be36026fa3c4957c82722c872f1b88dae8ad376738c63d933e46aeaeb99984ba",
+    "public_sha256": "4b2586ddfb10f9218198d5699a8ab607d5ced9680329ce616302fa7b542a7607",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs11.json",
+    "original_sha256": "3ea91a9b13099a71343dd0707cd20f3f0d0c800fd8ed8927c0736c76d4e09e10",
+    "public_sha256": "020a259fdb272384b9564155e9be2e35092fdf3acae40aa5f6ebcba4801497ef",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs12.json",
+    "original_sha256": "cef4c9c766736d99867ee67a25ff52366de86f594c9529944d8c45fd95a5801d",
+    "public_sha256": "7418555f34173f233a649b9ed04092a8020fe287cb41ed56b15708772a32a542",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs13.json",
+    "original_sha256": "4563b88468ce2bc49f880a2494078e61e592ca3efea0b2864368480b32064986",
+    "public_sha256": "633a81886ee4fb6d25e80c4af8b86a89e6f1345d1842666ad171e889b39110ac",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs14.json",
+    "original_sha256": "3d413fc7030a57913e9c64cf1694ee1c2c9191bdadb42ec16f179b6fa03870d8",
+    "public_sha256": "d605a18b931180df97076d572e7ca00da7a34f71b2e6c2f31935a0fbdcdf325c",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs15.json",
+    "original_sha256": "1ff7ebc6b87f6a6ff17a9913b77bcffe9ed0a641459288a193a329f4a9ca0752",
+    "public_sha256": "ffc0adf8bf6ea9fe0ba7737095868e993603f6c1fe93f2058096eec8de1813cc",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs16.json",
+    "original_sha256": "6bd1f45a92363677dcc6b1006c625aac8dc2a1f2fdb076fa90b838e77d1cce6a",
+    "public_sha256": "2699423ceec1e607c9cbf5a8d67cd1d5c83a33b97823ecce5163702664997edd",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs17.json",
+    "original_sha256": "9dbe6b3a5111f15c4bac1599709cc2da97cea03c078aeee8db5bb62ef4eea066",
+    "public_sha256": "6fe1d2bbce6f20ee1274ec0ed0e66d0a432b4a42178e141682a469403f57b6fb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs18.json",
+    "original_sha256": "bf7a09e9b007b8f8068f14868229c27e95f80c52dd7bd64f890126f543858c7b",
+    "public_sha256": "80ecb752204301c45ed48dc7d283d5f41246b00955bd6b4fe13e634f29e44fe2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs19.json",
+    "original_sha256": "d73d2251e161aed56566645c9f2d041229045787c92ca09abcb3f6190518ecab",
+    "public_sha256": "0e669cd09ff291f50a895ad586f85be8193d2351358ac563a383f9360a633fb2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs2.json",
+    "original_sha256": "74ae8bdfe28104caad8f27d74ba56baea9b5e1cc0fb89306dd108ce8cbe44fb5",
+    "public_sha256": "7f722218df4753f18469a07e3088a1f8e43ea17752c7cff76eca58eec84cfa80",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs20.json",
+    "original_sha256": "3538b84d2434cc16b767c790caf1438a65ce212eb9f1127b206a1d234355aa9c",
+    "public_sha256": "5a0d45ea7c926be85cc5aabb20641f26b18766694840da18fe92e75d8fb2624a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs21.json",
+    "original_sha256": "b762c5e8f90aaf5930448a0d553b8c420d6e50b9354e59d735a595dadff814b5",
+    "public_sha256": "98292cccc193382d381afed37d21e7e9ed6c1730691eaf6c569a097dfbe12065",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs3.json",
+    "original_sha256": "b5df1e4f56555a68cb178c45aaf185dc1d59fd3c32a62a4d4ad95abfd1e7f09e",
+    "public_sha256": "68b888afee6995cc32e5e9d21654c07f0922fc1ee6bd1a9cc2be939b502c8b49",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs4.json",
+    "original_sha256": "c58ea1e5b558e282ff87f3a98eed8908ee5c755e4c0ab1046b870d59b6658ff9",
+    "public_sha256": "fa8a98c9c62db530df21c67b8d110900fa7bcce529742d1d56ea6f50c78ac5d6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs5.json",
+    "original_sha256": "23d173b0edba69973ddfd13130ea7fda076f682dbc87b1f9ff2f372e791ff0c8",
+    "public_sha256": "2ea24e6af6813ee83e1a95b7d4633e0b168a6a54aec5b9a0962a4d5aa60a65ce",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs6.json",
+    "original_sha256": "27765b5876632ee755c1542dc8cdfe9aa6249833bd91a653b4c8bc96340c3e04",
+    "public_sha256": "05dc437d5a8941f632247dba219ac563d0ce517b558e8fe2b092d1d010c2f757",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs7.json",
+    "original_sha256": "ed2b42ede93694173d2e453c2157c02e256e6903da1588ac3333d2ec044cd2a6",
+    "public_sha256": "90dc794e47ac1072dd2ecd831ca94554838ae9c6f6b6ac2de69f18b013dea8d7",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs8.json",
+    "original_sha256": "4d8bba0994bde1fe94d2b3324bb491e9997245e5313d8bac20c781b4aa53ac46",
+    "public_sha256": "39afe62e39f812d8518efa312bb117b84f3ed1400e46e922e7494954d6b78c99",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PoolInputs9.json",
+    "original_sha256": "0e0f9824138a3cee91fbc132848b0905afa23c1dd4549e4060b0727c7444ce69",
+    "public_sha256": "1146f0472e83cbf1672d1408afc995ea0ad6a3f4f2bf0c9f82084ce820953546",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledSixCore.json",
+    "original_sha256": "dc14820d0b00f96fc58f67388029fbddbf175968f0ec142e54633156ff2c1642",
+    "public_sha256": "31a4dc1fccbeae84992ecc5612fa294944729a216a8fbd8cce46e65e7659f87e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage0.json",
+    "original_sha256": "bcab6bde3d207797d9bd9065515d1c643367b083ec6ec11aac0c29d7dd9911ef",
+    "public_sha256": "0129abc2521c55ce9082616775b87f5c0d4347f199aab7b3280377b78b1667fe",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage1.json",
+    "original_sha256": "e6ea0861f6474c7e8d5e1a77538fbac065300fb03027c96d423ffbd4b13f811d",
+    "public_sha256": "d56950622c9211473f942bf35fac074be2ab9431ca465b4c6da7f6eb061d84da",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage10.json",
+    "original_sha256": "90f6b7a2b758c480ec77853f0d245baa759af4b656df37822b334487ee21a2f6",
+    "public_sha256": "085ab74bab37348005b0c2cae56df0f30a7a503a44dbacb68eb8f8b75010beb9",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage11.json",
+    "original_sha256": "31bc6b0e63d85e8ca00b45903bb0e132ee6b5cb07c370545fbe85278c594aa90",
+    "public_sha256": "6ae9f652c54c682cf5046f4ab20a140b99d253e0e4229e6f90dcef7d592a39b1",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage12.json",
+    "original_sha256": "26fc9e410a939e929e4462e0d0c33dea90cf632b3c2d45d5d120e4301c097239",
+    "public_sha256": "b29bae06363238a6facce562949d73c04e15019a63fd51345b3e44f81f1e6b3f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage13.json",
+    "original_sha256": "21eeb2079a22aedd2cea947730d815b6019ff284c7154d11d0e2124bfd396d04",
+    "public_sha256": "1fbab9b56d22fd7f4a3fcc4642bfe35af1c1fbebb11a0d440660d7bca48b8d2b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage2.json",
+    "original_sha256": "c7a38dbaa653be8227bdfe6f4d0e28278fe020bcd1ff2a90b79616af9ec7d345",
+    "public_sha256": "08d67752d3700fb5a399ea014cf142f4d172e6b82f0d888aa23218cdbc90560d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage3.json",
+    "original_sha256": "4698fbb955c6d487d0d95ac17cb68dd52a5581623a1e5c95701a4657b9013311",
+    "public_sha256": "8385ff1562946b3fecafe92b04100557d4b72dbd153358cb17e3f78aa5e5f3b8",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage4.json",
+    "original_sha256": "7c05cfb7439c85ac5bf0450142c1913eff9aafd5685510bd32a9cd27ec0dc86c",
+    "public_sha256": "cba6c781424cd2b46b9d7faee0bbe6d87af4a3069ca33f56ff2b74751d144132",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage5.json",
+    "original_sha256": "cba7bdc6197416b61512728cd5a514c200b4ca99e5abeb0f2027de932b060f4d",
+    "public_sha256": "fd11ae99dd14a79afb93f09a105db184e3633040cec375e8dee2cc95b8c2c916",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage6.json",
+    "original_sha256": "03e5e5353d4bec11e137c4891bf701877ed42ef0d6c2e451c6e51c4a1328569f",
+    "public_sha256": "f474dbf88396ad8df523de3203d67424ee9dabb1c790bfcb1698e9814841a665",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage7.json",
+    "original_sha256": "ca9e4674ffe3f73407100112bbc7988cff03f8d8fcdb8a23a265e03b1affc72d",
+    "public_sha256": "d3c77bae5b22a029df78026e2414df6acaf33fe87ff6944703fad98766e83358",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage8.json",
+    "original_sha256": "0a5781ba233f280432b313d933f03b7317e441d03036e5363aee8387870b963e",
+    "public_sha256": "93c42782c0797a0a64e9448634b6cd4cadad3204391379cc5cc54dd9a9263af1",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/PooledStage9.json",
+    "original_sha256": "c78872d900f4beecf64569573f5b543502799029e0763eb0c498d5bbd16b52c7",
+    "public_sha256": "207a6c627461422f16adc1b025cb0158452be42502c21fe05802c04b05a6dd55",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs0.json",
+    "original_sha256": "b371e3724e9a1f7ac70959dd42159654ef16233e609ee0876f0793c6d9b35f6e",
+    "public_sha256": "d5f77dcd40a1beb5aecd38b9be88c4c2b7b22c8f8a66ad69e00efd35bd348eb6",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs1.json",
+    "original_sha256": "706148b58b4e529fb363fea6f11bfd6bb2621663c5b45cf55d0f50b567d6a846",
+    "public_sha256": "83cd4206e67a9be347c2da3d41ff78b07df913f041beea791ee4348c7a1c15f0",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs10.json",
+    "original_sha256": "283b97b2d8c524db6e732574d000af010830876f95904f4f074d4183eaa18321",
+    "public_sha256": "8f98c96b3580d62b858d8562d51e044ac4110f88c84012e8270dcba2a8b9191b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs11.json",
+    "original_sha256": "9af284e26f4f5ac001c1f6df7d4a742fd07f0407e9550a8ee00fe7c2456d1637",
+    "public_sha256": "40d42d9d37f53dc7854ec3eab51fbf1ce6ba75f765cc823343cfb2de4d939dc2",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs12.json",
+    "original_sha256": "35fafd83b4cd3b9f4ae8b05d2961acc3fa5492876e82ee108ee83da6b56d930c",
+    "public_sha256": "23bde9e49cd0c49ba325d2e1d4ad30401f6a46d059208579cb109cde9e8f439a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs13.json",
+    "original_sha256": "ee34623eca75efc34fd736234cababb2e8c397455ef9798f67c4d08fcafe316f",
+    "public_sha256": "54a6c9caa16d8613c895fd132bd0524fc0f025f4d128d162f524fe11674804b8",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs14.json",
+    "original_sha256": "64b5a3c20d1570d8b6e374d9a6c74037d55db29e3c1bb8f735bd854292eae038",
+    "public_sha256": "0971af65048fe589b9f853c6a04cb882798fe6f3dd639c09bbfee3b559f2cb5f",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs15.json",
+    "original_sha256": "19ac081e9f774a142c93c3d793a58ae40f771989e1a5216b2831ccd67e3db8eb",
+    "public_sha256": "4b58041570933093d5cbcac52378a0d8179e9852df35acd779db1c215fe1bbcb",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs16.json",
+    "original_sha256": "3277adc96485260ccfb3d7d0da0438cc0b3e30d85e3a6ebca1aa3019adeadde9",
+    "public_sha256": "a84c6271a41ba232d5c10363cc3d7ddcea91eeba89b3ced6fbb4e79e8fe48534",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs17.json",
+    "original_sha256": "29bcc62240df6b9655e4afb25ad22d5b81ef63898f5f00d350c538778c1874fd",
+    "public_sha256": "91cca79fd6b11c1bd085f0035b28632ff8c2aaf075dca1c24698ea089e5af290",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs18.json",
+    "original_sha256": "d45845976c2b2d77582687d8015ce32918cc5d3c583124362863dd86ba851bdd",
+    "public_sha256": "340da5837d95f153dddf972b45a0fc73d0c5041fa21fed3d2a81e8b046a69638",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs19.json",
+    "original_sha256": "61f46f4f82a0cf2f40a1ccdeba5ed6f99865e901c520832de4f9fedc4fc635db",
+    "public_sha256": "ed8f43f49a2d25d1eb44c574b6698db7daea03ab3cb361a98d08b95bfc562068",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs2.json",
+    "original_sha256": "2a51f6714acdac19682a0cf21f93e39c01df5b9703015e600cbf614164ed7a24",
+    "public_sha256": "514f33cf56a27750b64da72c20aa3df554fcf9b2b492c6479cea9c4a18654fa7",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs20.json",
+    "original_sha256": "44a1b1abe8dfe3f7f6b933ec13f5ac9d9e4876c8ede57573751e3591fe92727d",
+    "public_sha256": "a4408b67f612ef4314102301b67591f56bd13cbff6a95dfd2917cf83ec10ee8b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs21.json",
+    "original_sha256": "0ad2154fcb219b8ed33044650be3943ad1be5ade98d1f8aa531b8c9adc970001",
+    "public_sha256": "f122fbb8981c962d25138891f186af52549f67582478e1e15d3e532d54b53a50",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs3.json",
+    "original_sha256": "ae42574196903e6b1b090abd078e112063e59513bf71660d86aaa3a7255c023e",
+    "public_sha256": "24c22e8a61abf79f4f3574b2bf964e1858b9b23acf1b09bd86ed2c03c7bf268b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs4.json",
+    "original_sha256": "59960f947eaf625f1e1fdac0730cf1a6b1681f0bf64771c1ab2e52fc8c6b6d22",
+    "public_sha256": "5823aba85dae6ba3af3389110c53466766cb8de12b6598d0dac13c6a737ca82d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs5.json",
+    "original_sha256": "162f35caf9570b2e903602450548b975dbf3c607f58c91f9f8bc23dc999ee09e",
+    "public_sha256": "707778675944e44791c4e522bbf4079062812404ee61af26d7a40d52bbafd999",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs6.json",
+    "original_sha256": "37ff67f223cdba8d8100e20111496cc3e2563b48d38e6228feaef732810ad17a",
+    "public_sha256": "f51d78ffed95674310b9c632f91e93a04993c2c381865362704b161916295f0d",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs7.json",
+    "original_sha256": "5e5fa5b83c3874211c2085a5be1aff7cb4756f9130accae1172c761f9da7db18",
+    "public_sha256": "110db355f032c2ea0faa844d5f35ccae8500e2f82e7ef397b5574a3c159c7950",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs8.json",
+    "original_sha256": "fe375e841dadc73a3ee0ae714927a6ed6208e6bbdc7527a46d81e1c3feed0c6e",
+    "public_sha256": "38fd478f588eb738a6f699717665c7d80e32986c8cb50aa81c49d34e6a306c30",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/RankInputs9.json",
+    "original_sha256": "9bb2bdf286ab0f4fa8702d5425e2531c96f3bf9673ee62e141c230a4c87db7e2",
+    "public_sha256": "810c6337364b0256fee4f5357723d93d8205e34a980f820e70c2a593e37a5b10",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/ScalarPooledCore.json",
+    "original_sha256": "76a04a4918e41f1eca9e4c85df335443bf7272a6a3ec6310acd57177dc5a50b9",
+    "public_sha256": "78e47b4630f9b84783d74fc17c8392e36583f3516d46f7a898dd49a2ebebff27",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/SixStage0.json",
+    "original_sha256": "e7f06da4f33757083180477c6c79fcf9aaec2f2f2eaff07155d8a3e992a15bdb",
+    "public_sha256": "5d6d50a1fa6b55c5e602c9be7edfc3802b3ee72afa6a7e3230d5e24838cf6265",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/WordFoldCore.json",
+    "original_sha256": "2ec5fab72f3172dfb03352029c5b4732d6013ced419710a1f1eb340843cfd165",
+    "public_sha256": "f0e056c8875b52589582190be47c28ee10e2b6ce3ef94f65cab8a24a91baaa0e",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/packed/build/WordStage0.json",
+    "original_sha256": "a8487e862677c8b6fa91786000befb0f96cb987d24511c1b84f06921d0439c20",
+    "public_sha256": "75ed8d1552f29255d207a380908ebe41f1b9b0594f60e8f0139a629f4dc6475a",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/DELIVERY.json",
+    "original_sha256": "57840bd46320b1212cb6efa82bf5f4c1d71f898edbb88872f718517e58a7afa1",
+    "public_sha256": "d40c11ea14250ea205d77e3ceca8e8d92da4d44c116c42cec4b19ee7c61035ab",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/FINAL-FILE-INVENTORY.json",
+    "original_sha256": "301b8a19693217a2d06aabab1073504ce2ab53ba2fea39e7246cbb20d7906b86",
+    "public_sha256": "6c8ca2963f9c13975798ba19e6e18b9b5a7734e393e8bc19b7100b1b0cc693ba",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/FINAL-HANDOFF.json",
+    "original_sha256": "18d2b5ebfa5e8a4ca711cec8235ddba275c82d67a6b2158203367a7bc3b18261",
+    "public_sha256": "228834f84f51e84371fa09f725b74e3f57a5855187255221eee5ede5bb093d2b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/FLAT-CORE.json",
+    "original_sha256": "730f6f992dbaea827c2142f5849c57fc75d72d62d996993e8abad81db0144a66",
+    "public_sha256": "e12b4930982c5c91f408e839e5f3870efba036ed944ef430aaf785d744149073",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/SOURCE-MANIFEST.json",
+    "original_sha256": "fad6386c1f0fab8c5c7aacdeee59851dbd7544a85e261cb5a0f2f21604dc3701",
+    "public_sha256": "a01f9b992011b0cf61315ccfaa710f1cfad84fc0cbd813d379ec8af3a758ebe5",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/build_theory.py",
+    "original_sha256": "02b329ea59eb4380c14d0498f14f52c4d2189637fc5fafc182900b3e7a01ab5b",
+    "public_sha256": "9949abe4deb3f10235a251a8776460ba7e4bc297a619408f0f5c160628281648",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/check_core.py",
+    "original_sha256": "bec10f8b29a86989f27bca2683a389ffa3a08cd8129309628d480b77ab41344c",
+    "public_sha256": "36773df578eee3bcb1e0283dfb7b6495ed494b8c2c2bf98fc9e5e3f5f2acc73b",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/check_flat.py",
+    "original_sha256": "08e792bc4ae134dcb6e73667e4fea90a2dfda38885ee9435e675062ccb8266c7",
+    "public_sha256": "5f93d8e024e513b71ef012bb7613df9846c22090b3d055f8b552db305a77c034",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/OPTIMIZATION-DELIVERY.json",
+    "original_sha256": "0c9b16b4b1a667b689cd32695d596e2936c09b3142ae740d8396440eac6b2930",
+    "public_sha256": "4d5259c0745f9322a4a912f777926464da69c81d61029816e8c360f74e0338d7",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/R8ArcPruneLiteralTheory.manifest.json",
+    "original_sha256": "3a8ea3c0b7444e5b6eb356bb5eec13fc241a27c9cb38167dc70af8d1bfb1f331",
+    "public_sha256": "5ca8207a8d0550a8cc2f4fbe994fb80c3ce23411a47fb44e2353dd287fcce3f7",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/R8PlainLengthPruneTheory.manifest.json",
+    "original_sha256": "9b7103c2f389e5ce98783d00f0ebc21b6489aa0dc2941efddb03c8189f3ac7eb",
+    "public_sha256": "73aead7e914693ec4672157e6a19937655fca6e669e90daf23f238257c0600e1",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/build/Raw0ArcMaskBench.log",
+    "original_sha256": "c5ccff3fa7116c1367bf74992840b125c75e4ea79dcb2fe5970a0f271ee4deff",
+    "public_sha256": "a1a24fe48e73139f92f0634f6d92329d8447e23560b104e5b5e31320fada4bc0",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/build/Raw0NormalizedPruneBench.log",
+    "original_sha256": "3baa63fa158242d5b564397ac871cf4a9c7e73e54124e83925359c51cb0b382c",
+    "public_sha256": "f781b1e64e0796a41cdee7a0e1ba79200071cd59e13b80f8cec1877bd1f2d161",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/compile.py",
+    "original_sha256": "c46266b1c609465d4b1b15b86c53a157ca266eafea055ef96ae98c55eb79c696",
+    "public_sha256": "d5d246135eb68431aff4f8f64e0ccc3a6005e912cdb6dcb45240dda831381713",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/preflight_candidate_parity.py",
+    "original_sha256": "f60bc308e60a248cb31e96a280fc89305ecb0ecc95a59359ca80c5d1dd087dc7",
+    "public_sha256": "51994fbaa4020fc117e132851cc4206f28d454aa100c043a1eadc58296268ca5",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/preflight_parity.py",
+    "original_sha256": "69e4b2b72fe646c1e8d8203793dcef94959683877ef41178867f089a383b9850",
+    "public_sha256": "f8202687fbf7723aed3c9ee9021ee170cb16cadf1ad643d2dee4dd4e13203fd7",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  },
+  {
+    "path": "files/.oma/erdos64-round8/theory/optimization/profile_arcs.py",
+    "original_sha256": "a87b5b1ab0b295a3a1c5b34db16b2591f477ab0d7a9d9878912cb8985220cf4b",
+    "public_sha256": "302b2ab2cc5f1e483e4e02560b7a7879e32a50148118a05799762b0bc8574d48",
+    "change": "Local absolute paths normalized for privacy and portability; proof source hashes remain unchanged."
+  }
+]

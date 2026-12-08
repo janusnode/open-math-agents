@@ -1,0 +1,13 @@
+{
+  "module": "Raw0FastCoordinatesBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 20.22284808405675,
+  "peak_rss_bytes": 8129871872,
+  "user_seconds": 14.59558,
+  "system_seconds": 4.616506,
+  "source_bytes": 1419,
+  "source_sha256": "c59ecb9eee87336bfb043ffa2261e871bc4848ae8e89fbbddccd8e6e5248e8b1",
+  "log_sha256": "cd578910d4007e160fb822d55da208b95b572211c834f1f7c87c03a44a305f48",
+  "output_sha256": "ad1562c5c166ba841abcc295d881959142b25e5b560275c7eaf63ec841c936c9"
+}

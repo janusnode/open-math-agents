@@ -1,0 +1,132 @@
+{
+  "status": "Independent read-only data audit; no Lean worker and no new proof credit",
+  "stages": [
+    {
+      "stage": 14,
+      "pool_entries_decoded": 195,
+      "pool_tag_counts": {
+        "D": 1,
+        "O": 29,
+        "C": 165
+      },
+      "boundary_jobs": 149,
+      "check_groups": 38,
+      "prefix_nodes": 7,
+      "leaf_occurrences_exact": 790,
+      "targets": [
+        19,
+        20,
+        21
+      ],
+      "whole_sha256": "da48ead9c4ed4c137c396ec485d49e47c59af46cfc762f3d76d6228a9de00523",
+      "word_codec_exact": true,
+      "direct_parser_layout_exact": true,
+      "pattern_assignments_exact": true,
+      "job_ID_order_exact": true,
+      "prefix_child_order_exact": true,
+      "source_and_pre_arc_hashes_exact": true,
+      "max_group_leaves": 46
+    },
+    {
+      "stage": 18,
+      "pool_entries_decoded": 84,
+      "pool_tag_counts": {
+        "C": 69,
+        "O": 14,
+        "N": 1
+      },
+      "boundary_jobs": 96,
+      "check_groups": 26,
+      "prefix_nodes": 9,
+      "leaf_occurrences_exact": 468,
+      "targets": [
+        19,
+        20,
+        21
+      ],
+      "whole_sha256": "3fe459a0894c99140609501652c9e93b073797297942900819eff0f67823ec54",
+      "word_codec_exact": true,
+      "direct_parser_layout_exact": true,
+      "pattern_assignments_exact": true,
+      "job_ID_order_exact": true,
+      "prefix_child_order_exact": true,
+      "source_and_pre_arc_hashes_exact": true,
+      "max_group_leaves": 24
+    },
+    {
+      "stage": 19,
+      "pool_entries_decoded": 367,
+      "pool_tag_counts": {
+        "O": 148,
+        "C": 170,
+        "S": 47,
+        "D": 2
+      },
+      "boundary_jobs": 280,
+      "check_groups": 125,
+      "prefix_nodes": 7,
+      "leaf_occurrences_exact": 2427,
+      "targets": [],
+      "whole_sha256": "9568c71fde0b96acbff3ee506d6d539afc363e6245d94e36be22f7511b43a7bf",
+      "word_codec_exact": true,
+      "direct_parser_layout_exact": true,
+      "pattern_assignments_exact": true,
+      "job_ID_order_exact": true,
+      "prefix_child_order_exact": true,
+      "source_and_pre_arc_hashes_exact": true,
+      "max_group_leaves": 41
+    },
+    {
+      "stage": 20,
+      "pool_entries_decoded": 337,
+      "pool_tag_counts": {
+        "C": 170,
+        "O": 126,
+        "S": 39,
+        "D": 2
+      },
+      "boundary_jobs": 793,
+      "check_groups": 112,
+      "prefix_nodes": 37,
+      "leaf_occurrences_exact": 2427,
+      "targets": [],
+      "whole_sha256": "ab1ab73b69a50fbaf09d78c562a0a982d2241c7370d03f12c79a5a8b9093a82c",
+      "word_codec_exact": true,
+      "direct_parser_layout_exact": true,
+      "pattern_assignments_exact": true,
+      "job_ID_order_exact": true,
+      "prefix_child_order_exact": true,
+      "source_and_pre_arc_hashes_exact": true,
+      "max_group_leaves": 48
+    },
+    {
+      "stage": 21,
+      "pool_entries_decoded": 845,
+      "pool_tag_counts": {
+        "O": 273,
+        "C": 546,
+        "S": 26
+      },
+      "boundary_jobs": 767,
+      "check_groups": 197,
+      "prefix_nodes": 90,
+      "leaf_occurrences_exact": 4966,
+      "targets": [],
+      "whole_sha256": "ba8a62551101f6158f4f781a1352daf6bbbc9382f67af84c513dab42c0083657",
+      "word_codec_exact": true,
+      "direct_parser_layout_exact": true,
+      "pattern_assignments_exact": true,
+      "job_ID_order_exact": true,
+      "prefix_child_order_exact": true,
+      "source_and_pre_arc_hashes_exact": true,
+      "max_group_leaves": 48
+    }
+  ],
+  "all_five_word_data_exact": true,
+  "total_pool_words_decoded": 1828,
+  "total_leaf_occurrences_exact": 11078,
+  "generic_is_exact_callback_rename_of_audited_Six_API": true,
+  "raw18_existing_strict_receipt_source_output_log_binding_exact": true,
+  "previous_metadata_issue_fix_verified": true,
+  "issues": []
+}

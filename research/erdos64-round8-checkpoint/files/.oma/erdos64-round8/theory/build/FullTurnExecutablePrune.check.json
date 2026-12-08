@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnExecutablePrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.471545000036713,
+  "source_sha256": "ccddad452069e1b2f39ed45da53ebe4d5e46014c1032666fa410cf72d40b2233",
+  "dependency_output_sha256": [
+    "7dad9ba8f35510fedc1a57002faaa5cdd9114e591d680cf8f5c02d9b9eb1aa8f"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "5e0d7d6209a90a4710bbc5f879d27d7ab30c61e620b581bbec0213005305bf05"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "NoDoublePrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.503793708048761,
+  "peak_rss_bytes": 5870895104,
+  "user_seconds": 2.925983,
+  "system_seconds": 3.864168,
+  "source_bytes": 2800,
+  "source_sha256": "acab07c3a865309437d509062e9ff2cf11e376c5ec824466cdcea0ca89d36e59",
+  "log_sha256": "bb15c7bbe3df8803e4e2baf6836237c28b0477b42365a451ed73a246a1bbc6de",
+  "output_sha256": "7592e944afbeac493ab0a24ecdf6fc698d7590c39a41dfb1b03bf777c40608c5"
+}

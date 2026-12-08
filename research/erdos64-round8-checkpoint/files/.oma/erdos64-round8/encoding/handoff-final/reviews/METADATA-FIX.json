@@ -1,0 +1,35 @@
+{
+  "status": "intermediate/final whole source hashes distinguished; no Lean source changed",
+  "changes": [
+    {
+      "manifest": "RAW18-ARC24-PATTERN-GENERATION.json",
+      "pre_arc": "d901ff67e16b7e60c61027c6d5bff641fc4bfe5ce8ff0ef9e8abdb794f982f9c",
+      "final": "7b2ece1715dead1d5eb5cb60fe98183e6fff5277769a697b83f691ec229db43e"
+    },
+    {
+      "manifest": "RAW14-UNIFORMARC24-PATTERN-GENERATION.json",
+      "pre_arc": "15d3a68bc55e2d6aae142e2cf21c5c7dfade8ecfe9ec23de7c6d67e3a1471857",
+      "final": "50453c2bff9e5d25a96b2e7b60c9e59561156a8c5c79fd38ae488365c2f8c44c"
+    },
+    {
+      "manifest": "RAW18-UNIFORMARC24-PATTERN-GENERATION.json",
+      "pre_arc": "3b7ad496ad7a495384d48bd53a6b148dd508b45061691728995de159f0410d68",
+      "final": "4ef11e582a20fcc439890b76890a19c68470cdad52816e7dcd1d81777236e3d0"
+    },
+    {
+      "manifest": "RAW19-UNIFORMARC24-PATTERN-GENERATION.json",
+      "pre_arc": "e083da30103a5da18056871daeac8875ddd431b98a66e4ae20f2736f5b8829f4",
+      "final": "f677a39967bb238ac9c7e68ee40dff878f2ba460ec7c65ce0ddca936f7f05779"
+    },
+    {
+      "manifest": "RAW20-UNIFORMARC24-PATTERN-GENERATION.json",
+      "pre_arc": "c7d29c1b0fc6ff4615a5d82e4c2af16caea22307c16472fa2e0041dc205ea86a",
+      "final": "2d722c04f97cf12f7a54de42d2833ac1e9b5282846422abe329ace63055ad94b"
+    },
+    {
+      "manifest": "RAW21-UNIFORMARC24-PATTERN-GENERATION.json",
+      "pre_arc": "bf3629eb8633324584a2205a7c791d518110d7ae4698ed0d947cb4765ce766ca",
+      "final": "f1ae04de235270c3521a156b512face7409efb16b583f3a3452bd5518136a10e"
+    }
+  ]
+}

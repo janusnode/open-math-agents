@@ -1,0 +1,13 @@
+{
+  "module": "FastCycle",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.989002624992281,
+  "peak_rss_bytes": 5883019264,
+  "user_seconds": 3.170525,
+  "system_seconds": 4.234757,
+  "source_bytes": 6517,
+  "source_sha256": "8edb2e055473935331bdefb189a00f4bd14ac4ae6ad023fd929e1425ca804358",
+  "log_sha256": "9164463f717db47b5f33c7413d0c2503a86c552acae8b45a96bd948f0dc633d9",
+  "output_sha256": "b8e7e437d59cf7a4c01f10fab94a24984b2fbd2b7d33b9d3acf6fadecbea4182"
+}

@@ -1,0 +1,145 @@
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:10:0: error: Definition `raw18_edge_values` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:28:0: error: Definition `raw18_chunk_face0_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:38:0: error: Definition `raw18_chunk_face1_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:48:0: error: Definition `raw18_chunk_face2_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:58:0: error: Definition `raw18_chunk_face3_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:68:0: error: Definition `raw18_chunk_face4_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:78:0: error: Definition `raw18_chunk_face5_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:88:0: error: Definition `raw18_chunk_face6_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:98:0: error: Definition `raw18_chunk_face7_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:117:0: error: Definition `raw18_chunk_root_support` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:119:0: error: Definition `raw18_chunk_plan_valid` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:121:0: error: Definition `raw18_chunk_plan_faces` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:183:0: error: Definition `raw18_chunk_root_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:191:0: error: Definition `raw18_chunk_children_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:192:0: error: Definition `raw18_chunk_children_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:193:0: error: Definition `raw18_chunk_children_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:194:0: error: Definition `raw18_chunk_children_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:195:0: error: Definition `raw18_chunk_children_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:196:0: error: Definition `raw18_chunk_children_191` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:197:0: error: Definition `raw18_chunk_children_378` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:198:0: error: Definition `raw18_chunk_children_379` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:199:0: error: Definition `raw18_chunk_children_566` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:205:0: error: Definition `raw18_six_checked_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:206:0: error: Definition `raw18_six_checked_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:207:0: error: Definition `raw18_six_checked_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:208:0: error: Definition `raw18_six_checked_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:209:0: error: Definition `raw18_six_checked_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:210:0: error: Definition `raw18_six_checked_5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:211:0: error: Definition `raw18_six_checked_6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:212:0: error: Definition `raw18_six_checked_7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:213:0: error: Definition `raw18_six_checked_8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:214:0: error: Definition `raw18_six_checked_9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:215:0: error: Definition `raw18_six_checked_10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:216:0: error: Definition `raw18_six_checked_11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:217:0: error: Definition `raw18_six_checked_12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:218:0: error: Definition `raw18_six_checked_13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:219:0: error: Definition `raw18_six_checked_14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:220:0: error: Definition `raw18_six_checked_15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:221:0: error: Definition `raw18_six_checked_16` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:222:0: error: Definition `raw18_six_checked_17` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:223:0: error: Definition `raw18_six_checked_18` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:224:0: error: Definition `raw18_six_checked_19` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:225:0: error: Definition `raw18_six_checked_20` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:226:0: error: Definition `raw18_six_checked_21` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:227:0: error: Definition `raw18_six_checked_22` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:228:0: error: Definition `raw18_six_checked_23` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:229:0: error: Definition `raw18_six_checked_24` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+$REPO/.oma/erdos64-round8/encoding/Raw18Arc24Sync.lean:230:0: error: Definition `raw18_six_checked_25` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

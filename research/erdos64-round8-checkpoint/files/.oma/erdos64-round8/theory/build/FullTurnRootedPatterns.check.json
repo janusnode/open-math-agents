@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnRootedPatterns",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.193148375023156,
+  "source_sha256": "ab9926c7034a91934963691470584d0cd5242bd21cd2e4b50d6bbddb715f5bf2",
+  "dependency_output_sha256": [
+    "c2280a7665c67568d6dd72a0e9f6eb57221f8564dd7ab73fccf14f158593da6f"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "acbbc2c372b45c6329ec38476ade762f8a156d2e8d0acf755dd5f176cd57c871"
+}

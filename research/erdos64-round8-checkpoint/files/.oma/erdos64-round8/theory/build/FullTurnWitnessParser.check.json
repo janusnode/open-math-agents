@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnWitnessParser",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.865736417006701,
+  "source_sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f",
+  "dependency_output_sha256": [
+    "071bb513575f34a6861aaa7774715b98ee8472e92ee25bd4da6a0692379a0b34"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "15bcc14d2a538fbb52ffd398cc3eaf83647660ca70c33b9b344f725e3d353049"
+}

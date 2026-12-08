@@ -1,0 +1,3 @@
+'FullTurnCertificate.raw3_fast_oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw3_fast_neighbors_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw3_compact_length_summary' depends on axioms: [propext, Classical.choice, Quot.sound]

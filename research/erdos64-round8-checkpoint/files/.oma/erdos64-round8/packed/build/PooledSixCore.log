@@ -1,0 +1,2 @@
+'FullTurnCertificate.sixFoldLeaf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transition_of_six' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+FullTurnCertificate.mkRawPatch (n : ℕ) (edges : String) (faces : List String) (turn : ℕ × ℕ × ℕ)
+  (nextHop neighbors : String) : RawPatchData
+FullTurnCertificate.rawPatch18 : RawPatchData

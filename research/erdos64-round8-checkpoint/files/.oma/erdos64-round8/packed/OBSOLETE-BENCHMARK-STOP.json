@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-08T00:03:41.337007+00:00",
+  "reason": "Stop obsolete ASCII/degree stage batch after new rank and length-only route; old0..13 passed, old15unfinished. No proof claimed for killed work.",
+  "processes": [
+    [
+      32336,
+      76832,
+      "/Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python .oma/erdos64-round8/packed/check_stages.py"
+    ],
+    [
+      34575,
+      32336,
+      "/Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python $REPO/.oma/erdos64-round8/packed/compile.py PooledStage15 900"
+    ],
+    [
+      34576,
+      34575,
+      "$WORKSPACE/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/bin/lean -DwarningAsError=true -R $REPO/.oma/erdos64-round8/packed -o $REPO/.oma/erdos64-round8/packed/build/PooledStage15.olean $REPO/.oma/erdos64-round8/packed/PooledStage15.lean"
+    ]
+  ]
+}

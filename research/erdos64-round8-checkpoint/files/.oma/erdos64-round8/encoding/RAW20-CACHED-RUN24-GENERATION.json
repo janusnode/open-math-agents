@@ -1,0 +1,280 @@
+{
+  "stage": 20,
+  "status": "UNTRUSTED until fresh strict bound receipt",
+  "source": "Raw20CachedFast24Whole.lean",
+  "source_sha256": "1af02f6d358174a4ae792cedf3f946e30819fb7d34110cb8cbf2464b6a46ac32",
+  "output": "Raw20CachedRun24Whole.lean",
+  "output_sha256": "8f3540cc7b5b870d05f7ed68e15a4754b0f51f618c3320848d4b6e10ad5938dc",
+  "bytes": 49082,
+  "prior_bytes": 71641,
+  "generic_sha256": "1eca41e3c6fa108488a9caf54668b6e9ebd4ea9e33a1f17b825f393686196782",
+  "runs": 25,
+  "prior_groups": 112,
+  "max_cases_per_run": 22,
+  "max_leaf_chunk_unchanged": 48,
+  "all_job_words_and_order_exactly_preserved": true,
+  "run_data": [
+    {
+      "index": 0,
+      "parent": 0,
+      "prior_group_ids": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "prior_group_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 2,
+      "prior_group_ids": [
+        23
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 2,
+      "prior_group_ids": [
+        24
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 23,
+      "prior_group_ids": [
+        25
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 23,
+      "prior_group_ids": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "index": 6,
+      "parent": 23,
+      "prior_group_ids": [
+        34
+      ]
+    },
+    {
+      "index": 7,
+      "parent": 25,
+      "prior_group_ids": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "index": 8,
+      "parent": 343,
+      "prior_group_ids": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "index": 9,
+      "parent": 833,
+      "prior_group_ids": [
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "index": 10,
+      "parent": 950,
+      "prior_group_ids": [
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "index": 11,
+      "parent": 1061,
+      "prior_group_ids": [
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "index": 12,
+      "parent": 1163,
+      "prior_group_ids": [
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "index": 13,
+      "parent": 1245,
+      "prior_group_ids": [
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "index": 14,
+      "parent": 1376,
+      "prior_group_ids": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "index": 15,
+      "parent": 1538,
+      "prior_group_ids": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "index": 16,
+      "parent": 2966,
+      "prior_group_ids": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "index": 17,
+      "parent": 2968,
+      "prior_group_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "index": 18,
+      "parent": 2968,
+      "prior_group_ids": [
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "index": 19,
+      "parent": 2970,
+      "prior_group_ids": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "index": 20,
+      "parent": 3432,
+      "prior_group_ids": [
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "index": 21,
+      "parent": 3537,
+      "prior_group_ids": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "index": 22,
+      "parent": 3642,
+      "prior_group_ids": [
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "index": 23,
+      "parent": 3936,
+      "prior_group_ids": [
+        105,
+        106,
+        107,
+        108
+      ]
+    },
+    {
+      "index": 24,
+      "parent": 4074,
+      "prior_group_ids": [
+        109,
+        110,
+        111
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "module": "NormalizedAssignment",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.393576458096504,
+  "peak_rss_bytes": 5888393216,
+  "user_seconds": 3.2887,
+  "system_seconds": 3.729797,
+  "source_bytes": 5394,
+  "source_sha256": "94144d0d538bc41c927b242ee14c4151afe29501361a8fa55d0b0d7d2ec941ce",
+  "log_sha256": "b7966b4f51dc6cffd6c30b6d98ce28c23d92aa1190fefe47b092aca76592fb1c",
+  "output_sha256": "65aae2b9270f9e75f116ea32e868868208ae9645bd8a2ee816fc0a1e0a2fad0a"
+}

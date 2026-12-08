@@ -1,0 +1,2 @@
+'FullTurnCertificate.raw0_fast_cycle_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.raw0_fast_cycle_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

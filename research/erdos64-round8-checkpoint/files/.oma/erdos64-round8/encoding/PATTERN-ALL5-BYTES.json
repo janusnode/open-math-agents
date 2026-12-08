@@ -1,0 +1,53 @@
+{
+  "status": "Projection only; no byte or proof credit beyond separately bound strict receipts",
+  "per_stage": [
+    {
+      "stage": 14,
+      "actual_whole_bytes": 43230,
+      "twochar_name_projection_bytes": 24309,
+      "job_literal_bytes": 3194,
+      "pool_literal_bytes": 7471,
+      "groups": 40,
+      "prefix_nodes": 7
+    },
+    {
+      "stage": 18,
+      "actual_whole_bytes": 34518,
+      "twochar_name_projection_bytes": 18754,
+      "job_literal_bytes": 1912,
+      "pool_literal_bytes": 3350,
+      "groups": 26,
+      "prefix_nodes": 9
+    },
+    {
+      "stage": 19,
+      "actual_whole_bytes": 69918,
+      "twochar_name_projection_bytes": 40237,
+      "job_literal_bytes": 9136,
+      "pool_literal_bytes": 12319,
+      "groups": 72,
+      "prefix_nodes": 7
+    },
+    {
+      "stage": 20,
+      "actual_whole_bytes": 164565,
+      "twochar_name_projection_bytes": 72479,
+      "job_literal_bytes": 12728,
+      "pool_literal_bytes": 11592,
+      "groups": 210,
+      "prefix_nodes": 37
+    },
+    {
+      "stage": 21,
+      "actual_whole_bytes": 241424,
+      "twochar_name_projection_bytes": 118411,
+      "job_literal_bytes": 20783,
+      "pool_literal_bytes": 30168,
+      "groups": 218,
+      "prefix_nodes": 90
+    }
+  ],
+  "actual_whole_bytes": 553655,
+  "twochar_name_projection_bytes": 274190,
+  "generic_actual_bytes": 7597
+}

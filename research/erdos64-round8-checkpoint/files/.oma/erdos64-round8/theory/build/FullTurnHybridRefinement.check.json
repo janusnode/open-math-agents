@@ -1,0 +1,13 @@
+{
+  "module": "FullTurnHybridRefinement",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.966397500014864,
+  "source_sha256": "df069c9dee075c81ee7435c6663cc88d6a814486a0d231116819e3e938927218",
+  "dependency_output_sha256": [
+    "f1ea90bc37dde28f6cbd5fd7471b9376499e6fe0841c2167fd07db41216cf05f",
+    "c51732d283ba4d3eada2e7edd895dbbf6d1b0df2e924e1692ee365199c9c0fba"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "9d42bf0c3800b98a4a8f33359b66648832a9f5a29f91caa7f1b024ba16de7b65"
+}

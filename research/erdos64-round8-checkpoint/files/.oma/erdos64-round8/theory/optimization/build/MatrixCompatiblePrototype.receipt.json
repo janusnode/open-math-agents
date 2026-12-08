@@ -1,0 +1,13 @@
+{
+  "module": "MatrixCompatiblePrototype",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.486691375030205,
+  "peak_rss_bytes": 5728845824,
+  "user_seconds": 2.767324,
+  "system_seconds": 3.932211,
+  "source_bytes": 2176,
+  "source_sha256": "e22c8415966804b9a2a097eb108a251dc0d44cfa892254575805fb82dd3d26b5",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "daa7bcb2e09d4a4a6d6148edaf6b4f9b847913dead5c2d8962b646dc5d58332b"
+}

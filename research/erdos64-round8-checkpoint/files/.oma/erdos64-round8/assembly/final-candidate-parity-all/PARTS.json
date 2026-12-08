@@ -1,0 +1,699 @@
+[
+  {
+    "module": "R8ArcPruneLiteralTheory",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/R8ArcPruneLiteralTheory.lean",
+    "bytes": 165042,
+    "sha256": "2684405bb6dd6f81931ac3ebf7ca4c4ff145c7b0bf4720f31c27022c87a0f3ff",
+    "provides": [
+      "FullTurnPatchBridge",
+      "ThetaPublic",
+      "ThetaSixNoFourth",
+      "FullTurnContactIntervals",
+      "FullTurnPatternMerge",
+      "FullTurnRootedPatterns",
+      "FullTurnEnumeration",
+      "FullTurnNatAdapter",
+      "FullTurnWitnesses",
+      "FullTurnWitnessSemantics",
+      "FullTurnWitnessParser",
+      "FullTurnNextPatch",
+      "FullTurnNextParser",
+      "FullTurnPatchData",
+      "FullTurnCertificateConsumer",
+      "FullTurnCatalogueClosure",
+      "FullTurnCoverageBridge",
+      "ThetaTwoCoverage",
+      "InitialThetaTwoPatch",
+      "InitialThetaTwoEnumeration",
+      "FullTurnRawPatchBridge",
+      "FullTurnPruning",
+      "FullTurnExecutablePrune",
+      "FullTurnMetricPrune",
+      "GenericHopOracleSound",
+      "FullTurnLengthPrune",
+      "GenericHopRanks",
+      "FullTurnFoldChecker",
+      "FullTurnRefinementTree",
+      "FullTurnRefinementSound",
+      "FullTurnHybridRefinement",
+      "PureThetaTwoStatement",
+      "R8LocalClosure",
+      "ArcPruneLiteral"
+    ]
+  },
+  {
+    "module": "FullTurnRawCatalog",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FullTurnRawCatalog.lean",
+    "bytes": 17834,
+    "sha256": "995f5212fc76105e8ec7c4fe7e07df535dd537946096eff59fe49fa978431eb5"
+  },
+  {
+    "module": "InitialThetaTwoClassificationData",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/InitialThetaTwoClassificationData.lean",
+    "bytes": 4961,
+    "sha256": "523c31606c96472df6c77e50c6d6deff5ff1f3f10eb029e09d1b3fde0bc47b8f"
+  },
+  {
+    "module": "PackedHintCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PackedHintCore.lean",
+    "bytes": 255,
+    "sha256": "93d829f88e47de8d1b7a47148153523d78ea2dd009a5691efdad0cbae50fc62f"
+  },
+  {
+    "module": "PooledSixCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PooledSixCore.lean",
+    "bytes": 355,
+    "sha256": "1578f86a76a3d411bb8efee9e662f13414a4e374dd937053bb72495d13eb9a93"
+  },
+  {
+    "module": "DerivedRankHop",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/DerivedRankHop.lean",
+    "bytes": 2513,
+    "sha256": "1383a334f2549146aeb2ab22851070447c758ba0a1d58d16545c701f655d6dc6"
+  },
+  {
+    "module": "RankInputs0",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs0.lean",
+    "bytes": 2569,
+    "sha256": "bdd2fd87ae85e12e24a3585c23d53d731941dd6d93cf94a478df26f01710e958"
+  },
+  {
+    "module": "RankInputs1",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs1.lean",
+    "bytes": 2487,
+    "sha256": "bbd99195e0fcf5da1b7b436f43ccc6642f8130899303973c94fba2b8e6a80420"
+  },
+  {
+    "module": "RankInputs2",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs2.lean",
+    "bytes": 2569,
+    "sha256": "242d8e0d51aa9cdfc851c62c407e2a6ade5555336bdb39b30545709ce2fcbfae"
+  },
+  {
+    "module": "RankInputs3",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs3.lean",
+    "bytes": 2487,
+    "sha256": "41d4fe7e2211fa9653b752d3f7aca634066e58dc1251e16756e7dee0263fa718"
+  },
+  {
+    "module": "RankInputs4",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs4.lean",
+    "bytes": 2251,
+    "sha256": "c686d564b77ee2e72c9700ba9cd1f1f2cd29f53fda1d72fb6a4bbd63d2fc0018"
+  },
+  {
+    "module": "RankInputs5",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs5.lean",
+    "bytes": 1711,
+    "sha256": "b1e07728d5ec769f4911ab0b4c5026eef72e48ddb1b2b736d19cad1ea065ac59"
+  },
+  {
+    "module": "RankInputs6",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs6.lean",
+    "bytes": 2251,
+    "sha256": "2050564ec1c7ca8302dc68bb1237f52915db35d6d3a4e3ae97a6061af7d63eb3"
+  },
+  {
+    "module": "RankInputs7",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs7.lean",
+    "bytes": 1965,
+    "sha256": "6b7b4fa34cd9f1ae494e639c867335dc427531d75a4f65bcfbdd1192f76770a4"
+  },
+  {
+    "module": "RankInputs8",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs8.lean",
+    "bytes": 3203,
+    "sha256": "68870066ba5a8f09e65131f66684d1de08ce04f212e079f586f020d46d93da55"
+  },
+  {
+    "module": "RankInputs9",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs9.lean",
+    "bytes": 3106,
+    "sha256": "5c19641a0b1eaa09acf20b26bf21aee8620422c9d5cb995c6d9f183066e8f789"
+  },
+  {
+    "module": "RankInputs10",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs10.lean",
+    "bytes": 3221,
+    "sha256": "bf2a28ab2f29d2d79018dbc1b9493e529d43d57b1aa67a98585d937a415e87eb"
+  },
+  {
+    "module": "RankInputs11",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs11.lean",
+    "bytes": 2269,
+    "sha256": "a328d5c86c5630d15db1517fb78d1298b93be75a06cda58301fd91bacb0ea540"
+  },
+  {
+    "module": "RankInputs12",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs12.lean",
+    "bytes": 2195,
+    "sha256": "1851b150b9c09ff8a8ad333a24c9e3c101be1e12ff3f3c7c41a763f5f474dadb"
+  },
+  {
+    "module": "RankInputs13",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs13.lean",
+    "bytes": 2505,
+    "sha256": "67b5284ec0043e3bdf8c5c945d7049b46d86cbdacc1e64d2c28f3a4accac79a2"
+  },
+  {
+    "module": "RankInputs14",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs14.lean",
+    "bytes": 3842,
+    "sha256": "4d04638b6e5a6e71c0569f9d9e9c6d477203778d0ddbe96ba82fbbcece42943e"
+  },
+  {
+    "module": "RankInputs15",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs15.lean",
+    "bytes": 2847,
+    "sha256": "1bc2305a6bb27b7bbb74152a51a682dda2d985c5c5219dd5d3c908eb93608e5e"
+  },
+  {
+    "module": "RankInputs16",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs16.lean",
+    "bytes": 2847,
+    "sha256": "fadda5f4c5a9b67807c1d24aa87156bbe87c8dab4d3ad48b90c1b4e098a05c72"
+  },
+  {
+    "module": "RankInputs17",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs17.lean",
+    "bytes": 2758,
+    "sha256": "3268506fc8da0ad7778b9cdb9981935be79b6be4a4678ded840460f1ed56a47e"
+  },
+  {
+    "module": "RankInputs18",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs18.lean",
+    "bytes": 3124,
+    "sha256": "722d232cb83733bb1fed3aa5e4ecf9519246a69b7e11623ce4eb8b1e04b1bd83"
+  },
+  {
+    "module": "RankInputs19",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs19.lean",
+    "bytes": 3522,
+    "sha256": "9d91ed4c1cde99c69d79745bfe6e7bc694e9a439ef6d7e1bed6ab2dc4e72a3b9"
+  },
+  {
+    "module": "RankInputs20",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs20.lean",
+    "bytes": 3522,
+    "sha256": "4a3b7c70a780090fe6c228bfefbb014b1397af53e005aeb0196ecbc6dd275a14"
+  },
+  {
+    "module": "RankInputs21",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/RankInputs21.lean",
+    "bytes": 3842,
+    "sha256": "143db6562c3bc3e53fd6a838fa8e2bb559d690fc9d79ea82ec3423e43c61fc03"
+  },
+  {
+    "module": "FastCycle",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FastCycle.lean",
+    "bytes": 2268,
+    "sha256": "c22e126f559410d6faba624275272e23ad385d1762266239b897c4e8ad3b38a6"
+  },
+  {
+    "module": "EdgeBitCache",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/EdgeBitCache.lean",
+    "bytes": 2080,
+    "sha256": "b7a2317516b3bfb54c7f6c93af8fdd36c34ca9a340adffd2da6db18a907dddb0"
+  },
+  {
+    "module": "FastCycleBits",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FastCycleBits.lean",
+    "bytes": 4135,
+    "sha256": "9943ad65f9a1f555931d596fa96b49ae3bce749ffb7c7a03ab6966f596808c27"
+  },
+  {
+    "module": "WitnessCache",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/WitnessCache.lean",
+    "bytes": 3175,
+    "sha256": "df78c24a52185b5d5937fe36c0974841748a4a7b5518efbdb4fb3cf8279dacab"
+  },
+  {
+    "module": "FastCompatible",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FastCompatible.lean",
+    "bytes": 3641,
+    "sha256": "51bc62d678fbb6f4dc719bee2e1bde56ec98d47592aaa97d91838b3c7c2b5388"
+  },
+  {
+    "module": "PackedWordLeaf",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PackedWordLeaf.lean",
+    "bytes": 2913,
+    "sha256": "e0da650d7ec10d92aea49e1e7c1023fbd1cc83cdcea25ad9b46e83783c040234"
+  },
+  {
+    "module": "PackedWordCachedSound",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PackedWordCachedSound.lean",
+    "bytes": 1455,
+    "sha256": "bfe0478525af3e0604a02222326bffe6ee335976f32bcee966ad1c3722104cc5"
+  },
+  {
+    "module": "EdgeBitSubset",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/EdgeBitSubset.lean",
+    "bytes": 1707,
+    "sha256": "86a5c746e50bf873f6495534c70032813cc7aaabd407600698b6281691b47905"
+  },
+  {
+    "module": "CachedWordCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CachedWordCore.lean",
+    "bytes": 4094,
+    "sha256": "b953781b3db50868c2b82b599c3407967e1d5d36b1c143d84e95bed8f37ed61e"
+  },
+  {
+    "module": "FastCachedCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FastCachedCore.lean",
+    "bytes": 1376,
+    "sha256": "62a34bd6e088738849dc2d465385f9605455e88a967e03774cb7dc5fdbda9ef5"
+  },
+  {
+    "module": "PoolInputs0",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs0.lean",
+    "bytes": 1158,
+    "sha256": "7bd0a08532c4063e4d289af1902e3172706bdfdf382afa4b52db01048370a95c"
+  },
+  {
+    "module": "PoolInputs1",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs1.lean",
+    "bytes": 1057,
+    "sha256": "6809f4bf795d22a87c7c940787891c97484d11bbbba30aeb26259d8d0c9df5c1"
+  },
+  {
+    "module": "PoolInputs2",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs2.lean",
+    "bytes": 1151,
+    "sha256": "2fc0dd8983967c30fed22260703099d126b818e83a2f3249b41e7abb62cd6a26"
+  },
+  {
+    "module": "PoolInputs3",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs3.lean",
+    "bytes": 1214,
+    "sha256": "63a3b026cd0131ab86c8c503d2c74e9f512a3e396b99d47ca174a5027e1416d2"
+  },
+  {
+    "module": "PoolInputs4",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs4.lean",
+    "bytes": 713,
+    "sha256": "0acc4ad15920f4795ee62c3785cf5850538751b596181f1369d692d02d9e7a6f"
+  },
+  {
+    "module": "PoolInputs5",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs5.lean",
+    "bytes": 603,
+    "sha256": "461fa107c76558674db8398a210e9bb5230e853d3cca54cf04e8a57d1a195e72"
+  },
+  {
+    "module": "PoolInputs6",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs6.lean",
+    "bytes": 713,
+    "sha256": "4077df56f8f92126a848358c392210295fb9d800bf501ec445a1f7084e3c22d3"
+  },
+  {
+    "module": "PoolInputs7",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs7.lean",
+    "bytes": 530,
+    "sha256": "06c65ba84477d9c3c69f5308e989c4f2b00551ea660271613c11dfbe55b20aa3"
+  },
+  {
+    "module": "PoolInputs8",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs8.lean",
+    "bytes": 2502,
+    "sha256": "a8280cc06ece057b4da89c0ac866be43f2e8d14376cbf4a8cfc959f318aeea74"
+  },
+  {
+    "module": "PoolInputs9",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs9.lean",
+    "bytes": 2570,
+    "sha256": "ae4a58ced17b3bcdfd5a5028198f4dee7a9ac33580f8005c6b01ef1a37fbea0b"
+  },
+  {
+    "module": "PoolInputs10",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs10.lean",
+    "bytes": 2425,
+    "sha256": "68b10f69838f6d48a422d9dea1a8c5c47405145a2117bd66b9274d18fb84d6f3"
+  },
+  {
+    "module": "PoolInputs11",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs11.lean",
+    "bytes": 1823,
+    "sha256": "348a99d8d5632aad5c657db04ce9704f7cd44de181fdad794be64a9a20f8770f"
+  },
+  {
+    "module": "PoolInputs12",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs12.lean",
+    "bytes": 1935,
+    "sha256": "071e1378b58eaed6dffcf6841e302c6715d165d618c658ce4d2d327eac5c2208"
+  },
+  {
+    "module": "PoolInputs13",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs13.lean",
+    "bytes": 1720,
+    "sha256": "f94fcff60972d59fc36c004eb9b3c468fb9a6969dbfd5ed86fbeb4d7340524be"
+  },
+  {
+    "module": "PoolInputs14",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs14.lean",
+    "bytes": 6767,
+    "sha256": "ccaab1dc73815a2c3047ffcb242a356b00a89aff20fbeffa1920e89de44f435e"
+  },
+  {
+    "module": "PoolInputs15",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs15.lean",
+    "bytes": 5346,
+    "sha256": "86907697bb6e4127691ce5274890d425a8b40132b444584f7bcdd883d06a7f15"
+  },
+  {
+    "module": "PoolInputs16",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs16.lean",
+    "bytes": 5878,
+    "sha256": "58f1c8b3a9cdbe25b8ab6b76c206705c3365e2bd09aed6ff6f3336ec46db3182"
+  },
+  {
+    "module": "PoolInputs17",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs17.lean",
+    "bytes": 4415,
+    "sha256": "1e6d4946241247ba6fd0cfc901735db2c665afae7eee4cbc228d2eaa56e4dfad"
+  },
+  {
+    "module": "PoolInputs18",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs18.lean",
+    "bytes": 3199,
+    "sha256": "f2feac05d0f4f1ef7cca046b63411cfaa9c1e3befbaca6db8fa437375512de0d"
+  },
+  {
+    "module": "PoolInputs19",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs19.lean",
+    "bytes": 10994,
+    "sha256": "c36993440acbbc532889a2cb792c845ce16b64b6094ea29bc3159862485820cc"
+  },
+  {
+    "module": "PoolInputs20",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs20.lean",
+    "bytes": 10349,
+    "sha256": "c0bfcc3765eee9b0ef03f876a6259d4b1b0c3e2eec0990af1d07127d4c0317b4"
+  },
+  {
+    "module": "PoolInputs21",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PoolInputs21.lean",
+    "bytes": 26415,
+    "sha256": "76d8df59d0d84a2d78ba2bede513ca0d66ac10c5e4021ea1010d972108b3522d"
+  },
+  {
+    "module": "SupportBitsCompatible",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/SupportBitsCompatible.lean",
+    "bytes": 5480,
+    "sha256": "253015c7d15e1cd0096c108e9161034bc6adfd1c177f0d7372abc10989060f5c"
+  },
+  {
+    "module": "ParityPrune",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/ParityPrune.lean",
+    "bytes": 8132,
+    "sha256": "391e7603b431f8c5d4fd54ff61366d291f9b3029b8dab3d295642fd661fedd84"
+  },
+  {
+    "module": "CandidateParity",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateParity.lean",
+    "bytes": 5463,
+    "sha256": "d964d1bd0da3283682e9826f02cfd645cdaa42b738dee7d7abed959bfdc7d9a3"
+  },
+  {
+    "module": "CandidateParityCachedCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateParityCachedCore.lean",
+    "bytes": 1507,
+    "sha256": "b1f7a985cbe6e65e889c6bf660a2f24b8aa55c1e04a0baece8ecb38a9f80e340",
+    "provides": [
+      "ParityCachedCore"
+    ]
+  },
+  {
+    "module": "PackedHybridCandidateRunCore",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/PackedHybridCandidateRunCore.lean",
+    "bytes": 8442,
+    "sha256": "ddaf2fb11b7ec022d96ec50b17a6f2d0df8ea9cdf12cc0da389e6420ca5b881d",
+    "provides": [
+      "PackedHybridRunCore",
+      "PackedHybridParityRunCore"
+    ]
+  },
+  {
+    "module": "CandidateStage0",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage0.lean",
+    "bytes": 1563,
+    "sha256": "ed90308dcc25769ea9740c60228884e26d5a43dab1e344f9328edf4f625acae1",
+    "provides": [
+      "Raw0Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage1",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage1.lean",
+    "bytes": 1563,
+    "sha256": "d5f1f08a34eac3c2ab48c2dd99d98b83fd9b08f87f89fc7798df952e92ef398e",
+    "provides": [
+      "Raw1Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage2",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage2.lean",
+    "bytes": 1563,
+    "sha256": "308742f7f09fcb38ca6641ba7b8e778cff70dcb1aeb7b63e623e6e353d058448",
+    "provides": [
+      "Raw2Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage3",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage3.lean",
+    "bytes": 1563,
+    "sha256": "86cd427d0b8863df60616497b59aa99ade8283694a57e9b010c6532474cd9678",
+    "provides": [
+      "Raw3Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage4",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage4.lean",
+    "bytes": 1527,
+    "sha256": "ccafe0aa06a851365df7ce8a8b344ba78546c183a9fc1d48581d90467bacbe5b",
+    "provides": [
+      "Raw4Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage5",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage5.lean",
+    "bytes": 1520,
+    "sha256": "e3f5ebd9591aef35c5c89bded052cce3859e0f601087298defe38e42f30781cd",
+    "provides": [
+      "Raw5Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage6",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage6.lean",
+    "bytes": 1527,
+    "sha256": "ec7e3e079e9bec307079797f1d271c9cb88ba52c38f70dc67ebb8b9c4b3ce079",
+    "provides": [
+      "Raw6Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage7",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage7.lean",
+    "bytes": 1518,
+    "sha256": "68db9686e482f7e6960ab147b7041fd51b28394ce9aab14a1b4ab794ceff3b98",
+    "provides": [
+      "Raw7Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage8",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage8.lean",
+    "bytes": 1726,
+    "sha256": "2dfb4a04fb4a65fea213c3c9b0096237b1995eb1c6d2018c0ea070552a3c8fbf",
+    "provides": [
+      "Raw8Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage9",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage9.lean",
+    "bytes": 1744,
+    "sha256": "1094c0aee605010b251155b20f918a488d3cb09d3add2fb0853c06f3e73102e3",
+    "provides": [
+      "Raw9Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage10",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage10.lean",
+    "bytes": 1760,
+    "sha256": "e1ccc576851f5fff719f9d135d5c0cac136f409c3652d8150c155c04daab46b2",
+    "provides": [
+      "Raw10Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage11",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage11.lean",
+    "bytes": 1652,
+    "sha256": "55ef35effdf57fa42afd17fb7e290cee1f1936fc3aa1aaa629295283b8049c0f",
+    "provides": [
+      "Raw11Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage12",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage12.lean",
+    "bytes": 1652,
+    "sha256": "33c2eda266632f41fd5089b7932e750d41245bc074de08f18d1e1078a99ec666",
+    "provides": [
+      "Raw12Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage13",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage13.lean",
+    "bytes": 1649,
+    "sha256": "9d1ebaeb5ae14b0548da59b77733b867f35d79702e06ab890878d00182811bf2",
+    "provides": [
+      "Raw13Transition"
+    ]
+  },
+  {
+    "module": "Raw14CandidateCachedRun24Whole",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw14CandidateCachedRun24Whole.lean",
+    "bytes": 16613,
+    "sha256": "6c39628070dfc90a9bf317d43fda84b99a8a293f109905839c99955a213c3c71",
+    "provides": [
+      "Raw14ChunkedTransition"
+    ]
+  },
+  {
+    "module": "Raw14Transition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw14Transition.lean",
+    "bytes": 628,
+    "sha256": "05067b457a26fdc9faa18150172898572abbb2c46149958732da84dcce45020f"
+  },
+  {
+    "module": "CandidateStage15",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage15.lean",
+    "bytes": 2312,
+    "sha256": "5995434864c796df1f6dc2ec1ab79fcc3a67fd01d6e74540b77816ec1017595d",
+    "provides": [
+      "Raw15Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage16",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage16.lean",
+    "bytes": 2308,
+    "sha256": "13357f01adbde03bb5a9886f5eeaa8bfc1410df564e139f8fe654195ea76b535",
+    "provides": [
+      "Raw16Transition"
+    ]
+  },
+  {
+    "module": "CandidateStage17",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/CandidateStage17.lean",
+    "bytes": 2030,
+    "sha256": "b10b52da0c0b976aa2cc49bd0be106ba48c9b76139d55cdf9b011dddbb01a445",
+    "provides": [
+      "Raw17Transition"
+    ]
+  },
+  {
+    "module": "Raw18CandidateCachedRun24Whole",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw18CandidateCachedRun24Whole.lean",
+    "bytes": 18163,
+    "sha256": "d60cc184ad07091c414f8cba450f20ae48b34635a5f08a39be611d97a6e05ceb",
+    "provides": [
+      "Raw18ChunkedTransition"
+    ]
+  },
+  {
+    "module": "Raw18Transition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw18Transition.lean",
+    "bytes": 628,
+    "sha256": "c0ddfd6e6de5ecb048fb9874c51b14b66c3716a001f8698d1ea8e968bdc40fcd"
+  },
+  {
+    "module": "Raw19CandidateCachedRun24Whole",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw19CandidateCachedRun24Whole.lean",
+    "bytes": 19760,
+    "sha256": "df2693438c2ee9591a4e369c10c053f640f89d2a2ec5b4df96dd5af288e24d16",
+    "provides": [
+      "Raw19ChunkedTransition"
+    ]
+  },
+  {
+    "module": "Raw19Transition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw19Transition.lean",
+    "bytes": 628,
+    "sha256": "b9e7d09b7c65617ffb69975ca3dc0320f9883f9380d62e529675b562cb9cfa70"
+  },
+  {
+    "module": "Raw20CandidateCachedRun24Whole",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw20CandidateCachedRun24Whole.lean",
+    "bytes": 41959,
+    "sha256": "c72eb329e9cac826cc56e32e74c17e882a16801f36003d4c0f7ee2facfe041cc",
+    "provides": [
+      "Raw20ChunkedTransition"
+    ]
+  },
+  {
+    "module": "Raw20Transition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw20Transition.lean",
+    "bytes": 628,
+    "sha256": "b9342176ab744013dff23e6289d7a7525b99228706f44a597bdc240ce5ad5104"
+  },
+  {
+    "module": "Raw21CandidateCachedRun24Whole",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw21CandidateCachedRun24Whole.lean",
+    "bytes": 77252,
+    "sha256": "32c2bd16541ff9be936d84486e644118f0e390deb9b3f187036f979d3f65ef43",
+    "provides": [
+      "Raw21ChunkedTransition"
+    ]
+  },
+  {
+    "module": "Raw21Transition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/Raw21Transition.lean",
+    "bytes": 628,
+    "sha256": "72418ff320882e66ef6550a8f7e44a0a4e565a3b1fda5778a242665975433ca4"
+  },
+  {
+    "module": "InitialThetaTwoClassification",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/InitialThetaTwoClassification.lean",
+    "bytes": 3467,
+    "sha256": "123672517edbe4fe6b1bebeb5627317b0b48a32d4593c692462cf472f859d6a1"
+  },
+  {
+    "module": "FullTurnRawCatalogueOrder",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FullTurnRawCatalogueOrder.lean",
+    "bytes": 2448,
+    "sha256": "5974a1dd495ef1302075b53558b48233f19c9a1dd10320b1ece416d3606e3cd1"
+  },
+  {
+    "module": "FullTurnThetaTwoComposition",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FullTurnThetaTwoComposition.lean",
+    "bytes": 1227,
+    "sha256": "de0d3c75831a751eb063c5ae9cb258b200feaf7db5673490729c7132b5dba845"
+  },
+  {
+    "module": "FullTurnCheckedStages",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FullTurnCheckedStages.lean",
+    "bytes": 4028,
+    "sha256": "3aedc08fa90584de646d6cc86b46e9c626aa2557301b47b8ff5ca21d218dbc15"
+  },
+  {
+    "module": "FullTurnPureThetaTwo",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/FullTurnPureThetaTwo.lean",
+    "bytes": 1041,
+    "sha256": "45e05dab7140ff276f12a2cfb3acd04fb38377786c0983de77a52e6383083b23"
+  },
+  {
+    "module": "ExactH2Binder",
+    "path": "$REPO/.oma/erdos64-round8/assembly/final-candidate-parity-all/parts/ExactH2Binder.lean",
+    "bytes": 133,
+    "sha256": "29ec5cfd0a27719c9cabd677ac11ba2be2a0abb31738286445357a7146e2bfbb"
+  }
+]

@@ -1,0 +1,9 @@
+import CachedWordCore
+namespace FullTurnCertificate
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def raw5PooledWords : List (List ℕ) := [[0x3f30d38f8a390a2481c61440c240c,0x3f2ca9238a181f79d51349140f38d3020c41461d961759504080c,0x3f2e59238a181f79d51349140f38d3020c41461d961759504080c,0x3f9648e28607de6585d65544d24503ce34c2ca2481c61440c20400d7,0xfe48e28607de6585d65544d24503ce34c2ca2481c61440c2040117,0x3f30d38f8a39252c00420c41461c824a2c00420dd]]
+theorem raw5_pool_checked : checkCachedPool raw5PooledWords=true := by
+  decide +kernel
+#print axioms raw5_pool_checked
+end FullTurnCertificate

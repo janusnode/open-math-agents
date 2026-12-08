@@ -1,0 +1,11 @@
+{
+  "stage": 20,
+  "status": "UNTRUSTED until strict bound receipt",
+  "source": "Raw20Word24Whole.lean",
+  "source_sha256": "ab1ab73b69a50fbaf09d78c562a0a982d2241c7370d03f12c79a5a8b9093a82c",
+  "output": "Raw20Cache24Whole.lean",
+  "output_sha256": "e700578b476a28dd8db632af38d1b2bf82238dc87a1db97d4d74e3817864b98c",
+  "bytes": 81680,
+  "generic_sha256": "a9488bb7431161de86bb88533ec5b12e80f620a5dff35877977f888efbc5fe9c",
+  "transformation": "same word pool and jobs; cached callback plus one closed checkCachedPool fact stored in HybridStage"
+}

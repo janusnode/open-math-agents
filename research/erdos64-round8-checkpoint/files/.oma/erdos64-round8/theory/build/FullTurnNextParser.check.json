@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnNextParser",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.383438375021797,
+  "source_sha256": "8cab0ba4a7b1d349f30fbb929807e10e31875028b80f1911cf3f38df6fd3d010",
+  "dependency_output_sha256": [
+    "d157135a42cbd31d1bcff325bcd1b8421c1be18fe189873f307479b090fbdbaf"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "5ea3834e7ef15d7c52e5367cdf3c0a4babd88d19e657c295f9e87f5a50b8a667"
+}

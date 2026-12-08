@@ -1,0 +1,19 @@
+{
+  "status": "complete provisional exact-H2 source generated; static client lint passed; whole-file kernel check pending",
+  "source": "$REPO/.oma/erdos64-round8/assembly/provisional-cached-run24-v2/H2.lean",
+  "source_bytes": 485776,
+  "source_sha256": "d165aa23792e11fdf54e73df07f57be5d7cace70f917be852898f49892585705",
+  "headroom_bytes": 38512,
+  "mangled_bytes": 500532,
+  "mangling_bytes_saved": 129423,
+  "renamed_declarations": 1553,
+  "skipped_declarations": 100,
+  "rank_alias_net_saving_bytes": 10100,
+  "option_scope_overhead_bytes": 18858,
+  "query_receipt_sha256": "2cbe9865ae17a9f8027195de94bcb423bad10fdd6e4f67d1607b4e882f6f2b71",
+  "name_mapping_sha256": "79ebc63e01c99418d3231ef634af2a8e114ff2b42bccd1ce77a1ebe00fbf163e",
+  "input_packet_sha256": "cfe388a42eada4e11388d0af32bedf142aa63dd3ed35b3fcbff799e8877f49c5",
+  "token_preflight_passed": true,
+  "client_lint_exit_code": 0,
+  "client_linter_sha256": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f"
+}

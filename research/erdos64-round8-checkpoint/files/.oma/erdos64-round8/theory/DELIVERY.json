@@ -1,0 +1,91 @@
+{
+  "status": "generic core complete and checked; binding composition supplied for integration",
+  "at": "2026-12-07T23:40:19.530471+00:00",
+  "pins": {
+    "Lean": "4.33.1",
+    "FormalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "Mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "core_module_count": 38,
+  "generic_core_source_bytes": 171161,
+  "flat_Mathlib_only_core_bytes": 169677,
+  "binding_composition_module_count": 5,
+  "binding_composition_bytes": 12211,
+  "total_selected_theory_source_bytes": 183372,
+  "flat_core_seconds": 23.836947250005323,
+  "audit_seconds": 7.428488042030949,
+  "axioms_seen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "double_quotes_in_flat_core": 0,
+  "definition_bindings": 38,
+  "concrete_data_dependencies": [
+    "FullTurnRawCatalog",
+    "InitialThetaTwoClassificationData",
+    "Raw0Transition..Raw21Transition"
+  ],
+  "files": [
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/SOURCE-MANIFEST.json",
+      "sha256": "fad6386c1f0fab8c5c7aacdeee59851dbd7544a85e261cb5a0f2f21604dc3701",
+      "bytes": 20051
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/CORE-CHECK-RECEIPTS.json",
+      "sha256": "c1c6dd4c47b2850b808637ea6547034a39a5829a912bd8a31bef0820a9f81bc0",
+      "bytes": 21195
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/FLAT-CHECK-RECEIPTS.json",
+      "sha256": "03c819d3d790f75cdfb41c8c64944066cd495b1f3083bef922f9f274bc8917a0",
+      "bytes": 900
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/FLAT-CORE.json",
+      "sha256": "730f6f992dbaea827c2142f5849c57fc75d72d62d996993e8abad81db0144a66",
+      "bytes": 1353
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/DEFINITION-BINDING.json",
+      "sha256": "de602b25e72f029647d37a6477dbca28408307868ea99a10604dffc3b85d7eeb",
+      "bytes": 12970
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/CUT-LEDGER.json",
+      "sha256": "e07ebc6f2dfd1b7e06153b0c40392dea669609a763fed924b8cecb111a86fc3e",
+      "bytes": 13786
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/NATIVE-PRESERVATION.json",
+      "sha256": "4c271394eb675057799b6ae7b985f31e211eb73e842ae1bd50b980f49fd6553d",
+      "bytes": 124685
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/R8GenericTheory.lean",
+      "sha256": "0e05e2f94af6a682c703d97218f6f2b83071a2a477e74e5d0b9de9597749a0f2",
+      "bytes": 169677
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/R8CoreAudit.lean",
+      "sha256": "f7b306003e3d01f46a547912a10f38d00a853b35c8e033d42b1ee7683f044d93",
+      "bytes": 510
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8GenericTheory.olean",
+      "sha256": "ced7003941bd9a35ea2e197e0722da18449e53bd304cfc5deade7787124a1cfb",
+      "bytes": 7422184
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8CoreAudit.olean",
+      "sha256": "04cd45f3b6709daf382ddb66b6d631dd0f9711382a3bf56b9ef495e76a702693",
+      "bytes": 1400
+    },
+    {
+      "path": "$REPO/.oma/erdos64-round8/theory/build/R8CoreAudit.log",
+      "sha256": "8495f4de8b93d7f224d3f189d11e4a111481e0c5f82dc1d1cfb5281477fdf137",
+      "bytes": 1798
+    }
+  ]
+}

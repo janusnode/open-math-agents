@@ -1,0 +1,59 @@
+import Raw14PackedContext
+namespace FullTurnCertificate
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def raw14PatternAssignment0 : Fin 12 → Option (Fin 51) := packedAssignment 0xfffffffffffffe40c4
+def raw14PatternAssignment1 : Fin 12 → Option (Fin 51) := packedAssignment 0xfffffffffffffe40c4
+def raw14PatternAssignment2 : Fin 12 → Option (Fin 51) := packedAssignment 0xfffffffffffffe40c4
+def raw14PatternAssignment3 : Fin 12 → Option (Fin 51) := packedAssignment 0xfffffffffffffe40c4
+def raw14PatternAssignment1050 : Fin 12 → Option (Fin 51) := packedAssignment 0x17fffffffffffe40c4
+def raw14PatternAssignment1051 : Fin 12 → Option (Fin 51) := packedAssignment 0x17fffffffffffe40c4
+def raw14PatternAssignment1052 : Fin 12 → Option (Fin 51) := packedAssignment 0x17fffffffffffe40c4
+def raw14PatternJobs0 : List (ℕ×List ℕ) := [(564,[176,159])]
+def raw14PatternJobs1 : List (ℕ×List ℕ) := [(481,[0,162,0,45]),(484,[0,184,0,45,0,124,0,120]),(547,[0,60,0,60,0,106,0,106]),(562,[0,60,0,126])]
+def raw14PatternJobs2 : List (ℕ×List ℕ) := [(403,[0,167,165,0,18,18,0,152,0,145]),(404,[0,130,0,18]),(406,[0,115,94,0,115,94,0,112,0,112,0,113,0,113,0,104,0,104,0,103,0,103,0,105,0,105,0,1,0,1,0,102,0,102,0,91,0,91,0,93,0,93,0,92,0,92]),(407,[0,12,0,12,0,31,0,31,0,32,0,32,0,27,0,27,0,26,0,26])]
+def raw14PatternJobs3 : List (ℕ×List ℕ) := [(469,[0,132,0,132,0,114,0,114,0,153,0,146]),(470,[0,66,0,66,0,110,0,110]),(472,[0,12,0,12,0,12,0,12,0,31,0,31,0,32,0,32,0,27,0,27,0,26,0,26]),(475,[0,189,0,135])]
+def raw14PatternJobs4 : List (ℕ×List ℕ) := [(478,[0,137,0,70,0,1,0,1,0,137,0,70]),(481,[0,130,0,19]),(484,[0,64,0,19,0,155,0,148]),(485,[0,64,0,19,0,154,0,147])]
+def raw14PatternJobs5 : List (ℕ×List ℕ) := [(535,[0,17,0,16,0,107,0,107,0,108,0,108,0,33,0,33,0,33,0,33,0,17,0,16]),(536,[0,17,0,16,0,97,0,97,0,98,0,98,0,29,0,29,0,29,0,29]),(541,[0,20,0,20,0,20,0,20,0,3,0,2]),(547,[0,133,0,66,0,111,0,111])]
+def raw14PatternJobs6 : List (ℕ×List ℕ) := [(550,[0,131,0,131,0,109,0,109,0,156,0,149]),(556,[0,20,0,186]),(562,[0,61,0,58]),(563,[0,61,0,58])]
+def raw14PatternJobs7 : List (ℕ×List ℕ) := [(613,[0,125,0,121,0,99,0,99,0,122,0,118,0,100,0,100,0,30,0,30,0,9,0,9,0,3,0,2,0,123,0,119,0,30,0,30,0,9,0,9,0,9,0,9]),(628,[0,169,0,168,0,101,0,101])]
+def raw14PatternJobs8 : List (ℕ×List ℕ) := [(0,[0,179,177,0,182,180,0,183]),(325,[0,116,95,0,116,95]),(326,[0,63,39,0,43,39]),(328,[0,117,96,0,117,96])]
+def raw14PatternJobs9 : List (ℕ×List ℕ) := [(329,[0,63,40,0,43,40]),(391,[0,34,28,0,34,28]),(392,[0,13,0,13]),(394,[0,67,40,0,57,40])]
+def raw14PatternJobs10 : List (ℕ×List ℕ) := [(395,[0,67,0,57]),(397,[0,3,3,0,2,2]),(398,[0,3,0,2]),(400,[0,3,3,0,2,2])]
+def raw14PatternJobs11 : List (ℕ×List ℕ) := [(401,[0,48,0,48]),(403,[0,171,39,0,44,39]),(404,[0,163,0,44]),(406,[0,34,28,0,34,28])]
+def raw14PatternJobs12 : List (ℕ×List ℕ) := [(407,[0,14,0,14]),(457,[0,14,0,14]),(458,[0,54,0,51]),(460,[0,54,0,51])]
+def raw14PatternJobs13 : List (ℕ×List ℕ) := [(463,[0,71,0,49]),(464,[0,71,0,49]),(466,[0,48,0,48]),(469,[0,13,0,13])]
+def raw14PatternJobs14 : List (ℕ×List ℕ) := [(470,[0,10,0,10]),(472,[0,14,0,14]),(473,[0,11,0,11]),(475,[0,139,0,139])]
+def raw14PatternJobs15 : List (ℕ×List ℕ) := [(478,[0,192,0,140]),(479,[0,15,0,15]),(481,[0,37,0,35]),(484,[0,13,0,13])]
+def raw14PatternJobs16 : List (ℕ×List ℕ) := [(485,[0,37,0,35]),(523,[0,11,0,11]),(524,[0,174,0,160]),(529,[0,15,0,15])]
+def raw14PatternJobs17 : List (ℕ×List ℕ) := [(530,[0,1,0,1]),(535,[0,38,0,36]),(536,[0,38,0,36]),(538,[0,11,0,11])]
+def raw14PatternJobs18 : List (ℕ×List ℕ) := [(541,[0,47,0,47]),(544,[0,15,0,15]),(547,[0,10,0,10]),(550,[0,55,0,52])]
+def raw14PatternJobs19 : List (ℕ×List ℕ) := [(551,[0,55,0,52]),(556,[0,47,0,47]),(557,[0,1,0,1]),(562,[0,10,0,10])]
+def raw14PatternJobs20 : List (ℕ×List ℕ) := [(563,[0,59,0,127]),(601,[0,173,0,172]),(602,[0,46,0,46]),(607,[0,1,0,1])]
+def raw14PatternJobs21 : List (ℕ×List ℕ) := [(613,[0,56,0,53,0,50]),(616,[0,56,0,53,0,50]),(622,[0,1,0,1]),(628,[0,59,0,59])]
+def raw14PatternJobs22 : List (ℕ×List ℕ) := [(629,[0,46,0,46]),(679,[0,158,0,151,0,144]),(694,[0,157,0,150,0,143])]
+def raw14PatternJobs23 : List (ℕ×List ℕ) := [(481,[175,45]),(484,[164,45,124,120]),(547,[65,65,79,79]),(562,[65,126])]
+def raw14PatternJobs24 : List (ℕ×List ℕ) := [(403,[166,18]),(404,[129,18]),(406,[88,88,85,85,86,86,78,78,77,77]),(407,[6,6,23,23])]
+def raw14PatternJobs25 : List (ℕ×List ℕ) := [(469,[134,134,87,87]),(470,[68,68,83,83]),(472,[6,6,6,6,23,23]),(475,[190,135])]
+def raw14PatternJobs26 : List (ℕ×List ℕ) := [(478,[188,70]),(481,[129,19]),(484,[64,19]),(485,[42,42])]
+def raw14PatternJobs27 : List (ℕ×List ℕ) := [(535,[17,16,80,80,81,81,24,24,24,24]),(536,[17,16,72,72,73,73,21,21,21,21]),(541,[136,69,69,69,3,2]),(547,[133,68,84,84])]
+def raw14PatternJobs28 : List (ℕ×List ℕ) := [(550,[42,42,82,82]),(556,[136,185]),(562,[61,58]),(563,[41,41])]
+def raw14PatternJobs29 : List (ℕ×List ℕ) := [(613,[125,121,74,74,122,118,75,75,22,22,4,4,3,2,123,119,22,22,4,4,4,4]),(628,[41,41,76,76])]
+def raw14PatternJobs30 : List (ℕ×List ℕ) := [(0,[178,181,161]),(325,[89,89]),(326,[128,43]),(328,[90,90])]
+def raw14PatternJobs31 : List (ℕ×List ℕ) := [(329,[63,43]),(391,[25,25]),(392,[7,7]),(394,[67,57])]
+def raw14PatternJobs32 : List (ℕ×List ℕ) := [(397,[194,2]),(398,[3,2]),(400,[193,2]),(403,[128,44])]
+def raw14PatternJobs33 : List (ℕ×List ℕ) := [(404,[170,44]),(406,[25,25]),(407,[8,8]),(457,[8,8])]
+def raw14PatternJobs34 : List (ℕ×List ℕ) := [(458,[54,51]),(463,[142,49]),(464,[71,49]),(469,[7,7])]
+def raw14PatternJobs35 : List (ℕ×List ℕ) := [(470,[5,5]),(472,[8,8]),(475,[187,191]),(478,[142,140])]
+def raw14PatternJobs36 : List (ℕ×List ℕ) := [(481,[37,35]),(484,[7,7]),(485,[37,35]),(535,[38,36])]
+def raw14PatternJobs37 : List (ℕ×List ℕ) := [(536,[38,36]),(541,[141,138]),(547,[5,5]),(550,[55,52])]
+def raw14PatternJobs38 : List (ℕ×List ℕ) := [(556,[141,138]),(562,[5,5]),(563,[62,127]),(613,[56,53,50])]
+def raw14PatternJobs39 : List (ℕ×List ℕ) := [(628,[62,62])]
+def raw14ChunkNode1052 : AssignmentTree 51 := .node raw14PatternAssignment1052 ((((raw14PatternJobs30.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++(raw14PatternJobs31.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3)))++((raw14PatternJobs32.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++((raw14PatternJobs33.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++(raw14PatternJobs34.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3)))))++(((raw14PatternJobs35.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++(raw14PatternJobs36.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3)))++((raw14PatternJobs37.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++((raw14PatternJobs38.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))++(raw14PatternJobs39.map (patternJobTree raw14PatternAssignment1052 raw14ChunkFace3))))))
+def raw14ChunkNode1051 : AssignmentTree 51 := .node raw14PatternAssignment1051 (([raw14ChunkNode1052]++((raw14PatternJobs24.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2))++(raw14PatternJobs25.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2))))++(((raw14PatternJobs26.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2))++(raw14PatternJobs27.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2)))++((raw14PatternJobs28.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2))++(raw14PatternJobs29.map (patternJobTree raw14PatternAssignment1051 raw14ChunkFace2)))))
+def raw14ChunkNode1050 : AssignmentTree 51 := .node raw14PatternAssignment1050 ([raw14ChunkNode1051]++(raw14PatternJobs23.map (patternJobTree raw14PatternAssignment1050 raw14ChunkFace1)))
+def raw14ChunkNode3 : AssignmentTree 51 := .node raw14PatternAssignment3 ((((raw14PatternJobs8.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++((raw14PatternJobs9.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs10.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))))++(((raw14PatternJobs11.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs12.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3)))++((raw14PatternJobs13.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs14.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3)))))++((((raw14PatternJobs15.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs16.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3)))++((raw14PatternJobs17.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs18.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))))++(((raw14PatternJobs19.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs20.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3)))++((raw14PatternJobs21.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))++(raw14PatternJobs22.map (patternJobTree raw14PatternAssignment3 raw14ChunkFace3))))))
+def raw14ChunkNode2 : AssignmentTree 51 := .node raw14PatternAssignment2 (([raw14ChunkNode3]++((raw14PatternJobs2.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2))++(raw14PatternJobs3.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2))))++(((raw14PatternJobs4.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2))++(raw14PatternJobs5.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2)))++((raw14PatternJobs6.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2))++(raw14PatternJobs7.map (patternJobTree raw14PatternAssignment2 raw14ChunkFace2)))))
+def raw14ChunkNode1 : AssignmentTree 51 := .node raw14PatternAssignment1 ([raw14ChunkNode2]++(raw14PatternJobs1.map (patternJobTree raw14PatternAssignment1 raw14ChunkFace1)))
+def raw14ChunkNode0 : AssignmentTree 51 := .node raw14PatternAssignment0 ([raw14ChunkNode1]++([raw14ChunkNode1050]++(raw14PatternJobs0.map (patternJobTree raw14PatternAssignment0 raw14ChunkFace0))))
+end FullTurnCertificate

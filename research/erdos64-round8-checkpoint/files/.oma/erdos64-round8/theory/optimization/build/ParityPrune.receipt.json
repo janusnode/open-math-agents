@@ -1,0 +1,13 @@
+{
+  "module": "ParityPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.578092083916999,
+  "peak_rss_bytes": 5882806272,
+  "user_seconds": 3.029228,
+  "system_seconds": 3.867091,
+  "source_bytes": 8132,
+  "source_sha256": "391e7603b431f8c5d4fd54ff61366d291f9b3029b8dab3d295642fd661fedd84",
+  "log_sha256": "60b4177705d3534734a176b59ae0d523a3bbbdc8617a3787410a57f082604ebf",
+  "output_sha256": "fe34e57cff63ef4694ece92103f2a96334d1e1588f2cb83cc8ad6279ba91a5fa"
+}

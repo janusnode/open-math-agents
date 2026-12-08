@@ -1,0 +1,10 @@
+{
+  "module": "ThetaPublic",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 15.703238916990813,
+  "source_sha256": "7919f521f03735c718595a4bccbcdc371b258839bd1bdc6cbafb474f2a08cca4",
+  "dependency_output_sha256": [],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "25f4eda650862152e6c6be3c059b39fbabef6192a8d6544d0f38d271e3ef6d99"
+}

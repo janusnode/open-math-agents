@@ -1,0 +1,133 @@
+{
+  "status": "Read-only independent Python/source audit; no additional Lean proof credit",
+  "stages": [
+    {
+      "stage": 14,
+      "prefix_nodes": 7,
+      "boundary_jobs": 149,
+      "groups": 13,
+      "leaf_occurrences_checked": 790,
+      "whole_sha256": "4872326722f07934ac9a5a6ecf86d80ffee40ed35d906b44e379316d0e93a811",
+      "original_node_partition_exact": true,
+      "ordered_children_exact": true,
+      "all_job_assignments_exact": true,
+      "all_witness_streams_exact": true,
+      "metadata_hashes_exact": true,
+      "source_stage_bits_and_fields_exact": true,
+      "source_context_support_face_plan_fields_exact": true,
+      "source_prefix_evidence_child_sequence_exact": true,
+      "actualG_wrapper_native_modulo_typed_hcert": true,
+      "vertex_count_below_64": 51
+    },
+    {
+      "stage": 18,
+      "prefix_nodes": 9,
+      "boundary_jobs": 96,
+      "groups": 10,
+      "leaf_occurrences_checked": 468,
+      "whole_sha256": "c56e80e14e49d2118169681f7de45ab7bcf7d8e5cfd8fbb24890d1e6919122e8",
+      "original_node_partition_exact": true,
+      "ordered_children_exact": true,
+      "all_job_assignments_exact": true,
+      "all_witness_streams_exact": true,
+      "metadata_hashes_exact": true,
+      "source_stage_bits_and_fields_exact": true,
+      "source_context_support_face_plan_fields_exact": true,
+      "source_prefix_evidence_child_sequence_exact": true,
+      "actualG_wrapper_native_modulo_typed_hcert": true,
+      "vertex_count_below_64": 44
+    },
+    {
+      "stage": 19,
+      "prefix_nodes": 7,
+      "boundary_jobs": 280,
+      "groups": 31,
+      "leaf_occurrences_checked": 2427,
+      "whole_sha256": "dfe3a4b79b04e863368d489f1e6987fc151b6d5e85eb02974cc980134dde01ea",
+      "original_node_partition_exact": true,
+      "ordered_children_exact": true,
+      "all_job_assignments_exact": true,
+      "all_witness_streams_exact": true,
+      "metadata_hashes_exact": true,
+      "source_stage_bits_and_fields_exact": true,
+      "source_context_support_face_plan_fields_exact": true,
+      "source_prefix_evidence_child_sequence_exact": true,
+      "actualG_wrapper_native_modulo_typed_hcert": true,
+      "vertex_count_below_64": 48
+    },
+    {
+      "stage": 20,
+      "prefix_nodes": 37,
+      "boundary_jobs": 793,
+      "groups": 40,
+      "leaf_occurrences_checked": 2427,
+      "whole_sha256": "649942c678dda7aea21fa9f5f752c19552f21df322912122bdcf9a9b2ef5a033",
+      "original_node_partition_exact": true,
+      "ordered_children_exact": true,
+      "all_job_assignments_exact": true,
+      "all_witness_streams_exact": true,
+      "metadata_hashes_exact": true,
+      "source_stage_bits_and_fields_exact": true,
+      "source_context_support_face_plan_fields_exact": true,
+      "source_prefix_evidence_child_sequence_exact": true,
+      "actualG_wrapper_native_modulo_typed_hcert": true,
+      "vertex_count_below_64": 48
+    },
+    {
+      "stage": 21,
+      "prefix_nodes": 90,
+      "boundary_jobs": 767,
+      "groups": 80,
+      "leaf_occurrences_checked": 4966,
+      "whole_sha256": "69f35bf56efae192b293747d16b5be24b568adf47869a8f1a7e080660d5ab315",
+      "original_node_partition_exact": true,
+      "ordered_children_exact": true,
+      "all_job_assignments_exact": true,
+      "all_witness_streams_exact": true,
+      "metadata_hashes_exact": true,
+      "source_stage_bits_and_fields_exact": true,
+      "source_context_support_face_plan_fields_exact": true,
+      "source_prefix_evidence_child_sequence_exact": true,
+      "actualG_wrapper_native_modulo_typed_hcert": true,
+      "vertex_count_below_64": 51
+    }
+  ],
+  "total_leaf_occurrences_checked": 11078,
+  "semantic_review": "Generic evidence uses enumerateContacts_complete under Fits, prune soundness, injective faces and SupportPlanValid; node evidence requires exact ordered checkRefinementChildren. Partial none interpretation is unchanged. sixFoldLeaf soundness supplies actual-extension LeafEvidence. No semantic gap found.",
+  "source_freeze_hashes_exact": true,
+  "issues": [
+    {
+      "kind": "intermediate_grouped_arc_metadata_stale",
+      "metadata": "RAW18-ARC24-PATTERN-GENERATION.json",
+      "whole": "Raw18Arc24Whole.lean",
+      "intermediate_whole_sha256": "d901ff67e16b7e60c61027c6d5bff641fc4bfe5ce8ff0ef9e8abdb794f982f9c",
+      "actual_whole_sha256": "7b2ece1715dead1d5eb5cb60fe98183e6fff5277769a697b83f691ec229db43e",
+      "final_generation_metadata": "RAW18-ARC24-GENERATION.json",
+      "final_generation_matches_actual": true,
+      "proof_or_data_omission": false
+    }
+  ],
+  "additional_source_binding_checks_exact": true,
+  "existing_strict_receipt_bindings_independently_checked": [
+    {
+      "module": "Raw18SixWhole",
+      "source_output_log_binding_exact": true,
+      "strict_status": "passed",
+      "actualG_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "Raw18Arc24Whole",
+      "source_output_log_binding_exact": true,
+      "strict_status": "passed",
+      "actualG_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

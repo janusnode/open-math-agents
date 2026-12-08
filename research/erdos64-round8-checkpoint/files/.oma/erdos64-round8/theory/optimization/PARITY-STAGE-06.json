@@ -1,0 +1,57 @@
+{
+  "stage": 6,
+  "anchor": 2,
+  "n": 34,
+  "anchor_row_all_some": true,
+  "anchor_row_max": 6,
+  "bfs_max": 6,
+  "rank_row_matches_bfs": true,
+  "old_stats": {
+    "nodes": 36,
+    "leaves": 10,
+    "candidate_slots": 5670,
+    "compatible": 461,
+    "length_rejects": 426,
+    "degree_rejects": 0
+  },
+  "new_stats": {
+    "nodes": 36,
+    "leaves": 10,
+    "candidate_slots": 5670,
+    "compatible": 461,
+    "parity_rejects": 214,
+    "length_rejects": 212
+  },
+  "remaining_tags": {
+    "D": 2,
+    "C": 8
+  },
+  "removed_tags": {},
+  "selected_old_leaf_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ordered_keys": [
+    "32C.........",
+    "32CX........",
+    "32CXWVUT....",
+    "32CD........",
+    "32CDEFGH....",
+    "32C........4",
+    "32CX.......4",
+    "32CXWVUT...4",
+    "32CD.......4",
+    "32CDEFGH...4"
+  ],
+  "seconds": 0.005831000045873225,
+  "rank_source_sha256": "2050564ec1c7ca8302dc68bb1237f52915db35d6d3a4e3ae97a6061af7d63eb3",
+  "old_stream_metadata_sha256": "591b5a538e98f0fe22fc2d22a7d5bf0d2d995dc1150de6605952b178da7d1fb7"
+}

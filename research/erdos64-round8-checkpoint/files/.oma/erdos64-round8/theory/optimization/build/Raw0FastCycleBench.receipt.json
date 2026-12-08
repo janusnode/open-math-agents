@@ -1,0 +1,13 @@
+{
+  "module": "Raw0FastCycleBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 33.081061083008535,
+  "peak_rss_bytes": 10962829312,
+  "user_seconds": 26.970618,
+  "system_seconds": 4.972357,
+  "source_bytes": 4233,
+  "source_sha256": "7b1300578e6bd82bc63b79ea0967d181d1b701261f989484aa1dee6eabbb4315",
+  "log_sha256": "ca025f7d3bbb78bf1363db62c35132623af22d8fd34ca7753559053a9bcff8dd",
+  "output_sha256": "9124a2de140b7bfcdbfbf801cbf3fbaf703269b8094718253728fa061edb86c2"
+}

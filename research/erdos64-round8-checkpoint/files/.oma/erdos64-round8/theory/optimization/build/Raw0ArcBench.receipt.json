@@ -1,0 +1,10 @@
+{
+  "module": "Raw0ArcBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 49.69128283299506,
+  "source_bytes": 2929,
+  "source_sha256": "20b8b778b7b31bb7d683a9dea4ef63d25d953d31f425e9ee470271aa45c44f5d",
+  "log_sha256": "6f3017e95f323f105cd85f3fb81e0da05cff545f772c50cb7d471205a91dd131",
+  "output_sha256": "c1938e431c2490ac9747dda2c18391ba64e8e821ea3a984786923bbce4b8d0ca"
+}

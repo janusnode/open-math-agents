@@ -1,0 +1,227 @@
+{
+  "status": "FINAL DELEGATED HANDOFF. Research stopped at root request. No owned research process remains running. Checked means exact frozen source has a passed strict kernel receipt; other stages confer no proof credit.",
+  "records": [
+    {
+      "module": "PackedHybridCore",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/PackedHybridCore.lean",
+      "bytes": 7214,
+      "sha256": "b787d79b7dd1f21f0039a12bf38f1fd3f5acd5db977bd7dd3034185c5ce89910",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridCore.json",
+      "seconds": 8.405386583996005,
+      "peak_RSS_Darwin_bytes": 5879922688,
+      "output_sha256": "d161c6b08e5de02f9be9a5d75c286f57720c2321a3737d6c4a665e2d83d89a61"
+    },
+    {
+      "module": "PackedHybridFastCore",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/PackedHybridFastCore.lean",
+      "bytes": 7286,
+      "sha256": "534e13e24757073c9ef124390a172c96820cb4b24362b7ac7ca77805f8b1647c",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridFastCore.json",
+      "seconds": 8.171132999937981,
+      "peak_RSS_Darwin_bytes": 5877448704,
+      "output_sha256": "8df9ac7f66c566c6930466b6ebf27e43accc8a1d875c221226705cf9de97daab"
+    },
+    {
+      "module": "PackedHybridRunCore",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/PackedHybridRunCore.lean",
+      "bytes": 7929,
+      "sha256": "1eca41e3c6fa108488a9caf54668b6e9ebd4ea9e33a1f17b825f393686196782",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridRunCore.json",
+      "seconds": 8.102583250030875,
+      "peak_RSS_Darwin_bytes": 5878300672,
+      "output_sha256": "88106b2b182b40c35c3c783086c474b0bd78c8e996cfef148d63363694fa596f"
+    },
+    {
+      "module": "PackedHybridParityRunCore",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/PackedHybridParityRunCore.lean",
+      "bytes": 8261,
+      "sha256": "a3066eb172798109ea9a439c046ac671a48ab927697cb564d723c85939463483",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridParityRunCore.json",
+      "seconds": 7.820996333961375,
+      "peak_RSS_Darwin_bytes": 5880512512,
+      "output_sha256": "cf521bf8ee532d8468870ada830d040eb0b0a21e14c9a011df18145e7b0b4576"
+    },
+    {
+      "module": "FastRefinementChildren",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/FastRefinementChildren.lean",
+      "bytes": 2250,
+      "sha256": "799c8fbad635462e48a031ec0a2f1df03103d044a9fc2ca73f7f1e9d32a17e73",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/FastRefinementChildren.json",
+      "seconds": 7.79608370794449,
+      "peak_RSS_Darwin_bytes": 5869125632,
+      "output_sha256": "32632f243a1ac243f73cc3998e6418b930b3e2b4961a0a8fe920ee1f8272218f"
+    },
+    {
+      "module": "PackedHybridFullFastCore",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/PackedHybridFullFastCore.lean",
+      "bytes": 7473,
+      "sha256": "6447377ee86548e96c0526d46155ed63199ccfd9191f4afe5656fa7367779405",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/PackedHybridFullFastCore.json",
+      "seconds": 8.306355582899414,
+      "peak_RSS_Darwin_bytes": 5881446400,
+      "output_sha256": "eb7d326a12a83577fdb96f097571434e3beda6ec87c75281ac0d08019a8bdaca"
+    },
+    {
+      "module": "Raw14CachedFast24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw14CachedFast24Whole.lean",
+      "bytes": 25078,
+      "sha256": "1699503f6cd89d459f561e26384576f55d1d5b757304180a5c7e63cb0b6c667b",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw18CachedFast24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw18CachedFast24Whole.lean",
+      "bytes": 23513,
+      "sha256": "a090bfccee919d38623a8bb8215e0540804a2db7e1197483a135c3c22ebb4708",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/Raw18CachedFast24Whole.json",
+      "seconds": 171.51800462498795,
+      "peak_RSS_Darwin_bytes": 10915790848,
+      "output_sha256": "10acc19a832e373390de107a899e5aa3d59bf01b6d7e970f036d19691b8d355a"
+    },
+    {
+      "module": "Raw19CachedFast24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw19CachedFast24Whole.lean",
+      "bytes": 54035,
+      "sha256": "3b588cc7d4d9aed2d96a70b51ad3768fb3415054899724510d5c4fd599af48ac",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw20CachedFast24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw20CachedFast24Whole.lean",
+      "bytes": 71641,
+      "sha256": "1af02f6d358174a4ae792cedf3f946e30819fb7d34110cb8cbf2464b6a46ac32",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw21CachedFast24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw21CachedFast24Whole.lean",
+      "bytes": 134718,
+      "sha256": "e06823b95c2649e56cdeddd5114764cc9c858b75b89db91d93bf8356cc0bfe37",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw14CachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw14CachedRun24Whole.lean",
+      "bytes": 16739,
+      "sha256": "702104eb9dc6e8f4d7b469165185cfe3593d84bf4cb6cffa325ef8add14148f9",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw18CachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw18CachedRun24Whole.lean",
+      "bytes": 18033,
+      "sha256": "42721f2b06fe1be82882865f7dab3cdadc2ae0ab30db60fcb1c6ab590ba5b7e5",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/Raw18CachedRun24Whole.json",
+      "seconds": 165.5845887500327,
+      "peak_RSS_Darwin_bytes": 8331526144,
+      "output_sha256": "b0f0eaccbd0b72d426821d03902fea1696dfc6e788a82f63436b01fe2474ccb9"
+    },
+    {
+      "module": "Raw19CachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw19CachedRun24Whole.lean",
+      "bytes": 21882,
+      "sha256": "dd42e92f698a475b22761334b71b45e3334fabccf03c71e0516d2169b9839346",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw20CachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw20CachedRun24Whole.lean",
+      "bytes": 49082,
+      "sha256": "8f3540cc7b5b870d05f7ed68e15a4754b0f51f618c3320848d4b6e10ad5938dc",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw21CachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw21CachedRun24Whole.lean",
+      "bytes": 97631,
+      "sha256": "dc220d10b4247a56d1740fb2ce39cf68c7003a2422f6d923e6d6a145e06a0a3e",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw14ParityCachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw14ParityCachedRun24Whole.lean",
+      "bytes": 16250,
+      "sha256": "f55a04745d1091187b28da9ff4594b27aff8fccc12d4721615546a7e0e6a4345",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw18ParityCachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw18ParityCachedRun24Whole.lean",
+      "bytes": 17800,
+      "sha256": "b712c2ca628834c9e0d0b27abedbd6e5fda9ee6bc304002a4b49cee06e2647bc",
+      "checked": true,
+      "receipt": ".oma/erdos64-round8/encoding/handoff-final/receipts/Raw18ParityCachedRun24Whole.json",
+      "seconds": 139.95010541705415,
+      "peak_RSS_Darwin_bytes": 8651489280,
+      "output_sha256": "0e931bb482076282bce1e3c7e6192dde42a2ff00ef9a820fb4ff645d8a680b6a"
+    },
+    {
+      "module": "Raw19ParityCachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw19ParityCachedRun24Whole.lean",
+      "bytes": 19397,
+      "sha256": "d5a199bfa18a23e1efd72ff08e0b556c130082ef390a3f2a0708ec94bf4a9139",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw20ParityCachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw20ParityCachedRun24Whole.lean",
+      "bytes": 41596,
+      "sha256": "e71d61ec3cdd2ed1ce145a50aa9e69e14f21cabb7bb9822700a59ab81e000f23",
+      "checked": false,
+      "receipt": null
+    },
+    {
+      "module": "Raw21ParityCachedRun24Whole",
+      "frozen_source": ".oma/erdos64-round8/encoding/handoff-final/sources/Raw21ParityCachedRun24Whole.lean",
+      "bytes": 76889,
+      "sha256": "095aded0ceee4df413b94aa2727b7945eea774bc0f2ca0ce1d4100dcec5e18c3",
+      "checked": false,
+      "receipt": null
+    }
+  ],
+  "family_stage_status": {
+    "CachedFast24": {
+      "14": false,
+      "18": true,
+      "19": false,
+      "20": false,
+      "21": false
+    },
+    "CachedRun24": {
+      "14": false,
+      "18": true,
+      "19": false,
+      "20": false,
+      "21": false
+    },
+    "ParityCachedRun24": {
+      "14": false,
+      "18": true,
+      "19": false,
+      "20": false,
+      "21": false
+    }
+  },
+  "CandidateParity_status": "Generic helper strictly checked by theory agent, NOT integrated or benchmarked in this encoding family. No15/16/17 generation or compilation started.",
+  "CandidateParity_source_sha256": "d964d1bd0da3283682e9826f02cfd645cdaa42b738dee7d7abed959bfdc7d9a3",
+  "ParityPrune_source_sha256": "391e7603b431f8c5d4fd54ff61366d291f9b3029b8dab3d295642fd661fedd84",
+  "no_remote_mutations": true
+}

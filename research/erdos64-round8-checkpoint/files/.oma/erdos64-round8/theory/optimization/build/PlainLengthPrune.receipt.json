@@ -1,0 +1,13 @@
+{
+  "module": "PlainLengthPrune",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 11.429699709056877,
+  "peak_rss_bytes": 5813846016,
+  "user_seconds": 3.360706,
+  "system_seconds": 5.535715,
+  "source_bytes": 5746,
+  "source_sha256": "3627d8ed32573da2cebca4bce7ffa7a55f3ab9f942bf73b6932aec6290f99ae8",
+  "log_sha256": "d387057188d52fa61736b902c5d9f282f1d58f9838069be6d7d964979d39f2eb",
+  "output_sha256": "bc46b6aae0aacd98db33d613b33ee807660407a9d7d68e12b88d6b0abd3bf049"
+}

@@ -1,0 +1,14 @@
+{
+  "stage": 21,
+  "status": "UNTRUSTED until strict bound receipt",
+  "base_source": "$REPO/.oma/erdos64-round8/encoding/Raw21SixWhole.lean",
+  "base_sha256": "69f35bf56efae192b293747d16b5be24b568adf47869a8f1a7e080660d5ab315",
+  "source_bytes": 125432,
+  "source_sha256": "38126fac1b8294c1f3dfeaee34683ed221db67055fe605c2c1df6fdcd4657778",
+  "imports": [
+    "RankInputs21",
+    "ArcPrune",
+    "PackedSixHybrid"
+  ],
+  "ground_checks": 180
+}

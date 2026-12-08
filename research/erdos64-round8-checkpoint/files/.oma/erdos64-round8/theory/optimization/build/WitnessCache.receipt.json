@@ -1,0 +1,13 @@
+{
+  "module": "WitnessCache",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.648180041927844,
+  "peak_rss_bytes": 5862522880,
+  "user_seconds": 3.065223,
+  "system_seconds": 4.546861,
+  "source_bytes": 3175,
+  "source_sha256": "df78c24a52185b5d5937fe36c0974841748a4a7b5518efbdb4fb3cf8279dacab",
+  "log_sha256": "b6078c6885a2f3a24ee8487f685e74315d9324fc1fae11e6f341192c414af075",
+  "output_sha256": "466da39d3ea89bf115b3c4ad30e57328b8433e3adedf8787bf71f8b3411fc488"
+}

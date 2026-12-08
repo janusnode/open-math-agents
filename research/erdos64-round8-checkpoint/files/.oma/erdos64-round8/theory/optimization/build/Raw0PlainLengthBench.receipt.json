@@ -1,0 +1,13 @@
+{
+  "module": "Raw0PlainLengthBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 44.573982874979265,
+  "peak_rss_bytes": 11231543296,
+  "user_seconds": 32.827631,
+  "system_seconds": 7.686664,
+  "source_bytes": 2998,
+  "source_sha256": "555f7707a94e979d50aa8cee12b10c8d19babda0d750856fa3ed13e4ab246028",
+  "log_sha256": "289a2a4c259bf64579b88a9e0b0f27985dbc37e3d17e30fb6f5dbfbacc394d4e",
+  "output_sha256": "fd7d74a4487a07f9be75bf6eafd83f215aa4980bd23081e12fd616d05861471c"
+}

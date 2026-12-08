@@ -1,0 +1,2 @@
+'FullTurnCertificate.rankBundleAdj_sound' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.extensionAdj_sound' depends on axioms: [propext, Quot.sound]

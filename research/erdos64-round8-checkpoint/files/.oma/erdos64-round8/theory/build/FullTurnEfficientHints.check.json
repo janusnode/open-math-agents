@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnEfficientHints",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.378084832977038,
+  "source_sha256": "83a354d577ee421f6aa759d946f71328fdafa5a7396a77dd001d747f32b373b1",
+  "dependency_output_sha256": [
+    "d8e6d77283bdc176e94b7c6a09eb0d1a6dd15323419c2c662c83a5183849f9a9"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "d42c435e7a887b1e42c6aa76e0688a662f84263a88a83adc365734203f1e3496"
+}

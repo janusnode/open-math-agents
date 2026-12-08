@@ -1,0 +1,2 @@
+'FullTurnCertificate.normalizedPrune_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.normalizedDigitsPrune_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

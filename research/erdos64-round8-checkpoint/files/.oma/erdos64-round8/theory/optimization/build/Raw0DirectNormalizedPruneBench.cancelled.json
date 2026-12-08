@@ -1,0 +1,6 @@
+{
+  "status": "interrupted to prioritize accepted-state normalization",
+  "source_sha256": "c038dc723d82c99908b67150483d89e2142db0d4f787e7eb9e72535a37e82669",
+  "seconds_since_log_open": 250.7497043609619,
+  "reason": "Pre-prune direct serialization substantially exceeded baseline; root requested normalization only after prune passes. No completed strict-check claim."
+}

@@ -1,0 +1,2 @@
+'FullTurnCertificate.candidateParity_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.foldParityCandidates_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

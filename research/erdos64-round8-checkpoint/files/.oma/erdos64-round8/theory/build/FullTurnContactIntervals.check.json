@@ -1,0 +1,13 @@
+{
+  "module": "FullTurnContactIntervals",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.143538667005487,
+  "source_sha256": "89d93eb5d4983daa6d8aada38396950df299e0a9797a3aa95e88cad41949d5ae",
+  "dependency_output_sha256": [
+    "152b950cc7ea2d523f4fbc31db5033011510484c5fbee8cd70f021a7e6a0b99b",
+    "73080c8a3f24c0967288b011de78931443606edeaf6804968a89a6275fc0c5e8"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "2a322be22a741459877cd8697d3d4ed84392d8e7ae417985b81e0d83bb878944"
+}

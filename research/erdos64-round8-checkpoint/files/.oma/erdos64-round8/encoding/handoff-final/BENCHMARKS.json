@@ -1,0 +1,59 @@
+{
+  "status": "Bound benchmark receipts; failed rows confer no strict proof credit",
+  "rows": [
+    {
+      "module": "Raw18PackedWhole",
+      "status": "passed",
+      "seconds": 316.54179758304963,
+      "maxrss_raw": 11263590400,
+      "child_user_seconds": null,
+      "child_system_seconds": null,
+      "source_sha256": "1df09b7d9d345e1bf900d2b44faf8097b16c168b7e4a6c785a2fcf75a47a2fb6",
+      "log_sha256": "78070c89f98679eb376739572a056006ff8d1849f2b08e22ae3f70f45e880fad",
+      "output_sha256": "5d1e51f53ebf3c4c8b410cb42fae99360cc39ee41093c15b43b9ea45084bc644",
+      "reason_if_failed": null,
+      "actualG_axiom_audit": "'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "Raw18SixWhole",
+      "status": "passed",
+      "seconds": 349.0380446249619,
+      "maxrss_raw": 17849008128,
+      "child_user_seconds": null,
+      "child_system_seconds": null,
+      "source_sha256": "c56e80e14e49d2118169681f7de45ab7bcf7d8e5cfd8fbb24890d1e6919122e8",
+      "log_sha256": "78070c89f98679eb376739572a056006ff8d1849f2b08e22ae3f70f45e880fad",
+      "output_sha256": "3041366c836b81f50586e19adae6075566485cba47c8237256c58147291a4473",
+      "reason_if_failed": null,
+      "actualG_axiom_audit": "'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "Raw18Arc24Whole",
+      "status": "passed",
+      "seconds": 347.3651187499054,
+      "maxrss_raw": 9027420160,
+      "child_user_seconds": 315.424013,
+      "child_system_seconds": 17.601379,
+      "source_sha256": "7b2ece1715dead1d5eb5cb60fe98183e6fff5277769a697b83f691ec229db43e",
+      "log_sha256": "78070c89f98679eb376739572a056006ff8d1849f2b08e22ae3f70f45e880fad",
+      "output_sha256": "b472652f9e143d9052960bf89bd591cd3ce57166a21f011ac7aff4815a6663b7",
+      "reason_if_failed": null,
+      "actualG_axiom_audit": "'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "Raw18Arc24Sync",
+      "status": "failed",
+      "seconds": 307.3461729999399,
+      "maxrss_raw": 9528164352,
+      "child_user_seconds": 296.144184,
+      "child_system_seconds": 7.62199,
+      "source_sha256": "21b04e37e5c76daf8403eafc7c9e965c3f0908c147a18141ba0982857997055f",
+      "log_sha256": "c46ad7126c9e8d33d5dfa3b28eb498df61497b604357cfa2803735d0d830a7dd",
+      "output_sha256": null,
+      "reason_if_failed": "Mathlib defProp linter; mathematical proof and actualG axiom audit succeeded, strict process did not pass",
+      "actualG_axiom_audit": "'FullTurnCertificate.raw18_chunked_transition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  ],
+  "RSS_units": "Darwin bytes; Raw18Arc24Sync was last in a batch, so RSS is cumulative batch maximum (it exceeded prior baseline)",
+  "interpretation": "No observed CPU parallelism benefit: Raw18Arc24Whole total child CPU 333.03 seconds / wall347.37 seconds. PLift proof packaging experiment pending."
+}

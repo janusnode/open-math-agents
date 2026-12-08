@@ -1,0 +1,80 @@
+{
+  "stage": 18,
+  "status": "UNTRUSTED until fresh strict bound receipt",
+  "source": "Raw18CachedFast24Whole.lean",
+  "source_sha256": "a090bfccee919d38623a8bb8215e0540804a2db7e1197483a135c3c22ebb4708",
+  "output": "Raw18CachedRun24Whole.lean",
+  "output_sha256": "42721f2b06fe1be82882865f7dab3cdadc2ae0ab30db60fcb1c6ab590ba5b7e5",
+  "bytes": 18033,
+  "prior_bytes": 23513,
+  "generic_sha256": "1eca41e3c6fa108488a9caf54668b6e9ebd4ea9e33a1f17b825f393686196782",
+  "runs": 6,
+  "prior_groups": 26,
+  "max_cases_per_run": 6,
+  "max_leaf_chunk_unchanged": 24,
+  "all_job_words_and_order_exactly_preserved": true,
+  "run_data": [
+    {
+      "index": 0,
+      "parent": 0,
+      "prior_group_ids": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "prior_group_ids": [
+        1
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 4,
+      "prior_group_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 191,
+      "prior_group_ids": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 379,
+      "prior_group_ids": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 566,
+      "prior_group_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

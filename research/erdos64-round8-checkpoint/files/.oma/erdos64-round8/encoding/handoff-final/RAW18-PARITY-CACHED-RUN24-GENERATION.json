@@ -1,0 +1,82 @@
+{
+  "stage": 18,
+  "status": "UNTRUSTED until fresh strict kernel check; necessary parity prune, exact old pool IDs retained",
+  "source": "Raw18CachedFast24Whole.lean",
+  "source_sha256": "a090bfccee919d38623a8bb8215e0540804a2db7e1197483a135c3c22ebb4708",
+  "output": "Raw18ParityCachedRun24Whole.lean",
+  "output_sha256": "b712c2ca628834c9e0d0b27abedbd6e5fda9ee6bc304002a4b49cee06e2647bc",
+  "bytes": 17800,
+  "prior_bytes": 23513,
+  "generic_sha256": "a3066eb172798109ea9a439c046ac671a48ab927697cb564d723c85939463483",
+  "runs": 6,
+  "prior_groups": 22,
+  "max_cases_per_run": 5,
+  "max_leaf_chunk_unchanged": 24,
+  "run_data": [
+    {
+      "index": 0,
+      "parent": 0,
+      "prior_group_ids": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "parent": 1,
+      "prior_group_ids": [
+        1
+      ]
+    },
+    {
+      "index": 2,
+      "parent": 4,
+      "prior_group_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "index": 3,
+      "parent": 191,
+      "prior_group_ids": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "index": 4,
+      "parent": 379,
+      "prior_group_ids": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "index": 5,
+      "parent": 566,
+      "prior_group_ids": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "pre_parity_whole_sha256": "46b912c8cbe44bd468758cf8725dc1187f903c9e5f7141c318e8fdb472d34832",
+  "all_filtered_job_words_and_order_exactly_preserved": true,
+  "filtered_metadata_sha256": "722936ba8f987a332bbb1a947e245e8c6fab2493908b33b9fbd1d9d5f6a3e153",
+  "old_leaf_count": 468,
+  "new_leaf_count": 372,
+  "pool_ids_preserved": true,
+  "target_order_unchanged": true
+}

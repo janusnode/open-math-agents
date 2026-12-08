@@ -1,0 +1,52 @@
+{
+  "status": "Source projection only; run theorem chunks retain original exact job groups",
+  "stages": [
+    {
+      "stage": 14,
+      "prior_twochar": 14261,
+      "run_twochar": 10670,
+      "raw_saved": 8339,
+      "runs": 7,
+      "groups": 38,
+      "max_cases": 13
+    },
+    {
+      "stage": 18,
+      "prior_twochar": 13347,
+      "run_twochar": 10953,
+      "raw_saved": 5480,
+      "runs": 6,
+      "groups": 26,
+      "max_cases": 6
+    },
+    {
+      "stage": 19,
+      "prior_twochar": 29405,
+      "run_twochar": 15733,
+      "raw_saved": 32153,
+      "runs": 6,
+      "groups": 125,
+      "max_cases": 52
+    },
+    {
+      "stage": 20,
+      "prior_twochar": 37243,
+      "run_twochar": 28286,
+      "raw_saved": 22559,
+      "runs": 25,
+      "groups": 112,
+      "max_cases": 22
+    },
+    {
+      "stage": 21,
+      "prior_twochar": 65854,
+      "run_twochar": 51788,
+      "raw_saved": 37087,
+      "runs": 52,
+      "groups": 197,
+      "max_cases": 41
+    }
+  ],
+  "twochar_bytes_saved": 42680,
+  "raw_bytes_saved": 105618
+}

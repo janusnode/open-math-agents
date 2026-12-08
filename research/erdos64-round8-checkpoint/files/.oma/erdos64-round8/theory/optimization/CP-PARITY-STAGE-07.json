@@ -1,0 +1,47 @@
+{
+  "stage": 7,
+  "anchor": 0,
+  "n": 30,
+  "anchor_row_all_some": true,
+  "anchor_row_max": 6,
+  "bfs_max": 6,
+  "rank_row_matches_bfs": true,
+  "old_stats": {
+    "nodes": 30,
+    "leaves": 4,
+    "candidate_slots": 7352,
+    "compatible": 29,
+    "length_rejects": 0,
+    "degree_rejects": 0
+  },
+  "new_stats": {
+    "nodes": 30,
+    "leaves": 4,
+    "candidate_slots": 7352,
+    "compatible": 29,
+    "parity_rejects": 0,
+    "length_rejects": 0,
+    "candidate_parity_rejects": 3456,
+    "compatibility_checks": 3896
+  },
+  "remaining_tags": {
+    "C": 3,
+    "N": 1
+  },
+  "removed_tags": {},
+  "selected_old_leaf_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ordered_keys": [
+    "B0K.........",
+    "B0KJ........",
+    "B0K........A",
+    "B0KJ.......A"
+  ],
+  "seconds": 0.004360707942396402,
+  "rank_source_sha256": "6b7b4fa34cd9f1ae494e639c867335dc427531d75a4f65bcfbdd1192f76770a4",
+  "old_stream_metadata_sha256": "79a830e97cd92b89bca90fc285e723337fce950be4726d7452d7a8dd56e8490e"
+}

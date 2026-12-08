@@ -1,0 +1,14 @@
+{
+  "module": "FullTurnCertificateConsumer",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.24061504198471,
+  "source_sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c",
+  "dependency_output_sha256": [
+    "33b74a1b7fa3da75b19dd5485ac23ee458f551bad785621e6cb61a6ba4ee4a21",
+    "adc5c912d2a5f09c646e36f8bf522c817695cdc04fadfdda5b1b7bdc6083f199",
+    "c774bd2c3f7e238fa9cd6b8c7b6cd23573c1cfa6151c8da606417acbb1110a67"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "eae0953e61a1f79a855d89bfaa22f685a9b41bf0566b191d9a6bda2861fbb819"
+}

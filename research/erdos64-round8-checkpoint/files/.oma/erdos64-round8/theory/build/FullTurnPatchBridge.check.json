@@ -1,0 +1,10 @@
+{
+  "module": "FullTurnPatchBridge",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.860411708999891,
+  "source_sha256": "3b1a2d6ac94ee60ca9589c50e8a7c56705ca292f27d7e0d40f11d27721b313bf",
+  "dependency_output_sha256": [],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "152b950cc7ea2d523f4fbc31db5033011510484c5fbee8cd70f021a7e6a0b99b"
+}

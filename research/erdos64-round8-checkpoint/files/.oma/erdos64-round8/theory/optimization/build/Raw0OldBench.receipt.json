@@ -1,0 +1,13 @@
+{
+  "module": "Raw0OldBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 44.3145159590058,
+  "peak_rss_bytes": 11517165568,
+  "user_seconds": 33.530311,
+  "system_seconds": 7.318013,
+  "source_bytes": 3011,
+  "source_sha256": "ce987fd0bde9b0b45f22a974ea021654f25558c0fc578484c61821a9597cac2f",
+  "log_sha256": "e65ffb87c440401c13c96972384e649f2a5af509c38aee6839f750de1ee3ce59",
+  "output_sha256": "6d80825b13ea4e1a0bfdbe04a569950ef162187484c8d46f35419ef9282504e2"
+}

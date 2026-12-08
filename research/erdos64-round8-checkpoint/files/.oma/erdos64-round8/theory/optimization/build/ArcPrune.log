@@ -1,0 +1,3 @@
+'FullTurnCertificate.arcPrune_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transition_of_arcFolded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.rawPatch_transition_of_arcEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

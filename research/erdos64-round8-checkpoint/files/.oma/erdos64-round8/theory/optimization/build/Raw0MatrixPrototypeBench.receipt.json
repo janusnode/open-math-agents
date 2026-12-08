@@ -1,0 +1,13 @@
+{
+  "module": "Raw0MatrixPrototypeBench",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 17.552840834017843,
+  "peak_rss_bytes": 7548665856,
+  "user_seconds": 12.627398,
+  "system_seconds": 4.109839,
+  "source_bytes": 635,
+  "source_sha256": "eb65c45b3cdd1ec6cb302532a920a504c5f01a0e61db05e82a0dcb69a1eb50d0",
+  "log_sha256": "08c71e2b611d1f2e2336f0e92f31eac50c1a0dec74f7b9bcc580ab2272de64f6",
+  "output_sha256": "83d53245a3d650ca6ca002022381c7d2919713c2d23476e18ab8732d557030b4"
+}

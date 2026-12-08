@@ -1,0 +1,2 @@
+'FullTurnCertificate.arcMaskAllowed_correct' depends on axioms: [propext, Quot.sound]
+'FullTurnCertificate.maskedLiteralArcPrune_eq' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+{
+  "module": "GenericHopRanks",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.011512416996993,
+  "source_sha256": "bca3669cd2d8f11228b2e61e79ce946bb06627afbd0708d68b82f7b196fd4ca6",
+  "dependency_output_sha256": [
+    "5e0d7d6209a90a4710bbc5f879d27d7ab30c61e620b581bbec0213005305bf05"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "fde99eaa5e3450986fe6dc922af871263f156421c64b74b30ad1572a201e9163"
+}

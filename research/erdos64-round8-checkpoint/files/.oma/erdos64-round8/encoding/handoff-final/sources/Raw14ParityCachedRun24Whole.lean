@@ -1,0 +1,196 @@
+import RankInputs14
+import ParityPrune
+import PackedHybridParityRunCore
+import CachedWordCore
+import PoolInputs14
+
+namespace FullTurnCertificate
+open SimpleGraph
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+abbrev raw14EdgeValues : List (ℕ×ℕ) := rawPatch14.target.edges
+theorem raw14_edge_values : rawPatch14.target.edges=raw14EdgeValues := rfl
+
+def raw14ChunkTargets : List NextTarget := [rawPatch19.target,rawPatch20.target,rawPatch21.target]
+def raw14ChunkPrune : PartialState (Fin 51) → Bool :=
+  parityArcPrune (patchParityAnchor rawPatch14 rawPatch14_positive) raw14CompactLengthOracle
+def raw14ChunkRoot : Fin 12 → Option (Fin 51) := patchRootAssignment rawPatch14 rawPatch14_positive
+
+def raw14ChunkSupport0 : Finset (Fin 51) := {3,4,36}
+def raw14ChunkSupport1 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,36}
+def raw14ChunkSupport2 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,36}
+def raw14ChunkSupport3 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,36}
+def raw14ChunkSupport4 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,36,37,38,39,40,41,42,43}
+def raw14ChunkSupport5 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43}
+def raw14ChunkSupport6 : Finset (Fin 51) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50}
+
+def raw14ChunkFace0 : Fin 12 → Fin 51 := ![0,1,2,3,4,5,6,7,8,9,10,11]
+theorem raw14_chunk_face0_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,3,4,5,6,7,8,9,10,11]=raw14ChunkFace0 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,3,4,5,6,7,8,9,10,11] i).val=(raw14ChunkFace0 i).val) i
+def raw14ChunkRefFace0 : RefinementFace 51 :=
+  ⟨{0,1,2,3,4,5,6,7,8,9,10,11},raw14ChunkSupport1,raw14ChunkFace0⟩
+
+def raw14ChunkFace1 : Fin 12 → Fin 51 := ![0,1,2,12,13,14,15,16,17,18,19,20]
+theorem raw14_chunk_face1_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,12,13,14,15,16,17,18,19,20]=raw14ChunkFace1 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,12,13,14,15,16,17,18,19,20] i).val=(raw14ChunkFace1 i).val) i
+def raw14ChunkRefFace1 : RefinementFace 51 :=
+  ⟨{0,1,2,12,13,14,15,16,17,18,19,20},raw14ChunkSupport2,raw14ChunkFace1⟩
+
+def raw14ChunkFace2 : Fin 12 → Fin 51 := ![0,1,21,22,23,24,25,26,27,28,29,11]
+theorem raw14_chunk_face2_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [0,1,21,22,23,24,25,26,27,28,29,11]=raw14ChunkFace2 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [0,1,21,22,23,24,25,26,27,28,29,11] i).val=(raw14ChunkFace2 i).val) i
+def raw14ChunkRefFace2 : RefinementFace 51 :=
+  ⟨{0,1,11,21,22,23,24,25,26,27,28,29},raw14ChunkSupport3,raw14ChunkFace2⟩
+
+def raw14ChunkFace3 : Fin 12 → Fin 51 := ![0,11,10,43,42,41,40,39,38,37,19,20]
+theorem raw14_chunk_face3_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [0,11,10,43,42,41,40,39,38,37,19,20]=raw14ChunkFace3 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [0,11,10,43,42,41,40,39,38,37,19,20] i).val=(raw14ChunkFace3 i).val) i
+def raw14ChunkRefFace3 : RefinementFace 51 :=
+  ⟨{0,10,11,19,20,37,38,39,40,41,42,43},raw14ChunkSupport4,raw14ChunkFace3⟩
+
+def raw14ChunkFace4 : Fin 12 → Fin 51 := ![1,2,3,36,35,34,33,32,31,30,22,21]
+theorem raw14_chunk_face4_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [1,2,3,36,35,34,33,32,31,30,22,21]=raw14ChunkFace4 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [1,2,3,36,35,34,33,32,31,30,22,21] i).val=(raw14ChunkFace4 i).val) i
+def raw14ChunkRefFace4 : RefinementFace 51 :=
+  ⟨{1,2,3,21,22,30,31,32,33,34,35,36},raw14ChunkSupport5,raw14ChunkFace4⟩
+
+def raw14ChunkFace5 : Fin 12 → Fin 51 := ![2,3,4,50,49,48,47,46,45,44,13,12]
+theorem raw14_chunk_face5_eq :
+    patchFaceFunction rawPatch14 rawPatch14_positive [2,3,4,50,49,48,47,46,45,44,13,12]=raw14ChunkFace5 := by
+  funext i
+  apply Fin.ext
+  exact (by decide +kernel : ∀i : Fin 12,
+    (patchFaceFunction rawPatch14 rawPatch14_positive [2,3,4,50,49,48,47,46,45,44,13,12] i).val=(raw14ChunkFace5 i).val) i
+def raw14ChunkRefFace5 : RefinementFace 51 :=
+  ⟨{2,3,4,12,13,44,45,46,47,48,49,50},raw14ChunkSupport6,raw14ChunkFace5⟩
+
+def raw14ChunkPlan6 : List (RefinementFace 51) := []
+def raw14ChunkPlan5 : List (RefinementFace 51) := raw14ChunkRefFace5::raw14ChunkPlan6
+def raw14ChunkPlan4 : List (RefinementFace 51) := raw14ChunkRefFace4::raw14ChunkPlan5
+def raw14ChunkPlan3 : List (RefinementFace 51) := raw14ChunkRefFace3::raw14ChunkPlan4
+def raw14ChunkPlan2 : List (RefinementFace 51) := raw14ChunkRefFace2::raw14ChunkPlan3
+def raw14ChunkPlan1 : List (RefinementFace 51) := raw14ChunkRefFace1::raw14ChunkPlan2
+def raw14ChunkPlan0 : List (RefinementFace 51) := raw14ChunkRefFace0::raw14ChunkPlan1
+
+theorem raw14_chunk_root_support :
+    raw14ChunkSupport0=assignmentSupport raw14ChunkRoot := by decide +kernel
+theorem raw14_chunk_plan_valid : SupportPlanValid raw14ChunkSupport0 raw14ChunkPlan0 := by
+  decide +kernel
+theorem raw14_chunk_plan_faces :
+    raw14ChunkPlan0.map RefinementFace.face=patchFaceFunctions rawPatch14 rawPatch14_positive := by
+  change [raw14ChunkFace0,raw14ChunkFace1,raw14ChunkFace2,raw14ChunkFace3,raw14ChunkFace4,raw14ChunkFace5] = [patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,3,4,5,6,7,8,9,10,11],patchFaceFunction rawPatch14 rawPatch14_positive [0,1,2,12,13,14,15,16,17,18,19,20],patchFaceFunction rawPatch14 rawPatch14_positive [0,1,21,22,23,24,25,26,27,28,29,11],patchFaceFunction rawPatch14 rawPatch14_positive [0,11,10,43,42,41,40,39,38,37,19,20],patchFaceFunction rawPatch14 rawPatch14_positive [1,2,3,36,35,34,33,32,31,30,22,21],patchFaceFunction rawPatch14 rawPatch14_positive [2,3,4,50,49,48,47,46,45,44,13,12]]
+  simp only [raw14_chunk_face0_eq,raw14_chunk_face1_eq,raw14_chunk_face2_eq,raw14_chunk_face3_eq,raw14_chunk_face4_eq,raw14_chunk_face5_eq]
+  rfl
+
+end FullTurnCertificate
+
+namespace FullTurnCertificate
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+open SimpleGraph
+def raw14Word24Stage : HybridStage 51 := ⟨raw14EdgeValues,raw14ChunkTargets,cachedFoldLeaf (n:=51) raw14PooledWords raw14ChunkTargets raw14EdgeValues,(fun _ _ _ h => cachedFoldLeaf_sound raw14_pool_checked h),raw14ChunkPrune,8⟩
+def raw14Word24Context0 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport0,raw14ChunkRefFace0,raw14ChunkPlan1,packedAssignment 0xfffffffffffffe40c4⟩
+def raw14Word24Context1 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport1,raw14ChunkRefFace1,raw14ChunkPlan2,packedAssignment 0xfffffffffffffe40c4⟩
+def raw14Word24Context2 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport2,raw14ChunkRefFace2,raw14ChunkPlan3,packedAssignment 0xfffffffffffffe40c4⟩
+def raw14Word24Context3 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport3,raw14ChunkRefFace3,raw14ChunkPlan4,packedAssignment 0xfffffffffffffe40c4⟩
+def raw14Word24Context1050 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport1,raw14ChunkRefFace1,raw14ChunkPlan2,packedAssignment 0x17fffffffffffe40c4⟩
+def raw14Word24Context1051 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport2,raw14ChunkRefFace2,raw14ChunkPlan3,packedAssignment 0x17fffffffffffe40c4⟩
+def raw14Word24Context1052 : PatternContext 51 := ⟨raw14Word24Stage,raw14ChunkSupport3,raw14ChunkRefFace3,raw14ChunkPlan4,packedAssignment 0x17fffffffffffe40c4⟩
+def raw14RunJobs0 : Fin 1 → List ℕ := ![[0x9fb00a34]]
+def raw14RunJobs1 : Fin 1 → List ℕ := ![[0x2d00a20011e1,0x78007c002d00b80021e4,0x6a006a003c003c002223,0x7e003c001232]]
+def raw14RunJobs2 : Fin 12 → List ℕ := ![[0x91009800121200a5a7002993,0x120082001194],[0x5c005c005d005d005b005b006600660069006900670067006800680071007100700070005e73005e7300a996],[0x1a001a001b001b00200020001f001f000c000c005197],[0x92009900720072008400840031d5,0x6e006e004200420021d6],[0x1a001a001b001b00200020001f001f000c000c000c000c0061d8],[0x1300820011e1,0x94009b001300400021e4,0x93009a001300400021e5],[0x1000110021002100210021006c006c006b006b00100011006217],[0x1d001d001d001d006200620061006100100011005218],[0x6f006f00420085002223,0x95009c006d006d00830083003226,0x3a003d001232],[0x3a003d001233],[0x9000900090009001e001e0077007b00090009001e001e006400640076007a006300630079007d00a265],[0x65006500a800a9002274]]
+def raw14RunJobs3 : Fin 9 → List ℕ := ![[0xb700b4b600b1b3002000,0x5f74005f74001945,0x272b00273f001946],[0x6075006075001948,0x282b00283f001949,0x1c22001c22001987,0xd000d001188],[0x283900284300198a,0x39004300118b,0x272c0027ab001993,0x2c00a3001194],[0x1c22001c22001996,0xe000e001197,0xe000e0011c9,0x3300360011ca,0x3300360011cc],[0xd000d0011d5,0xa000a0011d6,0xe000e0011d8,0xb000b0011d9,0x2300250011e1,0xd000d0011e4],[0x2300250011e5,0xb000b00120b,0xa000ae00120c,0x240026001217,0x240026001218,0xb000b00121a],[0xa000a001223,0x340037001226,0x340037001227,0xa000a001232,0x7f003b001233,0xac00ad001259],[0x2e002e00125a,0x3200350038001a65,0x3200350038001a68,0x3b003b001274,0x2e002e001275],[0x900097009e001aa7,0x8f0096009d001ab6]]
+def raw14RunJobs4 : Fin 1 → List ℕ := ![[0x2daf09e1,0x787c2da411e4,0x4f4f41411223,0x7e410a32]]
+def raw14RunJobs5 : Fin 5 → List ℕ := ![[0x12a60993,0x12810994,0x4d4d4e4e5656555558582996,0x171706061197,0x5757868611d5],[0x5353444411d6,0x17170606060619d8,0x138109e1,0x134009e4,0x2a2a09e5],[0x181818185151505010112a17,0x151515154949484810112a18,0x545444851223],[0x52522a2a1226,0x3a3d0a32,0x29290a33],[0x40404041616777b040416164b4b767a4a4a797d5265,0x4c4c29291274]]
+def raw14RunJobs6 : Fin 3 → List ℕ := ![[0xa1b5b20c00,0x59590945,0x2b800946,0x5a5a0948,0x2b3f0949,0x19190987,0x7070988,0x3943098a,0x2c800993,0x2caa0994,0x19190996],[0x8080997,0x80809c9,0x333609ca,0x70709d5,0x50509d6,0x80809d8,0x232509e1,0x70709e4,0x232509e5,0x24260a17,0x24260a18,0x5050a23],[0x34370a26,0x5050a32,0x7f3e0a33,0x3235380e65,0x3e3e0a74]]
+def raw14ChunkNode1052 : AssignmentTree 51 := raw14Word24Context1052.node (raw14Word24Context1052.runTrees raw14RunJobs6)
+def raw14ChunkNode1051 : AssignmentTree 51 := raw14Word24Context1051.node ([raw14ChunkNode1052]++(raw14Word24Context1051.runTrees raw14RunJobs5))
+def raw14ChunkNode1050 : AssignmentTree 51 := raw14Word24Context1050.node ([raw14ChunkNode1051]++(raw14Word24Context1050.runTrees raw14RunJobs4))
+def raw14ChunkNode3 : AssignmentTree 51 := raw14Word24Context3.node (raw14Word24Context3.runTrees raw14RunJobs3)
+def raw14ChunkNode2 : AssignmentTree 51 := raw14Word24Context2.node ([raw14ChunkNode3]++(raw14Word24Context2.runTrees raw14RunJobs2))
+def raw14ChunkNode1 : AssignmentTree 51 := raw14Word24Context1.node ([raw14ChunkNode2]++(raw14Word24Context1.runTrees raw14RunJobs1))
+def raw14ChunkNode0 : AssignmentTree 51 := raw14Word24Context0.node ([raw14ChunkNode1]++([raw14ChunkNode1050]++(raw14Word24Context0.runTrees raw14RunJobs0)))
+theorem raw14_chunk_root_eq : raw14ChunkNode0.assignment=raw14ChunkRoot := by
+  apply assignmentEqBool_sound
+  decide +kernel
+
+theorem raw14_chunk_children_0 : raw14Word24Context0.c raw14ChunkNode0.children=true := by decide +kernel
+theorem raw14_chunk_children_1 : raw14Word24Context1.c raw14ChunkNode1.children=true := by decide +kernel
+theorem raw14_chunk_children_2 : raw14Word24Context2.c raw14ChunkNode2.children=true := by decide +kernel
+theorem raw14_chunk_children_3 : raw14Word24Context3.c raw14ChunkNode3.children=true := by decide +kernel
+theorem raw14_chunk_children_1050 : raw14Word24Context1050.c raw14ChunkNode1050.children=true := by decide +kernel
+theorem raw14_chunk_children_1051 : raw14Word24Context1051.c raw14ChunkNode1051.children=true := by decide +kernel
+theorem raw14_chunk_children_1052 : raw14Word24Context1052.c raw14ChunkNode1052.children=true := by decide +kernel
+theorem raw14_run_checked_0 : ∀i : Fin 1,raw14Word24Context0.check (raw14RunJobs0 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw14_run_checked_1 : ∀i : Fin 1,raw14Word24Context1.check (raw14RunJobs1 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw14_run_checked_2 : ∀i : Fin 12,raw14Word24Context2.check (raw14RunJobs2 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw14_run_checked_3 : ∀i : Fin 9,raw14Word24Context3.check (raw14RunJobs3 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw14_run_checked_4 : ∀i : Fin 1,raw14Word24Context1050.check (raw14RunJobs4 i)=true := by
+  intro i
+  fin_cases i
+  decide +kernel
+theorem raw14_run_checked_5 : ∀i : Fin 5,raw14Word24Context1051.check (raw14RunJobs5 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw14_run_checked_6 : ∀i : Fin 3,raw14Word24Context1052.check (raw14RunJobs6 i)=true := by
+  intro i
+  fin_cases i <;> decide +kernel
+theorem raw14_chunk_evidence_1052 : raw14Word24Context1052.E raw14ChunkNode1052 :=
+  PatternContext.step (ctx:=raw14Word24Context1052) raw14_chunk_children_1052 (raw14Word24Context1052.runEvidence raw14_run_checked_6)
+theorem raw14_chunk_evidence_1051 : raw14Word24Context1051.E raw14ChunkNode1051 :=
+  PatternContext.step (ctx:=raw14Word24Context1051) raw14_chunk_children_1051 (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_1052) (raw14Word24Context1051.runEvidence raw14_run_checked_5))
+theorem raw14_chunk_evidence_1050 : raw14Word24Context1050.E raw14ChunkNode1050 :=
+  PatternContext.step (ctx:=raw14Word24Context1050) raw14_chunk_children_1050 (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_1051) (raw14Word24Context1050.runEvidence raw14_run_checked_4))
+theorem raw14_chunk_evidence_3 : raw14Word24Context3.E raw14ChunkNode3 :=
+  PatternContext.step (ctx:=raw14Word24Context3) raw14_chunk_children_3 (raw14Word24Context3.runEvidence raw14_run_checked_3)
+theorem raw14_chunk_evidence_2 : raw14Word24Context2.E raw14ChunkNode2 :=
+  PatternContext.step (ctx:=raw14Word24Context2) raw14_chunk_children_2 (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_3) (raw14Word24Context2.runEvidence raw14_run_checked_2))
+theorem raw14_chunk_evidence_1 : raw14Word24Context1.E raw14ChunkNode1 :=
+  PatternContext.step (ctx:=raw14Word24Context1) raw14_chunk_children_1 (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_2) (raw14Word24Context1.runEvidence raw14_run_checked_1))
+theorem raw14_chunk_evidence_0 : raw14Word24Context0.E raw14ChunkNode0 :=
+  PatternContext.step (ctx:=raw14Word24Context0) raw14_chunk_children_0 (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_1) (refinementEvidence_append (refinementEvidence_singleton raw14_chunk_evidence_1050) (raw14Word24Context0.runEvidence raw14_run_checked_0)))
+theorem raw14_chunked_transition {V : Type*} [Fintype V] {G : SimpleGraph V}
+    [DecidableRel G.Adj] (avoid : AvoidsWitnesses G) (cover : FullTurnCoverage G)
+    (f : (natEdgeGraph rawPatch14.target.vertexCount rawPatch14.target.edges).Copy G) :
+    ∃ index : ℕ,∃ target : NextTarget,raw14ChunkTargets[index]?=some target ∧
+      (natEdgeGraph target.vertexCount target.edges) ⊑ G := by
+  have hcert : RefinementEvidence raw14EdgeValues raw14ChunkTargets raw14ChunkPrune raw14ChunkSupport0 raw14ChunkPlan0 raw14ChunkNode0 := raw14_chunk_evidence_0
+  rw [←raw14_edge_values] at hcert
+  exact rawPatch_transition_of_parityArcEvidence avoid cover rawPatch14 rawPatch14_positive
+    raw14FastOracle raw14CompactLengthOracle
+    raw14_fast_oracle_valid raw14_compact_length_summary
+    raw14ChunkTargets raw14ChunkSupport0 raw14ChunkPlan0 raw14ChunkNode0
+    raw14_chunk_root_support raw14_chunk_root_eq raw14_chunk_plan_valid raw14_chunk_plan_faces hcert f
+
+#print axioms raw14_chunked_transition
+end FullTurnCertificate

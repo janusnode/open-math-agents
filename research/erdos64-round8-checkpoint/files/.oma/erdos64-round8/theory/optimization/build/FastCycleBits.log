@@ -1,0 +1,3 @@
+'FullTurnCertificate.fastNodup_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.fastCycleBits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTurnCertificate.fastWitnessValidBits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

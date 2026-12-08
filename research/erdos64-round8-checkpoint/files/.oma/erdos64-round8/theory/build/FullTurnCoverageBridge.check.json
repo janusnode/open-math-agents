@@ -1,0 +1,12 @@
+{
+  "module": "FullTurnCoverageBridge",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.027522541990038,
+  "source_sha256": "233bfaab4785ada92fef39396baa185f74fbb808cf71f43fe77ecd5db9f36aa6",
+  "dependency_output_sha256": [
+    "2a322be22a741459877cd8697d3d4ed84392d8e7ae417985b81e0d83bb878944"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": "5fb285146270d89ce242df3e278c3f093074e6d9444c0460d664d31454bb3013"
+}

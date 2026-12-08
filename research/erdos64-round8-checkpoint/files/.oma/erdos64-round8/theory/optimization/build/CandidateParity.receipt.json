@@ -1,0 +1,13 @@
+{
+  "module": "CandidateParity",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.646382208913565,
+  "peak_rss_bytes": 5888098304,
+  "user_seconds": 3.159037,
+  "system_seconds": 3.892816,
+  "source_bytes": 5463,
+  "source_sha256": "d964d1bd0da3283682e9826f02cfd645cdaa42b738dee7d7abed959bfdc7d9a3",
+  "log_sha256": "9bcb099a957a0a18e0fb5d4c59b4f37721c4c59734c2d8ad7ff4712a6e55ad89",
+  "output_sha256": "40f1c98a9ec748f450ed1de84e9f9169f33842e54f9c8d410750bdcc1c1b1712"
+}

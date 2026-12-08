@@ -1,0 +1,13 @@
+{
+  "module": "ArcPruneLiteral",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 13.932012250064872,
+  "peak_rss_bytes": 5843730432,
+  "user_seconds": 3.637145,
+  "system_seconds": 6.197643,
+  "source_bytes": 7450,
+  "source_sha256": "a418eeede771c2426ce496fd40b28e861ad6a2c8a7c8d5e1f636743389365495",
+  "log_sha256": "4a94d7ee428bef5248c1f1271192d7f7d0d728f6bf8a293db47e9616b9f4175a",
+  "output_sha256": "14dfd2a8ae025922a851f0ccd955f894bc5b76040eda6b6748d7ae31b5c18eb5"
+}
