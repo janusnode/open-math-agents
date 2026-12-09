@@ -1,0 +1,7 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/DegreeTwoOldCases.lean:24:25: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype ↑(seedGraph.neighborSet 4)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'OldOrFresh.DegreeTwoCase.all_old_witnesses_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.DegreeTwoCase.no_old_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.DegreeTwoCase.fresh_star_of_seed_copy' depends on axioms: [propext, Classical.choice, Quot.sound]

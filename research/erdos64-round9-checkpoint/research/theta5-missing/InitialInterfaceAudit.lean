@@ -1,0 +1,6 @@
+import InitialPatchModels
+import ThetaFiveMissingMatching
+
+#check ThetaFiveMissing.InitialPatches.Prefix12.graph
+#check ThetaFiveMissingMatching.hasMate_of_theta_five_missing
+#print axioms ThetaFiveMissingMatching.canonical_matching

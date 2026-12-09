@@ -1,0 +1,1790 @@
+{
+  "inputBindings": {
+    "stage2-negative-witnesses.json": "66e6dbbf6ab0da2080ab509367d28d3c5d64840b5b09ece9410708a3fbb44fe8",
+    "incidence-step1.json": "850c23fe5df27815bd9bab97ea84a4c54e47092180bce51f4e425e35a99f5459"
+  },
+  "leaves": [
+    {
+      "leaf": "Leaf000",
+      "line": 10,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf001",
+      "line": 27,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf002",
+      "line": 44,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf003",
+      "line": 61,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf004",
+      "line": 78,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf005",
+      "line": 95,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf006",
+      "line": 112,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf007",
+      "line": 129,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf008",
+      "line": 146,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf009",
+      "line": 163,
+      "vertexCount": 32,
+      "kind": "cycle32",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf010",
+      "line": 180,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf011",
+      "line": 197,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf012",
+      "line": 214,
+      "vertexCount": 32,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 12
+    },
+    {
+      "leaf": "Leaf013",
+      "line": 231,
+      "vertexCount": 34,
+      "kind": "cycle32",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 13
+    },
+    {
+      "leaf": "Leaf014",
+      "line": 248,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 14
+    },
+    {
+      "leaf": "Leaf015",
+      "line": 265,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 15
+    },
+    {
+      "leaf": "Leaf016",
+      "line": 282,
+      "vertexCount": 32,
+      "kind": "cycle32",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 16
+    },
+    {
+      "leaf": "Leaf017",
+      "line": 299,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 17
+    },
+    {
+      "leaf": "Leaf018",
+      "line": 316,
+      "vertexCount": 30,
+      "kind": "cycle16",
+      "source": "stage2-negative-witnesses.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 18
+    },
+    {
+      "leaf": "Leaf019",
+      "line": 333,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf020",
+      "line": 350,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf021",
+      "line": 367,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf022",
+      "line": 384,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf023",
+      "line": 401,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf024",
+      "line": 418,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf025",
+      "line": 435,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf026",
+      "line": 452,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf027",
+      "line": 469,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf028",
+      "line": 486,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf029",
+      "line": 503,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 0,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf030",
+      "line": 520,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf031",
+      "line": 537,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf032",
+      "line": 554,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf033",
+      "line": 571,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf034",
+      "line": 588,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf035",
+      "line": 605,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf036",
+      "line": 622,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf037",
+      "line": 639,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf038",
+      "line": 656,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf039",
+      "line": 673,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf040",
+      "line": 690,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf041",
+      "line": 707,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 1,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf042",
+      "line": 724,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf043",
+      "line": 741,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf044",
+      "line": 758,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf045",
+      "line": 775,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf046",
+      "line": 792,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf047",
+      "line": 809,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf048",
+      "line": 826,
+      "vertexCount": 42,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf049",
+      "line": 843,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf050",
+      "line": 860,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf051",
+      "line": 877,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf052",
+      "line": 894,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf053",
+      "line": 911,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf054",
+      "line": 928,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 12
+    },
+    {
+      "leaf": "Leaf055",
+      "line": 945,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 13
+    },
+    {
+      "leaf": "Leaf056",
+      "line": 962,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 14
+    },
+    {
+      "leaf": "Leaf057",
+      "line": 979,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 15
+    },
+    {
+      "leaf": "Leaf058",
+      "line": 996,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 16
+    },
+    {
+      "leaf": "Leaf059",
+      "line": 1013,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 17
+    },
+    {
+      "leaf": "Leaf060",
+      "line": 1030,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 18
+    },
+    {
+      "leaf": "Leaf061",
+      "line": 1047,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 19
+    },
+    {
+      "leaf": "Leaf062",
+      "line": 1064,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 20
+    },
+    {
+      "leaf": "Leaf063",
+      "line": 1081,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 21
+    },
+    {
+      "leaf": "Leaf064",
+      "line": 1098,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 22
+    },
+    {
+      "leaf": "Leaf065",
+      "line": 1115,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 23
+    },
+    {
+      "leaf": "Leaf066",
+      "line": 1132,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 24
+    },
+    {
+      "leaf": "Leaf067",
+      "line": 1149,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 25
+    },
+    {
+      "leaf": "Leaf068",
+      "line": 1166,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 26
+    },
+    {
+      "leaf": "Leaf069",
+      "line": 1183,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 27
+    },
+    {
+      "leaf": "Leaf070",
+      "line": 1200,
+      "vertexCount": 40,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 28
+    },
+    {
+      "leaf": "Leaf071",
+      "line": 1217,
+      "vertexCount": 42,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 2,
+      "sourceCandidate": 29
+    },
+    {
+      "leaf": "Leaf072",
+      "line": 1234,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf073",
+      "line": 1251,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf074",
+      "line": 1268,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf075",
+      "line": 1285,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf076",
+      "line": 1302,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf077",
+      "line": 1319,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf078",
+      "line": 1336,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf079",
+      "line": 1353,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 3,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf080",
+      "line": 1370,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf081",
+      "line": 1387,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf082",
+      "line": 1404,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf083",
+      "line": 1421,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf084",
+      "line": 1438,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf085",
+      "line": 1455,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf086",
+      "line": 1472,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf087",
+      "line": 1489,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf088",
+      "line": 1506,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf089",
+      "line": 1523,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 4,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf090",
+      "line": 1540,
+      "vertexCount": 32,
+      "kind": "full-turn",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf091",
+      "line": 1580,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf092",
+      "line": 1597,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf093",
+      "line": 1614,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf094",
+      "line": 1631,
+      "vertexCount": 34,
+      "kind": "full-turn",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf095",
+      "line": 1671,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf096",
+      "line": 1688,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf097",
+      "line": 1705,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf098",
+      "line": 1722,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf099",
+      "line": 1739,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf100",
+      "line": 1756,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf101",
+      "line": 1773,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf102",
+      "line": 1790,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 5,
+      "sourceCandidate": 12
+    },
+    {
+      "leaf": "Leaf103",
+      "line": 1807,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf104",
+      "line": 1824,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf105",
+      "line": 1841,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf106",
+      "line": 1858,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf107",
+      "line": 1875,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf108",
+      "line": 1892,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf109",
+      "line": 1909,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf110",
+      "line": 1926,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf111",
+      "line": 1943,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf112",
+      "line": 1960,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf113",
+      "line": 1977,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf114",
+      "line": 1994,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf115",
+      "line": 2011,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 12
+    },
+    {
+      "leaf": "Leaf116",
+      "line": 2028,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 13
+    },
+    {
+      "leaf": "Leaf117",
+      "line": 2045,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 14
+    },
+    {
+      "leaf": "Leaf118",
+      "line": 2062,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 15
+    },
+    {
+      "leaf": "Leaf119",
+      "line": 2079,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 16
+    },
+    {
+      "leaf": "Leaf120",
+      "line": 2096,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 17
+    },
+    {
+      "leaf": "Leaf121",
+      "line": 2113,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 18
+    },
+    {
+      "leaf": "Leaf122",
+      "line": 2130,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 19
+    },
+    {
+      "leaf": "Leaf123",
+      "line": 2147,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 20
+    },
+    {
+      "leaf": "Leaf124",
+      "line": 2164,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 21
+    },
+    {
+      "leaf": "Leaf125",
+      "line": 2181,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 6,
+      "sourceCandidate": 22
+    },
+    {
+      "leaf": "Leaf126",
+      "line": 2198,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf127",
+      "line": 2215,
+      "vertexCount": 32,
+      "kind": "full-turn",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf128",
+      "line": 2255,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf129",
+      "line": 2272,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf130",
+      "line": 2289,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf131",
+      "line": 2306,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf132",
+      "line": 2323,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf133",
+      "line": 2340,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf134",
+      "line": 2357,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf135",
+      "line": 2374,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf136",
+      "line": 2391,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf137",
+      "line": 2408,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 7,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf138",
+      "line": 2425,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf139",
+      "line": 2442,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf140",
+      "line": 2459,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf141",
+      "line": 2476,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf142",
+      "line": 2493,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf143",
+      "line": 2510,
+      "vertexCount": 34,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf144",
+      "line": 2527,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf145",
+      "line": 2544,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf146",
+      "line": 2561,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf147",
+      "line": 2578,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 8,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf148",
+      "line": 2595,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf149",
+      "line": 2612,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf150",
+      "line": 2629,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf151",
+      "line": 2646,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf152",
+      "line": 2663,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf153",
+      "line": 2680,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf154",
+      "line": 2697,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf155",
+      "line": 2714,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 9,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf156",
+      "line": 2731,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf157",
+      "line": 2748,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf158",
+      "line": 2765,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf159",
+      "line": 2782,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf160",
+      "line": 2799,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf161",
+      "line": 2816,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf162",
+      "line": 2833,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf163",
+      "line": 2850,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf164",
+      "line": 2867,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf165",
+      "line": 2884,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf166",
+      "line": 2901,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 10
+    },
+    {
+      "leaf": "Leaf167",
+      "line": 2918,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 11
+    },
+    {
+      "leaf": "Leaf168",
+      "line": 2935,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 12
+    },
+    {
+      "leaf": "Leaf169",
+      "line": 2952,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 13
+    },
+    {
+      "leaf": "Leaf170",
+      "line": 2969,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 14
+    },
+    {
+      "leaf": "Leaf171",
+      "line": 2986,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 15
+    },
+    {
+      "leaf": "Leaf172",
+      "line": 3003,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 16
+    },
+    {
+      "leaf": "Leaf173",
+      "line": 3020,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 17
+    },
+    {
+      "leaf": "Leaf174",
+      "line": 3037,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 18
+    },
+    {
+      "leaf": "Leaf175",
+      "line": 3054,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 19
+    },
+    {
+      "leaf": "Leaf176",
+      "line": 3071,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 20
+    },
+    {
+      "leaf": "Leaf177",
+      "line": 3088,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 21
+    },
+    {
+      "leaf": "Leaf178",
+      "line": 3105,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 22
+    },
+    {
+      "leaf": "Leaf179",
+      "line": 3122,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 10,
+      "sourceCandidate": 23
+    },
+    {
+      "leaf": "Leaf180",
+      "line": 3139,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf181",
+      "line": 3156,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf182",
+      "line": 3173,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf183",
+      "line": 3190,
+      "vertexCount": 36,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf184",
+      "line": 3207,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf185",
+      "line": 3224,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf186",
+      "line": 3241,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 11,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf187",
+      "line": 3258,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 0
+    },
+    {
+      "leaf": "Leaf188",
+      "line": 3275,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 1
+    },
+    {
+      "leaf": "Leaf189",
+      "line": 3292,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 2
+    },
+    {
+      "leaf": "Leaf190",
+      "line": 3309,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 3
+    },
+    {
+      "leaf": "Leaf191",
+      "line": 3326,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 4
+    },
+    {
+      "leaf": "Leaf192",
+      "line": 3343,
+      "vertexCount": 36,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 5
+    },
+    {
+      "leaf": "Leaf193",
+      "line": 3360,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 6
+    },
+    {
+      "leaf": "Leaf194",
+      "line": 3377,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 7
+    },
+    {
+      "leaf": "Leaf195",
+      "line": 3394,
+      "vertexCount": 38,
+      "kind": "cycle16",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 8
+    },
+    {
+      "leaf": "Leaf196",
+      "line": 3411,
+      "vertexCount": 38,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 9
+    },
+    {
+      "leaf": "Leaf197",
+      "line": 3428,
+      "vertexCount": 40,
+      "kind": "cycle32",
+      "source": "incidence-step1.json",
+      "sourceGroup": 12,
+      "sourceCandidate": 10
+    }
+  ]
+}

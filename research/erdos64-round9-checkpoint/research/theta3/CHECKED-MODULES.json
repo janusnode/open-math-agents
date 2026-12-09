@@ -1,0 +1,165 @@
+{
+  "status": "All nine listed modules strictly passed; no failed proof artifact included",
+  "modules": [
+    {
+      "module": "ThetaThreeCore",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 12.787314207991585,
+      "peak_rss_bytes": 6154551296,
+      "user_seconds": 6.477729,
+      "system_seconds": 4.593147,
+      "source_bytes": 19130,
+      "source_sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4",
+      "log_sha256": "5b3ce701f0f9c6e9cdf6365b65a8b00080c9f0d9dfac537e01ff91939eca7578",
+      "output_sha256": "b9bbec4e43e895cf4b535cc3def342464546f1b9c76043142909845083702ec8",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "FirstLastModel",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 40.753958750050515,
+      "peak_rss_bytes": 6247858176,
+      "user_seconds": 42.016238,
+      "system_seconds": 4.565198,
+      "source_bytes": 58645,
+      "source_sha256": "8cc1bbe36e1e6bc6124bc784c6be284a270624290caf154e0aaa80a2c7b6b433",
+      "log_sha256": "0d7d901b582a18e4a25166b08e8a8d749c9fbb97a84a21eed46f9323f642837e",
+      "output_sha256": "e4f2a2af249780d663ad2463559f3031abd468f0cab5ff685dccb89b349166e8",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SaturatedK4Extension",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.217258999939077,
+      "peak_rss_bytes": 6229901312,
+      "user_seconds": 7.654857,
+      "system_seconds": 3.746347,
+      "source_bytes": 7858,
+      "source_sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c",
+      "log_sha256": "155ff5f3f83206c2806333726276c506666665f49e87b518753a96d0a87e155e",
+      "output_sha256": "fa8d919359e1400ab6fbf5d9eeda05face4a83d101b6905f6794bf3ffa16a48f",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "FirstLastTransition",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.388562208041549,
+      "peak_rss_bytes": 6062342144,
+      "user_seconds": 7.039398,
+      "system_seconds": 3.6186309999999997,
+      "source_bytes": 27426,
+      "source_sha256": "946697d61a9b95ef82c29d0a6229b0bc1b34eff4c68a6db4098ca2a36ca052fe",
+      "log_sha256": "fc9c3eb0d346bf23660b9422a28fa65c94763c55d01e03268aa11b9d9a0fcab7",
+      "output_sha256": "8327cd3b5524ca5c3d8e404cebbda9eb7c8f179e2a73f9fe44f5f3842e62c8e9",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K4ModelCertificates",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.707318917033263,
+      "peak_rss_bytes": 6212583424,
+      "user_seconds": 6.75619,
+      "system_seconds": 3.597587,
+      "source_bytes": 5712,
+      "source_sha256": "2280c81dad924ff6b3bece197d9f585de524841681bde260069cf0c0a5c2ce2e",
+      "log_sha256": "52262caa98b2397239426a751f55f508c53cf984c855bc66b2ec71b672390df6",
+      "output_sha256": "279f2311c21b90f9bdc94c77095007c7261462cb11526ea0676986d5ff85e852",
+      "axioms_seen": [
+        "propext"
+      ]
+    },
+    {
+      "module": "K4FourTransition",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.485123624908738,
+      "peak_rss_bytes": 5910724608,
+      "user_seconds": 3.302989,
+      "system_seconds": 3.779821,
+      "source_bytes": 10218,
+      "source_sha256": "0867ed56d2337ba54ecbe1bf332e35fa7ad58912c15bf4404dbcb2aca075770f",
+      "log_sha256": "18977e4643cd87a66406b0718f7acda5f6992904b0009cefcfc6dd0ebcf6c9d6",
+      "output_sha256": "348aeb75ad2602c3141b662d0012a6dfe9f02b87a07414666f6b66df9a4ac5d6",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K4CoveredTransition",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.541674542007968,
+      "peak_rss_bytes": 5860556800,
+      "user_seconds": 2.5322620000000002,
+      "system_seconds": 3.354922,
+      "source_bytes": 2975,
+      "source_sha256": "89b5df89109f9a60bc3c797950732f504c32a7c9f2780c2f2436a9c876b82805",
+      "log_sha256": "d8e4b5854985e6b9ad6777b009522aa7d0a4dfecbac820a81f1686759a271482",
+      "output_sha256": "3db316c4fffe50f64819d34876a1d6f1806d3d8d62bf502cafbd5adbcffce411",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K4StatementAudit",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.784795874962583,
+      "peak_rss_bytes": 5717868544,
+      "user_seconds": 2.62404,
+      "system_seconds": 4.167894,
+      "source_bytes": 1134,
+      "source_sha256": "ad0f816501e357b142eeea29e81e1c56d5c10070f06303c0c03484ba395ec6eb",
+      "log_sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe",
+      "output_sha256": "02bff8d11565a533d8efc1185598f58dff7a3b6d8cf135125bf3b1b4a97941ff",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K4FourTransitionPublic",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 46.77903704205528,
+      "peak_rss_bytes": 6807339008,
+      "user_seconds": 62.063251,
+      "system_seconds": 4.542266,
+      "source_bytes": 133490,
+      "source_sha256": "eaca20f4d1b8cd5dcfb59019bfb8aa0df8aedeb79d364f443597cc9b32215f7d",
+      "log_sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe",
+      "output_sha256": "fef471236f25dc972b4481471ea7ee2853341181589428ae89e93cf05781bd43",
+      "axioms_seen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

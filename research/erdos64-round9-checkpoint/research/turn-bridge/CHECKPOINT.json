@@ -1,0 +1,133 @@
+{
+  "status": "complete checkpoint; no owned processes running",
+  "finished_at": "2026-12-09T17:41:19.558662+00:00",
+  "objective": "Actual three unordered C12 turns at one cubic vertex imply full ordered C12 two-path coverage throughout a vertex-transitive graph; an actual finite-patch witness is rejected under missing coverage.",
+  "deliverables": {
+    "modular": "TurnVertexBridge.lean",
+    "literal_K4": "RigidK4TurnCertificate.lean",
+    "mathlib_only_generic": "TurnVertexBridgeStandalone.lean",
+    "mathlib_only_full_inline": "TurnVertexBridgeInline.lean",
+    "exact_raw_type_audit": "TurnVertexInterfaceAudit.lean"
+  },
+  "validation": {
+    "strict_warning_as_error": true,
+    "timeout_seconds_per_compile": 600,
+    "all_passed": true,
+    "standard_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "max_compile_seconds": 8.942712625022978,
+    "max_peak_rss_bytes": 6184026112,
+    "source_unchanged_during_compile": true,
+    "modules": [
+      {
+        "module": "TurnVertexBridge",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 7.307412167079747,
+        "peak_rss_bytes": 5877448704,
+        "source_bytes": 6132,
+        "source_sha256": "0d06254ed5c8e80d99920864ee23eb4af1ae8ba79985a6ca54400b071fc76520",
+        "output_sha256": "39ceb29a288e4c2916ee298157564f39db54cfbeee1372760b6e7000c92e320f",
+        "log_sha256": "83b55ada643e62dd0f96a7b3116da6f73930abf9a895b92d6e805131378edca4"
+      },
+      {
+        "module": "RigidK4TurnCertificate",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 7.3848330420441926,
+        "peak_rss_bytes": 5895880704,
+        "source_bytes": 2089,
+        "source_sha256": "3a28a04a12dd0f6822b90452252709d1caf70ebc915d4eba7bae496d68ae1458",
+        "output_sha256": "84c158d020c476b3fefe09b394b7cb06dfaa7e73df1f706957424b92877da83a",
+        "log_sha256": "f56c9ee2a51e6549c27be55617fadc755373ed8bcb1af43f511f9e7bd21063a4"
+      },
+      {
+        "module": "TurnVertexBridgeStandalone",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 8.942712625022978,
+        "peak_rss_bytes": 6158794752,
+        "source_bytes": 8357,
+        "source_sha256": "70192a0884e2552a17459e08758b40ae06e98810c8fa9692efd07a79b846985d",
+        "output_sha256": "90f9bc26f768be36770f7a1f695b6a64c44b51e86dabcff004b98fd41c9c1843",
+        "log_sha256": "83b55ada643e62dd0f96a7b3116da6f73930abf9a895b92d6e805131378edca4"
+      },
+      {
+        "module": "TurnVertexBridgeInline",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 8.429982792004012,
+        "peak_rss_bytes": 6184026112,
+        "source_bytes": 11354,
+        "source_sha256": "64a164ca88d1465360f5e96bcf714b553fb1448f530972eb654b559f48ab1b68",
+        "output_sha256": "684d320efcb24755bc9fbc7ee14bf7d2135d2f886f569c133fced085c6e98f27",
+        "log_sha256": "65d2832473608af365221fbc6b80b36734f3c9c9676d292b6c5982472cdd7730"
+      },
+      {
+        "module": "TurnVertexInterfaceAudit",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 6.994358833995648,
+        "peak_rss_bytes": 5851217920,
+        "source_bytes": 1608,
+        "source_sha256": "4caa46177b34a4f8d34830d8856bc3f94671f96493fdbbbe33f167f9c3553cf2",
+        "output_sha256": "01cd82e04d27b204a559554afc6d93e0aac51b8bc50cff1d0403fd7f5d124aa9",
+        "log_sha256": "90a208434bd03c075b75afd91f5c949941da4cb619a9bea0fcd462db85d6e427"
+      }
+    ]
+  },
+  "math_scope": {
+    "bare_transport": "FullAt plus VT only; cubic and finite not needed for transport itself.",
+    "cubic_bridge": "Three actual cycles certify pq, pr, qr; cubic degree enumerates all neighbors; reversal handles both orders.",
+    "patch_embedding": "Any graph Copy H\u2192G transports actual cycle copies and their three distinct neighbors.",
+    "no_theta_or_girth_assumption": true,
+    "support_membership_caveat": "Merely placing three vertices somewhere on a C12 support does not certify their incident turn without a girth/no-chord argument. Existing R6 align_two_path covers that normalization with hmin; this deliverable uses actual consecutive cycle data.",
+    "concrete_K4": "Fin22 graph, branch0, ports2/4/13; all three cycle injections and adjacency tables proved by kernel decide.",
+    "does_not_prove": "No whole Erd\u0151s64 proof and no exhaustion of theta5-missing patch enumeration.",
+    "same_pair_collision": "No collision theorem instantiated: crowd verified f(v) is an internal vertex106, not branch p, in the old (7,1,4,4,3,7) subdivision. Existing ThetaThreeMatching.mate_involution handles genuine canonical-mate collisions under its hypotheses."
+  },
+  "reuse_attribution": "Janus round6/round8 checked source; normalization and neighbor-enumeration snippets reused verbatim except namespace. Original source hashes in reuse_sources.",
+  "reuse_sources": [
+    {
+      "path": ".oma/erdos64-round6/theta2/ThetaTwoCoverage.lean",
+      "sha256": "7622394f1ff77c9a233c602c1dfe7e52b4b79fdfd034c0cf95adb840b780f9c2"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaTripleMissing.lean",
+      "sha256": "342b9b2d84ad394d944a5e72150cd0efa6d9b3e243517d209de808caefa3bead"
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeMatching.lean",
+      "sha256": "222e07668262fa3687934dfe47161a634dbe404c655d1b565e62ef2a38f06632"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/ThetaPublic.lean",
+      "sha256": "7919f521f03735c718595a4bccbcdc371b258839bd1bdc6cbafb474f2a08cca4"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/ThetaTwoCoverage.lean",
+      "sha256": "97d5627765e75bed43775158eb4d6c05145d0de9c4e1ac9e1d3f6b6fec07b5c1"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnWitnesses.lean",
+      "sha256": "5123c0bf0e396a1bc443395ecabcb0a45b00b586520ee29dd7f9a27ebc8c6fb3"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnNextPatch.lean",
+      "sha256": "36ee94b5ba6eff3afca5b42fac586baa4ed8bd69445a6809aadd6fee8a08a9da"
+    }
+  ],
+  "wiki": {
+    "read_searches": 3,
+    "attempt": "codex-Erdos64.erdos_64-1796836690",
+    "agent": "codex",
+    "model": "unknown",
+    "writes_performed": false,
+    "repair_pairs_for_root": "REPAIR-PAIRS.json"
+  },
+  "remote_mutations": false,
+  "goals_or_leases_created": false
+}

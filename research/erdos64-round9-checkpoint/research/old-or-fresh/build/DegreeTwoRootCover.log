@@ -1,0 +1,2 @@
+'OldOrFresh.DegreeTwoCase.fresh_star_root_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.DegreeTwoCase.close_seed_from_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]

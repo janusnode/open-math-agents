@@ -1,0 +1,3 @@
+'OddContact.actual_contacts_enumerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.actual_contacts_forced_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.unused_neighbor_not_on_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

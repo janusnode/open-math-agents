@@ -1,0 +1,30 @@
+{
+  "source_sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68",
+  "source_bytes": 290196,
+  "source_pr": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+  "author": "Cameron-Lyons",
+  "status": "completed",
+  "started_at": "2026-12-09T17:39:30.275902+00:00",
+  "checker_pid": 73108,
+  "exit_code": 2,
+  "seconds": 0.9498272080672905,
+  "verdict": {
+    "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+    "type": "step",
+    "problem": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2",
+    "errors": [],
+    "target": "OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2.H2",
+    "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+    "needsReduction": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2",
+    "verdict": "fault",
+    "reason": "formal-conjectures checkout is at none, expected 9097e2f90e66d2f6244209cb1c07f7120d17ec53 (run tools/oma.sh setup)",
+    "log": ""
+  },
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_unchanged": true
+}

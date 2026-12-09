@@ -1,0 +1,21 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/NoCopiesClosure.lean:28:32: error(lean.invalidField): Invalid field notation: Type of
+  target
+is not known; cannot resolve field `vertexCount`
+
+Hint: Consider replacing the field projection `.vertexCount` with a call to the function `NextTarget.vertexCount`.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/NoCopiesClosure.lean:28:51: error(lean.invalidField): Invalid field notation: Type of
+  target
+is not known; cannot resolve field `edges`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `NextTarget.edges`
+  • `Walk.edges`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/NoCopiesClosure.lean:39:19: error: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OldOrFresh.no_copy_of_old_and_fresh_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/NoCopiesClosure.lean:53:14: error(lean.unknownIdentifier): Unknown constant `no_copy_of_target_transition`
+'OldOrFresh.no_copies_of_ranked_transitions' depends on axioms: [propext, Quot.sound]

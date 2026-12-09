@@ -1,0 +1,62 @@
+[
+  {
+    "module": "RowData16",
+    "beforeSHA256": "f431e81a520560aad17329dc66c1229ed573e260e6027a50b98466bb91d498b8",
+    "afterSHA256": "e9087fb8ff8ea3425fdf20dc4a13bbb44c4c1b0f9628eb63dfe926de1b153d71",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData17",
+    "beforeSHA256": "c5df36bdf0795a796ffd30feb17a0b9f484bc272c429a0e6221cd88f5b174c91",
+    "afterSHA256": "10bd711e984be66a3d09a3a9d5fb5c57a028594c2bce82e26ec992c2fc550d81",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData18",
+    "beforeSHA256": "a7fcf350999c12a5fd91e99ee7f6c5e2e0cc41b587ccf78b1ca6b14a9054478c",
+    "afterSHA256": "67c48133101f79647d1577898daf4489bda0f46f312b9783b7d98430bd456edb",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData19",
+    "beforeSHA256": "163af0c2b9464c57d70b5ca362d64d53e99c0d39461e25866f56f31c079787ed",
+    "afterSHA256": "69d615e9b8037bf078413acc47e5997c3b38558a1f12b632c1efe16f68a2c82d",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData20",
+    "beforeSHA256": "d446612a88f76b78fe884b637debc95686eca8ad877c7dea1fb6deddd9e9be6c",
+    "afterSHA256": "3485f767537a75ed92947ba56782d7b52104a837273a8c1d2b010c89906b602b",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData21",
+    "beforeSHA256": "c315699e08a2d254a21e585cd186a806d90ec4eb0afe73de2b1d72fe8d5d8df2",
+    "afterSHA256": "2ef4be83413f284782eee6af3f019b4ca592c4508100e25d6fb71774d2dd3625",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData22",
+    "beforeSHA256": "00ee20a4fdf668e79455ac98973a797f066b82754df48c4e13dd561713d78f08",
+    "afterSHA256": "b2eeeddea3312f0873bbc7cb7263474657099c7d4cbe2d90a8c953c898d429c5",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData23",
+    "beforeSHA256": "d6af8223c75f9561c5c01b5ecbd0141dbe53e90285ab8f6411011511a528366a",
+    "afterSHA256": "10141491e7d4875c278b084fa1282e3b3318104e634947b2554a3986bee05ad9",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData24",
+    "beforeSHA256": "2441f7f44b23d92e9de787ccb8f98b30d8abc397d771d72e835b71e13610c866",
+    "afterSHA256": "d5a0d83381a6e67fdfbb0a002c7d2e44d4c2a121361e47e4543b45e691d381f1",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  },
+  {
+    "module": "RowData25",
+    "beforeSHA256": "00e28badf89e7f0aa08a787f72bc3bd54e6f5e533f1de99e8a4ede2b769fe3b0",
+    "afterSHA256": "c11c1bdabc61889f40c58c17508a91510b0351107f49ddd978e7ffe5af013f27",
+    "change": "split finite list membership before checking positive shared-label equalities; statement unchanged"
+  }
+]

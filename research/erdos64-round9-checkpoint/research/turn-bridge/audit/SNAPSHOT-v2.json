@@ -1,0 +1,47 @@
+[
+  {
+    "path": "scout.py",
+    "bytes": 8567,
+    "sha256": "f98fa77ed07954a094458830f47f5bc5c0a5a52195ab8f062e62b0aff8822154"
+  },
+  {
+    "path": "incidence_scout.py",
+    "bytes": 5949,
+    "sha256": "e8e17858d72f27ad6593fecc3508c906c5e1026377e19ac304d0235cbd105423"
+  },
+  {
+    "path": "stage1.json",
+    "bytes": 55013,
+    "sha256": "2366231f46f53d795a41a3fb7dc49d9bedaaaf25f1487a571284b9403f8a58bf"
+  },
+  {
+    "path": "stage2-1-2.json",
+    "bytes": 16765,
+    "sha256": "1815a970959e51aee5b4374cbe6d49571e883c2a160692564755c109e8e240fb"
+  },
+  {
+    "path": "stage2-1-4.json",
+    "bytes": 16213,
+    "sha256": "b385ab2ed8c96c09300c516c78a7b10ff9b73b0e6f512710676321d139ecb570"
+  },
+  {
+    "path": "stage2-3-2.json",
+    "bytes": 20128,
+    "sha256": "79c767847f1caf7492c98a924b20469aa115562c77f865e4ee98b5da446c20c8"
+  },
+  {
+    "path": "incidence-step1.json",
+    "bytes": 835046,
+    "sha256": "850c23fe5df27815bd9bab97ea84a4c54e47092180bce51f4e425e35a99f5459"
+  },
+  {
+    "path": "incidence-step2.json",
+    "bytes": 715270,
+    "sha256": "76e4d680b448c6c9e066f4fb926620212d5588d5cc03982ee9c32458bcf9cd03"
+  },
+  {
+    "path": "ThetaFiveMissingMatching.lean",
+    "bytes": 3812,
+    "sha256": "f5ccd1e1094c7c26ce9a4e16a42f3a59c88e84b4699e067a1c968bbd4330f067"
+  }
+]

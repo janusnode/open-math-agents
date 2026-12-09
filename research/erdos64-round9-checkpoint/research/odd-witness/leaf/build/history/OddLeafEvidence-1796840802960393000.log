@@ -1,0 +1,18 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddLeafEvidence.lean:9:65: error(lean.invalidField): Invalid field notation: Type of
+  c
+is not known; cannot resolve field `toFinset`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Cycle.toFinset`
+  • `List.toFinset`
+  • `Multiset.toFinset`
+  • `Option.toFinset`
+  • `Part.toFinset`
+  • `Set.toFinset`
+  • `Sym2.toFinset`
+  • `Set.Finite.toFinset`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddLeafEvidence.lean:21:8: error: declaration uses `sorry`
+'OddContact.knownCodeSupport_of_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.leafEvidence_of_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.next_of_leafEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.false_of_leafEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

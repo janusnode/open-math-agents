@@ -1,0 +1,73 @@
+{
+  "status": "First block frozen; three strict checked modules; four-leaf scout explicitly untrusted",
+  "frozen_at_utc": "2026-12-09T17:42:06.373494+00:00",
+  "external_credit": {
+    "author": "Cameron-Lyons",
+    "pr": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+    "source_sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68"
+  },
+  "standard_axioms_only": true,
+  "files": [
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/ThetaThreeCore.lean",
+      "bytes": 19130,
+      "sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.olean",
+      "bytes": 1232848,
+      "sha256": "b9bbec4e43e895cf4b535cc3def342464546f1b9c76043142909845083702ec8"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.log",
+      "bytes": 201,
+      "sha256": "5b3ce701f0f9c6e9cdf6365b65a8b00080c9f0d9dfac537e01ff91939eca7578"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.receipt.json",
+      "bytes": 479,
+      "sha256": "eea0c33e3002acfdfec52688d0ecbd1285e05331c3563722cdeb313345dacda2"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/FirstLastModel.lean",
+      "bytes": 58645,
+      "sha256": "8cc1bbe36e1e6bc6124bc784c6be284a270624290caf154e0aaa80a2c7b6b433"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.olean",
+      "bytes": 6707760,
+      "sha256": "e4f2a2af249780d663ad2463559f3031abd468f0cab5ff685dccb89b349166e8"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.log",
+      "bytes": 100,
+      "sha256": "0d7d901b582a18e4a25166b08e8a8d749c9fbb97a84a21eed46f9323f642837e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.receipt.json",
+      "bytes": 480,
+      "sha256": "b1dfc297b8debdc0915d5912b7a765855c62c62f5ced3b12ccf1c475d76620a3"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/SaturatedK4Extension.lean",
+      "bytes": 7858,
+      "sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.olean",
+      "bytes": 577328,
+      "sha256": "fa8d919359e1400ab6fbf5d9eeda05face4a83d101b6905f6794bf3ffa16a48f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.log",
+      "bytes": 293,
+      "sha256": "155ff5f3f83206c2806333726276c506666665f49e87b518753a96d0a87e155e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.receipt.json",
+      "bytes": 484,
+      "sha256": "e89826a43965a5751d584af582e8c86bd17c1625773255676a26dbb6f452707f"
+    }
+  ],
+  "new_files_may_import_but_not_modify_these_sources": true
+}

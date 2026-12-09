@@ -1,0 +1,13 @@
+{
+  "module": "K4StatementAudit",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.784795874962583,
+  "peak_rss_bytes": 5717868544,
+  "user_seconds": 2.62404,
+  "system_seconds": 4.167894,
+  "source_bytes": 1134,
+  "source_sha256": "ad0f816501e357b142eeea29e81e1c56d5c10070f06303c0c03484ba395ec6eb",
+  "log_sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe",
+  "output_sha256": "02bff8d11565a533d8efc1185598f58dff7a3b6d8cf135125bf3b1b4a97941ff"
+}

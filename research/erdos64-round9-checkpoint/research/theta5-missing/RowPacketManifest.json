@@ -1,0 +1,771 @@
+{
+  "status": "untrusted-until-native-checkEnumeration",
+  "targetsSHA256": "a85099d20d93db7d61b4def0e21aa4334211ff8a74956517328c1652be1997cb",
+  "packets": [
+    {
+      "file": "row-packets/stage2-1-2-star-none-port-9.json",
+      "sha256": "94eafcb6ed3ea9a909a71f75a73b0ba539cee879f72aa648d7b01f8a50325179",
+      "case": "stage2-1-2",
+      "sourceTarget": 0,
+      "star": null,
+      "port": 9,
+      "leafCount": 12,
+      "tokenKinds": {
+        "N": 3,
+        "C": 9
+      },
+      "nextTargets": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "file": "row-packets/stage2-1-2-star-none-port-14.json",
+      "sha256": "d1fc3635de674a0ccc75139aa1036d2e9fe687da307ce1c285a5e362d49934a4",
+      "case": "stage2-1-2",
+      "sourceTarget": 0,
+      "star": null,
+      "port": 14,
+      "leafCount": 6,
+      "tokenKinds": {
+        "C": 5,
+        "N": 1
+      },
+      "nextTargets": [
+        6
+      ]
+    },
+    {
+      "file": "row-packets/stage2-1-4-star-none-port-9.json",
+      "sha256": "fced156541113369091edf186582f2118c28d5b39f7bcb7aa911c41dd93e6218",
+      "case": "stage2-1-4",
+      "sourceTarget": 1,
+      "star": null,
+      "port": 9,
+      "leafCount": 4,
+      "tokenKinds": {
+        "N": 3,
+        "C": 1
+      },
+      "nextTargets": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "file": "row-packets/stage2-1-4-star-none-port-16.json",
+      "sha256": "63bfb287fdff70502a9df744a0f57eb61d060f63db01d7081be88bfbb2b7ac45",
+      "case": "stage2-1-4",
+      "sourceTarget": 1,
+      "star": null,
+      "port": 16,
+      "leafCount": 3,
+      "tokenKinds": {
+        "C": 2,
+        "N": 1
+      },
+      "nextTargets": [
+        10
+      ]
+    },
+    {
+      "file": "row-packets/stage2-3-2-star-none-port-9.json",
+      "sha256": "c3b9ce27c43dd87037ebf76667486c71348151bc3300f4f60dfb744f3e693541",
+      "case": "stage2-3-2",
+      "sourceTarget": 2,
+      "star": null,
+      "port": 9,
+      "leafCount": 4,
+      "tokenKinds": {
+        "N": 3,
+        "C": 1
+      },
+      "nextTargets": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "file": "row-packets/stage2-3-2-star-none-port-14.json",
+      "sha256": "c1b85e4c93f46e8029f5879ddc36b7b2b98ad8608265d195ab3940e1739c2415",
+      "case": "stage2-3-2",
+      "sourceTarget": 2,
+      "star": null,
+      "port": 14,
+      "leafCount": 3,
+      "tokenKinds": {
+        "N": 2,
+        "C": 1
+      },
+      "nextTargets": [
+        14,
+        15
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-0-star-none-port-17.json",
+      "sha256": "4ad7332bd987cb577cfbd0519e695bbfbe401eeec46e4d867fb83981e47247d0",
+      "case": "incidence1-0",
+      "sourceTarget": 3,
+      "star": null,
+      "port": 17,
+      "leafCount": 5,
+      "tokenKinds": {
+        "C": 4,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-0-star-none-port-25.json",
+      "sha256": "c768c750f2f62e35d08ac4099735691167d526873f9a8398eaa10cf08c9c7945",
+      "case": "incidence1-0",
+      "sourceTarget": 3,
+      "star": null,
+      "port": 25,
+      "leafCount": 11,
+      "tokenKinds": {
+        "C": 7,
+        "D": 3,
+        "N": 1
+      },
+      "nextTargets": [
+        16
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-1-star-none-port-17.json",
+      "sha256": "b40fb1cbe3f9c496a3dce682c48d5195ac09401dcf80a2f7d7dea5d119e7d4f2",
+      "case": "incidence1-1",
+      "sourceTarget": 4,
+      "star": null,
+      "port": 17,
+      "leafCount": 5,
+      "tokenKinds": {
+        "C": 4,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-1-star-none-port-25.json",
+      "sha256": "ce6ef00732cfe0997570209f92252a7d374e226887a009f05602a860a814a299",
+      "case": "incidence1-1",
+      "sourceTarget": 4,
+      "star": null,
+      "port": 25,
+      "leafCount": 14,
+      "tokenKinds": {
+        "C": 12,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-2-star-none-port-17.json",
+      "sha256": "32814ebe6bac74d828ccc62e2c64d25d9045f8e139301bf03472c2a006ef6a30",
+      "case": "incidence1-2",
+      "sourceTarget": 5,
+      "star": null,
+      "port": 17,
+      "leafCount": 9,
+      "tokenKinds": {
+        "C": 7,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-2-star-none-port-25.json",
+      "sha256": "abc1c025f39888263c1c9069bb89703b8a636b336bfe7cd0e774d208e8b7d3b7",
+      "case": "incidence1-2",
+      "sourceTarget": 5,
+      "star": null,
+      "port": 25,
+      "leafCount": 30,
+      "tokenKinds": {
+        "C": 23,
+        "D": 7
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-3-star-none-port-17.json",
+      "sha256": "2869c81d8f9357ac88de2cfe43e4c201bd2be6f1106314d531e7807d07cfe66f",
+      "case": "incidence1-3",
+      "sourceTarget": 6,
+      "star": null,
+      "port": 17,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 3,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-3-star-none-port-25.json",
+      "sha256": "ab247ce557bd319bb5426dfd9d9a25a6677db031c33c51fbcd93b91a020e9475",
+      "case": "incidence1-3",
+      "sourceTarget": 6,
+      "star": null,
+      "port": 25,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 5,
+        "D": 1,
+        "N": 1
+      },
+      "nextTargets": [
+        17
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-4-star-none-port-17.json",
+      "sha256": "bf3f5f7d479cab22d2b756453f0d10fcb1a33f806a95de1cc4f16d299c2dd133",
+      "case": "incidence1-4",
+      "sourceTarget": 7,
+      "star": null,
+      "port": 17,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 4
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-4-star-none-port-23.json",
+      "sha256": "37ad5a9da1dd64e17e9142511e3be5a845b21451eea3a5abd739d25244b94d66",
+      "case": "incidence1-4",
+      "sourceTarget": 7,
+      "star": null,
+      "port": 23,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 6,
+        "N": 1
+      },
+      "nextTargets": [
+        18
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-5-star-none-port-17.json",
+      "sha256": "2c9006e554dbd146c86a5b3c38d89e2a4948e34b73efe2ba5da8a44cf9c4ae4a",
+      "case": "incidence1-5",
+      "sourceTarget": 8,
+      "star": null,
+      "port": 17,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 6,
+        "D": 1,
+        "N": 1
+      },
+      "nextTargets": [
+        26
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-5-star-none-port-23.json",
+      "sha256": "7dac8c121d437ce05ebaf9bbef5dd0e808e566ceec088f3063d56372b1be3ceb",
+      "case": "incidence1-5",
+      "sourceTarget": 8,
+      "star": null,
+      "port": 23,
+      "leafCount": 11,
+      "tokenKinds": {
+        "C": 9,
+        "D": 1,
+        "N": 1
+      },
+      "nextTargets": [
+        26
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-6-star-none-port-17.json",
+      "sha256": "285d7a76fe8635cf5ab93279837d08fa9945b5a2da7d0ace6e5a3bbb5fece6c9",
+      "case": "incidence1-6",
+      "sourceTarget": 9,
+      "star": null,
+      "port": 17,
+      "leafCount": 9,
+      "tokenKinds": {
+        "C": 7,
+        "D": 1,
+        "N": 1
+      },
+      "nextTargets": [
+        19
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-6-star-none-port-23.json",
+      "sha256": "36accf09606a5915c7afa647eed00ee62b26e11ba38ec4f2543e490de043250b",
+      "case": "incidence1-6",
+      "sourceTarget": 9,
+      "star": null,
+      "port": 23,
+      "leafCount": 19,
+      "tokenKinds": {
+        "C": 19
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-7-star-30-port-0.json",
+      "sha256": "b4b45aaac21ad9dde66e1a57770b683d38f9c2a6f910f7528a3f80bc9ada9676",
+      "case": "incidence1-7",
+      "sourceTarget": 10,
+      "star": 30,
+      "port": 0,
+      "leafCount": 9,
+      "tokenKinds": {
+        "D": 3,
+        "N": 2,
+        "C": 4
+      },
+      "nextTargets": [
+        20,
+        28
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-7-star-30-port-30.json",
+      "sha256": "2fe17ec8d2c23ba01a4044fe066da6b08c662bee198ee6b34fb12c66abc5afbb",
+      "case": "incidence1-7",
+      "sourceTarget": 10,
+      "star": 30,
+      "port": 30,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 7,
+        "N": 1
+      },
+      "nextTargets": [
+        21
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-8-star-none-port-17.json",
+      "sha256": "ccf02f5e368323d0bb1ddc8b4fc2a009cdfcf242023f489c7802c85b2d28acdd",
+      "case": "incidence1-8",
+      "sourceTarget": 11,
+      "star": null,
+      "port": 17,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 3,
+        "N": 1
+      },
+      "nextTargets": [
+        22
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-8-star-none-port-23.json",
+      "sha256": "36adedc013dab34f8c099f46edd891b3b1bf6c213fbab49c9222087f7d4395b6",
+      "case": "incidence1-8",
+      "sourceTarget": 11,
+      "star": null,
+      "port": 23,
+      "leafCount": 9,
+      "tokenKinds": {
+        "C": 7,
+        "D": 1,
+        "N": 1
+      },
+      "nextTargets": [
+        23
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-9-star-none-port-17.json",
+      "sha256": "001304f74701449542300dc7ccb800c6eb729cbd70d13623ff522aa104a89eeb",
+      "case": "incidence1-9",
+      "sourceTarget": 12,
+      "star": null,
+      "port": 17,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 4
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-9-star-none-port-23.json",
+      "sha256": "0410f386793523cec489d88933c78b337e0fc49b6111d49bdd0e5d2a6ee64c09",
+      "case": "incidence1-9",
+      "sourceTarget": 12,
+      "star": null,
+      "port": 23,
+      "leafCount": 6,
+      "tokenKinds": {
+        "C": 6
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-10-star-none-port-17.json",
+      "sha256": "a055d36874f3a666048c9912360337264e142b66ee4c11b7ede31aadd2740009",
+      "case": "incidence1-10",
+      "sourceTarget": 13,
+      "star": null,
+      "port": 17,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 7
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-10-star-none-port-23.json",
+      "sha256": "924967450b8f30fd04da8ccfa6b25627918c5f647283aced837d8fe303981ef2",
+      "case": "incidence1-10",
+      "sourceTarget": 13,
+      "star": null,
+      "port": 23,
+      "leafCount": 18,
+      "tokenKinds": {
+        "C": 17,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-11-star-none-port-17.json",
+      "sha256": "e98a53a7e157d04db154f63fc714f95d42241b2479115ab4af5fe4d8ef11a456",
+      "case": "incidence1-11",
+      "sourceTarget": 14,
+      "star": null,
+      "port": 17,
+      "leafCount": 3,
+      "tokenKinds": {
+        "C": 3
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence1-11-star-none-port-23.json",
+      "sha256": "e935bb8d40d86f7190787e17ba5bb8fff8e3c6609e914c362a73c5294bda5eee",
+      "case": "incidence1-11",
+      "sourceTarget": 14,
+      "star": null,
+      "port": 23,
+      "leafCount": 5,
+      "tokenKinds": {
+        "C": 4,
+        "N": 1
+      },
+      "nextTargets": [
+        24
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-12-star-none-port-17.json",
+      "sha256": "50891b4586e38a5753e166cda5f9698c68c9533407dd96bd562ebe71254ab715",
+      "case": "incidence1-12",
+      "sourceTarget": 15,
+      "star": null,
+      "port": 17,
+      "leafCount": 4,
+      "tokenKinds": {
+        "N": 1,
+        "C": 3
+      },
+      "nextTargets": [
+        25
+      ]
+    },
+    {
+      "file": "row-packets/incidence1-12-star-none-port-23.json",
+      "sha256": "6beaedaf780e1fb27e0c0854fc7d8c46287c4f250979216d0013b416b61fdb1c",
+      "case": "incidence1-12",
+      "sourceTarget": 15,
+      "star": null,
+      "port": 23,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 8
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-0-star-none-port-7.json",
+      "sha256": "a9c92f8de0edd760d7ceee89b5c15d8d3c47dd3912b8563b97a49819a031f963",
+      "case": "incidence2-0",
+      "sourceTarget": 16,
+      "star": null,
+      "port": 7,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 7
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-0-star-none-port-31.json",
+      "sha256": "0445e48ea56b7147876c3066b4d005f3ed9bda006d97f69ad68aad5560e4cd2d",
+      "case": "incidence2-0",
+      "sourceTarget": 16,
+      "star": null,
+      "port": 31,
+      "leafCount": 15,
+      "tokenKinds": {
+        "C": 13,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-1-star-none-port-16.json",
+      "sha256": "502269cfdd221e2792450f2c98b2820623bc72cce55700c4f00755f5e8b21235",
+      "case": "incidence2-1",
+      "sourceTarget": 17,
+      "star": null,
+      "port": 16,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 4
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-1-star-none-port-26.json",
+      "sha256": "e9c67644596d3720e78ac6fddd697e3f1e0adfa1eb6efcbee68422bc0b92a90c",
+      "case": "incidence2-1",
+      "sourceTarget": 17,
+      "star": null,
+      "port": 26,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 8
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-2-star-none-port-7.json",
+      "sha256": "d811e1273963fff4cb06e5b7fc55435ca66ac1ef190029d20639450e58597052",
+      "case": "incidence2-2",
+      "sourceTarget": 18,
+      "star": null,
+      "port": 7,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 7,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-2-star-none-port-29.json",
+      "sha256": "635749725fe7875bac73e9f4d8418e2b5eeca9939f7ff9a2443cc13c92150d7e",
+      "case": "incidence2-2",
+      "sourceTarget": 18,
+      "star": null,
+      "port": 29,
+      "leafCount": 22,
+      "tokenKinds": {
+        "C": 20,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-3-star-none-port-7.json",
+      "sha256": "a5c460204884fcceb5817fd7cbf3bf920be715fcefd53a82b9e635e19268dc0a",
+      "case": "incidence2-3",
+      "sourceTarget": 19,
+      "star": null,
+      "port": 7,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 5,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-3-star-none-port-31.json",
+      "sha256": "e40160fdef6d4bc921c48f2f16285fdf13c2cb10b1b936a441aa1259cbc39933",
+      "case": "incidence2-3",
+      "sourceTarget": 19,
+      "star": null,
+      "port": 31,
+      "leafCount": 14,
+      "tokenKinds": {
+        "C": 12,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-4-star-none-port-6.json",
+      "sha256": "1c9382e6480f7e9a93877da46377ea490aee1473b040973f1c38bc1b28fbee77",
+      "case": "incidence2-4",
+      "sourceTarget": 20,
+      "star": null,
+      "port": 6,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 5,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-4-star-none-port-35.json",
+      "sha256": "c520a2ed40c71b7ec3f326e88485887473f5ecb47010c5c7f28a92b7bbdb02eb",
+      "case": "incidence2-4",
+      "sourceTarget": 20,
+      "star": null,
+      "port": 35,
+      "leafCount": 14,
+      "tokenKinds": {
+        "C": 12,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-5-star-none-port-0.json",
+      "sha256": "64017203abb33ff6510e58029dad9d564c369bde16197729e9ffedc34911d5f7",
+      "case": "incidence2-5",
+      "sourceTarget": 21,
+      "star": null,
+      "port": 0,
+      "leafCount": 12,
+      "tokenKinds": {
+        "D": 6,
+        "C": 6
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-5-star-none-port-30.json",
+      "sha256": "d869325d427db241fa30cfaf40968fa8d14d58fc5ab7b6eec78f7f0f6e0bda1d",
+      "case": "incidence2-5",
+      "sourceTarget": 21,
+      "star": null,
+      "port": 30,
+      "leafCount": 13,
+      "tokenKinds": {
+        "C": 12,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-6-star-none-port-7.json",
+      "sha256": "540b3119714f0278cb40018c0c793b23c362437a1f6bf7f09c11897620e422f0",
+      "case": "incidence2-6",
+      "sourceTarget": 22,
+      "star": null,
+      "port": 7,
+      "leafCount": 5,
+      "tokenKinds": {
+        "C": 5
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-6-star-none-port-29.json",
+      "sha256": "771f6d2073823da7303541c28e721382e793218fd2a9038f85d826e7b1e34115",
+      "case": "incidence2-6",
+      "sourceTarget": 22,
+      "star": null,
+      "port": 29,
+      "leafCount": 11,
+      "tokenKinds": {
+        "C": 10,
+        "D": 1
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-7-star-none-port-7.json",
+      "sha256": "d502610dc0f6a385719186d6714a33ccf679107c13ee2ff5f14dfe86622dfd83",
+      "case": "incidence2-7",
+      "sourceTarget": 23,
+      "star": null,
+      "port": 7,
+      "leafCount": 7,
+      "tokenKinds": {
+        "C": 7
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-7-star-none-port-29.json",
+      "sha256": "e822ceab272a26932493666faea372219ef3417b5617eabe8cb448c66c2feb12",
+      "case": "incidence2-7",
+      "sourceTarget": 23,
+      "star": null,
+      "port": 29,
+      "leafCount": 15,
+      "tokenKinds": {
+        "C": 13,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-8-star-none-port-16.json",
+      "sha256": "34f9317fa5ac33cc7280c334fbc2a4f18d8acefbb3c669afd6b9f6a37f6d5ac3",
+      "case": "incidence2-8",
+      "sourceTarget": 24,
+      "star": null,
+      "port": 16,
+      "leafCount": 4,
+      "tokenKinds": {
+        "C": 4
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-8-star-none-port-24.json",
+      "sha256": "e403f8d57450810c52e51a43f1ddabf5c39e57d19b8d12e20690b866e34d58f3",
+      "case": "incidence2-8",
+      "sourceTarget": 24,
+      "star": null,
+      "port": 24,
+      "leafCount": 8,
+      "tokenKinds": {
+        "C": 8
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-9-star-none-port-16.json",
+      "sha256": "6a295e1fee65920cafb240cb171df7380fdd1a5cf2576339f209d42e282e3e74",
+      "case": "incidence2-9",
+      "sourceTarget": 25,
+      "star": null,
+      "port": 16,
+      "leafCount": 5,
+      "tokenKinds": {
+        "C": 3,
+        "D": 2
+      },
+      "nextTargets": []
+    },
+    {
+      "file": "row-packets/incidence2-9-star-none-port-24.json",
+      "sha256": "41d039acc2f9eaa00149f1592b4b12ab0625cd5bc2ef424d1dc233493e1d0b80",
+      "case": "incidence2-9",
+      "sourceTarget": 25,
+      "star": null,
+      "port": 24,
+      "leafCount": 10,
+      "tokenKinds": {
+        "C": 8,
+        "D": 2
+      },
+      "nextTargets": []
+    }
+  ]
+}

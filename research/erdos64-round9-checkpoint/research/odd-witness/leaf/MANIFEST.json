@@ -1,0 +1,197 @@
+[
+  {
+    "path": "CHECKPOINT.json",
+    "bytes": 6322,
+    "sha256": "48b453a8e71e5285ebfe43f63026ada39fd672ac96c85f21d251b2eada8d7448"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 2653,
+    "sha256": "22c32bc9e5e47d6d27e81b542974e5884598a8d9d5abcd45f80d02e5731ff50f"
+  },
+  {
+    "path": "INLINE-MANIFEST.json",
+    "bytes": 857,
+    "sha256": "a2fe210e0c9ac398e137778b5e21b0fc90fc7d079af6005d4fc265f578458112"
+  },
+  {
+    "path": "OddBasicWitnessParser.lean",
+    "bytes": 4735,
+    "sha256": "5788ee83621a27bb0421302c1d09b67b0113aa02117f947d26ce0f144ad1f961"
+  },
+  {
+    "path": "OddFoldChecker.lean",
+    "bytes": 6244,
+    "sha256": "f5b92c868cd07c4f5123f3ef6b4998dfd8347e10da91537726215f2635f3dd03"
+  },
+  {
+    "path": "OddLeafEvidence.lean",
+    "bytes": 4939,
+    "sha256": "cbddcf9b6093442bd6e4cbbb265e583c56ec5bc60eef5817e191bad98b2d8578"
+  },
+  {
+    "path": "OddLeafInterfaceAudit.lean",
+    "bytes": 2014,
+    "sha256": "d42608ba558f82cc3aa7274bbb4f4f4e4155c5d812d4cb15f24ee08ecf776d3c"
+  },
+  {
+    "path": "OddLeafPortInline.lean",
+    "bytes": 19010,
+    "sha256": "3db335eff11487a3f2980633ccd0ffaa0b8a9bedece3dbedb7e8bf936caf98b2"
+  },
+  {
+    "path": "OddNextParser.lean",
+    "bytes": 2933,
+    "sha256": "20945c38a3683dd10c78f4b2bc7d4da81fb5a53172df7839e21a794b73539e82"
+  },
+  {
+    "path": "REPAIR-PAIRS.json",
+    "bytes": 774,
+    "sha256": "e3a296663af9137110618efe3a61fcd279b89a1f3bdc0328980166b2d0490301"
+  },
+  {
+    "path": "build/OddBasicWitnessParser.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/OddBasicWitnessParser.olean",
+    "bytes": 489400,
+    "sha256": "145e3738696021b277f25fa73daccf95471b9f596c44a8662c8a81863a27be5e"
+  },
+  {
+    "path": "build/OddBasicWitnessParser.pid",
+    "bytes": 6,
+    "sha256": "69fbbf90b90417e484fc68c0a0c0c6c6d59520ba0f5bef0328cff7775bc912cd"
+  },
+  {
+    "path": "build/OddBasicWitnessParser.receipt.json",
+    "bytes": 2501,
+    "sha256": "f4c54002cb3933f85e215e4def291d62090d00cfe4a7032e598667c43e9bc9ba"
+  },
+  {
+    "path": "build/OddFoldChecker.log",
+    "bytes": 280,
+    "sha256": "fc0f6688791cac0587a9106ae69b29ce8a02f042817f1aec7ff1e69529b94776"
+  },
+  {
+    "path": "build/OddFoldChecker.olean",
+    "bytes": 404304,
+    "sha256": "2f719222bdb2b49c679a5cabda4c9586df3b4540338aab5a758d0c32dba20227"
+  },
+  {
+    "path": "build/OddFoldChecker.pid",
+    "bytes": 6,
+    "sha256": "4637bd1fa852f28ac71b02ac9def78a01bd9a1a5b935749227c843a9d5b0117d"
+  },
+  {
+    "path": "build/OddFoldChecker.receipt.json",
+    "bytes": 2494,
+    "sha256": "bfc9af64f72ecb1ef79d2f33994491ca7572fa4d1f7ad0720647d8c4ecd75b9b"
+  },
+  {
+    "path": "build/OddLeafEvidence.log",
+    "bytes": 383,
+    "sha256": "a8b93a63bebf817034eeba9040441781ce8d15f7d454fd9dad497b6d27139231"
+  },
+  {
+    "path": "build/OddLeafEvidence.olean",
+    "bytes": 153832,
+    "sha256": "03d345f3c4ca65aaa8d6a2d1e88aeb54c320bedb9a68680b90e3760cf08e6baa"
+  },
+  {
+    "path": "build/OddLeafEvidence.pid",
+    "bytes": 6,
+    "sha256": "3e4ba4a25b108261b508e33eaeac384409c5a4a5eac39241463834a9759b0cd0"
+  },
+  {
+    "path": "build/OddLeafEvidence.receipt.json",
+    "bytes": 2495,
+    "sha256": "5a6ec6494cf3809240173a8ac712d9ebddb0c90c11a716655e2b21c85658bc39"
+  },
+  {
+    "path": "build/OddLeafInterfaceAudit.log",
+    "bytes": 614,
+    "sha256": "eed1b1311f3c447464fc08f2fc0930efb311c91cd5c9fd865098031ecfa661de"
+  },
+  {
+    "path": "build/OddLeafInterfaceAudit.olean",
+    "bytes": 47728,
+    "sha256": "777a47ed7c70bea7ca1160c4c3cf0603f9bfbab6184ca30bcb21a3190066148e"
+  },
+  {
+    "path": "build/OddLeafInterfaceAudit.pid",
+    "bytes": 6,
+    "sha256": "4ed2cb66a4fbd6bb99a9939b4404ce11c98f5712a1331f2faaddd58fc26b0c61"
+  },
+  {
+    "path": "build/OddLeafInterfaceAudit.receipt.json",
+    "bytes": 2501,
+    "sha256": "48fe425ee1d2a7eccdc71222f870c635992a77b70624ce1052d283562867ce30"
+  },
+  {
+    "path": "build/OddLeafPortInline.log",
+    "bytes": 663,
+    "sha256": "7428534edb7f1a27a7b0c7d3a1604e88299e25045f632f3dabc9c72f0fa5b986"
+  },
+  {
+    "path": "build/OddLeafPortInline.olean",
+    "bytes": 1136352,
+    "sha256": "ea534077d430781b0f7db2869da79451abb6a8587f9bd7d326c783c0f24f0eda"
+  },
+  {
+    "path": "build/OddLeafPortInline.pid",
+    "bytes": 6,
+    "sha256": "0242acfcbbf75a2b3eea94d1116b52e6ef5ddab4096b06e8e700f99b18f1ba9e"
+  },
+  {
+    "path": "build/OddLeafPortInline.receipt.json",
+    "bytes": 2498,
+    "sha256": "ec92cf98b6808cd04d9aad73b97a4b8bb3c164a9cb80d74702a4fdd9bf322b36"
+  },
+  {
+    "path": "build/OddNextParser.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/OddNextParser.olean",
+    "bytes": 219880,
+    "sha256": "299b4e89297217cfb79fb903123b1aa092c751ae21ed5be35204e44e0ec85aca"
+  },
+  {
+    "path": "build/OddNextParser.pid",
+    "bytes": 6,
+    "sha256": "5d2074a67ce852c7aab4cdedec71acc8573436eaec15b23691f43c43aaec36c4"
+  },
+  {
+    "path": "build/OddNextParser.receipt.json",
+    "bytes": 2494,
+    "sha256": "40f9e67e7650ee7266a1a3e6d3291d009fae04da4e0d37ac4c6ed67d7e44a2db"
+  },
+  {
+    "path": "build/history/OddFoldChecker-1796840855863667000.log",
+    "bytes": 1196,
+    "sha256": "45b7bef63f66bec4ae649bb1abc2d340e6d57af9412d5c6cb039288c81a14cdb"
+  },
+  {
+    "path": "build/history/OddFoldChecker-1796840855863667000.receipt.json",
+    "bytes": 2432,
+    "sha256": "631ed7a742f1710562a1a19fa66ab5129f6a9516b600569d7860d8788a0b4051"
+  },
+  {
+    "path": "build/history/OddLeafEvidence-1796840802960393000.log",
+    "bytes": 1097,
+    "sha256": "85162758c25783b11bd3773c831e99e2eb3f3474bfbdf296069ac15d443b056a"
+  },
+  {
+    "path": "build/history/OddLeafEvidence-1796840802960393000.receipt.json",
+    "bytes": 2433,
+    "sha256": "c0c12cf1cd478f0e3966ddc4e91ba41da9aadac3e657225cb5f11b2b0d2d3b1b"
+  },
+  {
+    "path": "compile.py",
+    "bytes": 2700,
+    "sha256": "9f07c5cd39eee8353c152d612e5554a51db7b159106b5d5c048aec2d1a0b717c"
+  }
+]

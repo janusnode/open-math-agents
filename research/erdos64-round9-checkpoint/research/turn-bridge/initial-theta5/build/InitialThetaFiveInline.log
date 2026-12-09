@@ -1,0 +1,91 @@
+'R9InitialSeedCertificate.ThetaFiveMissingMatching.hasMate_of_theta_five_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissingMatching.canonical_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissingMatching.hasMate_of_forbidden_theta_five_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.ranges_comp_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.SupportFamily.map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.SupportFamily.everywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.SupportFamily.exists_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.SupportFamily.patch_forces_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.familyOfTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.DistinctSupportIncidence.triple_everywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.select_oriented_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.three_prefix_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.initial_three_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.overlap_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.overlap_A_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.overlap_B_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.copyOfNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw0.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw1.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw2.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw3.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw4.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.ThetaFiveMissing.InitialPatches.Raw5.canonical_copy_in_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.readCode_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.copyOfCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.copyPrefix12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.copyPrefix14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.copyPrefix32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.initial_three_seed_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.raw_initial_three_seed_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R9InitialSeedCertificate.InitialThetaFiveGeometry.forbidden_initial_three_seed_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

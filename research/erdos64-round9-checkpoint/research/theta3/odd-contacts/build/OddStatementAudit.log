@@ -1,0 +1,3 @@
+'OddContact.actual_contacts_phase_degree_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.actual_contacts_forced_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.patternMatePhase_required' depends on axioms: [propext, Classical.choice, Quot.sound]

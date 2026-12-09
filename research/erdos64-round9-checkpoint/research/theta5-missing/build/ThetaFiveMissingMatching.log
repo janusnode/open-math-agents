@@ -1,0 +1,5 @@
+'ThetaFiveMissingMatching.hasMate_of_theta_five_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissingMatching.canonical_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissingMatching.hasMate_of_forbidden_theta_five_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

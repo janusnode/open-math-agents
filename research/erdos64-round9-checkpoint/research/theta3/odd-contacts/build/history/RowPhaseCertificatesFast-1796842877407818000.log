@@ -1,0 +1,8 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/RowPhaseCertificatesFast.lean:980:21: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/RowPhaseCertificatesFast.lean:980:54: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OddContact.RowPhaseCertificatesFast.R_incidence2_9.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.RowPhaseCertificatesFast.R_stage2_1_2.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

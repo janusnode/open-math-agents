@@ -1,0 +1,8 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean:100:6: error: Type mismatch: After simplification, term
+  hmateA
+ has type
+  @Eq V (mate hm (A s)) (A (if false = true then s - 1 else s + 1))
+but is expected to have type
+  @Eq V (mate hm (A s)) (A (s + 1))
+'OddContact.mate_forward_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.patternMatePhase_required' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

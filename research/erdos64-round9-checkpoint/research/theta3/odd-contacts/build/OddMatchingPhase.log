@@ -1,0 +1,2 @@
+'OddContact.mate_forward_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.patternMatePhase_required' depends on axioms: [propext, Classical.choice, Quot.sound]

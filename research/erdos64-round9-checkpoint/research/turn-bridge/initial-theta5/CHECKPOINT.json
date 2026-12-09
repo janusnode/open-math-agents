@@ -1,0 +1,183 @@
+{
+  "status": "complete frozen checkpoint",
+  "finished_at": "2026-12-09T18:11:43.035960+00:00",
+  "objective": "Finite cubic VT, girth at least12, missing ordered C12coverage, clean theta5, and ORIGINAL three distinct incident supports imply actual Copy of one of three weighted K4 seed models.",
+  "main_modular": "InitialThetaFiveCopy.lean",
+  "main_theorem": "InitialThetaFiveGeometry.initial_three_seed_copies",
+  "inline": "InitialThetaFiveInline.lean",
+  "inline_namespace": "R9InitialSeedCertificate",
+  "raw_theorem": "R9InitialSeedCertificate.InitialThetaFiveGeometry.raw_initial_three_seed_copies",
+  "forbidden_cycle_wrapper": "R9InitialSeedCertificate.InitialThetaFiveGeometry.forbidden_initial_three_seed_copies",
+  "composition_audit": "InitialThetaFiveCompositionAudit.compatible_global_graphs",
+  "assumptions": [
+    "Fintype V",
+    "DecidableRel G.Adj",
+    "degree exactly3 everywhere",
+    "vertex transitivity",
+    "all cycles have length at least12",
+    "negation of full ordered C12 two-path coverage",
+    "a clean theta5",
+    "the ORIGINAL triple of distinct C12 support ranges at a vertex"
+  ],
+  "forbidden_wrapper_replaces_girth_by": [
+    "bipartite",
+    "no C4",
+    "no C6",
+    "no C8",
+    "no C10"
+  ],
+  "not_assumed": [
+    "no theta3",
+    "no theta5",
+    "full C12coverage",
+    "new global multiplicity premise",
+    "H3 five-prefix condition",
+    "any new target weakening"
+  ],
+  "outputs": [
+    {
+      "model": "Prefix12.graph",
+      "vertices": 26,
+      "weights": [
+        7,
+        1,
+        4,
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "model": "Prefix14.graph",
+      "vertices": 24,
+      "weights": [
+        7,
+        1,
+        4,
+        4,
+        3,
+        7
+      ]
+    },
+    {
+      "model": "Prefix32.graph",
+      "vertices": 24,
+      "weights": [
+        7,
+        3,
+        2,
+        2,
+        5,
+        7
+      ]
+    }
+  ],
+  "proof_steps": [
+    "Original triple\u2192SupportFamily3 everywhere\u2192third support through clean-theta endpoint outsideA/B.",
+    "Checked theta5+missing bridge gives canonical matching; normalize new D0=A1,D1=A0 and use cubic ports to choose D2=A11 after swappingA/B.",
+    "General intersection_interval plus aligned_overlap_odd confines B\u2229D to initial prefix and A\u2229D to wrap interval.",
+    "Kernel finite12\u00d77\u00d77 prefix classification gives exactly(i,j)=(1,2),(1,4),(3,2).",
+    "Reused R6 alignment-step proves exact A/D,B/D coordinates.",
+    "Finite read-code equality, injection and edge checks construct actual canonical graph Copies."
+  ],
+  "validation": {
+    "strict_warning_as_error": true,
+    "timeout_seconds_each": 600,
+    "all_passed": true,
+    "standard_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "modules": [
+      {
+        "module": "InitialThetaFiveGeometry",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 11.140511374920607,
+        "peak_rss_bytes": 5924651008,
+        "source_bytes": 10586,
+        "source_sha256": "2f3c67fc3b3a3825d0f36c05337d7dc950027a39a703a7c840f3c9d1a490715d",
+        "output_sha256": "4f086abb7169a5fe410054aa8f84ba26832014603556f38e08fa830840178ca9",
+        "log_sha256": "4452405934b2e4a42756d552e58b1570c05ac04bd3216d1738284969fa8bfee2"
+      },
+      {
+        "module": "InitialThetaFiveCoordinates",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 8.666302083991468,
+        "peak_rss_bytes": 5904056320,
+        "source_bytes": 6342,
+        "source_sha256": "3744b674f3ce9823570d5c41cfbc00c8c94102c397325fc87f39f8142a3502d4",
+        "output_sha256": "c6cc4ee2b8d770626e0526d10c9ab3b4075087b2502181a171276059d0265f1a",
+        "log_sha256": "a119f73dd354278f3d1565f4d5b05fcd58273235f86e93269eb42e0497b0bd35"
+      },
+      {
+        "module": "InitialRealizationCodes",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 7.198065042030066,
+        "peak_rss_bytes": 5718556672,
+        "source_bytes": 714,
+        "source_sha256": "459a892c9f8259ba081cbe51286fbd47aa4c47256ebf51be227c71212527ef86",
+        "output_sha256": "accb522bc5c866917fec22d027b07564175aea4ab91218815181f392c17778cb",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "module": "InitialThetaFiveCopy",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 18.820440999930725,
+        "peak_rss_bytes": 6834634752,
+        "source_bytes": 5918,
+        "source_sha256": "0d3ef6101604b38bb4cdf9dc5cc213bb74044bc1ff9c9a26c5f955a9ea0f7cf4",
+        "output_sha256": "63b8b390f57d351828b997da7c8f9924db3d38e8fcdfbb836dff3c008149f6b1",
+        "log_sha256": "9c1bc9ee95c41154c56ab532858f4d37adf530133693ea5c73cc8421488e6065"
+      },
+      {
+        "module": "InitialThetaFiveInterfaceAudit",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 7.723824959015474,
+        "peak_rss_bytes": 5851496448,
+        "source_bytes": 1995,
+        "source_sha256": "322d8726d533abdcde662fa023dc09ceb196e15d6e5bcded4995457c7ff1d981",
+        "output_sha256": "3dbf942f19c5074a39743eceab0325a78bbb84bbbfeec2bf1196e7222ca429e5",
+        "log_sha256": "cc8b14265cb91a97f5a398937d3999f2793b4e9ec96c4e0303419e2725a4ede8"
+      },
+      {
+        "module": "InitialThetaFiveInline",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 59.51654337497894,
+        "peak_rss_bytes": 7745667072,
+        "source_bytes": 163708,
+        "source_sha256": "5096c2cfce1332afdc8cd3182a4444df11f1c369444cfec705939f7226e11a64",
+        "output_sha256": "7eac68595181954a65946c82e9074ca33eb7b7d2034ce69a88e85d6a964a4243",
+        "log_sha256": "3d05f9b796eded22e2240ae1741cf01617b523043a0797dd7628e02c4be9a37f"
+      },
+      {
+        "module": "InitialThetaFiveCompositionAudit",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 7.5288909579394385,
+        "peak_rss_bytes": 5850595328,
+        "source_bytes": 1360,
+        "source_sha256": "f5b4bc73b5f08b8ac6ea100ae9c09bc91ffb0e1d85c4fbc35940018127676cbe",
+        "output_sha256": "80d68e922ce35c51613a40a04995b67978311efe55587a3a49766e84ff45fd10",
+        "log_sha256": "3aa14beb3139d93d1e3a048820fe1e50f35e1d24cceec648e5232def68bfbef1"
+      }
+    ],
+    "inline_bytes": 163708,
+    "inline_sha256": "5096c2cfce1332afdc8cd3182a4444df11f1c369444cfec705939f7226e11a64",
+    "inline_peak_rss_bytes": 7745667072,
+    "all_sources_unchanged_during_compile": true,
+    "global_graph_definitional_compatibility_checked": true
+  },
+  "scope_limit": "Initial G\u2192seed classification only. Does not assert that the generic DFS contact enumeration is complete, that all seed residuals close, or that Erd\u0151s64/H3 is solved.",
+  "reuse_manifest": "INLINE-MANIFEST.json",
+  "repair_pairs": "REPAIR-PAIRS.json",
+  "owned_processes_running": false,
+  "no_remote_mutations": true,
+  "no_goal_or_lease_created": true
+}

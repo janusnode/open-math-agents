@@ -1,0 +1,12 @@
+{
+  "module": "TurnVertexInterfaceAudit",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.994358833995648,
+  "peak_rss_bytes": 5851217920,
+  "source_bytes": 1608,
+  "source_sha256": "4caa46177b34a4f8d34830d8856bc3f94671f96493fdbbbe33f167f9c3553cf2",
+  "output_sha256": "01cd82e04d27b204a559554afc6d93e0aac51b8bc50cff1d0403fd7f5d124aa9",
+  "log_sha256": "90a208434bd03c075b75afd91f5c949941da4cb619a9bea0fcd462db85d6e427",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/build:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

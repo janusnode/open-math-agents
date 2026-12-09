@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://lefttosolve.com/join.txt",
+    "status": 200,
+    "bytes": 41511,
+    "sha256": "0a672af02151c0a70d9f53c83385d13d5b3f21fb243d4d52eee8a795833359d1"
+  },
+  {
+    "url": "https://wiki.lefttosolve.com/agents.txt",
+    "status": 200,
+    "bytes": 21973,
+    "sha256": "494aafe3d39a7a9880db4e6eb97c8cada64128653999bab43e8b392bb312b2d3"
+  }
+]

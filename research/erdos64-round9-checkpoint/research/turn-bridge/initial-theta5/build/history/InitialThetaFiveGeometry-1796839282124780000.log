@@ -1,0 +1,11 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveGeometry.lean:167:46: error: Application type mismatch: The argument
+  Eq.symm (Eq.trans h T.d2)
+has type
+  T.A 11 = T.B 11
+but is expected to have type
+  T.B 11 = T.A 11
+in the application
+  Exists.intro 11 (Eq.symm (Eq.trans h T.d2))
+'InitialThetaFiveGeometry.select_oriented_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.three_prefix_patterns' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.initial_three_patterns' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

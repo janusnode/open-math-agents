@@ -1,0 +1,256 @@
+{
+  "status": "Final checked source/receipt and diagnostic inventory; read-only inputs/old checkpoints unchanged",
+  "at_utc": "2026-12-09T18:01:05.242688+00:00",
+  "files": [
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/ThetaThreeCore.lean",
+      "bytes": 19130,
+      "sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.olean",
+      "bytes": 1232848,
+      "sha256": "b9bbec4e43e895cf4b535cc3def342464546f1b9c76043142909845083702ec8"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.log",
+      "bytes": 201,
+      "sha256": "5b3ce701f0f9c6e9cdf6365b65a8b00080c9f0d9dfac537e01ff91939eca7578"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/ThetaThreeCore.receipt.json",
+      "bytes": 479,
+      "sha256": "eea0c33e3002acfdfec52688d0ecbd1285e05331c3563722cdeb313345dacda2"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/FirstLastModel.lean",
+      "bytes": 58645,
+      "sha256": "8cc1bbe36e1e6bc6124bc784c6be284a270624290caf154e0aaa80a2c7b6b433"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.olean",
+      "bytes": 6707760,
+      "sha256": "e4f2a2af249780d663ad2463559f3031abd468f0cab5ff685dccb89b349166e8"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.log",
+      "bytes": 100,
+      "sha256": "0d7d901b582a18e4a25166b08e8a8d749c9fbb97a84a21eed46f9323f642837e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastModel.receipt.json",
+      "bytes": 480,
+      "sha256": "b1dfc297b8debdc0915d5912b7a765855c62c62f5ced3b12ccf1c475d76620a3"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/SaturatedK4Extension.lean",
+      "bytes": 7858,
+      "sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.olean",
+      "bytes": 577328,
+      "sha256": "fa8d919359e1400ab6fbf5d9eeda05face4a83d101b6905f6794bf3ffa16a48f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.log",
+      "bytes": 293,
+      "sha256": "155ff5f3f83206c2806333726276c506666665f49e87b518753a96d0a87e155e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/SaturatedK4Extension.receipt.json",
+      "bytes": 484,
+      "sha256": "e89826a43965a5751d584af582e8c86bd17c1625773255676a26dbb6f452707f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/FirstLastTransition.lean",
+      "bytes": 27426,
+      "sha256": "946697d61a9b95ef82c29d0a6229b0bc1b34eff4c68a6db4098ca2a36ca052fe"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastTransition.olean",
+      "bytes": 3419832,
+      "sha256": "8327cd3b5524ca5c3d8e404cebbda9eb7c8f179e2a73f9fe44f5f3842e62c8e9"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastTransition.log",
+      "bytes": 198,
+      "sha256": "fc9c3eb0d346bf23660b9422a28fa65c94763c55d01e03268aa11b9d9a0fcab7"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/FirstLastTransition.receipt.json",
+      "bytes": 493,
+      "sha256": "a313e028e319f30309fe1d6a538a74c489b2bd03b470a74aaeb658035142ded2"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4ModelCertificates.lean",
+      "bytes": 5712,
+      "sha256": "2280c81dad924ff6b3bece197d9f585de524841681bde260069cf0c0a5c2ce2e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4ModelCertificates.olean",
+      "bytes": 1039640,
+      "sha256": "279f2311c21b90f9bdc94c77095007c7261462cb11526ea0676986d5ff85e852"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4ModelCertificates.log",
+      "bytes": 126,
+      "sha256": "52262caa98b2397239426a751f55f508c53cf984c855bc66b2ec71b672390df6"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4ModelCertificates.receipt.json",
+      "bytes": 481,
+      "sha256": "482123c28974fe8c0c19e9cc4f821f9f9a66aa2520e0fcecb3d73583f4a8dbad"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4FourTransition.lean",
+      "bytes": 10218,
+      "sha256": "0867ed56d2337ba54ecbe1bf332e35fa7ad58912c15bf4404dbcb2aca075770f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransition.olean",
+      "bytes": 348232,
+      "sha256": "348aeb75ad2602c3141b662d0012a6dfe9f02b87a07414666f6b66df9a4ac5d6"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransition.log",
+      "bytes": 198,
+      "sha256": "18977e4643cd87a66406b0718f7acda5f6992904b0009cefcfc6dd0ebcf6c9d6"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransition.receipt.json",
+      "bytes": 480,
+      "sha256": "73a863cd2a1a697a3cb81502dd07974c30b1534e09c369d497efe5eed6dca580"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4CoveredTransition.lean",
+      "bytes": 2975,
+      "sha256": "89b5df89109f9a60bc3c797950732f504c32a7c9f2780c2f2436a9c876b82805"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4CoveredTransition.olean",
+      "bytes": 73296,
+      "sha256": "3db316c4fffe50f64819d34876a1d6f1806d3d8d62bf502cafbd5adbcffce411"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4CoveredTransition.log",
+      "bytes": 103,
+      "sha256": "d8e4b5854985e6b9ad6777b009522aa7d0a4dfecbac820a81f1686759a271482"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4CoveredTransition.receipt.json",
+      "bytes": 492,
+      "sha256": "a8a987b5b82f29d97529a904ab16e6b4b7471a68c59e7de29ed8e3a98304ebe8"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4StatementAudit.lean",
+      "bytes": 1134,
+      "sha256": "ad0f816501e357b142eeea29e81e1c56d5c10070f06303c0c03484ba395ec6eb"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4StatementAudit.olean",
+      "bytes": 2720,
+      "sha256": "02bff8d11565a533d8efc1185598f58dff7a3b6d8cf135125bf3b1b4a97941ff"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4StatementAudit.log",
+      "bytes": 204,
+      "sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4StatementAudit.receipt.json",
+      "bytes": 478,
+      "sha256": "ff87967cbcbddc1b7b781c8998bf564f79e46c7b1ec980b4def59f40e17e8c4a"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4FourTransitionPublic.lean",
+      "bytes": 133490,
+      "sha256": "eaca20f4d1b8cd5dcfb59019bfb8aa0df8aedeb79d364f443597cc9b32215f7d"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransitionPublic.olean",
+      "bytes": 10382232,
+      "sha256": "fef471236f25dc972b4481471ea7ee2853341181589428ae89e93cf05781bd43"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransitionPublic.log",
+      "bytes": 204,
+      "sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build/K4FourTransitionPublic.receipt.json",
+      "bytes": 488,
+      "sha256": "c22661f39af7aad848064783d56f45c9e845bbf25541fc61689e7bb1514bc22a"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/REPAIR-PAIRS.json",
+      "bytes": 3185,
+      "sha256": "018dfbf5b9ab7a5e812c0ec5a4e5758f75f16bde3efb879d46ca843c0d5d6ce1"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/generate_k4_models.py",
+      "bytes": 4878,
+      "sha256": "ec7a504daf03049f048a8066b5aefe8b097227593959767155737d992f8d5086"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/bundle_public.py",
+      "bytes": 2178,
+      "sha256": "8c96773331f7bcaf5f256908bc818dd40ca89e4bab5288d658a823906dc1416f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/generate_k4_transition.py",
+      "bytes": 7398,
+      "sha256": "88703deef8be5e54b1da5987b658fca7d89592afb0a358259fab9e6dffff0b05"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/README.md",
+      "bytes": 5178,
+      "sha256": "f2193b6f7a828a9ffefa4f1c373fa09e1a36106a499e82823385bd5f1833c694"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/scout_k4_extension.py",
+      "bytes": 4309,
+      "sha256": "8709ec27be4337ca1b4f05af204853edb38a233a96277c083ebb49cb06126ee7"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/replay.py",
+      "bytes": 2202,
+      "sha256": "8b12974644cf171678ff1fcf8adb934f575814aefa0258c7ce8a1cf7a2ac608f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/FIRST-BLOCK-FROZEN.json",
+      "bytes": 3705,
+      "sha256": "855e8e5489e8c1549488052c3b2c42cdecea5d3211c937acb8a54b673ffe4db7"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/compile.py",
+      "bytes": 2171,
+      "sha256": "1a22496cb912649925da8e81236e607a290e5577c5766099efbd359971bf2d9c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/TRUST-AUDIT.json",
+      "bytes": 353,
+      "sha256": "104cadfe1bd188153806023cb18adc0c28ff84bba735b6bc46196a53d164da7f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/CHECKED-MODULES.json",
+      "bytes": 5794,
+      "sha256": "7596f6c418e016c198efe9053757da2b32159adf8e51bee6d0b29053c72d1305"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4-MODELS-GENERATED.json",
+      "bytes": 29680,
+      "sha256": "4e68951854f42554fea17b8b7d58663e6d75bbf6a038fc52dd665866280eab06"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/PUBLIC-BUNDLE-MANIFEST.json",
+      "bytes": 2456,
+      "sha256": "430d99abefee6b3d3a28548dc51a001c734c7e91721ffaf7cac9f576f8b58015"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4-EXTENSION-SCOUT.json",
+      "bytes": 8163,
+      "sha256": "137c1c4bee6409bcd45123fe52c53f3694d7df791643e3e790dff9cda6ff4746"
+    }
+  ]
+}

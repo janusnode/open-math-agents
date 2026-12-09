@@ -1,0 +1,3 @@
+'InitialThetaFiveGeometry.select_oriented_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.three_prefix_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.initial_three_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]

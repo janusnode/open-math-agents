@@ -1,0 +1,7 @@
+ThetaFiveMissing.InitialPatches.Prefix12.graph : SimpleGraph (Fin 26)
+ThetaFiveMissingMatching.hasMate_of_theta_five_missing.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (hdeg : ∀ (v : V), G.degree v = 3) (hvt : ∀ (x y : V), ∃ g, g x = y)
+  (hmin : ∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length)
+  (hmissing : ¬∀ (u v w : V), G.Adj u v → G.Adj v w → u ≠ w → ∃ C, C 0 = u ∧ C 1 = v ∧ C 2 = w)
+  (htheta : DodecagonTheta.CleanTheta G 5) : ThetaThreeMatching.HasMate G
+'ThetaFiveMissingMatching.canonical_matching' depends on axioms: [propext, Classical.choice, Quot.sound]

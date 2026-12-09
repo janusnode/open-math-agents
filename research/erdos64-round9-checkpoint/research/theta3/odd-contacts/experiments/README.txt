@@ -1,0 +1,1 @@
+These two source experiments failed their bounded strict checks and are NOT proof dependencies. Logs and receipts retain their original module names under ../build and ../build/history. The checked replacements are Prefix12ActualTransitionFast.lean and RowPhaseCertificatesFast.lean.

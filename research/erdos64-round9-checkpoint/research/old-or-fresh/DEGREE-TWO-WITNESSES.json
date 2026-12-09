@@ -1,0 +1,152 @@
+[
+  {
+    "old_label": 0,
+    "kind": "unused",
+    "witness": ".shortCycle []"
+  },
+  {
+    "old_label": 1,
+    "kind": "degree4",
+    "witness": ".degreeFour 1 [4,9,10,16]"
+  },
+  {
+    "old_label": 2,
+    "kind": "degree4",
+    "witness": ".degreeFour 2 [0,4,12,18]"
+  },
+  {
+    "old_label": 3,
+    "kind": "degree4",
+    "witness": ".degreeFour 3 [4,15,17,23]"
+  },
+  {
+    "old_label": 4,
+    "kind": "unused",
+    "witness": ".shortCycle []"
+  },
+  {
+    "old_label": 5,
+    "kind": "unused",
+    "witness": ".shortCycle []"
+  },
+  {
+    "old_label": 6,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,1,9,8,7,6,4]"
+  },
+  {
+    "old_label": 7,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,1,9,8,7,4]"
+  },
+  {
+    "old_label": 8,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,1,9,8,4]"
+  },
+  {
+    "old_label": 9,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,1,9,4]"
+  },
+  {
+    "old_label": 10,
+    "kind": "degree4",
+    "witness": ".degreeFour 10 [1,4,11,29]"
+  },
+  {
+    "old_label": 11,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,4]"
+  },
+  {
+    "old_label": 12,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,4]"
+  },
+  {
+    "old_label": 13,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,13]"
+  },
+  {
+    "old_label": 14,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,4,14,13]"
+  },
+  {
+    "old_label": 15,
+    "kind": "degree4",
+    "witness": ".degreeFour 15 [3,4,14,24]"
+  },
+  {
+    "old_label": 16,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,1,16,4]"
+  },
+  {
+    "old_label": 17,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,17,3,15,14,13]"
+  },
+  {
+    "old_label": 18,
+    "kind": "cycle16",
+    "witness": ".cycle16 [0,2,12,11,10,1,16,17,3,23,22,21,20,19,18,4]"
+  },
+  {
+    "old_label": 19,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,19,20,21,22,23,3,15,14,13]"
+  },
+  {
+    "old_label": 20,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,18,19,20,4]"
+  },
+  {
+    "old_label": 21,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,21,22,23,3,15,14,13]"
+  },
+  {
+    "old_label": 22,
+    "kind": "cycle16",
+    "witness": ".cycle16 [0,2,12,11,10,29,28,27,26,25,24,15,3,23,22,4]"
+  },
+  {
+    "old_label": 23,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,23,3,15,14,13]"
+  },
+  {
+    "old_label": 24,
+    "kind": "cycle16",
+    "witness": ".cycle16 [0,2,12,11,10,1,9,8,7,6,5,4,24,15,14,13]"
+  },
+  {
+    "old_label": 25,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,25,24,15,14,13]"
+  },
+  {
+    "old_label": 26,
+    "kind": "shortCycle",
+    "witness": ".shortCycle [0,2,12,11,10,29,28,27,26,4]"
+  },
+  {
+    "old_label": 27,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,27,26,25,24,15,14,13]"
+  },
+  {
+    "old_label": 28,
+    "kind": "cycle16",
+    "witness": ".cycle16 [0,2,12,11,10,1,16,17,3,15,24,25,26,27,28,4]"
+  },
+  {
+    "old_label": 29,
+    "kind": "oddCycle",
+    "witness": ".oddCycle [0,2,12,11,10,1,9,8,7,6,5,4,29,28,27,26,25,24,15,14,13]"
+  }
+]

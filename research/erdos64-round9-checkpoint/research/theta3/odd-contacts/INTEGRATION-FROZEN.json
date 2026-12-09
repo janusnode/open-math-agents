@@ -1,0 +1,129 @@
+{
+  "at_utc": "2026-12-09T19:02:27.116124+00:00",
+  "status": "Eleven integration modules strictly passed. Complete first actual-G Prefix12 row transition and a reusable CertifiedRow theorem; no full missing-theta5 closure claimed.",
+  "standard_axioms_only": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": [
+    {
+      "module": "OddSupportChoice",
+      "seconds": 7.682126750005409,
+      "peak_rss_bytes": 5862260736,
+      "source_bytes": 4285,
+      "source_sha256": "fe87ea74e839d1c50c7422dd58dc0677fd871a99b34f85cf38fd581046261942",
+      "output_sha256": "3dbcaa66324e86066bccc92c822537e2c033d60f12673f83bffa9af7b7f2b909",
+      "log_sha256": "04241a5a695963224925fcc1e3a733609c68cdad40a978780d28120776041523"
+    },
+    {
+      "module": "OddAllPrunes",
+      "seconds": 7.404544458026066,
+      "peak_rss_bytes": 5861359616,
+      "source_bytes": 1657,
+      "source_sha256": "82372d3cbf989d97967acc02f949eb2c1902df5ff4ca2c955992c7ddbc75b1bf",
+      "output_sha256": "0f4290d393c89b568290d344b84f56ff4558a18d6d3eca36b45b923d74706c7d",
+      "log_sha256": "d95083cbedaa106e93d13817631117f9d61c070339b668da8b1cc3f66cde1e83"
+    },
+    {
+      "module": "OddRowRoots",
+      "seconds": 8.226225666003302,
+      "peak_rss_bytes": 5864423424,
+      "source_bytes": 2661,
+      "source_sha256": "94dc52a8b07aa7cffeb9bc101d9d620a0e45393075826f23b84ba8666aed76e7",
+      "output_sha256": "b57218cfe617b3d6231a9323372019c039a070c36c72c257ec2275ebbc73fa2a",
+      "log_sha256": "ebd7f719b58c17080d5713c819f0f5b85180f43282a18382202e494d64941f32"
+    },
+    {
+      "module": "OddRowTransition",
+      "seconds": 7.914820000063628,
+      "peak_rss_bytes": 5868093440,
+      "source_bytes": 4743,
+      "source_sha256": "9cf21d0365f71e0f126ef85ebe3de9d54ce7bc78013f08f9e2e898d571345480",
+      "output_sha256": "daac08819b12acb23553a290762ae2b268e87fe6ce1881572a2a37a22b89811e",
+      "log_sha256": "0f9defe489e1662615f4b0183146dcb880cac2b56a49f5960558447b89bf3490"
+    },
+    {
+      "module": "OddMateFromFaces",
+      "seconds": 7.601251292042434,
+      "peak_rss_bytes": 5861490688,
+      "source_bytes": 1958,
+      "source_sha256": "74a79089482d7cc738cc40a126c12ec9ddc0969abf53d4031c3c58c1612b4596",
+      "output_sha256": "2d792bea07f17205b1a59b87d9c576f8bafebe10ee2131d1bc53d9fa7ae50acf",
+      "log_sha256": "a9300be4d19ed74701e5668eac8496fdf144ce5faa6175377bef44947aafd57c"
+    },
+    {
+      "module": "OddPhaseConstraints",
+      "seconds": 8.113171917037107,
+      "peak_rss_bytes": 5876989952,
+      "source_bytes": 4564,
+      "source_sha256": "8ebe4500676317b6ef3986884eadd7152f4eb0ab648c3fea2e1150b1c51c9799",
+      "output_sha256": "9ba7425f08938a986136496077fcd403febf26029121bb35ef816a6a34b2d398",
+      "log_sha256": "7499132aea1c090e97072767da48160c10749d3694b46bda6ece2e0346bcbee1"
+    },
+    {
+      "module": "OddPhaseLabels",
+      "seconds": 7.5939932079054415,
+      "peak_rss_bytes": 5858492416,
+      "source_bytes": 2637,
+      "source_sha256": "9a2e2104bff0d1b7d859d7d986f8ac42c09bc8e095c5aa84c5fbda01fe3b7103",
+      "output_sha256": "5be34eb4a80f3b9dd3cf58dddd17a944c4e416bee58e1c19558c5998d39574eb",
+      "log_sha256": "31ca54f6c8a57e154e8eef9cf9a860ef1316bd49a82e610e446740a09c612005"
+    },
+    {
+      "module": "Prefix12ActualContacts",
+      "seconds": 9.058691082987934,
+      "peak_rss_bytes": 6175981568,
+      "source_bytes": 8692,
+      "source_sha256": "0adf4b655e5cdc5a1d8e40e882d4925d91179e1be42204101108dc545d3923f6",
+      "output_sha256": "58de5fc1d32da32dcbe7875cf210230694ab640757dd4dc726a580a70d8f92d4",
+      "log_sha256": "a504236e3f109eb118dc3fc7ceedec342f30574374a8ade1d28d21615c2ec725"
+    },
+    {
+      "module": "OddActualRow",
+      "seconds": 8.540465666097589,
+      "peak_rss_bytes": 5884706816,
+      "source_bytes": 5887,
+      "source_sha256": "245e759a355ac1d3856d1d09c6196a3cf92d5e7bf457755dd3a1f46532286698",
+      "output_sha256": "3c12ab3592d8fda0d5d6aad822cb5584c7cbbd84017d30755bb0f54471d23ef9",
+      "log_sha256": "acde4beeed6951405f7a119f60518a10754a2e4409020b762f5b775f882afe87"
+    },
+    {
+      "module": "Prefix12ActualTransitionFast",
+      "seconds": 7.617526332964189,
+      "peak_rss_bytes": 5871943680,
+      "source_bytes": 2649,
+      "source_sha256": "ef18044350fae7aa2677ffecdffa9889f078047543370bff65a2624f4ac5bdad",
+      "output_sha256": "6659b17f6b6c396a41cb94901295c03dffcd161d6db64f9da2967bb6b1543a3c",
+      "log_sha256": "7e3333871be5a4cb8a14b1cc07256144b870ff815ab143c7adfc3f64c31385bf"
+    },
+    {
+      "module": "RowPhaseCertificatesFast",
+      "seconds": 8.551633000024594,
+      "peak_rss_bytes": 5972721664,
+      "source_bytes": 48163,
+      "source_sha256": "baaf9c4f51d37d7c5a12d1e9b05859d4d6e336d813106172737e33b35421c998",
+      "output_sha256": "8382ed1b6971bea101a40170065d5e1505f0681ac50d91d6631cbc9400ff695c",
+      "log_sha256": "2be838892c3a82f55dbab1c3b929e1900ed9ddf3d90d0f53166fb2dc3b6e8ba6"
+    }
+  ],
+  "excluded_experiments": [
+    {
+      "module": "RowPhaseCertificates",
+      "status": "killed -9 at 283.19 seconds / 18.40 GB, no Lean error; monolithic bounded forall finite constraints/phase assignments replaced by explicit local four-case constraints and funext in checked RowPhaseCertificatesFast",
+      "source": "experiments/RowPhaseCertificatesMonolithic.lean"
+    },
+    {
+      "module": "Prefix12ActualTransition",
+      "source": "experiments/Prefix12ActualTransitionImplicit.lean",
+      "status": "failed deterministic 4000000 heartbeats after 194.97 seconds / 6.01 GB; implicit fold inference replaced by explicitly typed leaf/Evidence in checked Prefix12ActualTransitionFast"
+    }
+  ],
+  "actual_statement": "OddContact.Prefix12ActualFast.next_copy: AvoidsBadWitnesses G, HasMate G, exact cubic degree, vertex transitivity, and an actual Prefix12.Copy G imply an actual copy of some target from RowTargets.targets.drop 1.",
+  "remaining": [
+    "All concrete RowData01\u201325 and RowInstance01\u201325 checks are now complete (RowInstance01 in crowd/build,02\u201325 in odd-contacts/build).",
+    "Parent/backend must finish and independently check strict-suffix NoCopies composition, including source10 old-to-fresh bridge and terminal full-turn targets26\u201328.",
+    "Parent must compose the initial theta5 copy theorem and audit the exact original obligation before any final claim."
+  ],
+  "attribution": "Generic enumeration/merge/active extension adapted from checked Janus round8 sources; matching odd geometry from checked round6; independent weakened first/last toolkit earlier attributed to Cameron-Lyons PR228811."
+}

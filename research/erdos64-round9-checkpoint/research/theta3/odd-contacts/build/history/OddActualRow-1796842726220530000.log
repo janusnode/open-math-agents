@@ -1,0 +1,33 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean:16:42: error: Application type mismatch: The argument
+  center
+has type
+  (anchor : ?m.18) → (portP : ?m.21 anchor) → ?m.22 anchor portP → Fin n
+but is expected to have type
+  Fin n
+in the application
+  (natEdgeGraph n edges).Adj center
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean:65:46: error: Function expected at
+  CertifiedRow
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  n
+
+Hint: The identifier `CertifiedRow` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean:71:60: error: unsolved goals
+x✝ : Sort u_2
+CertifiedRow : x✝
+n : ℕ
+row : sorry
+V : Type u_1
+inst✝¹ : Fintype V
+G : SimpleGraph V
+inst✝ : DecidableRel G.Adj
+avoid : AvoidsBadWitnesses G
+hm : HasMate G
+hdeg : ∀ (v : V), G.degree v = 3
+hvt : ∀ (x y : V), ∃ g, g x = y
+f : (natEdgeGraph n sorry).Copy G
+⊢ ∃ index target, ?m.33[index]? = some target ∧ natEdgeGraph target.vertexCount target.edges ⊑ G
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean:108:14: error(lean.unknownIdentifier): Unknown constant `CertifiedRow.next_copy`

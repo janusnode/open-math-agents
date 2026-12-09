@@ -1,0 +1,151 @@
+{
+  "status": "complete frozen core port",
+  "finished_at": "2026-12-09T18:22:53.559443+00:00",
+  "namespace": "OddContact",
+  "entry": "OddSupportSemantics.lean",
+  "single_port_bundle": "OddWitnessPortInline.lean",
+  "single_port_import": "OddNatAdapter",
+  "new_scope": "Later leaf work is separate under leaf/; this core remains immutable.",
+  "modules": [
+    {
+      "module": "OddWitnesses",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.091094583971426,
+      "peak_rss_bytes": 5718523904,
+      "source_bytes": 795,
+      "source_sha256": "ce1bf2c582b01ee9a3fe13d91745e3f87715e681871f8b0211d8ff01462dc734",
+      "output_sha256": "faf991d450953c5b9658b21a276a905040926ed6fcc13359638a2210214ea58a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OddWitnessSemantics",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.105484250001609,
+      "peak_rss_bytes": 5874958336,
+      "source_bytes": 6672,
+      "source_sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526",
+      "output_sha256": "b1a93e2bfd871c730fc16de05bff8d7015485a206da090b1b681238b0e8724e7",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OddNextPatch",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.093757042079233,
+      "peak_rss_bytes": 5858443264,
+      "source_bytes": 3182,
+      "source_sha256": "f9981c16b8c2e345932e20c4b008084520c1a780be8ea19bba6279306c8b7cea",
+      "output_sha256": "18554c48092614516ceef2847230c92838b359d12bda5e9e59585ad006686664",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OddActualExtension",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.5233635840704665,
+      "peak_rss_bytes": 5861048320,
+      "source_bytes": 3205,
+      "source_sha256": "3636544bfdb8c0843cf0d4dc60a08c45390e1ceb0f4009089f9e4690e515abd1",
+      "output_sha256": "718222e247a1baa8d2cae67af49bdcf6abe5eeec705feebce8e95d44a5811547",
+      "log_sha256": "f3c244ae053f49be4b5809c632f7a3d83674bdfb6c158707d526584082a30a5d"
+    },
+    {
+      "module": "OddSupportSemantics",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.4957155419979244,
+      "peak_rss_bytes": 5862883328,
+      "source_bytes": 3560,
+      "source_sha256": "711df41905df817fc3276d69e00939004514026b75342acdd7c3c429041bc8c4",
+      "output_sha256": "d5f6c46119a25abeadbf4a3f6c3dc0b0b122ae9db3c14a97bcf351a0e6232b81",
+      "log_sha256": "7fc769a956b35aa41ad1f2c5804dadc1c41a1358c660002c4b8424926ecaf116"
+    },
+    {
+      "module": "OddWitnessInterfaceAudit",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.293977749999613,
+      "peak_rss_bytes": 5867192320,
+      "source_bytes": 2139,
+      "source_sha256": "2a594b0752d70a615c531e6a20a0450e1b922f355fecb9a9f8bd26ec0e8dd67e",
+      "output_sha256": "2b68454436c427065973739a52de6421e1e330f177200f23f5f7798bf6e6cc4a",
+      "log_sha256": "97153771875994d28bb6e5b9e1e29cfb36830d308c5a63cab78949327750f9d6"
+    },
+    {
+      "module": "OddWitnessPortInline",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.513359875069,
+      "peak_rss_bytes": 5891538944,
+      "source_bytes": 17587,
+      "source_sha256": "8197dbc1e719a75f3b0a21ee3fbf74a2aff63f2c546f912b5f3f9489d914e348",
+      "output_sha256": "9c4d95bf29a89f108685f8ac4859bd6f05092cdf8eae51e90ebe363a7d2e5fa3",
+      "log_sha256": "0b912152ecf72e8ef0b832f3b1ec5578aef13b6caca2fda63bb0b4cfa1acc916"
+    }
+  ],
+  "semantics": {
+    "EdgeRealization": "labels Nat\u2192V, injective only on Vertices es, adjacent only on listed edges.",
+    "actual_extension_realization": "Given old edge bounds/nonloop, f oldgraphCopy, actual C12 E and ExactContacts, obtainsR on es++cycleedges with old and new label equalities. No unused-label, positive n, ambient-cardinality or full-Fin injection premise.",
+    "CycleValid": "Original R8 convention: parameter n means cycle length n+3.",
+    "NextMapValid": "Target vertex list injective with all target labels active; no claim source inactive labels are injective.",
+    "code_support": "Finiteimage/code-list-toFinset equality implies actual cycle range equality; no F injectivity is needed for that direction.",
+    "CleanThetaData": "Raw actual theta-pair semantics retained; no theta3/theta5 exclusion and no rejection parser imported."
+  },
+  "checks": {
+    "all_strict_passed": true,
+    "standard_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "timeout_each": 600,
+    "ground_graph_definitional_compatibility": true,
+    "inactive_gap_fixture": "gapContact produces labels0,2,..12; label1 inactive, actualC12semantics passes."
+  },
+  "attribution": "Ported checked Janus R8 witnesses, semantics, next-patch and extension-realization proof; namespace/imports changed, raw clean-theta spelling avoids bundled geometry.",
+  "reuse_sources": [
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnWitnesses.lean",
+      "bytes": 661,
+      "sha256": "5123c0bf0e396a1bc443395ecabcb0a45b00b586520ee29dd7f9a27ebc8c6fb3"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnWitnessSemantics.lean",
+      "bytes": 6350,
+      "sha256": "a8b7b3d314dfad0bdadfd5fdcce16d8e9a359551f67ffec274f9d06d4cc4b2be"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnNextPatch.lean",
+      "bytes": 3053,
+      "sha256": "36ee94b5ba6eff3afca5b42fac586baa4ed8bd69445a6809aadd6fee8a08a9da"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnCertificateConsumer.lean",
+      "bytes": 7437,
+      "sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnPatchData.lean",
+      "bytes": 6169,
+      "sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8"
+    },
+    {
+      "path": ".oma/erdos64-round9/theta3/odd-contacts/OddNatAdapter.lean",
+      "bytes": 4581,
+      "sha256": "aff79ac8327e249907fc0f77d8bd8f70e4835da8888434a5680d360df76a6ceb"
+    }
+  ],
+  "repair_pairs": [
+    {
+      "broken": "/-! module documentation -/ before import",
+      "error": "invalid import command: imports must precede module documentation commands",
+      "fixed": "Use ordinary /- comment -/ before import, or place /-! module documentation -/ after imports.",
+      "verified": true
+    }
+  ],
+  "no_remote_mutations": true,
+  "no_goal_or_lease_created": true,
+  "owned_processes_running": false
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "path": "CHECKPOINT.json",
+    "bytes": 6645,
+    "sha256": "5017986a6e9072549de14faafe99b9042c80990029366e001e27a04e03ca3ba9"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 1840,
+    "sha256": "3ec4b00975f656efa32481ec86a39165436117ec458ee6698dcc14db80ed33b2"
+  },
+  {
+    "path": "INLINE-MANIFEST.json",
+    "bytes": 969,
+    "sha256": "5eb8e956c8bd8e7901059b026c178a8471e4d1e296bd926a7023832e18ce4668"
+  },
+  {
+    "path": "OddActualExtension.lean",
+    "bytes": 3205,
+    "sha256": "3636544bfdb8c0843cf0d4dc60a08c45390e1ceb0f4009089f9e4690e515abd1"
+  },
+  {
+    "path": "OddNextPatch.lean",
+    "bytes": 3182,
+    "sha256": "f9981c16b8c2e345932e20c4b008084520c1a780be8ea19bba6279306c8b7cea"
+  },
+  {
+    "path": "OddSupportSemantics.lean",
+    "bytes": 3560,
+    "sha256": "711df41905df817fc3276d69e00939004514026b75342acdd7c3c429041bc8c4"
+  },
+  {
+    "path": "OddWitnessInterfaceAudit.lean",
+    "bytes": 2139,
+    "sha256": "2a594b0752d70a615c531e6a20a0450e1b922f355fecb9a9f8bd26ec0e8dd67e"
+  },
+  {
+    "path": "OddWitnessPortInline.lean",
+    "bytes": 17587,
+    "sha256": "8197dbc1e719a75f3b0a21ee3fbf74a2aff63f2c546f912b5f3f9489d914e348"
+  },
+  {
+    "path": "OddWitnessSemantics.lean",
+    "bytes": 6672,
+    "sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526"
+  },
+  {
+    "path": "OddWitnesses.lean",
+    "bytes": 795,
+    "sha256": "ce1bf2c582b01ee9a3fe13d91745e3f87715e681871f8b0211d8ff01462dc734"
+  },
+  {
+    "path": "REPAIR-PAIRS.json",
+    "bytes": 293,
+    "sha256": "fcc99ed1976def4009e67ca95bc20af71ec6d07df2a72694528147e5121b3bd1"
+  },
+  {
+    "path": "build/OddActualExtension.log",
+    "bytes": 200,
+    "sha256": "f3c244ae053f49be4b5809c632f7a3d83674bdfb6c158707d526584082a30a5d"
+  },
+  {
+    "path": "build/OddActualExtension.olean",
+    "bytes": 106488,
+    "sha256": "718222e247a1baa8d2cae67af49bdcf6abe5eeec705feebce8e95d44a5811547"
+  },
+  {
+    "path": "build/OddActualExtension.pid",
+    "bytes": 6,
+    "sha256": "311c851b58bbf2427b4bc6636b00e9965f66adb3e7816e2c54d73ae3ed6ab47e"
+  },
+  {
+    "path": "build/OddActualExtension.receipt.json",
+    "bytes": 2259,
+    "sha256": "0cf68f6f1cf72aa375bf193881f3a921077fa064e36dbdad00496d158f888132"
+  },
+  {
+    "path": "build/OddNextPatch.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/OddNextPatch.olean",
+    "bytes": 119232,
+    "sha256": "18554c48092614516ceef2847230c92838b359d12bda5e9e59585ad006686664"
+  },
+  {
+    "path": "build/OddNextPatch.pid",
+    "bytes": 6,
+    "sha256": "f53136dca19e7548307d7c8f281e58c3042c54a27ea61bc44f689708955e355a"
+  },
+  {
+    "path": "build/OddNextPatch.receipt.json",
+    "bytes": 2252,
+    "sha256": "eebf3dc2759eccb7e955c86e2daf080ffd12538c2a445f9d1ee4a99291cb318a"
+  },
+  {
+    "path": "build/OddSupportSemantics.log",
+    "bytes": 422,
+    "sha256": "7fc769a956b35aa41ad1f2c5804dadc1c41a1358c660002c4b8424926ecaf116"
+  },
+  {
+    "path": "build/OddSupportSemantics.olean",
+    "bytes": 90032,
+    "sha256": "d5f6c46119a25abeadbf4a3f6c3dc0b0b122ae9db3c14a97bcf351a0e6232b81"
+  },
+  {
+    "path": "build/OddSupportSemantics.pid",
+    "bytes": 6,
+    "sha256": "ab1131e7b13ac52d58380f8f9b55d21f5c6fa1958152e2b5a685805c5fcbf51c"
+  },
+  {
+    "path": "build/OddSupportSemantics.receipt.json",
+    "bytes": 2260,
+    "sha256": "722582b4d0b22688f15b731ed51fe6eb6de3020508f82848e814bf9f2d02cca7"
+  },
+  {
+    "path": "build/OddWitnessInterfaceAudit.log",
+    "bytes": 935,
+    "sha256": "97153771875994d28bb6e5b9e1e29cfb36830d308c5a63cab78949327750f9d6"
+  },
+  {
+    "path": "build/OddWitnessInterfaceAudit.olean",
+    "bytes": 57008,
+    "sha256": "2b68454436c427065973739a52de6421e1e330f177200f23f5f7798bf6e6cc4a"
+  },
+  {
+    "path": "build/OddWitnessInterfaceAudit.pid",
+    "bytes": 6,
+    "sha256": "f4e5c1614d859e189c18d33f80615853b5e88bcd7a4820dd7debb216f82a6fa2"
+  },
+  {
+    "path": "build/OddWitnessInterfaceAudit.receipt.json",
+    "bytes": 2383,
+    "sha256": "98b96937f0e39a5e032878f04a31448f2817fd94cccdf03413b7f678d0ab189c"
+  },
+  {
+    "path": "build/OddWitnessPortInline.log",
+    "bytes": 622,
+    "sha256": "0b912152ecf72e8ef0b832f3b1ec5578aef13b6caca2fda63bb0b4cfa1acc916"
+  },
+  {
+    "path": "build/OddWitnessPortInline.olean",
+    "bytes": 560920,
+    "sha256": "9c4d95bf29a89f108685f8ac4859bd6f05092cdf8eae51e90ebe363a7d2e5fa3"
+  },
+  {
+    "path": "build/OddWitnessPortInline.pid",
+    "bytes": 6,
+    "sha256": "79b7e858f1675479eb4840ee0f08cb1d7b04700af9b306028c056c673bd2086b"
+  },
+  {
+    "path": "build/OddWitnessPortInline.receipt.json",
+    "bytes": 2377,
+    "sha256": "385ffdc5f0120c0c7fcb86c1d733710a7c4a9b7c6476b3561a1b4282cf0c085f"
+  },
+  {
+    "path": "build/OddWitnessSemantics.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/OddWitnessSemantics.olean",
+    "bytes": 317744,
+    "sha256": "b1a93e2bfd871c730fc16de05bff8d7015485a206da090b1b681238b0e8724e7"
+  },
+  {
+    "path": "build/OddWitnessSemantics.pid",
+    "bytes": 6,
+    "sha256": "d0aee86fd19cd4b39d0f53c44e1b7277a30526ed5122930067d7bc47bc47caa7"
+  },
+  {
+    "path": "build/OddWitnessSemantics.receipt.json",
+    "bytes": 2259,
+    "sha256": "d9557b102ccb08b82c65d5d73eabb8aa18adfeecdec997aa309c12d272f3a112"
+  },
+  {
+    "path": "build/OddWitnesses.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/OddWitnesses.olean",
+    "bytes": 33352,
+    "sha256": "faf991d450953c5b9658b21a276a905040926ed6fcc13359638a2210214ea58a"
+  },
+  {
+    "path": "build/OddWitnesses.pid",
+    "bytes": 6,
+    "sha256": "f87f70ff4c52cbae688bda327db3cc1961e7d860405502e76bf4125f0e0e323e"
+  },
+  {
+    "path": "build/OddWitnesses.receipt.json",
+    "bytes": 2251,
+    "sha256": "d07c38312dc89c3a61fbbbd5884141a3d14aaa75d63564c6aae5a794d587790e"
+  },
+  {
+    "path": "build/history/OddWitnesses-1796840150177676000.log",
+    "bytes": 211,
+    "sha256": "d80de351a72d9615d4f4f32841c04beaa8b382cffaa18d2928e8d19e0b9a95cd"
+  },
+  {
+    "path": "build/history/OddWitnesses-1796840150177676000.receipt.json",
+    "bytes": 2190,
+    "sha256": "f849987a8de10789794212f8c3a9ea8098147482188208b62a9a58931f6298eb"
+  },
+  {
+    "path": "compile.py",
+    "bytes": 2655,
+    "sha256": "9631be02c8f755c1c9350f28847a9b22da33749abe42088495ecf5e865d6dda6"
+  }
+]

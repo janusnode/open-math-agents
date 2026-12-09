@@ -1,0 +1,23 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddFoldChecker.lean:98:7: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  foldStates ?leaf (enumerateFilteredStates ?allow ?prune ?S ?m ?faces) ?input
+in the target expression
+  α
+
+n : ℕ
+α : Type u_1
+leaf : PartialState (Fin n) → α → Option α
+Evidence : PartialState (Fin n) → Prop
+hleaf : ∀ (state : PartialState (Fin n)) (input rest : α), leaf state input = some rest → Evidence state
+allow : (Fin 12 → Fin n) → OverlapPattern → Bool
+prune : PartialState (Fin n) → Bool
+S : Finset (Fin n)
+m : Fin 12 → Option (Fin n)
+faces : List (Fin 12 → Fin n)
+input rest : α
+h : foldFilteredEnumeration leaf allow prune S m faces input = some rest
+state : PartialState (Fin n)
+hm : state ∈ enumerateFilteredStates allow prune S m faces
+⊢ α
+'OddContact.evidence_of_foldStates_mem' depends on axioms: [propext]
+'OddContact.foldFilteredEnumeration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.evidence_of_foldFilteredEnumeration_mem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

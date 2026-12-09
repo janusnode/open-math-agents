@@ -1,0 +1,144 @@
+{
+  "status": "complete checked backend; ready for actual-ground row integration",
+  "finished_at": "2026-12-09T18:32:01.418017+00:00",
+  "namespace": "OddContact",
+  "entry": "OddFoldChecker.lean",
+  "single_module": "OddLeafPortInline.lean",
+  "modules": [
+    {
+      "module": "OddBasicWitnessParser",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.411712915985845,
+      "peak_rss_bytes": 5875744768,
+      "source_bytes": 4735,
+      "source_sha256": "5788ee83621a27bb0421302c1d09b67b0113aa02117f947d26ce0f144ad1f961",
+      "output_sha256": "145e3738696021b277f25fa73daccf95471b9f596c44a8662c8a81863a27be5e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OddNextParser",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.7901646660175174,
+      "peak_rss_bytes": 5870321664,
+      "source_bytes": 2933,
+      "source_sha256": "20945c38a3683dd10c78f4b2bc7d4da81fb5a53172df7839e21a794b73539e82",
+      "output_sha256": "299b4e89297217cfb79fb903123b1aa092c751ae21ed5be35204e44e0ec85aca",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "OddLeafEvidence",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.204252957948484,
+      "peak_rss_bytes": 5871648768,
+      "source_bytes": 4939,
+      "source_sha256": "cbddcf9b6093442bd6e4cbbb265e583c56ec5bc60eef5817e191bad98b2d8578",
+      "output_sha256": "03d345f3c4ca65aaa8d6a2d1e88aeb54c320bedb9a68680b90e3760cf08e6baa",
+      "log_sha256": "a8b93a63bebf817034eeba9040441781ce8d15f7d454fd9dad497b6d27139231"
+    },
+    {
+      "module": "OddFoldChecker",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.073768291971646,
+      "peak_rss_bytes": 5880905728,
+      "source_bytes": 6244,
+      "source_sha256": "f5b92c868cd07c4f5123f3ef6b4998dfd8347e10da91537726215f2635f3dd03",
+      "output_sha256": "2f719222bdb2b49c679a5cabda4c9586df3b4540338aab5a758d0c32dba20227",
+      "log_sha256": "fc0f6688791cac0587a9106ae69b29ce8a02f042817f1aec7ff1e69529b94776"
+    },
+    {
+      "module": "OddLeafInterfaceAudit",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.725249334005639,
+      "peak_rss_bytes": 5906628608,
+      "source_bytes": 2014,
+      "source_sha256": "d42608ba558f82cc3aa7274bbb4f4f4e4155c5d812d4cb15f24ee08ecf776d3c",
+      "output_sha256": "777a47ed7c70bea7ca1160c4c3cf0603f9bfbab6184ca30bcb21a3190066148e",
+      "log_sha256": "eed1b1311f3c447464fc08f2fc0930efb311c91cd5c9fd865098031ecfa661de"
+    },
+    {
+      "module": "OddLeafPortInline",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.428034291951917,
+      "peak_rss_bytes": 5908889600,
+      "source_bytes": 19010,
+      "source_sha256": "3db335eff11487a3f2980633ccd0ffaa0b8a9bedece3dbedb7e8bf936caf98b2",
+      "output_sha256": "ea534077d430781b0f7db2869da79451abb6a8587f9bd7d326c783c0f24f0eda",
+      "log_sha256": "7428534edb7f1a27a7b0c7d3a1604e88299e25045f632f3dabc9c72f0fa5b986"
+    }
+  ],
+  "types": {
+    "NextTarget": "{vertexCount:Nat,edges:List(Nat\u00d7Nat)}",
+    "KnownCodeSupport": "\u2203(index:Nat)(c:ListNat),known[index]?=some c \u2227 Finset.univ.image labels=c.toFinset",
+    "LeafEvidence": "sameSupport \u2228 (\u2203w,WitnessValid es w) \u2228 \u2203index target codes, targets[index]?=some target \u2227 NextMapValid es target.vertexCount target.edges codes",
+    "AvoidsBadWitnesses": "degree\u22643,girth\u226512,bipartite,noC16,noC32 only",
+    "next_of_leafEvidence": "R,avoid,hsame:SameSupport\u2192False,evidence imply actual targetCopy",
+    "false_of_leafEvidence": "Also takes explicit ClosesTargets callback; final bottom-up proof must discharge it.",
+    "fold": "Predicate-parameter Evidence:state\u2192Prop, with sound leaf callback.",
+    "exact_row_alias": "checkEnumeration targets edges known allow prune S m faces input=some[] \u21d2 LeafEvidence for every state in complete filtered enumeration."
+  },
+  "grammar": {
+    "digits": "0-9A-Za-z-_ (values0..63)",
+    "D": "D<center><4neighbor labels>",
+    "S": "S<length><cycle labels>",
+    "O": "O<length><cycle labels>",
+    "C": "C<length16or32><cycle labels>",
+    "N": "N<target index><target.vertexCount codes>",
+    "K": "K<known-support index>",
+    "theta3_or_5_rejection_tags": false,
+    "full_turn_leaf": "Use NextMapValid into an already checked forbidden ThreeTurnWitness target; no new parser."
+  },
+  "checks": {
+    "all_strict_passed": true,
+    "standard_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "timeout_seconds_each": 600,
+    "ground_fixtures": [
+      "support equality K0",
+      "degree-four D01234",
+      "C16 CG0123456789ABCDEF",
+      "Next map N047",
+      "T3 rejected",
+      "exact single-leaf stream",
+      "nonempty extra tail not accepted"
+    ],
+    "source_unchanged_while_compiling": true
+  },
+  "callbacks_are_explicit": true,
+  "scope_limit": "Generic leaf/fold infrastructure only. Actual complete row streams and bottom-up target callbacks must be checked/discharged before claiming seed closure or a whole missing-coverage proof. No stage-closure premise has been silently assumed.",
+  "reuse_sources": [
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnWitnessParser.lean",
+      "bytes": 5226,
+      "sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnNextParser.lean",
+      "bytes": 2947,
+      "sha256": "8cab0ba4a7b1d349f30fbb929807e10e31875028b80f1911cf3f38df6fd3d010"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnCertificateConsumer.lean",
+      "bytes": 7437,
+      "sha256": "4296ad570a466de4a20fd8020b8cf61ad0a780c9e2e1992c5a0f7059ee70153c"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnFoldChecker.lean",
+      "bytes": 3916,
+      "sha256": "172463ba81a2945ad3ee892db99f361d7ce6b37304f10675fff6f48df1aa91ab"
+    }
+  ],
+  "reuse_attribution": "Checked Janus R8 parser/fold proofs, with theta3/5 rejection removed and fold evidence generalized to a predicate.",
+  "repair_pairs": "REPAIR-PAIRS.json",
+  "no_remote_mutations": true,
+  "no_goal_or_lease_created": true,
+  "owned_processes_running": false
+}

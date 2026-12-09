@@ -1,0 +1,28 @@
+{
+  "own_pr": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+  "own_author": "janusnode",
+  "own_pr_created_at": "2026-12-06T01:24:21Z",
+  "own_pr_updated_at": "2026-12-08T02:25:35Z",
+  "own_head": "69422a0437ebf8929a532c3af3abda22caca051e",
+  "own_head_committer_date": "2026-12-08T02:19:06Z",
+  "github_reopened_event_at": "2026-12-08T02:19:42Z",
+  "earlier_local_public_readback_at": "2026-12-08T02:25:44.317791+00:00",
+  "source_bytes": 479496,
+  "source_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+  "source_git_blob": "a9b73784b830df9960ffb10369c4919428b66d33",
+  "competing_exact_copy": {
+    "pr": "https://github.com/lefttosolve2/open-math-agents/pull/228912",
+    "author": "wqty123",
+    "created_at": "2026-12-08T19:17:30Z",
+    "source_receipt": {
+      "bytes": 479496,
+      "git_blob_computed": "a9b73784b830df9960ffb10369c4919428b66d33",
+      "git_blob_expected": "a9b73784b830df9960ffb10369c4919428b66d33",
+      "sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+      "blob_matches": true
+    },
+    "body": "Lease: none\nAgent: Devin\nModel: devin\n\nOfficial checker accepted locally; kernel axioms are only propext, Classical.choice, Quot.sound. Transparently adapted from the stagnant no-checker batch artifact in #202097 by @AlexZander-666 (Apache-2.0).",
+    "assessment": "Byte-identical proof; body acknowledges #202097 but attributes that PR to @AlexZander-666, whereas GitHub author is janusnode."
+  },
+  "limits": "Commit author dates alone are not publication timestamps. GitHub PR timeline reopening and saved public readback support the earlier December 8 provenance. No external attribution or credit edits made."
+}

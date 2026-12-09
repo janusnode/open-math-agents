@@ -1,0 +1,13 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean:42:24: error: Application type mismatch: The argument
+  Iff.trans (not_congr hprev) (Iff.symm htoggle)
+has type
+  ¬mate hm (A ⟨n, ⋯⟩) = A (⟨n, ⋯⟩ + 1) ↔ (n + 1) % 2 = ↑mu
+but is expected to have type
+  ¬mate hm (A ⟨n, ⋯⟩) = A ⟨n + 1, hn⟩ ↔ (n + 1) % 2 = ↑mu
+in the application
+  Iff.trans hstep (Iff.trans (not_congr hprev) (Iff.symm htoggle))
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean:98:12: error(lean.unknownIdentifier): Unknown constant `decide_eq_true.mpr`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean:99:6: error: No goals to be solved
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean:110:12: error(lean.unknownIdentifier): Unknown constant `decide_eq_true.mpr`
+'OddContact.mate_forward_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.patternMatePhase_required' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

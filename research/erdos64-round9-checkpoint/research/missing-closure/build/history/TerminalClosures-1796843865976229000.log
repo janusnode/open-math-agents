@@ -1,0 +1,16 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/missing-closure/TerminalClosures.lean:58:20: error: Ambiguous term
+  natEdgeGraph
+Possible interpretations:
+  ThetaFiveMissing.natEdgeGraph source.vertexCount source.edges : SimpleGraph (Fin source.vertexCount)
+  
+  OddContact.natEdgeGraph source.vertexCount source.edges : SimpleGraph (Fin source.vertexCount)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/missing-closure/TerminalClosures.lean:60:9: error: Ambiguous term
+  natEdgeGraph
+Possible interpretations:
+  ThetaFiveMissing.natEdgeGraph target.vertexCount target.edges : SimpleGraph (Fin target.vertexCount)
+  
+  OddContact.natEdgeGraph target.vertexCount target.edges : SimpleGraph (Fin target.vertexCount)
+'MissingSeedClosure.terminal26_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal27_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal28_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal_suffix_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

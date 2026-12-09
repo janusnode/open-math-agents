@@ -1,0 +1,142 @@
+[
+  {
+    "path": "CHECKPOINT.json",
+    "bytes": 3496,
+    "sha256": "a1bb942edaf29bd58123298fea943603f5b4a5d605a6c5c9f5ba2eb32b009668"
+  },
+  {
+    "path": "ConcreteTransitions.lean",
+    "bytes": 12939,
+    "sha256": "12ef5327e1a0b8fde08ccef1e2c08a00713b5851aa4611d2bb33fd3e208d68e8"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 1754,
+    "sha256": "f890979c27095c8a96f01d6e2e1c61d3c5ec44ef381e9c0c51513edb0678d236"
+  },
+  {
+    "path": "MissingClosurePublic.lean",
+    "bytes": 4640,
+    "sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69"
+  },
+  {
+    "path": "MissingSeedClosure.lean",
+    "bytes": 8406,
+    "sha256": "de6703eaaa76eb5192ab94534cc1b724b1e5e5106c372c1bfb2d7a610ca07074"
+  },
+  {
+    "path": "REPAIRS.json",
+    "bytes": 413,
+    "sha256": "52c2296a0fdd7066a6a1e325217ca5f4431e524bac844bdcaf812f8be322d4ab"
+  },
+  {
+    "path": "TerminalClosures.lean",
+    "bytes": 3163,
+    "sha256": "300e0b4170be3729dbd6ef7f01ecd1a836689d2ce5d858c9917ea66da7f77516"
+  },
+  {
+    "path": "build/ConcreteTransitions.log",
+    "bytes": 2434,
+    "sha256": "87455a913101ffd6d837934ac6c89ae3791ca4d9df849e91671ef71b759c9eb8"
+  },
+  {
+    "path": "build/ConcreteTransitions.olean",
+    "bytes": 88008,
+    "sha256": "bdce33df1980533945ff0a65f8ef6722fd67868affc3d53d3c1345f0cedb7b9a"
+  },
+  {
+    "path": "build/ConcreteTransitions.pid",
+    "bytes": 6,
+    "sha256": "3436ba5d271f1871b41febace6c16ef93a6d7e38f0d7f8028eb6fe862d75e2af"
+  },
+  {
+    "path": "build/ConcreteTransitions.receipt.json",
+    "bytes": 3110,
+    "sha256": "e60aaa58ae5d7425ceffdab15d8effd2c27a8c83b80f58126f24e23b2c7c52bb"
+  },
+  {
+    "path": "build/MissingClosurePublic.log",
+    "bytes": 18394,
+    "sha256": "c1a0981f488f0ffda70535c96fda40f8f6993bb2cb2cfedb9880e6243da9c1ca"
+  },
+  {
+    "path": "build/MissingClosurePublic.olean",
+    "bytes": 55752,
+    "sha256": "93379f1d682de2cbc5caf24c3d8e62f2ffe361bc6e852a463b0ad9cf68b28449"
+  },
+  {
+    "path": "build/MissingClosurePublic.pid",
+    "bytes": 6,
+    "sha256": "e29ae0fe00beffe2f6165c2be2edb00a30edf3b486c5cb97fdc5efc17bbc40a0"
+  },
+  {
+    "path": "build/MissingClosurePublic.receipt.json",
+    "bytes": 3110,
+    "sha256": "a8f7770c533245886a52757df7d25aba54ea2252e2ae1671df0955a0d4ee8015"
+  },
+  {
+    "path": "build/MissingSeedClosure.log",
+    "bytes": 524,
+    "sha256": "e7863981392a1c9258c043b122f90abae60f08d504fd33866af2b1c5b19006c6"
+  },
+  {
+    "path": "build/MissingSeedClosure.olean",
+    "bytes": 109640,
+    "sha256": "fef9ca16e2e04f9ada43282f125a83a9b82bd8b389b5f8a87bf8932007ded55c"
+  },
+  {
+    "path": "build/MissingSeedClosure.pid",
+    "bytes": 6,
+    "sha256": "d12d4d4dec39e5ebebe2e1ccb63498d407d2c5a258cb7eaec507f8f927519501"
+  },
+  {
+    "path": "build/MissingSeedClosure.receipt.json",
+    "bytes": 3108,
+    "sha256": "3328c66eadb4102d72d2b0892723e34f1337b631f764eb710b3d26e4dad52a50"
+  },
+  {
+    "path": "build/TerminalClosures.log",
+    "bytes": 397,
+    "sha256": "93164ee0e41fe46e127d8db3f32526640314c8755a8c325ee9b6c7109f33339c"
+  },
+  {
+    "path": "build/TerminalClosures.olean",
+    "bytes": 86440,
+    "sha256": "a53cdf137e2e0c67269ba5f400e5cdb0a9fe1f518ea2af216004063535f8f234"
+  },
+  {
+    "path": "build/TerminalClosures.pid",
+    "bytes": 6,
+    "sha256": "13da3040a0d92c7039eae3dd9b47627c6e2cc554000379bc561de5ae3a6b952f"
+  },
+  {
+    "path": "build/TerminalClosures.receipt.json",
+    "bytes": 3106,
+    "sha256": "6dc0618217c06de0978f09d7faf0e59d4738de5c9f28b8951226611fe6233386"
+  },
+  {
+    "path": "build/history/MissingClosurePublic-1796844048041840000.log",
+    "bytes": 18850,
+    "sha256": "296a873b2f1ca875205ab2c96900b0b579775b273ebd095b069b21f1872ad148"
+  },
+  {
+    "path": "build/history/MissingClosurePublic-1796844048041840000.receipt.json",
+    "bytes": 3048,
+    "sha256": "bc7f672d9461612020f9100dbafe13ffaf1a30cccf221d0b281b0e01a6524100"
+  },
+  {
+    "path": "build/history/TerminalClosures-1796843865976229000.log",
+    "bytes": 1214,
+    "sha256": "d5a8bdea34a836e7f4e9740c001eb255fddea576e0d24004aef30799b61ffb0b"
+  },
+  {
+    "path": "build/history/TerminalClosures-1796843865976229000.receipt.json",
+    "bytes": 3043,
+    "sha256": "f0a169b320521d4c5d09e6d57b86b6e62ba745fca29cbec7a2700be3566033c2"
+  },
+  {
+    "path": "compile.py",
+    "bytes": 2956,
+    "sha256": "ae263393c1fd98f3a1670ebec26596a445347900bd4c962f4623cff0a05d66ac"
+  }
+]

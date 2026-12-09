@@ -1,0 +1,7233 @@
+{
+  "input": "incidence-step2.json",
+  "input_sha256": "76e4d680b448c6c9e066f4fb926620212d5588d5cc03982ee9c32458bcf9cd03",
+  "leaves": [
+    {
+      "leaf": "Leaf000",
+      "line": 11,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf001",
+      "line": 26,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf002",
+      "line": 41,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf003",
+      "line": 56,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf004",
+      "line": 71,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf005",
+      "line": 86,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 0,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf006",
+      "line": 101,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 0,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf007",
+      "line": 116,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            25
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf008",
+      "line": 131,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf009",
+      "line": 146,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf010",
+      "line": 161,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf011",
+      "line": 176,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 0,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            28
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf012",
+      "line": 191,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 12,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf013",
+      "line": 206,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 13,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf014",
+      "line": 221,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 14,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf015",
+      "line": 236,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 15,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf016",
+      "line": 251,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 16,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf017",
+      "line": 266,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 0,
+      "sourceCandidate": 17,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf018",
+      "line": 281,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 0,
+      "sourceCandidate": 18,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf019",
+      "line": 296,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 0,
+      "sourceCandidate": 19,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf020",
+      "line": 311,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf021",
+      "line": 326,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf022",
+      "line": 341,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf023",
+      "line": 356,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 1,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf024",
+      "line": 371,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 1,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            5,
+            29
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf025",
+      "line": 386,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf026",
+      "line": 401,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf027",
+      "line": 416,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf028",
+      "line": 431,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf029",
+      "line": 446,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 1,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf030",
+      "line": 461,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 1,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf031",
+      "line": 476,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 1,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            27
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf032",
+      "line": 491,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf033",
+      "line": 506,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf034",
+      "line": 521,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf035",
+      "line": 536,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 2,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf036",
+      "line": 551,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 2,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf037",
+      "line": 566,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf038",
+      "line": 581,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf039",
+      "line": 596,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 2,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf040",
+      "line": 611,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf041",
+      "line": 626,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            30
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf042",
+      "line": 641,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            32
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf043",
+      "line": 656,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            32
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf044",
+      "line": 671,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 12,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            32
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf045",
+      "line": 686,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 13,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            35
+          ],
+          [
+            9,
+            34
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf046",
+      "line": 701,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 14,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf047",
+      "line": 716,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 15,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf048",
+      "line": 731,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 16,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf049",
+      "line": 746,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 17,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf050",
+      "line": 761,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 18,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            7,
+            34
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf051",
+      "line": 776,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 19,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            7,
+            34
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf052",
+      "line": 791,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 20,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf053",
+      "line": 806,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 2,
+      "sourceCandidate": 21,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            8,
+            35
+          ],
+          [
+            9,
+            34
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf054",
+      "line": 821,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 2,
+      "sourceCandidate": 22,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf055",
+      "line": 836,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 2,
+      "sourceCandidate": 23,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf056",
+      "line": 851,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf057",
+      "line": 866,
+      "vertexCount": 38,
+      "cycleLength": 32,
+      "sourceGroup": 3,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf058",
+      "line": 881,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 3,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf059",
+      "line": 896,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            21
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf060",
+      "line": 911,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf061",
+      "line": 926,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 3,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            28
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf062",
+      "line": 941,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf063",
+      "line": 956,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            19
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf064",
+      "line": 971,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf065",
+      "line": 986,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 3,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            7,
+            34
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf066",
+      "line": 1001,
+      "vertexCount": 40,
+      "cycleLength": 32,
+      "sourceGroup": 3,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf067",
+      "line": 1016,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 3,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf068",
+      "line": 1031,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf069",
+      "line": 1046,
+      "vertexCount": 38,
+      "cycleLength": 32,
+      "sourceGroup": 4,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf070",
+      "line": 1061,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 4,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf071",
+      "line": 1076,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf072",
+      "line": 1091,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            32
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            7,
+            26
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf073",
+      "line": 1106,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 4,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            32
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf074",
+      "line": 1121,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            16
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf075",
+      "line": 1136,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            22
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf076",
+      "line": 1151,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            7,
+            26
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf077",
+      "line": 1166,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 4,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            7,
+            28
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf078",
+      "line": 1181,
+      "vertexCount": 40,
+      "cycleLength": 32,
+      "sourceGroup": 4,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf079",
+      "line": 1196,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 4,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            35
+          ],
+          [
+            3,
+            34
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf080",
+      "line": 1211,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 5,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf081",
+      "line": 1226,
+      "vertexCount": 38,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            36
+          ],
+          [
+            9,
+            37
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "freshPositions": [],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf082",
+      "line": 1241,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf083",
+      "line": 1256,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            27
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf084",
+      "line": 1271,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            8,
+            36
+          ],
+          [
+            9,
+            37
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf085",
+      "line": 1286,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 5,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            19
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf086",
+      "line": 1301,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            32
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf087",
+      "line": 1316,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            32
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            27
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf088",
+      "line": 1331,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            32
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            29
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf089",
+      "line": 1346,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            32
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            27
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf090",
+      "line": 1361,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 5,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            32
+          ],
+          [
+            5,
+            33
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf091",
+      "line": 1376,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            17
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf092",
+      "line": 1391,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 12,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf093",
+      "line": 1406,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 13,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            27
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf094",
+      "line": 1421,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 14,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            29
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf095",
+      "line": 1436,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 15,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf096",
+      "line": 1451,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 5,
+      "sourceCandidate": 16,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            27
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf097",
+      "line": 1466,
+      "vertexCount": 46,
+      "cycleLength": 32,
+      "sourceGroup": 5,
+      "sourceCandidate": 17,
+      "contactPattern": {
+        "oldVertexCount": 38,
+        "oldContacts": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            31
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf098",
+      "line": 1481,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf099",
+      "line": 1496,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf100",
+      "line": 1511,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 6,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf101",
+      "line": 1526,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 6,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf102",
+      "line": 1541,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf103",
+      "line": 1556,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf104",
+      "line": 1571,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf105",
+      "line": 1586,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 6,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf106",
+      "line": 1601,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf107",
+      "line": 1616,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf108",
+      "line": 1631,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 6,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf109",
+      "line": 1646,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 6,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf110",
+      "line": 1661,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 6,
+      "sourceCandidate": 12,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf111",
+      "line": 1676,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf112",
+      "line": 1691,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf113",
+      "line": 1706,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf114",
+      "line": 1721,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf115",
+      "line": 1736,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf116",
+      "line": 1751,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 7,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf117",
+      "line": 1766,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 7,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf118",
+      "line": 1781,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            30
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf119",
+      "line": 1796,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 7,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            26
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf120",
+      "line": 1811,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf121",
+      "line": 1826,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf122",
+      "line": 1841,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            30
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf123",
+      "line": 1856,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 12,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf124",
+      "line": 1871,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 13,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf125",
+      "line": 1886,
+      "vertexCount": 40,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 14,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf126",
+      "line": 1901,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 15,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf127",
+      "line": 1916,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 16,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf128",
+      "line": 1931,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 7,
+      "sourceCandidate": 17,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf129",
+      "line": 1946,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 7,
+      "sourceCandidate": 18,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf130",
+      "line": 1961,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 7,
+      "sourceCandidate": 19,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf131",
+      "line": 1976,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf132",
+      "line": 1991,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf133",
+      "line": 2006,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf134",
+      "line": 2021,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 8,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf135",
+      "line": 2036,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 8,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            27
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf136",
+      "line": 2051,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf137",
+      "line": 2066,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf138",
+      "line": 2081,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf139",
+      "line": 2096,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            33
+          ],
+          [
+            7,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf140",
+      "line": 2111,
+      "vertexCount": 42,
+      "cycleLength": 16,
+      "sourceGroup": 8,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            8,
+            33
+          ],
+          [
+            9,
+            32
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf141",
+      "line": 2126,
+      "vertexCount": 42,
+      "cycleLength": 32,
+      "sourceGroup": 8,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf142",
+      "line": 2141,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 8,
+      "sourceCandidate": 11,
+      "contactPattern": {
+        "oldVertexCount": 36,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf143",
+      "line": 2156,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 0,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            39
+          ],
+          [
+            7,
+            38
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf144",
+      "line": 2171,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 1,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf145",
+      "line": 2186,
+      "vertexCount": 48,
+      "cycleLength": 32,
+      "sourceGroup": 9,
+      "sourceCandidate": 2,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf146",
+      "line": 2201,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 3,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf147",
+      "line": 2216,
+      "vertexCount": 44,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 4,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            37
+          ],
+          [
+            7,
+            36
+          ]
+        ],
+        "freshPositions": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf148",
+      "line": 2231,
+      "vertexCount": 46,
+      "cycleLength": 32,
+      "sourceGroup": 9,
+      "sourceCandidate": 5,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            27
+          ]
+        ],
+        "freshPositions": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf149",
+      "line": 2246,
+      "vertexCount": 46,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 6,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf150",
+      "line": 2261,
+      "vertexCount": 46,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 7,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf151",
+      "line": 2276,
+      "vertexCount": 46,
+      "cycleLength": 16,
+      "sourceGroup": 9,
+      "sourceCandidate": 8,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            6,
+            37
+          ],
+          [
+            7,
+            36
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf152",
+      "line": 2291,
+      "vertexCount": 44,
+      "cycleLength": 32,
+      "sourceGroup": 9,
+      "sourceCandidate": 9,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "secondPortCase": "old-listed"
+      }
+    },
+    {
+      "leaf": "Leaf153",
+      "line": 2306,
+      "vertexCount": 48,
+      "cycleLength": 32,
+      "sourceGroup": 9,
+      "sourceCandidate": 10,
+      "contactPattern": {
+        "oldVertexCount": 40,
+        "oldContacts": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            25
+          ]
+        ],
+        "freshPositions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "secondPortCase": "old-listed"
+      }
+    }
+  ]
+}

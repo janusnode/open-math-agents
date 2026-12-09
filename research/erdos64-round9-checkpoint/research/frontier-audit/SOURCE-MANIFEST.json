@@ -1,0 +1,105 @@
+{
+  "status": "Read-only source evidence snapshot, not a new compile receipt",
+  "files": [
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "bytes": 166828,
+      "sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round5/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+      "bytes": 79819,
+      "sha256": "243c99367a21f4a2aacff2de9cf0d1e2922175ecb0c39ac54e8dce4609aa32ef"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/ThetaTripleMissing.lean",
+      "bytes": 6706,
+      "sha256": "342b9b2d84ad394d944a5e72150cd0efa6d9b3e243517d209de808caefa3bead"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/ThetaTripleMissingInline.lean",
+      "bytes": 117740,
+      "sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/TRIPLE-RESULT.md",
+      "bytes": 4194,
+      "sha256": "84eb704b01a2acab1a53ddf7ffc4261ae54ad0a6d263932e1f77f088193b50db"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/TRIPLE-REPLAY.json",
+      "bytes": 3751,
+      "sha256": "61e95ecf1f6f73234b105377d3cb65e2f608c475cf8c02285288f7f10e3750fb"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round5/theta5-scout/checkpoint/REPORT.md",
+      "bytes": 5736,
+      "sha256": "1e56921a044d6d7b201c3164d1305cf065a0ab798a86613397b09436166d6c85"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round5/theta5-scout/checkpoint/models.json",
+      "bytes": 11078,
+      "sha256": "e06817041d3daa95c78cf0d254dbce97e64ee848fe9126a6e5d6a91f6cd67198"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round5/theta5-scout/checkpoint/CHECKED-OUTPUT.json",
+      "bytes": 15279,
+      "sha256": "96e68c99e4ddceab3ff54a770ac466309755d346f7279f8fb5c3a787bf04ccc9"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/lean/FullTurnContactIntervals.lean",
+      "bytes": 7586,
+      "sha256": "89d93eb5d4983daa6d8aada38396950df299e0a9797a3aa95e88cad41949d5ae"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/lean/FullTurnWitnessParser.lean",
+      "bytes": 5226,
+      "sha256": "4af107a9322172e30fb29ee2e23b45b90a19d8744ae0927321ab7db6107ac56f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/optimization/ParityPrune.lean",
+      "bytes": 8132,
+      "sha256": "391e7603b431f8c5d4fd54ff61366d291f9b3029b8dab3d295642fd661fedd84"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/optimization/CandidateParity.lean",
+      "bytes": 5463,
+      "sha256": "d964d1bd0da3283682e9826f02cfd645cdaa42b738dee7d7abed959bfdc7d9a3"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/optimization/FastCompatible.lean",
+      "bytes": 3641,
+      "sha256": "51bc62d678fbb6f4dc719bee2e1bde56ec98d47592aaa97d91838b3c7c2b5388"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/optimization/SupportBitsCompatible.lean",
+      "bytes": 5480,
+      "sha256": "253015c7d15e1cd0096c108e9161034bc6adfd1c177f0d7372abc10989060f5c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/assembly/final-candidate-parity-all/inputs-original/DerivedRankHop.lean",
+      "bytes": 2513,
+      "sha256": "1383a334f2549146aeb2ab22851070447c758ba0a1d58d16545c701f655d6dc6"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/assembly/final-candidate-parity-all/inputs-original/PackedWordLeaf.lean",
+      "bytes": 2913,
+      "sha256": "e0da650d7ec10d92aea49e1e7c1023fbd1cc83cdcea25ad9b46e83783c040234"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/assembly/final-candidate-parity-all/inputs-original/FullTurnRawCatalogueOrder.lean",
+      "bytes": 2448,
+      "sha256": "5974a1dd495ef1302075b53558b48233f19c9a1dd10320b1ece416d3606e3cd1"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/crowd/pr-228811-source.lean",
+      "bytes": 290196,
+      "sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/crowd/pr-228811-source-receipt.json",
+      "bytes": 259,
+      "sha256": "1942591d0fb6c39ed3b2900351da9771d492d4017077f6e2d889b9153c2f27dc"
+    }
+  ]
+}

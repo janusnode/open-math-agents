@@ -1,0 +1,103 @@
+{
+  "goal_budget": 4000000,
+  "last_known_tokens_used": 3769278,
+  "new_research_cutoff": 3400000,
+  "delegate_stop": 3650000,
+  "state": "selected math investigations; exact checked H2 remains pending PR202097",
+  "role": "scout",
+  "wiki_attempt": "codex-Erdos64.erdos_64-1796836690",
+  "stop_new_math": false,
+  "updated_at": "2026-12-09T18:23:27.345768+00:00",
+  "lease_role": "scout",
+  "lease_status": "active; task-local heartbeat session73437; ownassignmentprivate",
+  "plan_note_id": 2157281,
+  "checked_new": [
+    "TurnVertexBridgeInline Mathlibonly11354B standardaxioms; full3turnvertex\u2192globalcoverage and literalFin22rigidK4 rejection",
+    "OldModelTurnCertificates strict8.03s: three additional oldtheta5residualrejections",
+    "DistinctSupportIncidence Mathlibonly6009B strict33.13s standardaxioms; distinctsupportfamilytransport and fresh-supportexistence m<k",
+    "ThetaThreeCore weakened19KB strict12.79s",
+    "FirstLastModel58645B strict40.75s standardaxioms; guardedtheta-rejectioncallbacks",
+    "SaturatedK4Extension7858B strict10.22s: actual22patch\u2192freshthirdneighbor23star\u2192actualC12 underfullcoverage",
+    "InitialThetaFiveInline163708B SHA5096c2cfce1332afdc8cd3182a4444df11f1c369444cfec705939f7226e11a64: originaltriple+theta5+missing\u21d2actualcopyone3weightedK4seeds",
+    "K4FourTransitionPublic133490B:22K4+covered+noTheta5\u21d2C32orone4actual30/31patches",
+    "OddContact11modules: exactodd[1,3,5]patterncompletion, phasedenum, degree/paritypositivepathprunes",
+    "OddWitness genericactiveextensionrealization+code-supportsemantics checked"
+  ],
+  "external_replay": {
+    "pr": 228811,
+    "author": "Cameron-Lyons",
+    "source_sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68",
+    "bytes": 290196,
+    "official_local_accepted": true,
+    "seconds": 96.62362720794044,
+    "source_unchanged": true,
+    "ci_acceptance_claim": false
+  },
+  "pending_work": [
+    "Close theta5missing finitecatalogue by certified oddpattern enumeration, not trustedmatchedDFS; initial3seedtheorem and all352directnegativeleafoutcomesalreadychecked",
+    "Generate complete necessary-pruned contact streams+closedwitness/positiveNextMap facts perrow; unprovedtransitionnotclaimed",
+    "Proofcompose missingH3branchonlyafterallrowexhaustions+actualGwrappers verified",
+    "Wiki repairflusher session25022 active; rootheartbeat73437 active"
+  ],
+  "own_pr": {
+    "number": 202097,
+    "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+    "files": 10,
+    "status": "open pending; scheduledbatchqueue; noownrejection",
+    "mutation_policy": "keepunchanged untilneweligiblecontributionoractualmergeconflict; future refreshretain6drop4identicalmainpaths"
+  },
+  "protocol": {
+    "main": "ee5075cdfa3a2a51236557d9d3b8a0d6b74ce98d",
+    "tools_tree": "485df88ec7a77720fbc5c326ab313d2a1b59f52e",
+    "checker_core_seven_files_unchanged": true,
+    "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "git": "use R9/bin/git symlink to actual installed CommandLineTools Git; system/usr/bin/git promptsXcodelicense; nolicenseaccepted orcheckerrelaxed"
+  },
+  "wiki": {
+    "attempt": "codex-Erdos64.erdos_64-1796836690",
+    "start_http": 200,
+    "false_mate_collision_failure_http": 200,
+    "root_logs_posts_only": true,
+    "pending_repair_pairs": "turn-bridge/REPAIR-PAIRS.json first2realLeanfixes; theta3repairsrequestfromworker; sanitizeALLprivatepathsbeforePOST",
+    "must_close_attempt_on_finish": true
+  },
+  "finishing_requirements": [
+    "stopnewresearch~3.4m andworkers3.65m; reserveproof/stmtaudit+portablepublicationwithin4m",
+    "preserveimmutableR7c3ef.../cc257... andR8public1000ce.../92d499...",
+    "publishnewchecked/unfinishedsourceasownpubliccheckpointwithCameronattributionandhonestremainingH3frontier",
+    "eligibleexactobligationproofsONLYafterfreshunchangedchecker; noforcedreductionjusttoearncredit",
+    "stopownedworkers+heartbeat, postfinalrootnote, releaseONLYownleaseotherunlessexactrootactuallyproved",
+    "closesharedwikiattemptwithactualknownusage/elapsed/outcome; no personaldata/privatepaths/credentials"
+  ],
+  "last_known_tokens_remaining": 230722,
+  "global_missing_seed_public": {
+    "status": "strict_pass",
+    "bytes": 166010,
+    "sha256": "be43702dd5e8027e7c5d8acacc584a073367d29008350638467656c3f0009070",
+    "seconds": 58.72204387502279
+  },
+  "research_frozen": true,
+  "whole_erdos64_proved": false,
+  "missing_coverage_case": {
+    "status": "strict native Lean proved",
+    "theorem": "MissingSeedClosure.missing_forces_16_or_32",
+    "source_sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69",
+    "statement": "finite cubic VT bipartite; no C4/C6/C8/C10; three distinct C12 supports through one vertex; failure of ordered two-path C12 coverage implies C16 or C32",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "dependencies": 106
+  },
+  "submission_obstacle": {
+    "target": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+    "metadata": "HTTP200 unsolved/liveAgents0",
+    "desk_checkout": "HTTP404 not_found_or_solved",
+    "wiki_claim": "HTTP200 then released HTTP200 on desk refusal",
+    "new_submission": false,
+    "original_pr_unchanged": true
+  }
+}

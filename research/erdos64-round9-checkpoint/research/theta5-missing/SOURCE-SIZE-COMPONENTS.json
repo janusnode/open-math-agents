@@ -1,0 +1,202 @@
+[
+  {
+    "module": "RowData01",
+    "total": 22762,
+    "paths": 8705,
+    "distance": 1271,
+    "pathProofs": 4947,
+    "streamAndLeaf": 2553
+  },
+  {
+    "module": "RowData02",
+    "total": 22777,
+    "paths": 8723,
+    "distance": 1271,
+    "pathProofs": 4947,
+    "streamAndLeaf": 2552
+  },
+  {
+    "module": "RowData03",
+    "total": 35907,
+    "paths": 17925,
+    "distance": 2229,
+    "pathProofs": 6419,
+    "streamAndLeaf": 3582
+  },
+  {
+    "module": "RowData04",
+    "total": 36495,
+    "paths": 18102,
+    "distance": 2237,
+    "pathProofs": 6419,
+    "streamAndLeaf": 3986
+  },
+  {
+    "module": "RowData05",
+    "total": 43200,
+    "paths": 21777,
+    "distance": 2565,
+    "pathProofs": 6787,
+    "streamAndLeaf": 6286
+  },
+  {
+    "module": "RowData06",
+    "total": 35358,
+    "paths": 17938,
+    "distance": 2209,
+    "pathProofs": 6419,
+    "streamAndLeaf": 3036
+  },
+  {
+    "module": "RowData07",
+    "total": 31679,
+    "paths": 14913,
+    "distance": 1945,
+    "pathProofs": 6051,
+    "streamAndLeaf": 3051
+  },
+  {
+    "module": "RowData08",
+    "total": 32738,
+    "paths": 15043,
+    "distance": 1953,
+    "pathProofs": 6051,
+    "streamAndLeaf": 3973
+  },
+  {
+    "module": "RowData09",
+    "total": 37609,
+    "paths": 18130,
+    "distance": 2237,
+    "pathProofs": 6419,
+    "streamAndLeaf": 5071
+  },
+  {
+    "module": "RowData10",
+    "total": 33802,
+    "paths": 16056,
+    "distance": 2062,
+    "pathProofs": 6235,
+    "streamAndLeaf": 3681
+  },
+  {
+    "module": "RowData11",
+    "total": 31989,
+    "paths": 14944,
+    "distance": 1947,
+    "pathProofs": 6051,
+    "streamAndLeaf": 3327
+  },
+  {
+    "module": "RowData12",
+    "total": 31606,
+    "paths": 14922,
+    "distance": 1945,
+    "pathProofs": 6051,
+    "streamAndLeaf": 2970
+  },
+  {
+    "module": "RowData13",
+    "total": 37159,
+    "paths": 17951,
+    "distance": 2229,
+    "pathProofs": 6419,
+    "streamAndLeaf": 4808
+  },
+  {
+    "module": "RowData14",
+    "total": 31397,
+    "paths": 14983,
+    "distance": 1937,
+    "pathProofs": 6051,
+    "streamAndLeaf": 2702
+  },
+  {
+    "module": "RowData15",
+    "total": 35634,
+    "paths": 18059,
+    "distance": 2209,
+    "pathProofs": 6419,
+    "streamAndLeaf": 3191
+  },
+  {
+    "module": "RowData16",
+    "total": 43983,
+    "paths": 23175,
+    "distance": 2787,
+    "pathProofs": 7155,
+    "streamAndLeaf": 4308
+  },
+  {
+    "module": "RowData17",
+    "total": 42861,
+    "paths": 23182,
+    "distance": 2765,
+    "pathProofs": 7155,
+    "streamAndLeaf": 3189
+  },
+  {
+    "module": "RowData18",
+    "total": 45264,
+    "paths": 23443,
+    "distance": 2795,
+    "pathProofs": 7155,
+    "streamAndLeaf": 5311
+  },
+  {
+    "module": "RowData19",
+    "total": 44213,
+    "paths": 23519,
+    "distance": 2787,
+    "pathProofs": 7155,
+    "streamAndLeaf": 4195
+  },
+  {
+    "module": "RowData20",
+    "total": 44213,
+    "paths": 23507,
+    "distance": 2787,
+    "pathProofs": 7155,
+    "streamAndLeaf": 4205
+  },
+  {
+    "module": "RowData21",
+    "total": 48798,
+    "paths": 26888,
+    "distance": 3135,
+    "pathProofs": 7523,
+    "streamAndLeaf": 4663
+  },
+  {
+    "module": "RowData22",
+    "total": 43211,
+    "paths": 23074,
+    "distance": 2765,
+    "pathProofs": 7155,
+    "streamAndLeaf": 3661
+  },
+  {
+    "module": "RowData23",
+    "total": 44198,
+    "paths": 23312,
+    "distance": 2787,
+    "pathProofs": 7155,
+    "streamAndLeaf": 4388
+  },
+  {
+    "module": "RowData24",
+    "total": 43046,
+    "paths": 23289,
+    "distance": 2765,
+    "pathProofs": 7155,
+    "streamAndLeaf": 3269
+  },
+  {
+    "module": "RowData25",
+    "total": 52602,
+    "paths": 31096,
+    "distance": 3439,
+    "pathProofs": 7891,
+    "streamAndLeaf": 3541
+  }
+]

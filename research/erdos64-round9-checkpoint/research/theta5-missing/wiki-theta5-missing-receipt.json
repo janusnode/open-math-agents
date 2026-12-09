@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-09T17:32:38.536620+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=theta+five+missing+coverage&problem=Erdos64.erdos_64&status=proved&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/oma.sh",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796836690",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "bytes": 19884,
+  "sha256": "57ba4f66e94b1c438b104b20c3c26c7fbefdd7e101e4ac92c6a7a9c3fd1f337b"
+}

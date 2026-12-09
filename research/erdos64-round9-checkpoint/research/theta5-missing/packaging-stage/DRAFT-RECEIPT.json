@@ -1,0 +1,15 @@
+{
+  "draft": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.lean",
+  "sourceBytes": 45420,
+  "sourceSHA256": "5a11f68144d42d4aced99469c49099fd30be6d125aefab79c7c6b8dd7272cf3c",
+  "exactRawParentDefinitionSHA256": "08086925b1658d500190f0736168d60248892dd38ddd251d3e6f0ac0e09bbe67",
+  "catalogueSHA256": "a85099d20d93db7d61b4def0e21aa4334211ff8a74956517328c1652be1997cb",
+  "status": "draft; probe uses exact raw parent H3; no official child routing performed",
+  "nativeProbe": {
+    "status": "passed",
+    "seconds": 9.828945499961264,
+    "sourceSHA256": "3373dd92c0f01e52688e81b981fa267f17d20c131dba426cbacd7d2f4a46fa27",
+    "receipt": "../build/packaging-stage/MissingStagedProbe.receipt.json",
+    "official": false
+  }
+}

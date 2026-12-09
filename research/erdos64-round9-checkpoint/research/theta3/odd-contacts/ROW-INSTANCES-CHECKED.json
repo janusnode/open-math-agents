@@ -1,0 +1,214 @@
+{
+  "status": "Read-only source adapters strictly checked; this is not the complete missing-theta5 theorem.",
+  "source_directory": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing",
+  "output_directory": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build",
+  "modules": [
+    {
+      "module": "RowInstance02",
+      "seconds": 7.510832583066076,
+      "peak_rss_bytes": 5864161280,
+      "source_sha256": "00c055d601fffbb253d4bf6d9ea25eea5d8d77913d664ddbbea68f220644f861",
+      "output_sha256": "d7c615f482a05224c8214270f8e0d473b08177a97f661380a27304ae6f17a054",
+      "log_sha256": "5bdd7acfc9b2d1617e984c1e741d9d749d927976e0c55975c9e020c68bb95b9c"
+    },
+    {
+      "module": "RowInstance03",
+      "seconds": 7.30858966591768,
+      "peak_rss_bytes": 5867175936,
+      "source_sha256": "285f674724d404ce2792988a4d6adffe6e1a6dd2635447a13cf13e7a31fe0c32",
+      "output_sha256": "e9a61952b2cfcff1ff18c86e67357b68e9adf104664fa0be3313011054dc56c2",
+      "log_sha256": "a76999e5efd3dc62f7586acb1b8826427e1f99ea5293578ef5f9d6cc59bc38ee"
+    },
+    {
+      "module": "RowInstance04",
+      "seconds": 7.598863374907523,
+      "peak_rss_bytes": 5866323968,
+      "source_sha256": "597ae09075d513f466bc73086c278ab9fe20fea4b572dd7df9d7f2ae7e9f3471",
+      "output_sha256": "43ff1fff54979d7e3091a469d5a69eff4afa59244f0945ed6057fb60b8e5b847",
+      "log_sha256": "f6112d1aab6a28d5e91a72b640bbc8d877a5bfe2a134ae597f680e139d343ef5"
+    },
+    {
+      "module": "RowInstance05",
+      "seconds": 8.634401999996044,
+      "peak_rss_bytes": 5867208704,
+      "source_sha256": "a5717d53148759df7f27b68bcecad34eb28a1caf6a9b2aa73ec9522b8e2871a2",
+      "output_sha256": "9a99f5251778ee831ac8ed3cc3934ced58f6358a1c537d009bd7fa763b0232b3",
+      "log_sha256": "5eadcd72335281aec389f26901176a7845bbf9ba9c5365283451053e6988e7b4"
+    },
+    {
+      "module": "RowInstance06",
+      "seconds": 7.294374542078003,
+      "peak_rss_bytes": 5865996288,
+      "source_sha256": "50757dd4cdf99b55d26bc32c054c2c1f243a3b3f384bf68c9461f48aa7ca05b1",
+      "output_sha256": "5092fbe2f4b35545466240c77a80335854a188a6f7477d1dd569470119deb168",
+      "log_sha256": "9a60e3d457fc48edde2f5072a6dfce37dcd680f49723075390a8ecdbabb73fa3"
+    },
+    {
+      "module": "RowInstance07",
+      "seconds": 7.567725540953688,
+      "peak_rss_bytes": 5864882176,
+      "source_sha256": "1a1a39284a4a5e462f2e11a8be5b6c5d9fc9365fef573b7ae9482579b7ba2b40",
+      "output_sha256": "f5b202a64318caae6287b388f3508730b70d9bfcb9e46ea66f5d1cbbc15eedf8",
+      "log_sha256": "32c9b3ae02b55cc9a32fce3efb0fbdd700f382fff35fbace8d889e04caa9f4fb"
+    },
+    {
+      "module": "RowInstance08",
+      "seconds": 7.923715166980401,
+      "peak_rss_bytes": 5866668032,
+      "source_sha256": "c14b6fb946fb3eb83b2a9e27018dad5127c4d9b7268fd7eb957e2213b7436e9a",
+      "output_sha256": "dd6b82ca261d3352fb0f742e1a2570bbb97c015ee9a478f2ce2900514497c114",
+      "log_sha256": "1ef23264f0a96358d277644e98df289d3bede1cfcd1d7a79a4abbdc52a777522"
+    },
+    {
+      "module": "RowInstance09",
+      "seconds": 7.722910457989201,
+      "peak_rss_bytes": 5866864640,
+      "source_sha256": "d3a7f3d37f9d2fd046e30d1a5e745e8b9249fb5dce783c94ee18946c336fea39",
+      "output_sha256": "e58e0b15f76fca5ad316cb5ecbaf63a5c8c89088de9cc64e5276687bdb878813",
+      "log_sha256": "625834de7f439b0fbe3a483a86826ccc14669c63d89ddc97ae410821b5267e9d"
+    },
+    {
+      "module": "RowInstance10",
+      "seconds": 8.338408999959938,
+      "peak_rss_bytes": 5865521152,
+      "source_sha256": "96089e6477bf1f64270735057caa8ecf0228eec4ad871f8e83de718f8876a2b9",
+      "output_sha256": "f1627c93597994bccf8990824d8f6113efb3919f02c54ff990a8ff141fd4c4a9",
+      "log_sha256": "e3ac2b18a34bae2213e7f0ad1218f71ec38235a25b80ef1ef26ef81ff3fa7869"
+    },
+    {
+      "module": "RowInstance11",
+      "seconds": 8.22026591701433,
+      "peak_rss_bytes": 5869125632,
+      "source_sha256": "daad5084d7435ab52269793a57bee1b4f1c9959aa23a3ac528d9dd76db73b642",
+      "output_sha256": "ddc31345fe1f1e611e1c3138aea150777de5f45e489c09832dd9f70e6d241292",
+      "log_sha256": "8c689d9bf7aeef3ea4d51ad0ef4229c858fb4bc336de90062734bbd5531688f8"
+    },
+    {
+      "module": "RowInstance12",
+      "seconds": 7.512270707986318,
+      "peak_rss_bytes": 5865275392,
+      "source_sha256": "2fc4ba2311a35c0fbae716f344748f2164858e202617cb08c57be3bf3397bff8",
+      "output_sha256": "a59cd7432b54be7461645b11dc442cbc1d9060589591642e50f83e7674a2c08a",
+      "log_sha256": "22abe06049dc98087e51cc93ce4c642f82a0d53a13a16f88d7c4bba3e5b8b24f"
+    },
+    {
+      "module": "RowInstance13",
+      "seconds": 8.13742729194928,
+      "peak_rss_bytes": 5869600768,
+      "source_sha256": "fadb4e2db1137307f9746c29541d4d7bd74759ccb4f6ded06d52af1a315b9077",
+      "output_sha256": "73a660f7bbdd5b981bf1ca88111c6f09eaf7ad09b5191a822e42d83b34c1fe1e",
+      "log_sha256": "bbb063206b3f7741a84a105087e49fe77a4b3ad8f93108fcd3104a598b0f3878"
+    },
+    {
+      "module": "RowInstance14",
+      "seconds": 8.609608834027313,
+      "peak_rss_bytes": 5866586112,
+      "source_sha256": "3d4199fa2206e27cda16b9f494472d734443d23117553e9916c15223ae751c9c",
+      "output_sha256": "c1b599efad39f75613fab65a82e74fedf824e82975196e0a4a431a29e59a2bd6",
+      "log_sha256": "da91dde1a6d57bac905db9afc3566b00f621be2d48cc5850cd6b890f9fe86f4a"
+    },
+    {
+      "module": "RowInstance15",
+      "seconds": 8.231522458954714,
+      "peak_rss_bytes": 5866307584,
+      "source_sha256": "951d42c37761acef615e30bc7555d76e4930295665079df63fb6b3b5f39b404c",
+      "output_sha256": "151a56fb83c353459a80c2c45555fc55deeb88e70d62faacef98ec5372565dc9",
+      "log_sha256": "7a75537995fd7e2f832b9711e17167572a35910b813f66953c9a3d9cb3028540"
+    },
+    {
+      "module": "RowInstance16",
+      "seconds": 8.113974792067893,
+      "peak_rss_bytes": 5868453888,
+      "source_sha256": "7995c67fd0f5784e621951f52405817e3d16d41c621f498b62621dc7cc99a747",
+      "output_sha256": "5164d987f9fa3da2b43d8b4e268876b8bb463277bd08af08cbda433b439cf6b4",
+      "log_sha256": "fb5df9df7bff9fb891c0e338c26397a8dca2a41a1e8af40d3ad2977b6e555d7f"
+    },
+    {
+      "module": "RowInstance17",
+      "seconds": 8.123698916984722,
+      "peak_rss_bytes": 5868716032,
+      "source_sha256": "ae190d50294426587b4074fbe20a3c6f31133262fa926e27971456b604fea213",
+      "output_sha256": "1f42e7eb6ae30c64dc15e6cb93f250f6d7b6a879f2544b3514c72c0066cdeae4",
+      "log_sha256": "1feabe3ea579efa8f95b381d38a0d54dba87860ca0015b88629f53f8670fe482"
+    },
+    {
+      "module": "RowInstance18",
+      "seconds": 8.231194625026546,
+      "peak_rss_bytes": 5869895680,
+      "source_sha256": "bda580f88ee9e7815234c43872a8e29f9c3d87a9a3245e1f367dd69d15d3640a",
+      "output_sha256": "692ca82f8d8480c9bb62477394008668fc354cdb0ed497306174bd7d6eb7fdb6",
+      "log_sha256": "34755f317467e9f7cd44f93fa539e9398cb00474815d3ca0313243cc7c23c088"
+    },
+    {
+      "module": "RowInstance19",
+      "seconds": 8.101050417055376,
+      "peak_rss_bytes": 5868716032,
+      "source_sha256": "e8a24c4f51d7138a3dd2ac6b862d080d7a8fdb359b723333b3b65d4f498d8360",
+      "output_sha256": "63bdc9bed825649e18ea8667a37dce4c9481d45c9d76b69e2922f947b443a641",
+      "log_sha256": "31848d0c925a7d6c65dca3635761aaa670f2129f15682e6f6bde604b32c5abee"
+    },
+    {
+      "module": "RowInstance20",
+      "seconds": 8.013218999956734,
+      "peak_rss_bytes": 5871075328,
+      "source_sha256": "a035a0430ac18a8175d95b02a1c0c0a02a27e755bb791ee019f4acce19bf4242",
+      "output_sha256": "7705896493d8ce9984e1d07ea72e3d26d336ee9d17811d97433a58df72f2b0b5",
+      "log_sha256": "e56c9787569a0b68c4e8034b38303cd5951d49461b4d3cb1b6e5aa327d962a02"
+    },
+    {
+      "module": "RowInstance21",
+      "seconds": 8.553743416094221,
+      "peak_rss_bytes": 5868617728,
+      "source_sha256": "376622da4f4951287d8c4464f6820aea91d01568c2310a40e65440c76bce2d66",
+      "output_sha256": "ea4fb3fb12754f1a4556f081f66ad06dde13d3d198a7322d256e40234beba4a9",
+      "log_sha256": "6302db09865fe86d4d26f652bd518a34f728cc87e65073806ead21321a2a6dee"
+    },
+    {
+      "module": "RowInstance22",
+      "seconds": 8.554750542039983,
+      "peak_rss_bytes": 5869682688,
+      "source_sha256": "6979c421caa030b1a5903ca6ce426518938d36e1b9e636dec825ac95fdc7de35",
+      "output_sha256": "5668ca914a33a51e1a7f743853e0597a1c4322104b9aad301439afb7957ff320",
+      "log_sha256": "80b6e0b1814a4fe0b5dd23e3e3be113bc8f642103a16d43d6417e38c6ce30a61"
+    },
+    {
+      "module": "RowInstance23",
+      "seconds": 7.797463541966863,
+      "peak_rss_bytes": 5869404160,
+      "source_sha256": "981815a7cb4c28afde649c5245c179fbe6a3223eec697a07fc76fe088a7d0247",
+      "output_sha256": "ba99d0c3e1ddec4bb9691daf9a8b799140ca5a87b8b6463e31f949b168101e31",
+      "log_sha256": "8c3cc14c3bb7ec1c1487ef2c6d7fcd1c256c3f587cc2ec2de75a3a66cf545a7b"
+    },
+    {
+      "module": "RowInstance24",
+      "seconds": 8.007232917007059,
+      "peak_rss_bytes": 5870026752,
+      "source_sha256": "f5ac3d7149d34134241ad588a354d8183cd3f0c86285741fd677d4759646bf1c",
+      "output_sha256": "40655d89118083f221b62f024c338b116f06e013aecd063c4e6afac36c98d351",
+      "log_sha256": "c8b1b693bb885f8f9df352b828f587bec062feb1a320c582a26896cb9787f635"
+    },
+    {
+      "module": "RowInstance25",
+      "seconds": 7.105076249921694,
+      "peak_rss_bytes": 5867388928,
+      "source_sha256": "b435998726044b185bb866950fb2e8fd6ddf0ab00f4278f1af1c5453749fdfc5",
+      "output_sha256": "e398e064ebc0f888e218a9e11a33d46ad8eb7513548a3208740d47630d2eba16",
+      "log_sha256": "d19db8423dcb9b0e0497ec3a1ed171d5a714d9a4f749b2aba46292d5fd208724"
+    }
+  ],
+  "additional_checked_external_adapter": {
+    "module": "RowInstance01",
+    "seconds": 8.517694083973765,
+    "source_sha256": "0ff287082ca52020b71524ed3d113a647da74894d56f7365143ff33e7f673435",
+    "output_sha256": "4a34c8f6ef34d8004ef485f9e2e0ee0873c4e700f2546b4ce9f45edd3e836331",
+    "log_sha256": "45bc513e65d96ea319983a0469eeabb2916cfaf15a8ba434d5c8414edbbd6212",
+    "build_directory": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build"
+  },
+  "first_seed_transition": {
+    "module": "Prefix12ActualTransitionFast",
+    "theorem": "OddContact.Prefix12ActualFast.next_copy",
+    "source_sha256": "ef18044350fae7aa2677ffecdffa9889f078047543370bff65a2624f4ac5bdad"
+  },
+  "all_native_row_adapters_checked": true,
+  "owned_processes_running": false
+}

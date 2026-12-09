@@ -1,0 +1,21 @@
+{
+  "status": "data-level independent audit passed; no kernel exhaustion claim",
+  "seconds": 0.27242825005669147,
+  "checked": {
+    "positive_patch_states": 46,
+    "negative_cycle16": 233,
+    "secondPort_old-listed": 326,
+    "negative_cycle32": 97,
+    "center_patch_degree_3": 22,
+    "negative_full-turn": 3,
+    "secondPort_fresh": 7,
+    "center_patch_degree_2": 1
+  },
+  "input_states_replayed": 23,
+  "source_snapshot": "SNAPSHOT-v2.json",
+  "limits": [
+    "No proof that an arbitrary ambient theta5 case reaches a displayed stage1 seed.",
+    "No Lean proof of canonical-contact DFS coverage or pruning completeness.",
+    "No kernel validation of these data-level certificate checks."
+  ]
+}

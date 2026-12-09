@@ -1,0 +1,7 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/Prefix12ActualContacts.lean:25:2: error: failed to synthesize
+  Decidable (∀ c ∈ links, SharedPhaseConstraint (fun a i => (indexed a) i) c)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'OddContact.Prefix12Actual.actual_phases' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.choose_cycle' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.contacts_exhausted' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

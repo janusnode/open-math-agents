@@ -1,0 +1,2 @@
+'OldOrFresh.other_port_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.both_root_cases_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

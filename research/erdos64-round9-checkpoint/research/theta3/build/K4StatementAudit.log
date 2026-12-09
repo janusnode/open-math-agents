@@ -1,0 +1,2 @@
+'ThetaThreeCore.k4_covered_four_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeCore.resolve_model_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

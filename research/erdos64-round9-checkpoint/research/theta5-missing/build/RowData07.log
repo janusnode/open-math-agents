@@ -1,0 +1,3 @@
+'ThetaFiveMissing.RowData07.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.RowData07.enumeration17_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.RowData07.enumeration23_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

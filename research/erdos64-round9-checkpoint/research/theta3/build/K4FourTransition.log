@@ -1,0 +1,2 @@
+'ThetaThreeCore.k4_branch11_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeCore.k4_branch19_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

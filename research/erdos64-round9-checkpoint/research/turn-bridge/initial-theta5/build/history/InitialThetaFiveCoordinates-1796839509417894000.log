@@ -1,0 +1,44 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:48:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 11
+  0 ≤ a ≤ 1
+  a - b ≥ 0
+where
+ a := ↑↑l
+ b := ↑↑((fun i => i) ⟨7, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:48:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 11
+  0 ≤ a ≤ 1
+  a - b ≥ 0
+where
+ a := ↑↑l
+ b := ↑↑((fun i => i) ⟨8, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:48:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 11
+  0 ≤ a ≤ 1
+  a - b ≥ 0
+where
+ a := ↑↑l
+ b := ↑↑((fun i => i) ⟨9, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:48:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 11
+  0 ≤ a ≤ 1
+  a - b ≥ 0
+where
+ a := ↑↑l
+ b := ↑↑((fun i => i) ⟨10, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:48:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 11
+  0 ≤ a ≤ 1
+  a - b ≥ 0
+where
+ a := ↑↑l
+ b := ↑↑((fun i => i) ⟨11, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean:132:21: error(lean.unknownIdentifier): Unknown identifier `b`
+'InitialThetaFiveGeometry.overlap_coordinates' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.overlap_A_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InitialThetaFiveGeometry.overlap_B_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

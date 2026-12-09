@@ -1,0 +1,14 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddRowTransition.lean:78:20: error(lean.invalidField): Invalid field notation: Type of
+  target
+is not known; cannot resolve field `vertexCount`
+
+Hint: Consider replacing the field projection `.vertexCount` with a call to the function `NextTarget.vertexCount`.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddRowTransition.lean:78:39: error(lean.invalidField): Invalid field notation: Type of
+  target
+is not known; cannot resolve field `edges`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `NextTarget.edges`
+  • `Walk.edges`
+'OddContact.row_transition_of_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.knownCodeSupport_false_of_actual_freshness' depends on axioms: [propext, Classical.choice, Quot.sound]

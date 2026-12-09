@@ -1,0 +1,33 @@
+{
+  "output": "OddWitnessPortInline.lean",
+  "bytes": 17587,
+  "sha256": "8197dbc1e719a75f3b0a21ee3fbf74a2aff63f2c546f912b5f3f9489d914e348",
+  "import": "OddNatAdapter",
+  "sources": [
+    {
+      "path": "OddWitnesses.lean",
+      "sha256": "ce1bf2c582b01ee9a3fe13d91745e3f87715e681871f8b0211d8ff01462dc734",
+      "bytes": 795
+    },
+    {
+      "path": "OddWitnessSemantics.lean",
+      "sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526",
+      "bytes": 6672
+    },
+    {
+      "path": "OddNextPatch.lean",
+      "sha256": "f9981c16b8c2e345932e20c4b008084520c1a780be8ea19bba6279306c8b7cea",
+      "bytes": 3182
+    },
+    {
+      "path": "OddActualExtension.lean",
+      "sha256": "3636544bfdb8c0843cf0d4dc60a08c45390e1ceb0f4009089f9e4690e515abd1",
+      "bytes": 3205
+    },
+    {
+      "path": "OddSupportSemantics.lean",
+      "sha256": "711df41905df817fc3276d69e00939004514026b75342acdd7c3c429041bc8c4",
+      "bytes": 3560
+    }
+  ]
+}

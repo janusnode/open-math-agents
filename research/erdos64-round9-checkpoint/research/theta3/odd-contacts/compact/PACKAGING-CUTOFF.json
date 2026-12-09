@@ -1,0 +1,21 @@
+{
+  "at_utc": "2026-12-09T19:20:39.422394+00:00",
+  "status": "Stopped new packaging work at root budget cutoff. All actual-G adapters through25 checked. No owned compiler process remains running.",
+  "checked_new_modules": [
+    "OddPackedPathOracle"
+  ],
+  "profile_status": "No Row25 compact proof profile was started; source generation calls were interrupted before dispatch. Decoder alone is not an OracleValid proof.",
+  "scope": "Frozen native closure dependencies remain unchanged. Compact JSON data from crowd is diagnostic until independently Lean checked.",
+  "files": [
+    {
+      "name": "OddPackedPathOracle.lean",
+      "bytes": 696,
+      "sha256": "77bb9a1b132411778f955dfcaeeb1556eddf2446017d6409994e9c66d0b630f7"
+    },
+    {
+      "name": "compile.py",
+      "bytes": 2818,
+      "sha256": "26d122a9a0d1f96cbb017ed21cf935c8f529fbd3ec3ba3f902c28a7c65b48607"
+    }
+  ]
+}

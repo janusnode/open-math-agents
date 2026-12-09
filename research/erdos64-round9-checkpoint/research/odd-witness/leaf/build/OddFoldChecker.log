@@ -1,0 +1,3 @@
+'OddContact.evidence_of_foldStates_mem' depends on axioms: [propext]
+'OddContact.foldFilteredEnumeration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.evidence_of_foldFilteredEnumeration_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

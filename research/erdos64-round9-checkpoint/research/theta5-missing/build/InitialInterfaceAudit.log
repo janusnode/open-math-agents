@@ -1,0 +1,1 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/InitialInterfaceAudit.lean:1:0: error: import ThetaTripleMissingPublic failed, environment already contains 'DodecagonTheta.reindex' from R8GenericTheory

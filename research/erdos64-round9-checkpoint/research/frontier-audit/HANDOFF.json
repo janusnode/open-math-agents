@@ -1,0 +1,20 @@
+{
+  "status": "Initial static frontier audit complete; await root authorization for selected implementation or new compilation.",
+  "generated_at_utc": "2026-12-09T17:28:15.321183+00:00",
+  "scope": "Local read-only source/type/method audit; writes only in frontier-audit.",
+  "new_compilations": 0,
+  "new_network_calls": 0,
+  "new_graph_enumerations": 0,
+  "new_theorems_claimed": 0,
+  "primary_finding": "Current R2.H3 is the unresolved global theta3-or-theta5 obligation. R2.H1 is a separately proved unique-support case, not theta3.",
+  "checked_prior_progress": "R6 triple_missing_data already forces theta5 or C32 from any missing ordered turn under the original triple; full coverage is not a premise of current H3.",
+  "candidate_route": "Freshly verify the exact Cameron-Lyons PR228811 source, then extract a weaker generic first/last-hit certificate engine with explicit allowed rejection callbacks. Test covered theta3/no-theta5 and the degree2-extension bottleneck before any large formal batch.",
+  "pr228811_boundary": "Pending source, not independently kernel-checked here. GoodG excludes both theta3 and theta5; theta2 geometry and current certificate theta arms cannot be applied directly to remaining H3.",
+  "main_bottleneck": "Old degree3 missing-turn enumeration can saturate already on the22-vertex K4 subdivision(3,6,3,3,6,3); degree2 third-neighbor cases need a sound old-or-fresh extension bridge.",
+  "audit_files": [
+    "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/frontier-audit/FRONTIER-AUDIT.md",
+    "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/frontier-audit/EXACT-TYPES.json",
+    "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/frontier-audit/SOURCE-MANIFEST.json"
+  ],
+  "source_snapshots_verified_unchanged": 20
+}

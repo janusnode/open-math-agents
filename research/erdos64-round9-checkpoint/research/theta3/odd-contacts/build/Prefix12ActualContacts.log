@@ -1,0 +1,3 @@
+'OddContact.Prefix12Actual.actual_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.choose_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.contacts_exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]

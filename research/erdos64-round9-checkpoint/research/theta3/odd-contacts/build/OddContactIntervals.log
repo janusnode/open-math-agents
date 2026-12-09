@@ -1,0 +1,2 @@
+'OddContact.oriented_overlap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.exactContacts_overlapPattern' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ThetaThreeCore.k4_third_neighbor_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeCore.k4_extend_third_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeCore.k4_extend_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

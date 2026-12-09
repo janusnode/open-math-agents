@@ -1,0 +1,60 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/Prefix12LeafPackets.lean:17:51: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  stream 9
+in the target expression
+  foldStates
+      (fun state =>
+        checkLeaf RowTargets.targets
+          (extensionEdges
+            [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+              (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+              (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+            (cycleLabel state.2))
+          [] (cycleLabel state.2))
+      (enumerateFilteredStates allow prune S (rootM 9) faces) input9 =
+    some []
+
+⊢ foldStates
+      (fun state =>
+        checkLeaf RowTargets.targets
+          (extensionEdges
+            [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+              (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+              (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+            (cycleLabel state.2))
+          [] (cycleLabel state.2))
+      (enumerateFilteredStates allow prune S (rootM 9) faces) input9 =
+    some []
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/Prefix12LeafPackets.lean:29:51: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  stream 14
+in the target expression
+  foldStates
+      (fun state =>
+        checkLeaf RowTargets.targets
+          (extensionEdges
+            [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+              (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+              (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+            (cycleLabel state.2))
+          [] (cycleLabel state.2))
+      (enumerateFilteredStates allow prune S (rootM 14) faces) input14 =
+    some []
+
+⊢ foldStates
+      (fun state =>
+        checkLeaf RowTargets.targets
+          (extensionEdges
+            [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+              (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+              (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+            (cycleLabel state.2))
+          [] (cycleLabel state.2))
+      (enumerateFilteredStates allow prune S (rootM 14) faces) input14 =
+    some []
+'ThetaFiveMissing.Prefix12LeafPackets.enumeration9_checked' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ThetaFiveMissing.Prefix12LeafPackets.enumeration14_checked' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

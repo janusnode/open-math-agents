@@ -1,0 +1,13 @@
+{
+  "module": "K4FourTransitionPublic",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 46.77903704205528,
+  "peak_rss_bytes": 6807339008,
+  "user_seconds": 62.063251,
+  "system_seconds": 4.542266,
+  "source_bytes": 133490,
+  "source_sha256": "eaca20f4d1b8cd5dcfb59019bfb8aa0df8aedeb79d364f443597cc9b32215f7d",
+  "log_sha256": "80a2d4958b406049f94d6da643c8eee8d1cbc3226ccc657f228a6f5ec256fbbe",
+  "output_sha256": "fef471236f25dc972b4481471ea7ee2853341181589428ae89e93cf05781bd43"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "Selected phase complete and frozen; no owned jobs running; no further research launched",
+  "checked_theorem": "ThetaThreeCore.k4_covered_four_transition",
+  "exact_boundary": "Finite cubic bipartite noC4/6/8/10/16, full ordered C12 two-path coverage, no clean theta5, and actual22-K4Copy imply C32 or an actual copy of one of4explicit30/31-vertex graphs. Theta3 is allowed.",
+  "public_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4FourTransitionPublic.lean",
+  "public_bytes": 133490,
+  "public_sha256": "eaca20f4d1b8cd5dcfb59019bfb8aa0df8aedeb79d364f443597cc9b32215f7d",
+  "public_strict_seconds": 46.77903704205528,
+  "public_peak_rss_bytes": 6807339008,
+  "standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checked_modules": 9,
+  "no_certificate_or_freshness_premise_in_graph_theorem": true,
+  "open_gaps": [
+    "Arbitrary clean theta3 must still be classified into the saturated K4 or additional initial seed models.",
+    "All4nextmodels remain unclosed.",
+    "The missing-turn theta5 regime and full current R2.H3 remain open."
+  ],
+  "new_math_stopped": true,
+  "network_mutations": 0,
+  "immutable_round7_round8_edits": 0,
+  "credit": {
+    "author": "Cameron-Lyons",
+    "pr": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+    "source_sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68"
+  },
+  "source_manifest": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/SOURCE-MANIFEST.json",
+  "repair_pairs": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/REPAIR-PAIRS.json"
+}

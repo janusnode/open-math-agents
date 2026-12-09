@@ -1,0 +1,168 @@
+{
+  "status": "complete frozen bounded block; no further math started",
+  "finished_at": "2026-12-09T18:47:53.102673+00:00",
+  "modules": [
+    {
+      "module": "OldOrFresh",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.809578332933597,
+      "peak_rss_bytes": 5872762880,
+      "source_bytes": 6934,
+      "source_sha256": "072c7147438db963449cbe597f45ce230960955e54926fd71c58e3d45742715f",
+      "output_sha256": "8af66e2dc6207341ba11f1d0ea255c10d24965f1e6293308a85b69de04e71925",
+      "log_sha256": "1a6753391a30c110c45f4cc9f2b3c4a9937d0a463f796ac5853b57afcd3c0964"
+    },
+    {
+      "module": "RootCaseCover",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.395507459063083,
+      "peak_rss_bytes": 5859229696,
+      "source_bytes": 2469,
+      "source_sha256": "bc0ed3eecc7a45c626638064b5e55942240557e82ea1162d8dad5b26b2299dce",
+      "output_sha256": "09cf4c3a9da8899ce71f731af68440b4985c5af05d0d524f6b7165a47f5274a8",
+      "log_sha256": "438d3649f117e274f38ab3119c3b53d3f45342425cf670c31d944e3a74a9f089"
+    },
+    {
+      "module": "NoCopiesClosure",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.3976033750223,
+      "peak_rss_bytes": 5857001472,
+      "source_bytes": 2616,
+      "source_sha256": "52c1997414be65446acd209c4c27f28a92e9f4e73f9886fc10f4e4790be55bb1",
+      "output_sha256": "03cd78cf7580825e59043fd0fd135535a4b0b0b85395a1d9207aa1baa747d294",
+      "log_sha256": "f3153a739bdcd316d38e5fa2b3d02a44fc231f60952e604f70c9cd7164693cbd"
+    },
+    {
+      "module": "GraphRealization",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.814592291950248,
+      "peak_rss_bytes": 5860753408,
+      "source_bytes": 2319,
+      "source_sha256": "23951384b86e70439af98f355e138ebfaa9fcbd121e750e642a29356897a7df8",
+      "output_sha256": "03be01fe900d80a13d24d4b71bdc65ebb472b22c944f622aa7d80a0bfbfb577c",
+      "log_sha256": "6f37018a55a5a4a188b5902a85dc0040fa03b9d02aeea35f4b7585204053b366"
+    },
+    {
+      "module": "DegreeTwoOldCases",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.318750542006455,
+      "peak_rss_bytes": 6335987712,
+      "source_bytes": 3722,
+      "source_sha256": "800bdcf3956ac80d2a52d53e7da0a7b5235e799fe92dea394588d6ebbd15589a",
+      "output_sha256": "4e781dfbaeed7614ee0a65089bc5500f61252fc465fe6fee01d20cb3d7a30526",
+      "log_sha256": "0d7309240fe2c09a8df3987c5c12e8edaa5ec44a3899164254d017865f0c0757"
+    },
+    {
+      "module": "DegreeTwoRootCover",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.532550833071582,
+      "peak_rss_bytes": 5858213888,
+      "source_bytes": 1537,
+      "source_sha256": "6e71789dadebe55460d5dd1929cee1c3550402e83e485431440e954e60c20f17",
+      "output_sha256": "ee98110f64679c133daf7df905260bea4c431559fa85241741738c66459d3af3",
+      "log_sha256": "12a39332d940771b6cfebc82d5df08e7b6c53164cf4479fdc33d2a1af8aa401d"
+    },
+    {
+      "module": "OldOrFreshInline",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.133603916037828,
+      "peak_rss_bytes": 6332317696,
+      "source_bytes": 19730,
+      "source_sha256": "d05144a3f6ff5eebec1c9ae737ba8c71a42f319d69ffd204f93cf61284fc9285",
+      "output_sha256": "a3a3bd970e2a2fa8ed03ac2557c4418b650b9a6bd0f7d7e4d0022fd632abbbc8",
+      "log_sha256": "413722fcdf928620a7d58a841687e6ad2ee0c4845926fff55bb1d45d844d6854"
+    }
+  ],
+  "imports": [
+    "OddLeafEvidence",
+    "OddRowRoots"
+  ],
+  "single_module": "OldOrFreshInline.lean",
+  "single_module_bytes": 19730,
+  "single_module_sha256": "d05144a3f6ff5eebec1c9ae737ba8c71a42f319d69ffd204f93cf61284fc9285",
+  "generic_bridge": {
+    "third_neighbor": "Ambient degree3 and two distinct old neighbors produce an adjacent w outside those two.",
+    "old_or_fresh_extension": "Either w=f(c), yielding a Copy of oldEdges++[(root,c)] with c distinct from root/p/q, or w is outside rangef and yields a Fin(n+1) star Copy extending f.",
+    "freshness_not_assumed": true,
+    "source_need_not_be_induced": true,
+    "extra_global_hypotheses": false
+  },
+  "sole_degree2_case": {
+    "case": "incidence1-7",
+    "source_vertices": 30,
+    "center": 4,
+    "neighbors": [
+      0,
+      5
+    ],
+    "mate": 5,
+    "fresh_label": 30,
+    "fresh_vertices": 31,
+    "old_unlisted_cases": 27,
+    "old_cycle_witness_cases": 22,
+    "old_degree4_cases_skipped_by_python_but_now_proved": 5,
+    "all_old_valid_by_kernel_decide": true,
+    "source_neighbor_finset_checked": "{0,5}",
+    "theorem": "OldOrFresh.DegreeTwoCase.fresh_star_of_seed_copy"
+  },
+  "root_case_cover": {
+    "generic_theorem": "OldOrFresh.both_root_cases_cover",
+    "concrete_theorem": "OldOrFresh.DegreeTwoCase.fresh_star_root_cases",
+    "cases": [
+      {
+        "K0": 4,
+        "K1": 5,
+        "K11": 0,
+        "unused": 30
+      },
+      {
+        "K0": 4,
+        "K1": 5,
+        "K11": 30,
+        "unused": 0
+      }
+    ],
+    "all_face_packets_audited": 27,
+    "all_expected_nonmate_port_groups_nonempty": 54,
+    "data_receipt": "ROOT-CASE-AUDIT.json"
+  },
+  "closure_scaffold": {
+    "no_copy_of_old_and_fresh_closed": "Both old-label and fresh-star closures are explicit inputs.",
+    "no_copy_of_target_transition": "Concrete transition plus explicit target closures gives source NoCopy.",
+    "no_copies_of_ranked_transitions": "A proved decreasing-rank transition DAG has no copies; every step callback must be discharged by concrete rows.",
+    "scope_limit": "No concrete bottom-up row closure is asserted here. The fresh-star closing callback remains an explicit attachment point for the two actual row theorems."
+  },
+  "checks": {
+    "all_strict_passed": true,
+    "all_standard_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "per_job_timeout_seconds": 600,
+    "all_sources_stable_during_compilation": true
+  },
+  "source_bindings": [
+    {
+      "path": ".oma/erdos64-round9/theta5-missing/DegreeTwoRootCase.json",
+      "bytes": 4686,
+      "sha256": "bebb847860c866ada92db044cfaab8c1fe8727dd8a7fcca3868d9021e39dfd88"
+    },
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnPatchData.lean",
+      "sha256": "b80857e141fd0cf61e64149b15b6a9c4cee232ef53e17dac9e150aded2e785d8",
+      "reuse": "Bounded active-label graph realization."
+    }
+  ],
+  "repair_pairs": "REPAIR-PAIRS.json",
+  "no_remote_mutations": true,
+  "no_goal_or_lease_created": true,
+  "owned_processes_running": false
+}

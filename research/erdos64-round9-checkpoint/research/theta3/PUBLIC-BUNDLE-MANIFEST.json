@@ -1,0 +1,58 @@
+{
+  "status": "Generated from strictly checked modular inputs; standalone check separate",
+  "inputs": [
+    {
+      "module": "ThetaThreeCore",
+      "source_sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4",
+      "output_sha256": "b9bbec4e43e895cf4b535cc3def342464546f1b9c76043142909845083702ec8",
+      "source_bytes": 19130
+    },
+    {
+      "module": "FirstLastModel",
+      "source_sha256": "8cc1bbe36e1e6bc6124bc784c6be284a270624290caf154e0aaa80a2c7b6b433",
+      "output_sha256": "e4f2a2af249780d663ad2463559f3031abd468f0cab5ff685dccb89b349166e8",
+      "source_bytes": 58645
+    },
+    {
+      "module": "SaturatedK4Extension",
+      "source_sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c",
+      "output_sha256": "fa8d919359e1400ab6fbf5d9eeda05face4a83d101b6905f6794bf3ffa16a48f",
+      "source_bytes": 7858
+    },
+    {
+      "module": "FirstLastTransition",
+      "source_sha256": "946697d61a9b95ef82c29d0a6229b0bc1b34eff4c68a6db4098ca2a36ca052fe",
+      "output_sha256": "8327cd3b5524ca5c3d8e404cebbda9eb7c8f179e2a73f9fe44f5f3842e62c8e9",
+      "source_bytes": 27426
+    },
+    {
+      "module": "K4ModelCertificates",
+      "source_sha256": "2280c81dad924ff6b3bece197d9f585de524841681bde260069cf0c0a5c2ce2e",
+      "output_sha256": "279f2311c21b90f9bdc94c77095007c7261462cb11526ea0676986d5ff85e852",
+      "source_bytes": 5712
+    },
+    {
+      "module": "K4FourTransition",
+      "source_sha256": "0867ed56d2337ba54ecbe1bf332e35fa7ad58912c15bf4404dbcb2aca075770f",
+      "output_sha256": "348aeb75ad2602c3141b662d0012a6dfe9f02b87a07414666f6b66df9a4ac5d6",
+      "source_bytes": 10218
+    },
+    {
+      "module": "K4CoveredTransition",
+      "source_sha256": "89b5df89109f9a60bc3c797950732f504c32a7c9f2780c2f2436a9c876b82805",
+      "output_sha256": "3db316c4fffe50f64819d34876a1d6f1806d3d8d62bf502cafbd5adbcffce411",
+      "source_bytes": 2975
+    },
+    {
+      "module": "K4StatementAudit",
+      "source_sha256": "ad0f816501e357b142eeea29e81e1c56d5c10070f06303c0c03484ba395ec6eb",
+      "output_sha256": "02bff8d11565a533d8efc1185598f58dff7a3b6d8cf135125bf3b1b4a97941ff",
+      "source_bytes": 1134
+    }
+  ],
+  "public": {
+    "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/K4FourTransitionPublic.lean",
+    "bytes": 133490,
+    "sha256": "eaca20f4d1b8cd5dcfb59019bfb8aa0df8aedeb79d364f443597cc9b32215f7d"
+  }
+}

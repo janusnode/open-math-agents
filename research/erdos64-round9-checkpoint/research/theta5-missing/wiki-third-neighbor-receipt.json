@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-09T17:32:37.066930+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=degree+two+third+neighbor&problem=Erdos64.erdos_64&status=proved&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/oma.sh",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796836690",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "bytes": 27380,
+  "sha256": "5c65ac6400bec3805d3db65fcb95dbb7fe32a3a92865c4b3cf07de4a0dee6776"
+}

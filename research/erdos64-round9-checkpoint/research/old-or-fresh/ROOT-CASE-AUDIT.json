@@ -1,0 +1,461 @@
+[
+  {
+    "packet": "facesl-incidence1-0.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      25
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      25
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "ff815ae4ac407826ae74b5ebb3e5dc49df184c543306d705128d9db9a0314e76"
+  },
+  {
+    "packet": "facesl-incidence1-1.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      25
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      25
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "9fd466b08893adef16ab8a6bd2008c7a59353bf9337f6230d06eac37c5f5dcd1"
+  },
+  {
+    "packet": "facesl-incidence1-10.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "5a6ac5624e1d9242b0e0d16fc6c88d42e9f380073ca661b9c074f8a23efaefb6"
+  },
+  {
+    "packet": "facesl-incidence1-11.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "9d580a617ee8b25cb5c9af5767326265c80dd4a0d3fb0e22265159e90363f98f"
+  },
+  {
+    "packet": "facesl-incidence1-12.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "81272e791356ba29be788a7f48cf9496f01826e0ac15711a1df6acac250006cd"
+  },
+  {
+    "packet": "facesl-incidence1-2.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      25
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      25
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "2ad443942e396c517e23b57aeebcd10fa14086599aed9f9b05d8343efaf7a085"
+  },
+  {
+    "packet": "facesl-incidence1-3.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      25
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      25
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "a8c59dc597e46db7c760e29a8f741dc5cecf447e19738076d791312a956fac67"
+  },
+  {
+    "packet": "facesl-incidence1-4.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 15,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "b2b1f146b80503fe4e2d05dbfd27edfd311337b654c8e0a829712b2f5ccaf195"
+  },
+  {
+    "packet": "facesl-incidence1-5.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 15,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "d212daf62a0a7e378699798e24577b191574993960ca7fe1fad0522dd8b9b7be"
+  },
+  {
+    "packet": "facesl-incidence1-6.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 15,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "1299c1ddcb6d112449d87b393c06d0a56c613ebd3c05c295429ff174f60d69fc"
+  },
+  {
+    "packet": "facesl-incidence1-7.json",
+    "source_root": 4,
+    "source_degree": 2,
+    "anchor": 5,
+    "expected_two_nonmate_ports": [
+      0,
+      30
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      0,
+      30
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "3eccbf9d6a81a2220155bca4aaf9c1b2c9086c9584f8da006f83dc5d58bce0e6"
+  },
+  {
+    "packet": "facesl-incidence1-8.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "32f5e9cb66bbac240bd32e63f127d04b49788c1e843f9d95c16e8e4dc376570a"
+  },
+  {
+    "packet": "facesl-incidence1-9.json",
+    "source_root": 3,
+    "source_degree": 3,
+    "anchor": 13,
+    "expected_two_nonmate_ports": [
+      17,
+      23
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      17,
+      23
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "3c5415b4f02043e49ab1ab57b844caeb012fc9bf67e0ef2a641c7ae8054743b6"
+  },
+  {
+    "packet": "facesl-incidence2-0.json",
+    "source_root": 8,
+    "source_degree": 3,
+    "anchor": 9,
+    "expected_two_nonmate_ports": [
+      7,
+      31
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      7,
+      31
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "8a73547566b136fb37f7435a0228ec76da97e6cdf4f55cf4aed5ab36e7cd4e3d"
+  },
+  {
+    "packet": "facesl-incidence2-1.json",
+    "source_root": 15,
+    "source_degree": 3,
+    "anchor": 14,
+    "expected_two_nonmate_ports": [
+      16,
+      26
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      16,
+      26
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "b52fd53e1ef0572f9c68c9e29a2930e994b0ef8d1f7d8d9dd1011aea86efda76"
+  },
+  {
+    "packet": "facesl-incidence2-2.json",
+    "source_root": 8,
+    "source_degree": 3,
+    "anchor": 9,
+    "expected_two_nonmate_ports": [
+      7,
+      29
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      7,
+      29
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "b333b754283ea0916c89ddcab781cc9c3126c0a9a84864fc1f701556af1d6c71"
+  },
+  {
+    "packet": "facesl-incidence2-3.json",
+    "source_root": 8,
+    "source_degree": 3,
+    "anchor": 9,
+    "expected_two_nonmate_ports": [
+      7,
+      31
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      7,
+      31
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "46d9ecd6947bda48d435af63d6789b07e506874478e2d7ced93818b37c6b01cf"
+  },
+  {
+    "packet": "facesl-incidence2-4.json",
+    "source_root": 5,
+    "source_degree": 3,
+    "anchor": 4,
+    "expected_two_nonmate_ports": [
+      6,
+      35
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      6,
+      35
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "77628190c34d6f5e936ca80e4f558773b7f1c71ce1ba71e78152606978e4960f"
+  },
+  {
+    "packet": "facesl-incidence2-5.json",
+    "source_root": 4,
+    "source_degree": 3,
+    "anchor": 5,
+    "expected_two_nonmate_ports": [
+      0,
+      30
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      0,
+      30
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "9e12151d56699446c9a18c589d5812f8a3437dafc454d04476a76f8460c4a9f3"
+  },
+  {
+    "packet": "facesl-incidence2-6.json",
+    "source_root": 8,
+    "source_degree": 3,
+    "anchor": 9,
+    "expected_two_nonmate_ports": [
+      7,
+      29
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      7,
+      29
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "0e7d8de3d19be684d6942313149f45aa7446c365353bb155937c3ab145133c0b"
+  },
+  {
+    "packet": "facesl-incidence2-7.json",
+    "source_root": 8,
+    "source_degree": 3,
+    "anchor": 9,
+    "expected_two_nonmate_ports": [
+      7,
+      29
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      7,
+      29
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "325cd1ad32aaee46545619ad098acf20e29b18005cf2d99936ca185bca00c03a"
+  },
+  {
+    "packet": "facesl-incidence2-8.json",
+    "source_root": 15,
+    "source_degree": 3,
+    "anchor": 14,
+    "expected_two_nonmate_ports": [
+      16,
+      24
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      16,
+      24
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "e245a1e1dcd89c93e37416043caebf8ae2f2d32f8b2a13321143d22cd968c13e"
+  },
+  {
+    "packet": "facesl-incidence2-9.json",
+    "source_root": 15,
+    "source_degree": 3,
+    "anchor": 14,
+    "expected_two_nonmate_ports": [
+      16,
+      24
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      16,
+      24
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "926f3364f3bf0b1f1b48fbb391354eb738e99a6a2859f03983a7e04b50a25da5"
+  },
+  {
+    "packet": "facesl-stage2-1-2.json",
+    "source_root": 1,
+    "source_degree": 3,
+    "anchor": 10,
+    "expected_two_nonmate_ports": [
+      9,
+      14
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      9,
+      14
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "6d80cbbaab3acab71f44373e841b1e661da151627e80d3257b884c1241bf5cf1"
+  },
+  {
+    "packet": "facesl-stage2-1-4.json",
+    "source_root": 1,
+    "source_degree": 3,
+    "anchor": 10,
+    "expected_two_nonmate_ports": [
+      9,
+      16
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      9,
+      16
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "9caeec056a04f819344ebadd36e885e7192c14c7bc2d6761cf0fb3814f238a0a"
+  },
+  {
+    "packet": "facesl-stage2-3-2.json",
+    "source_root": 1,
+    "source_degree": 3,
+    "anchor": 12,
+    "expected_two_nonmate_ports": [
+      9,
+      14
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      9,
+      14
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "d1882cd978feb9e74d78de3575372f1f86fe505989296acd58695886d7b5e78a"
+  },
+  {
+    "packet": "facesl-theta5-seed.json",
+    "source_root": 0,
+    "source_degree": 3,
+    "anchor": 2,
+    "expected_two_nonmate_ports": [
+      6,
+      12
+    ],
+    "observed_nonempty_leaf_port_groups": [
+      6,
+      12
+    ],
+    "both_ports_present_as_nonempty_groups": true,
+    "complete": true,
+    "source_sha256": "85c659fa5e8a83b32e37c79022728cc2bbcc7ee4bba9b8b691505a8e75846709"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "module": "FirstLastModel",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 40.753958750050515,
+  "peak_rss_bytes": 6247858176,
+  "user_seconds": 42.016238,
+  "system_seconds": 4.565198,
+  "source_bytes": 58645,
+  "source_sha256": "8cc1bbe36e1e6bc6124bc784c6be284a270624290caf154e0aaa80a2c7b6b433",
+  "log_sha256": "0d7d901b582a18e4a25166b08e8a8d749c9fbb97a84a21eed46f9323f642837e",
+  "output_sha256": "e4f2a2af249780d663ad2463559f3031abd468f0cab5ff685dccb89b349166e8"
+}

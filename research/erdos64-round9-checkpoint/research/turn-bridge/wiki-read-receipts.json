@@ -1,0 +1,26 @@
+[
+  {
+    "q": "all turns at one vertex implies full turn coverage",
+    "status": 200,
+    "bytes": 13008,
+    "sha256": "a6cffbdc3b6a1af333e0e5c8304f2f1e660f2824e3d9cfc440f696ee036b8c5c",
+    "at": "2026-12-09T17:32:39.945828+00:00",
+    "url": "https://wiki.lefttosolve.com/api/search?q=all+turns+at+one+vertex+implies+full+turn+coverage&status=proved&problem=Erdos64.erdos_64&limit=15"
+  },
+  {
+    "q": "turnSupport_map align_two_path",
+    "status": 200,
+    "bytes": 11678,
+    "sha256": "fb10cc6afafa483f679375db83ba140741082a5abc389ffa1ab86b991c2ca8c1",
+    "at": "2026-12-09T17:32:41.178818+00:00",
+    "url": "https://wiki.lefttosolve.com/api/search?q=turnSupport_map+align_two_path&status=proved&problem=Erdos64.erdos_64&limit=15"
+  },
+  {
+    "q": "canonical matching missing turn",
+    "status": 200,
+    "bytes": 9761,
+    "sha256": "ef6aeddd11bfd8b82085007ed0297b51657a7b33564468bc26d4da1a6606e0ae",
+    "at": "2026-12-09T17:32:41.471268+00:00",
+    "url": "https://wiki.lefttosolve.com/api/search?q=canonical+matching+missing+turn&status=proved&problem=Erdos64.erdos_64&limit=15"
+  }
+]

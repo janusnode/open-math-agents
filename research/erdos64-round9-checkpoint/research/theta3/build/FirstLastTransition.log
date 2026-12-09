@@ -1,0 +1,2 @@
+'ThetaThreeCore.extend_two_arcs_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeCore.resolve_model_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

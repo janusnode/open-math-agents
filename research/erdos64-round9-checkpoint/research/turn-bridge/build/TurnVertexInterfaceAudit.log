@@ -1,0 +1,3 @@
+'TurnVertexInterfaceAudit.raw_full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexInterfaceAudit.raw_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexInterfaceAudit.rigidK4_raw_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]

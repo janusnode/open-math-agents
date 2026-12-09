@@ -1,0 +1,6 @@
+'OddContact.actual_extension_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.extension_edge_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.range_eq_of_code_support_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.code_support_ne_of_range_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.cycleCodeSupport_eq_toFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.EdgeRealization.cycleCopy_range_eq_of_support_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

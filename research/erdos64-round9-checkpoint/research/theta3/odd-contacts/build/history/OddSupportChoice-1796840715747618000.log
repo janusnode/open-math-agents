@@ -1,0 +1,13 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddSupportChoice.lean:61:31: error: failed to synthesize
+  Decidable
+    (∀ {V : Type u_1} {G : SimpleGraph V} (hm : HasMate G),
+      (∀ (a b : V), ∃ g, g a = b) →
+        (∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length) →
+          ∀ (C : (cycleGraph 12).Copy G) (center : V) (i : Fin 12),
+            C i = center →
+              mate hm (C i) = C (i + 11) →
+                let E := DodecagonTheta.reparam C (i + 11) false;
+                E 0 = mate hm center → i + 11 + 1 = i)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'OddContact.fresh_matched_cycle' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

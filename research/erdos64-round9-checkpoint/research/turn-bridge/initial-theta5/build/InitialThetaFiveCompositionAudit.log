@@ -1,0 +1,1 @@
+'InitialThetaFiveCompositionAudit.compatible_global_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]

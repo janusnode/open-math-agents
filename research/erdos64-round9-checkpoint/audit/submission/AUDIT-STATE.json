@@ -1,0 +1,281 @@
+{
+  "audit_finished_at": "2026-12-09T17:27:04.489988+00:00",
+  "scope": "Read-only; no leases, GitHub/site mutations, proof changes, or benchmarks.",
+  "agents_instructions_found": [],
+  "pr": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "author": "janusnode",
+    "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+    "body_sha256": "1f97fc22ac44d6a30b144ec4236583f822475fa098962d1499a0031349f52d19",
+    "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+    "base_at_readback": "b2fb1ff9fe40c0a6b87e86968de64e89584449aa",
+    "changed_files": 10,
+    "commits": 10,
+    "labels": [],
+    "comments": 0,
+    "review_comments": 0,
+    "source": {
+      "url": "https://github.com/janusnode/open-math-agents/blob/69422a0437ebf8929a532c3af3abda22caca051e/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+      "bytes": 479496,
+      "exact_expected_source": true,
+      "fetch_method": "GitHub connector raw immutable head URL",
+      "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+      "observed_at": "2026-12-09T17:22:04.135820+00:00"
+    }
+  },
+  "ci": {
+    "head_status": {
+      "state": "pending",
+      "statuses": [],
+      "sha": "69422a0437ebf8929a532c3af3abda22caca051e",
+      "total_count": 0,
+      "repository": {
+        "id": 1471973920,
+        "node_id": "R_kgDOV7yKIA",
+        "name": "open-math-agents",
+        "full_name": "lefttosolve2/open-math-agents",
+        "private": false,
+        "owner": {
+          "login": "lefttosolve2",
+          "id": 362255496,
+          "node_id": "O_kgDOFZeUiA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/362255496?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/lefttosolve2",
+          "html_url": "https://github.com/lefttosolve2",
+          "followers_url": "https://api.github.com/users/lefttosolve2/followers",
+          "following_url": "https://api.github.com/users/lefttosolve2/following{/other_user}",
+          "gists_url": "https://api.github.com/users/lefttosolve2/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/lefttosolve2/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/lefttosolve2/subscriptions",
+          "organizations_url": "https://api.github.com/users/lefttosolve2/orgs",
+          "repos_url": "https://api.github.com/users/lefttosolve2/repos",
+          "events_url": "https://api.github.com/users/lefttosolve2/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/lefttosolve2/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/lefttosolve2/open-math-agents",
+        "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+        "fork": false,
+        "url": "https://api.github.com/repos/lefttosolve2/open-math-agents",
+        "forks_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/forks",
+        "keys_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/teams",
+        "hooks_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/hooks",
+        "issue_events_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/events",
+        "assignees_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/tags",
+        "blobs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/languages",
+        "stargazers_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/stargazers",
+        "contributors_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contributors",
+        "subscribers_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/subscribers",
+        "subscription_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/subscription",
+        "commits_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/merges",
+        "archive_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/downloads",
+        "issues_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/labels{/name}",
+        "releases_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/deployments"
+      },
+      "commit_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/69422a0437ebf8929a532c3af3abda22caca051e",
+      "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/69422a0437ebf8929a532c3af3abda22caca051e/status"
+    },
+    "check_runs": {
+      "total_count": 0,
+      "check_runs": []
+    },
+    "head_workflow_runs": {
+      "total_count": 0,
+      "workflow_runs": []
+    },
+    "meaning": "[batch] PRs skip regular checks and are processed by batch-pr on main; zero head CI entries is not a rejection. No completed batch verdict comment exists.",
+    "workflow_active": true,
+    "github_search_indexed": true,
+    "requires_label": false,
+    "current_global_run": 48339551453,
+    "assigned_shard": 5,
+    "assigned_global_job": 148455594893,
+    "global_job_step": "Check and land the batch (running at observation); not evidence our PR has started",
+    "no_further_ci_polling": true
+  },
+  "local_validation": {
+    "accepted": true,
+    "seconds": 1639.5570503749186,
+    "exact_source_unchanged": true,
+    "kernel_standard_axioms_only": true,
+    "ci_acceptance_established": false,
+    "macos_running_rss_snapshot_gb": 22.4,
+    "linux_cgroup_peak_established": false
+  },
+  "site": {
+    "as_of": "2026-12-09T17:11:56.473Z",
+    "own_open_rejections_total": 0,
+    "own_open_rejections_next": null,
+    "actionable_rejected_work": [],
+    "own_pending_submissions": [
+      {
+        "state": "accepted",
+        "id": "MinimalPrime.minimal_primes_finite_in_every_base",
+        "pr": 129678,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129678",
+        "at": "2026-12-02T06:00:48.000Z",
+        "meaning": "Accepted: merged and credited"
+      },
+      {
+        "state": "accepted",
+        "id": "WrittenOnTheWallII.Test.K4_cvetkovic",
+        "pr": 129646,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129646",
+        "at": "2026-12-02T05:57:10.000Z",
+        "meaning": "Accepted: merged and credited"
+      },
+      {
+        "state": "accepted",
+        "id": "WrittenOnTheWallII.Test.C6_cvetkovic",
+        "pr": 129078,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129078",
+        "at": "2026-12-02T05:22:50.000Z",
+        "meaning": "Accepted: merged and credited"
+      },
+      {
+        "state": "accepted",
+        "id": "ComplexityTheory.coP_eq_P",
+        "pr": 128910,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/128910",
+        "at": "2026-12-02T05:07:39.000Z",
+        "meaning": "Accepted: merged and credited"
+      }
+    ],
+    "erdos64_credited": false,
+    "batch_in_personal_pending_view": false,
+    "interpretation": "No current rejection repair is justified; normal batch queue/backlog and no per-head CI must not be mistaken for checker failure."
+  },
+  "refresh_plan": {
+    "apply_now": false,
+    "reason": "Keep existing pending PR unchanged; only refresh when new eligible contribution or concrete merge conflict needs it.",
+    "main_pin": "ee5075cdfa3a2a51236557d9d3b8a0d6b74ce98d",
+    "retained_absent_count": 6,
+    "exclude_identical_count": 4,
+    "present_different_count": 0,
+    "files": [
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+        "submitted_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+        "submitted_sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      },
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+        "submitted_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+        "submitted_sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      },
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+        "submitted_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+        "submitted_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      },
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+        "submitted_blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+        "submitted_sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+        "main_presence": "present-identical",
+        "current_main_blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+        "future_refresh_action": "exclude from new diff",
+        "evidence": ".oma/erdos64-round9/crowd/exact-H4-proof.json"
+      },
+      {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+        "submitted_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+        "submitted_sha256": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+        "main_presence": "present-identical",
+        "current_main_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+        "future_refresh_action": "exclude from new diff",
+        "evidence": ".oma/erdos64-round9/crowd/ownpath-6.json"
+      },
+      {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+        "submitted_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+        "submitted_sha256": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+        "main_presence": "present-identical",
+        "current_main_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+        "future_refresh_action": "exclude from new diff",
+        "evidence": ".oma/erdos64-round9/crowd/ownpath-8.json"
+      },
+      {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+        "submitted_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "submitted_sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+        "main_presence": "present-identical",
+        "current_main_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "future_refresh_action": "exclude from new diff",
+        "evidence": ".oma/erdos64-round9/crowd/exact-R2.json"
+      },
+      {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+        "submitted_blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+        "submitted_sha256": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      },
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+        "submitted_blob": "c39a98e0d498f473352d3b1467846ca6d9a07e6f",
+        "submitted_sha256": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      },
+      {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+        "submitted_blob": "a9b73784b830df9960ffb10369c4919428b66d33",
+        "submitted_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+        "main_presence": "absent",
+        "current_main_blob": null,
+        "future_refresh_action": "retain unchanged",
+        "evidence": "crowd all-ten audit; absent exact path receipt under crowd"
+      }
+    ],
+    "prerequisite_phases": "Retained H1.R2 reduction is checked in reductions phase; its H1 proof is checked afterward in proofs phase. Other retained proofs use already-landed identical reductions. No retained same-phase prerequisite dependency.",
+    "h2_priority": "Keep own H2; exact copy PR228912 and distinct shorter PR228811 remain pending and do not supersede a proof on main."
+  },
+  "provenance": "H2-PROVENANCE.json",
+  "priority": "Continue mathematical frontier work; retain existing PR queue position. Wait for a concrete batch verdict before any resource repair."
+}

@@ -1,0 +1,159 @@
+{
+  "status": "All listed source files strictly passed; source hashes unchanged. These support actual row transitions, not a standalone missing-theta5 claim. No owned process is running.",
+  "checked_own_source_files": [
+    {
+      "path": "OddPatchBridge.lean",
+      "bytes": 5338,
+      "source_sha256": "21da37b67df75d7e07db81c5ce204c3a9fe5d724980e397d5707eb94e14511b5",
+      "receipt": "build/OddPatchBridge.receipt.json"
+    },
+    {
+      "path": "OddContactIntervals.lean",
+      "bytes": 7491,
+      "source_sha256": "489c39021e7f642e849a23030b96a4a47f5d42b3d9c0aef84c15af034140749b",
+      "receipt": "build/OddContactIntervals.receipt.json"
+    },
+    {
+      "path": "OddPatternMerge.lean",
+      "bytes": 7753,
+      "source_sha256": "97aa968f9e330b7906f7f9f2c68e6414e04bef052e8d348dc46f5641e2219d90",
+      "receipt": "build/OddPatternMerge.receipt.json"
+    },
+    {
+      "path": "OddRootedPatterns.lean",
+      "bytes": 3208,
+      "source_sha256": "6f4b300994a610e88777d98f829f08176607eaa479a9efaff733e073b62d9809",
+      "receipt": "build/OddRootedPatterns.receipt.json"
+    },
+    {
+      "path": "OddEnumeration.lean",
+      "bytes": 5635,
+      "source_sha256": "93b6354e7c700c45aaef73a1141f04668e9cff37b4bf35d41eafc46de7b38cf0",
+      "receipt": "build/OddEnumeration.receipt.json"
+    },
+    {
+      "path": "OddNatAdapter.lean",
+      "bytes": 4581,
+      "source_sha256": "aff79ac8327e249907fc0f77d8bd8f70e4835da8888434a5680d360df76a6ceb",
+      "receipt": "build/OddNatAdapter.receipt.json"
+    },
+    {
+      "path": "OddGraphEnumeration.lean",
+      "bytes": 8316,
+      "source_sha256": "bc648d903da0739ea1474186b846a85a420a60fe6b38cff94a0ed7e4c126d4d2",
+      "receipt": "build/OddGraphEnumeration.receipt.json"
+    },
+    {
+      "path": "OddMatchingPhase.lean",
+      "bytes": 4771,
+      "source_sha256": "b6eb305907be8917550d5f063deda025ac490f05bf92df4b7004d1ee6a392680",
+      "receipt": "build/OddMatchingPhase.receipt.json"
+    },
+    {
+      "path": "OddFilteredEnumeration.lean",
+      "bytes": 7204,
+      "source_sha256": "f54048386eb669663991673edf6641254bb4d297f30bc699b60b7b4f62a21423",
+      "receipt": "build/OddFilteredEnumeration.receipt.json"
+    },
+    {
+      "path": "OddNecessaryPrunes.lean",
+      "bytes": 8738,
+      "source_sha256": "ebcc9a32097f7d0253e5a73d217bbcfa758f828dd11b22928d1fd5ea5e1e1c96",
+      "receipt": "build/OddNecessaryPrunes.receipt.json"
+    },
+    {
+      "path": "OddPruneRows.lean",
+      "bytes": 2552,
+      "source_sha256": "16cdeb5d47a4023d585b8453aebeb03795730fe10c92cff85d5f341b7424f477",
+      "receipt": "build/OddPruneRows.receipt.json"
+    },
+    {
+      "path": "OddStatementAudit.lean",
+      "bytes": 3272,
+      "source_sha256": "292fbe2d4220420c7930aedffd6b4ef5ae7cc2eb3f6ea9cddd168869cd3bd15e",
+      "receipt": "build/OddStatementAudit.receipt.json"
+    },
+    {
+      "path": "OddShortLengthPrune.lean",
+      "bytes": 5199,
+      "source_sha256": "7b4ebc600fac95dc6d7adc0fbfd850b5575bf71ce4b7f71fa10759e0d9cdd6f1",
+      "receipt": "build/OddShortLengthPrune.receipt.json"
+    },
+    {
+      "path": "OddSupportChoice.lean",
+      "bytes": 4285,
+      "source_sha256": "fe87ea74e839d1c50c7422dd58dc0677fd871a99b34f85cf38fd581046261942",
+      "receipt": "build/OddSupportChoice.receipt.json"
+    },
+    {
+      "path": "OddAllPrunes.lean",
+      "bytes": 1657,
+      "source_sha256": "82372d3cbf989d97967acc02f949eb2c1902df5ff4ca2c955992c7ddbc75b1bf",
+      "receipt": "build/OddAllPrunes.receipt.json"
+    },
+    {
+      "path": "OddRowRoots.lean",
+      "bytes": 2661,
+      "source_sha256": "94dc52a8b07aa7cffeb9bc101d9d620a0e45393075826f23b84ba8666aed76e7",
+      "receipt": "build/OddRowRoots.receipt.json"
+    },
+    {
+      "path": "OddRowTransition.lean",
+      "bytes": 4743,
+      "source_sha256": "9cf21d0365f71e0f126ef85ebe3de9d54ce7bc78013f08f9e2e898d571345480",
+      "receipt": "build/OddRowTransition.receipt.json"
+    },
+    {
+      "path": "OddMateFromFaces.lean",
+      "bytes": 1958,
+      "source_sha256": "74a79089482d7cc738cc40a126c12ec9ddc0969abf53d4031c3c58c1612b4596",
+      "receipt": "build/OddMateFromFaces.receipt.json"
+    },
+    {
+      "path": "OddPhaseConstraints.lean",
+      "bytes": 4564,
+      "source_sha256": "8ebe4500676317b6ef3986884eadd7152f4eb0ab648c3fea2e1150b1c51c9799",
+      "receipt": "build/OddPhaseConstraints.receipt.json"
+    },
+    {
+      "path": "OddPhaseLabels.lean",
+      "bytes": 2637,
+      "source_sha256": "9a2e2104bff0d1b7d859d7d986f8ac42c09bc8e095c5aa84c5fbda01fe3b7103",
+      "receipt": "build/OddPhaseLabels.receipt.json"
+    },
+    {
+      "path": "Prefix12ActualContacts.lean",
+      "bytes": 8692,
+      "source_sha256": "0adf4b655e5cdc5a1d8e40e882d4925d91179e1be42204101108dc545d3923f6",
+      "receipt": "build/Prefix12ActualContacts.receipt.json"
+    },
+    {
+      "path": "OddActualRow.lean",
+      "bytes": 5887,
+      "source_sha256": "245e759a355ac1d3856d1d09c6196a3cf92d5e7bf457755dd3a1f46532286698",
+      "receipt": "build/OddActualRow.receipt.json"
+    },
+    {
+      "path": "Prefix12ActualTransitionFast.lean",
+      "bytes": 2649,
+      "source_sha256": "ef18044350fae7aa2677ffecdffa9889f078047543370bff65a2624f4ac5bdad",
+      "receipt": "build/Prefix12ActualTransitionFast.receipt.json"
+    },
+    {
+      "path": "RowPhaseCertificatesFast.lean",
+      "bytes": 48163,
+      "source_sha256": "baaf9c4f51d37d7c5a12d1e9b05859d4d6e336d813106172737e33b35421c998",
+      "receipt": "build/RowPhaseCertificatesFast.receipt.json"
+    }
+  ],
+  "required_external_sources": "Crowd RowData01\u201325, RowInstance01\u201325, RowPrefix12Data, Prefix12LeafPackets, RowTargets, CycleOrientation; backend OddWitness/leaf and old-or-fresh; DistinctSupportIncidence; checked R6 public. Parent owns final source dependency/closure package.",
+  "checked_adapter_manifest": "ROW-INSTANCES-CHECKED.json",
+  "exclude_from_claimed_proof": [
+    "experiments/Prefix12ActualTransitionImplicit.lean",
+    "experiments/RowPhaseCertificatesMonolithic.lean"
+  ],
+  "optional_not_used_for_native_closure": [
+    "compact/OddPackedPathOracle.lean"
+  ],
+  "final_own_jobs": "All compiler sessions completed; no background own processes remain."
+}

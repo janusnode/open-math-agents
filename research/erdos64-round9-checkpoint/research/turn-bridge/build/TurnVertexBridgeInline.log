@@ -1,0 +1,7 @@
+'TurnVertexBridge.fullTurnCoverage_of_fullAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.fullAt_of_three_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.ThreeTurnWitness.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.ThreeTurnWitness.not_copy_of_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.RigidK4.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.RigidK4.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.RigidK4.rejected_when_missing' depends on axioms: [propext, Classical.choice, Quot.sound]

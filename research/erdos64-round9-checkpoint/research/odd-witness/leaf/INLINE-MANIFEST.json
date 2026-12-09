@@ -1,0 +1,31 @@
+{
+  "output": "OddLeafPortInline.lean",
+  "bytes": 19010,
+  "sha256": "3db335eff11487a3f2980633ccd0ffaa0b8a9bedece3dbedb7e8bf936caf98b2",
+  "imports": [
+    "OddSupportSemantics",
+    "OddFilteredEnumeration"
+  ],
+  "sources": [
+    {
+      "path": "OddBasicWitnessParser.lean",
+      "sha256": "5788ee83621a27bb0421302c1d09b67b0113aa02117f947d26ce0f144ad1f961",
+      "bytes": 4735
+    },
+    {
+      "path": "OddNextParser.lean",
+      "sha256": "20945c38a3683dd10c78f4b2bc7d4da81fb5a53172df7839e21a794b73539e82",
+      "bytes": 2933
+    },
+    {
+      "path": "OddLeafEvidence.lean",
+      "sha256": "cbddcf9b6093442bd6e4cbbb265e583c56ec5bc60eef5817e191bad98b2d8578",
+      "bytes": 4939
+    },
+    {
+      "path": "OddFoldChecker.lean",
+      "sha256": "f5b92c868cd07c4f5123f3ef6b4998dfd8347e10da91537726215f2635f3dd03",
+      "bytes": 6244
+    }
+  ]
+}

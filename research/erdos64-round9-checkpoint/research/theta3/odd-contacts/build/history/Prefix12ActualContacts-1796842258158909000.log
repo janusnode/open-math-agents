@@ -1,0 +1,6 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/Prefix12ActualContacts.lean:26:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'OddContact.Prefix12Actual.actual_phases' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.choose_cycle' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OddContact.Prefix12Actual.contacts_exhausted' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

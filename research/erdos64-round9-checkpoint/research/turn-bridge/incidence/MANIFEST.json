@@ -1,0 +1,62 @@
+[
+  {
+    "path": "CHECKPOINT.json",
+    "bytes": 3317,
+    "sha256": "ae5daa9ea34f7cec9dffaf1708c4323745171b8bde7daddafb34ca49e045ba7d"
+  },
+  {
+    "path": "DistinctSupportIncidence.lean",
+    "bytes": 6009,
+    "sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 2263,
+    "sha256": "905a036291c0184b545587fb75063c4959bc17279ae50abec0aa5ac110b52d5a"
+  },
+  {
+    "path": "REPAIR-PAIRS.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "build/DistinctSupportIncidence.log",
+    "bytes": 753,
+    "sha256": "0ae07ea110d62f78fbc3af951a270f86d2f70ef18fb167667a1b6b6adb4e19fb"
+  },
+  {
+    "path": "build/DistinctSupportIncidence.olean",
+    "bytes": 373312,
+    "sha256": "51b2c0ae632e555e56e47c9b5f74477c857e513f343927828c348374c3349646"
+  },
+  {
+    "path": "build/DistinctSupportIncidence.pid",
+    "bytes": 6,
+    "sha256": "f4d892f82cfe47a62ffb822a6e139c8cdbbb23c37cbd7756b229a16d3155cec5"
+  },
+  {
+    "path": "build/DistinctSupportIncidence.receipt.json",
+    "bytes": 2120,
+    "sha256": "19af3cfb1b0c279eb6981d958999ef400fea314742f367ed4bc3a7e9093304d7"
+  },
+  {
+    "path": "compile.py",
+    "bytes": 2456,
+    "sha256": "ec213a225c615f62c476000b5976c41f9b93835ad2ea67e129cdbe37e430bb27"
+  },
+  {
+    "path": "wiki-read-receipts.json",
+    "bytes": 751,
+    "sha256": "34388e86de21e0732faf3a716e95b468ca51f6c9dbe315498469c5e3c0dbbb04"
+  },
+  {
+    "path": "wiki-search-1.json",
+    "bytes": 14297,
+    "sha256": "e27c1c0194d90f088fff7745554936ac553229089a49d6d4e2d02e0b2d20e435"
+  },
+  {
+    "path": "wiki-search-2.json",
+    "bytes": 13615,
+    "sha256": "ccba757c57a58735b6cc6c61f90948a21f477b070bf5f124f27e9707153f4c4b"
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "status": "complete frozen checkpoint",
+  "finished_at": "2026-12-09T17:46:11.389349+00:00",
+  "source": "DistinctSupportIncidence.lean",
+  "source_bytes": 6009,
+  "source_sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011",
+  "imports": [
+    "Mathlib"
+  ],
+  "check": {
+    "module": "DistinctSupportIncidence",
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 33.13441829092335,
+    "peak_rss_bytes": 5880823808,
+    "source_bytes": 6009,
+    "source_sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011",
+    "output_sha256": "51b2c0ae632e555e56e47c9b5f74477c857e513f343927828c348374c3349646",
+    "log_sha256": "0ae07ea110d62f78fbc3af951a270f86d2f70ef18fb167667a1b6b6adb4e19fb"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "interface": {
+    "SupportFamily": "Actual cycles Fin k\u2192(cycleGraph12).Copy G, incidence at one vertex, and Injective of Set.range.",
+    "map": "Faithful graph Copy preserves incidence and distinct support ranges.",
+    "everywhere": "Vertex transitivity transports the entire finite support family to any chosen vertex.",
+    "exists_new": "For known:Fin m\u2192actual C12Copy G and m<k, obtains actual incident C12 whose support differs from every known range.",
+    "patch_forces_new": "Combines patch Copy + VT transport + finite support pigeonhole.",
+    "familyOfTriple": "Packages the original three pairwise-distinct incident-support copies.",
+    "triple_everywhere": "Uses the original raw triple premise to provide SupportFamily at every vertex."
+  },
+  "scope": {
+    "counts_distinct_vertex_supports_not_oriented_copies": true,
+    "known_list_distinctness_required": false,
+    "known_list_incidence_required": false,
+    "ambient_finite_required": false,
+    "cubic_or_girth_or_theta_required": false,
+    "no_new_coverage_or_neighbor_assumption": true,
+    "does_not_prove": "No finite enumeration, no closure of current residuals, and no whole Erd\u0151s64 result."
+  },
+  "reuse": [
+    {
+      "path": ".oma/erdos64-round8/theory/lean/FullTurnCoverageBridge.lean",
+      "sha256": "233bfaab4785ada92fef39396baa185f74fbb808cf71f43fe77ecd5db9f36aa6",
+      "use": "mem_comp_range_iff proof reused, made public in separate namespace."
+    },
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaThreeSelection.lean",
+      "sha256": "7128c8c53a35d3ee3d2916f33391de11235b2b6a3a7e06f108c43975ef2c413a",
+      "use": "Existing support_ne_map/triple_everywhere located before extension to arbitrary k."
+    },
+    {
+      "path": ".oma/erdos64-round6/theta2/ThetaTwoFourSupports.lean",
+      "sha256": "efc266f07a05db4d5be5fe75133cacc236df67b1ff8fa5b9c9eb20045c3dd648",
+      "use": "Located existing theta2\u2192four-support theorem; not re-proved and not required by this generic helper."
+    }
+  ],
+  "wiki": {
+    "read_searches": 2,
+    "matched_existing_ids": [
+      947206,
+      947207
+    ],
+    "new_extension": "Arbitrary finite support family and m<k fresh-support pigeonhole.",
+    "attempt": "codex-Erdos64.erdos_64-1796836690",
+    "agent": "codex",
+    "model": "unknown",
+    "posts_performed": false
+  },
+  "repairs": [],
+  "abandoned_approaches": [],
+  "owned_processes_running": false,
+  "remote_mutations": false,
+  "leases_or_goals_created": false
+}

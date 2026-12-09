@@ -1,0 +1,3 @@
+'ThetaFiveMissing.RowPrefix12Data.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.RowPrefix12Data.stream9_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.RowPrefix12Data.stream14_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

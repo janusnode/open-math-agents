@@ -1,0 +1,39 @@
+{
+  "freshDirectory": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729",
+  "strict": true,
+  "leanVersion": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "checks": [
+    {
+      "module": "ThetaTripleMissingPublic",
+      "exitCode": 0,
+      "seconds": 21.603,
+      "sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729/ThetaTripleMissingPublic.log"
+    },
+    {
+      "module": "ThetaTripleMissingPublicStatementAudit",
+      "exitCode": 0,
+      "seconds": 7.359,
+      "sha256": "99fe0b9f742b2af40a2b5e7b493447f5ded6e3382123555027dbb0aa0f2ec8cd",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729/ThetaTripleMissingPublicStatementAudit.log"
+    },
+    {
+      "module": "ThetaTripleMissingInline",
+      "exitCode": 0,
+      "seconds": 66.765,
+      "sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729/ThetaTripleMissingInline.log"
+    },
+    {
+      "module": "ThetaTripleMissingInlineStatementAudit",
+      "exitCode": 0,
+      "seconds": 6.909,
+      "sha256": "ddefe3783e2559cd10dfcd166f833fbccda22dcba3001d532f0fd9189e7c8685",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729/ThetaTripleMissingInlineStatementAudit.log"
+    }
+  ],
+  "success": true
+}

@@ -1,0 +1,37 @@
+{
+  "output": "OldOrFreshInline.lean",
+  "bytes": 19730,
+  "sha256": "d05144a3f6ff5eebec1c9ae737ba8c71a42f319d69ffd204f93cf61284fc9285",
+  "sources": [
+    {
+      "path": "OldOrFresh.lean",
+      "sha256": "072c7147438db963449cbe597f45ce230960955e54926fd71c58e3d45742715f",
+      "bytes": 6934
+    },
+    {
+      "path": "GraphRealization.lean",
+      "sha256": "23951384b86e70439af98f355e138ebfaa9fcbd121e750e642a29356897a7df8",
+      "bytes": 2319
+    },
+    {
+      "path": "RootCaseCover.lean",
+      "sha256": "bc0ed3eecc7a45c626638064b5e55942240557e82ea1162d8dad5b26b2299dce",
+      "bytes": 2469
+    },
+    {
+      "path": "NoCopiesClosure.lean",
+      "sha256": "52c1997414be65446acd209c4c27f28a92e9f4e73f9886fc10f4e4790be55bb1",
+      "bytes": 2616
+    },
+    {
+      "path": "DegreeTwoOldCases.lean",
+      "sha256": "800bdcf3956ac80d2a52d53e7da0a7b5235e799fe92dea394588d6ebbd15589a",
+      "bytes": 3722
+    },
+    {
+      "path": "DegreeTwoRootCover.lean",
+      "sha256": "6e71789dadebe55460d5dd1929cee1c3550402e83e485431440e954e60c20f17",
+      "bytes": 1537
+    }
+  ]
+}

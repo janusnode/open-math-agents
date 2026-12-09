@@ -1,0 +1,3 @@
+'OldOrFresh.no_copy_of_old_and_fresh_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.no_copy_of_target_transition' depends on axioms: [propext, Quot.sound]
+'OldOrFresh.no_copies_of_ranked_transitions' depends on axioms: [propext, Quot.sound]

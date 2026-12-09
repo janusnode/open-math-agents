@@ -1,0 +1,5 @@
+'MissingSeedClosure.incidence_suffix_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.stage2_closed_of_suffix16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.seed_targets_closed_of_suffix3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.all_targets_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.initial_seeds_no_copies' depends on axioms: [propext, Classical.choice, Quot.sound]

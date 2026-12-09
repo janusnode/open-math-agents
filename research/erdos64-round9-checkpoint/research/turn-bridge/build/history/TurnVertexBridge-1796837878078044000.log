@@ -1,0 +1,13 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/TurnVertexBridge.lean:53:2: error: Type mismatch: After simplification, term
+  hh
+ has type
+  CoversTurn G p w q
+but is expected to have type
+  ∃ E, E 0 = p ∧ E 1 = w ∧ E 2 = q
+'TurnVertexBridge.fullTurnCoverage_of_fullAt' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'TurnVertexBridge.fullAt_of_three_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.ThreeTurnWitness.full_coverage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'TurnVertexBridge.ThreeTurnWitness.not_copy_of_missing' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "module": "K4CoveredTransition",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 6.541674542007968,
+  "peak_rss_bytes": 5860556800,
+  "user_seconds": 2.5322620000000002,
+  "system_seconds": 3.354922,
+  "source_bytes": 2975,
+  "source_sha256": "89b5df89109f9a60bc3c797950732f504c32a7c9f2780c2f2436a9c876b82805",
+  "log_sha256": "d8e4b5854985e6b9ad6777b009522aa7d0a4dfecbac820a81f1686759a271482",
+  "output_sha256": "3db316c4fffe50f64819d34876a1d6f1806d3d8d62bf502cafbd5adbcffce411"
+}

@@ -1,0 +1,2 @@
+'OddContact.actual_extension_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.extension_edge_realization' depends on axioms: [propext, Classical.choice, Quot.sound]

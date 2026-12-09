@@ -1,0 +1,66 @@
+{
+  "ThetaTripleMissing.lean": {
+    "bytes": 6706,
+    "sha256": "342b9b2d84ad394d944a5e72150cd0efa6d9b3e243517d209de808caefa3bead"
+  },
+  "ThetaTripleMissingPublic.lean": {
+    "bytes": 120628,
+    "sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd"
+  },
+  "ThetaTripleMissingInline.lean": {
+    "bytes": 117740,
+    "sha256": "73aaaea57d12383167c73339c812219207a1016356e7b189f9cc291db6f5eb40"
+  },
+  "ThetaTripleMissingPublicStatementAudit.lean": {
+    "bytes": 1039,
+    "sha256": "99fe0b9f742b2af40a2b5e7b493447f5ded6e3382123555027dbb0aa0f2ec8cd"
+  },
+  "ThetaTripleMissingInlineStatementAudit.lean": {
+    "bytes": 1051,
+    "sha256": "ddefe3783e2559cd10dfcd166f833fbccda22dcba3001d532f0fd9189e7c8685"
+  },
+  "bundle_triple.py": {
+    "bytes": 4187,
+    "sha256": "6dd696a6d01b33662ef3ca7857917bd4ab4c77fd506e21befeb22cb5ad42487c"
+  },
+  "audit_triple.py": {
+    "bytes": 3079,
+    "sha256": "2823a6fc73b46b57cfae58971beb311be35a3cf3325b853841e23f3a50439164"
+  },
+  "replay_triple.py": {
+    "bytes": 1943,
+    "sha256": "cb3e6af2e3ef3fe493a1f3e59c70ea9209c66297875de72199be38ce35dc028f"
+  },
+  "TRIPLE-BUNDLE-MANIFEST.json": {
+    "bytes": 1029,
+    "sha256": "3daebd482ac6fdc3ca8e1ca926d35fe7aa0943449d5d2b490547a2dd24b311d0"
+  },
+  "TRIPLE-REPLAY.json": {
+    "bytes": 3751,
+    "sha256": "61e95ecf1f6f73234b105377d3cb65e2f608c475cf8c02285288f7f10e3750fb"
+  },
+  "TRIPLE-SOURCE-AUDIT.json": {
+    "bytes": 8277,
+    "sha256": "a752acdeeb75d8b911d343f5e5126a65b7b6c4ba37e1c96fd6aae54b870231d6"
+  },
+  "TRIPLE-INLINE-SOURCE-AUDIT.json": {
+    "bytes": 1394,
+    "sha256": "f6c2a353a2b0fb52fbd6726c4b404675ef518b7eb194bcf93bd723e0b8be2b85"
+  },
+  "TRIPLE-BROADENING-FROZEN-INPUTS.json": {
+    "bytes": 3835,
+    "sha256": "65b782792bf8269546c9b5bbba84c1af9d0971b1b8cbd9b24d1681e9889dd4d3"
+  },
+  "TRIPLE-FROZEN-COMPARISON.json": {
+    "bytes": 68,
+    "sha256": "5bbe1ce7d758a7ee6198a9ba327981c80e61e8467d8a8b6096b66af0a0ef1ba1"
+  },
+  "TRIPLE-VERIFICATION.json": {
+    "bytes": 1054,
+    "sha256": "d59ab9eb67bfaf65171ea99835dbe8762880f575fe13b25c2caf919fdf149bab"
+  },
+  "TRIPLE-RESULT.md": {
+    "bytes": 4194,
+    "sha256": "84eb704b01a2acab1a53ddf7ffc4261ae54ad0a6d263932e1f77f088193b50db"
+  }
+}

@@ -1,0 +1,42 @@
+"""Finite data and exact empty-tail checks for the remaining25rows."""
+from pathlib import Path
+from collections import Counter
+import json,sys
+sys.dont_write_bytecode=True
+import make_first_row as fmt
+import emit_packet_lean as emit
+HERE=Path(__file__).resolve().parent
+vec=fmt.vec;lst=fmt.lst;contact=fmt.contact;edges=emit.edges
+def main():
+ packets=json.loads((HERE/'RowPacketManifest.json').read_text())['packets'];groups={}
+ for item in packets:
+  d=json.loads((HERE/item['file']).read_text());groups.setdefault(d['sourceTarget'],[]).append(d)
+ for sourceid,ps in sorted(groups.items()):
+  if sourceid==0:continue
+  p=ps[0];n=p['oldLabelCount'];k=len(p['faces']);module=f'RowData{sourceid:02d}';ns=f'ThetaFiveMissing.{module}'
+  out=['import RowTargets','import FiniteGraphHelpers','import OddAllPrunes','import OddRowRoots','import OddSupportChoice','import OddPhaseConstraints','','namespace '+ns,'open SimpleGraph Function OddContact DistinctSupportIncidence','open Fin.NatCast','',f'def edges : List (ℕ × ℕ) := {edges(p["edges"])}',f'abbrev H := OddContact.natEdgeGraph {n} edges',f'def center : Fin {n} := {p["center"]}',f'def anchor : Fin {n} := {p["anchor"]}',f'def neighbors : Fin {n} → Finset (Fin {n}) := '+vec(['{'+','.join(map(str,r))+'}'for r in p['neighbors']]),'']
+  for j,c in enumerate(p['faces']):
+   out += [f'def face{j}Labels : Fin 12 → Fin {n} := '+vec(list(map(str,c))),f'def face{j} : (cycleGraph 12).Copy H :=',f'  copyOfNext (n := 10) H face{j}Labels (by decide) (by decide)','']
+  out += [f'def indexed : Fin {k} → (cycleGraph 12).Copy H := '+vec(['face'+str(i)for i in range(k)]),'def copies : List ((cycleGraph 12).Copy H) := ['+','.join('face'+str(i)for i in range(k))+']','def faces : List (Fin 12 → Fin '+str(n)+') := faceFunctions copies',f'def links : List (PhaseConstraint {k}) := ['+','.join('('+','.join(map(str,c))+')'for c in p['phaseConstraints'])+']',f'def stored : Fin {k} → Fin 2 := '+vec(list(map(str,p['phases']))),'set_option maxRecDepth 100000 in','theorem links_shared : ∀ c∈links, SharedPhaseConstraint (fun a i => indexed a i) c := by','  unfold SharedPhaseConstraint','  decide','set_option maxRecDepth 100000 in',f'theorem phases_unique : ∀ sigma : Fin {k} → Fin 2,','    phaseConstraintsBool (fun a i => indexed a i) links sigma=true → sigma=stored := by decide','']
+  look='0'
+  for j in reversed(range(k)):look=f'if A=face{j}Labels then {p["phases"][j]} else ({look})'
+  out += [f'def phase (A : Fin 12 → Fin {n}) : Fin 2 := '+look,'','set_option maxRecDepth 100000 in','theorem phase_binding : ∀ a, phase (fun i => indexed a i)=stored a := by decide',f'theorem copies_indexed : ∀ A∈copies, ∃ a : Fin {k}, A=indexed a := by','  intro A hA','  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA','  rcases hA with '+' | '.join('rfl'for _ in range(k))]+['  · exact ⟨'+str(j)+',rfl⟩'for j in range(k)]+['']
+  count=Counter(v for c in p['faces']for v in c);x=max(count,key=count.get);familyids=[i for i,c in enumerate(p['faces'])if x in c][:3];knownids=[i for i,c in enumerate(p['faces'])if p['center']in c];m=len(knownids);assert m<3
+  for a in range(3):
+   for b in range(a+1,3):
+    i,j=familyids[a],familyids[b];w=next(v for v in p['faces'][i]if v not in p['faces'][j])
+    out += [f'private theorem family_ne{a}{b} : Set.range face{i}≠Set.range face{j} := by','  intro h',f'  have hy : ({w} : Fin {n})∈Set.range face{i} := by decide',f'  have hn : ({w} : Fin {n})∉Set.range face{j} := by decide','  rw [h] at hy','  exact hn hy','']
+  out += [f'def supportVertex : Fin {n} := {x}','def family : SupportFamily H supportVertex 3 :=','  familyOfTriple '+' '.join('face'+str(i)for i in familyids)+' (by decide) (by decide) (by decide) family_ne01 family_ne02 family_ne12',f'def known : Fin {m} → (cycleGraph 12).Copy H := '+vec(['face'+str(i)for i in knownids]),'theorem known_at_center : ∀ A∈copies, center∈Set.range A →',f'    ∃ j : Fin {m}, Set.range A=Set.range (known j) := by','  intro A hA hm','  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA','  rcases hA with '+' | '.join('rfl'for _ in range(k))]
+  for j in range(k):out += ['  · exact ⟨'+str(knownids.index(j))+',rfl⟩'if j in knownids else f'  · exact False.elim ((by decide : center∉Set.range face{j}) hm)']
+  paths=p['positivePaths'];dist=[[len(c)-1 for c in row]for row in paths]
+  out += ['',f'def paths : Fin {n} → Fin {n} → List (Fin {n}) := '+vec([vec([lst(c)for c in row])for row in paths]),f'def oracle (u v : Fin {n}) : Option (List (Fin {n})) := some (paths u v)',f'def distance : Fin {n} → Fin {n} → ℕ := '+vec([vec(list(map(str,row)))for row in dist]),f'def lengths (u v : Fin {n}) : Option ℕ := some (distance u v)','set_option maxRecDepth 100000 in','set_option maxHeartbeats 8000000 in','theorem neighbors_valid : ∀ u v, v∈neighbors u → H.Adj u v := by decide','']
+  for u in range(n):out+=['set_option maxRecDepth 100000 in','set_option maxHeartbeats 8000000 in',f'private theorem path_row{u} : ∀ v : Fin {n}, OldPathValid H {u} v (paths {u} v) := by decide']
+  out += ['theorem oracle_valid : OracleValid H oracle := by','  intro u v','  change OldPathValid H u v (paths u v)','  fin_cases u']+['  · exact path_row'+str(u)+' v'for u in range(n)]+['','set_option maxRecDepth 100000 in','set_option maxHeartbeats 8000000 in',f'private theorem path_lengths : ∀ u v : Fin {n}, (paths u v).length-1=distance u v := by decide','theorem lengths_valid : LengthSummaryValid oracle lengths := by','  intro u v d hd','  refine ⟨paths u v,rfl,?_⟩','  change some (distance u v)=some d at hd','  exact (path_lengths u v).trans (Option.some.inj hd)','',f'def S : Finset (Fin {n}) := '+str(p['S']).replace('[','{').replace(']','}'),f'def rootM (other : Fin {n}) : Fin 12 → Option (Fin {n}) :=','  rowRootAssignment center anchor other',f'def allow (A : Fin 12 → Fin {n}) (p : OverlapPattern) : Bool := patternMatePhase (phase A) p',f'def prune (state : PartialState (Fin {n})) : Bool := allNecessaryPrune neighbors anchor lengths state',f'def stream (other : Fin {n}) : List (PartialState (Fin {n})) :=','  enumerateFilteredStates allow prune S (rootM other) faces','']
+  ports=sorted(q['other']for q in ps);assert len(ports)==2
+  a=next(j for j,c in enumerate(p['faces'])if p['center']in c);i=p['faces'][a].index(p['center'])
+  out += [f'def portP : Fin {n} := {ports[0]}',f'def portQ : Fin {n} := {ports[1]}',f'def centerFace : Fin {k} := {a}','def centerPos : Fin 12 := '+str(i),'theorem centerFace_eq : indexed centerFace centerPos=center := by decide','theorem centerMate_eq : phaseNeighbor (fun i => indexed centerFace i) (stored centerFace) centerPos=anchor := by decide','set_option maxRecDepth 100000 in','theorem faces_cover : supportAfter S faces=Finset.univ := by decide','theorem root_supportP : rowRootSupport center anchor portP portQ=S := by decide','theorem root_supportQ : rowRootSupport center anchor portQ portP=S := by decide','theorem adj_anchor : H.Adj center anchor := by decide','theorem adj_portP : H.Adj center portP := by decide','theorem adj_portQ : H.Adj center portQ := by decide','theorem anchor_ne_portP : anchor≠portP := by decide','theorem anchor_ne_portQ : anchor≠portQ := by decide','theorem ports_ne : portP≠portQ := by decide','']
+  for q in ps:
+   port=q['other'];out += [f'def expected{port} : List (PartialState (Fin {n})) := ['+','.join('(Finset.univ,'+contact(c)+')'for c in q['orderedContacts'])+']','set_option maxRecDepth 100000 in','set_option maxHeartbeats 8000000 in',f'theorem stream{port}_exact : stream {port}=expected{port} := by decide',f'def input{port} : List Char := "{q["input"]}".toList','set_option maxRecDepth 100000 in','set_option maxHeartbeats 8000000 in',f'theorem leaves{port}_checked : foldStates (fun state => checkLeaf (RowTargets.targets.drop {sourceid+1})',f'    (extensionEdges edges (cycleLabel state.2)) [] (cycleLabel state.2)) expected{port} input{port}=some [] := by decide',f'theorem enumeration{port}_checked : checkEnumeration (RowTargets.targets.drop {sourceid+1})',f'    edges [] allow prune S (rootM {port}) faces input{port}=some [] := by',f'  rw [checkEnumeration,←foldFilteredEnumeration_eq,show enumerateFilteredStates allow prune S (rootM {port}) faces=expected{port} from stream{port}_exact]',f'  exact leaves{port}_checked','']
+  out += ['#print axioms oracle_valid']+[f'#print axioms enumeration{q["other"]}_checked'for q in ps]+['end '+ns,''];(HERE/(module+'.lean')).write_text('\n'.join(out))
+ print('emitted25RowData modules')
+if __name__=='__main__':main()

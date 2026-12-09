@@ -1,0 +1,15 @@
+'ThetaFiveMissing.OldModels.MissingPair11.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.MissingPair11.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.MissingPair11.rejected_when_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaFiveMissing.OldModels.MissingPair15.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.MissingPair15.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.MissingPair15.rejected_when_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaFiveMissing.OldModels.RepeatedPair33.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.RepeatedPair33.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFiveMissing.OldModels.RepeatedPair33.rejected_when_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

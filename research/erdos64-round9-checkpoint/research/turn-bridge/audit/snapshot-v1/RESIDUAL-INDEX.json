@@ -1,0 +1,75 @@
+{
+  "status": "Python diagnostics only, no ambient cubic/VT completion",
+  "residuals": [
+    {
+      "id": "missing-theta5-incidence-residual-0",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-0.json",
+      "sha256": "5a9eb050214775e3b77cdae51b4cbecf3f395f28d694db12e6db01313368002f"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-1",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-1.json",
+      "sha256": "8fb93a7dfb3a90649aa9f89064a7dac5077bf8ca018d606c9b1e4da313a5caf0"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-2",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-2.json",
+      "sha256": "15770c9c56592a4f545c4c1dbbde20489523a04272ab1d0ebf09402d3f4d2daa"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-3",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-3.json",
+      "sha256": "a0f07eb26332d5e410b70923e3d0d7f2444bfada7aa52cb1c05a1b85c2394b6e"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-4",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-4.json",
+      "sha256": "8e5682c24204158d1f7d3d577659e9f5dab9f5f5510946612c1da4f408184c9f"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-5",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-5.json",
+      "sha256": "46b2b94ef89ab411b3cabf7f50e3aa70fc1fafb07bae5011d7b1a95a9f807cfa"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-6",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-6.json",
+      "sha256": "4718cdfd786708dea45391c7b53568fd4f5194156ebd9dfac6b57c6dc550c89c"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-7",
+      "vertices": 36,
+      "edges": 40,
+      "file": "missing-theta5-incidence-residual-7.json",
+      "sha256": "23e0bcb2f89cc139139ab5b9921286d62c9048670c62670381d7feab4ae0634b"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-8",
+      "vertices": 38,
+      "edges": 42,
+      "file": "missing-theta5-incidence-residual-8.json",
+      "sha256": "bd92d4390bc9780129121a94e6dc88ce9af1ab90ade4fbeb4e9d56d481e00f37"
+    },
+    {
+      "id": "missing-theta5-incidence-residual-9",
+      "vertices": 40,
+      "edges": 44,
+      "file": "missing-theta5-incidence-residual-9.json",
+      "sha256": "43059edc747fa78bae9c781ab57678973fc07e298be6736368a5470d21ce9d02"
+    }
+  ]
+}

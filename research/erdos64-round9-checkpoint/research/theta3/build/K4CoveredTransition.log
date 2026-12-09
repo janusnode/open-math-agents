@@ -1,0 +1,1 @@
+'ThetaThreeCore.k4_covered_four_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

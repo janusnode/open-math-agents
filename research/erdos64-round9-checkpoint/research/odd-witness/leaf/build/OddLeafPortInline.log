@@ -1,0 +1,7 @@
+'OddContact.knownCodeSupport_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.leafEvidence_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.next_of_leafEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.false_of_leafEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.evidence_of_foldStates_mem' depends on axioms: [propext]
+'OddContact.foldFilteredEnumeration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddContact.evidence_of_foldFilteredEnumeration_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

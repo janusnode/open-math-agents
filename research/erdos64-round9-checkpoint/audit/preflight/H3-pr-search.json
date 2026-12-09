@@ -1,0 +1,7 @@
+{
+  "query": "\"Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3\" in:title",
+  "repository": "lefttosolve2/open-math-agents",
+  "issues": [],
+  "account": "janusnode",
+  "result": "GitHub connector search returned no exact-path PRs"
+}

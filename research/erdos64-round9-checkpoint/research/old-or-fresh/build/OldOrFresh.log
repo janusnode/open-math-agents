@@ -1,0 +1,4 @@
+'OldOrFresh.third_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.freshStarCopy' depends on axioms: [propext, Quot.sound]
+'OldOrFresh.old_or_fresh_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.no_copy_of_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]

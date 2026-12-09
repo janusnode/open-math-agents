@@ -1,0 +1,222 @@
+[
+  {
+    "path": "CHECKPOINT.json",
+    "bytes": 6979,
+    "sha256": "a5ec0ef917e2de6568ab941beef3224db3a0a836b2193b839a05a487101e0196"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 2771,
+    "sha256": "b07b4447d80ab9152fd9d70ec69af7bb8916c5986badfc1c6a98764dfc7fe91e"
+  },
+  {
+    "path": "INLINE-MANIFEST.json",
+    "bytes": 2217,
+    "sha256": "0c90c31f20c19310a608c4d20d91d97f83e6ccefccb48c6f55f6c5f47bb3804e"
+  },
+  {
+    "path": "InitialRealizationCodes.lean",
+    "bytes": 714,
+    "sha256": "459a892c9f8259ba081cbe51286fbd47aa4c47256ebf51be227c71212527ef86"
+  },
+  {
+    "path": "InitialThetaFiveCompositionAudit.lean",
+    "bytes": 1360,
+    "sha256": "f5b4bc73b5f08b8ac6ea100ae9c09bc91ffb0e1d85c4fbc35940018127676cbe"
+  },
+  {
+    "path": "InitialThetaFiveCoordinates.lean",
+    "bytes": 6342,
+    "sha256": "3744b674f3ce9823570d5c41cfbc00c8c94102c397325fc87f39f8142a3502d4"
+  },
+  {
+    "path": "InitialThetaFiveCopy.lean",
+    "bytes": 5918,
+    "sha256": "0d3ef6101604b38bb4cdf9dc5cc213bb74044bc1ff9c9a26c5f955a9ea0f7cf4"
+  },
+  {
+    "path": "InitialThetaFiveGeometry.lean",
+    "bytes": 10586,
+    "sha256": "2f3c67fc3b3a3825d0f36c05337d7dc950027a39a703a7c840f3c9d1a490715d"
+  },
+  {
+    "path": "InitialThetaFiveInline.lean",
+    "bytes": 163708,
+    "sha256": "5096c2cfce1332afdc8cd3182a4444df11f1c369444cfec705939f7226e11a64"
+  },
+  {
+    "path": "InitialThetaFiveInterfaceAudit.lean",
+    "bytes": 1995,
+    "sha256": "322d8726d533abdcde662fa023dc09ceb196e15d6e5bcded4995457c7ff1d981"
+  },
+  {
+    "path": "REPAIR-PAIRS.json",
+    "bytes": 957,
+    "sha256": "d59ae1b29bdd6e2df5ff31e95e484340a5eb322663533f1d15806a1f911408cc"
+  },
+  {
+    "path": "build/InitialRealizationCodes.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build/InitialRealizationCodes.olean",
+    "bytes": 196968,
+    "sha256": "accb522bc5c866917fec22d027b07564175aea4ab91218815181f392c17778cb"
+  },
+  {
+    "path": "build/InitialRealizationCodes.pid",
+    "bytes": 6,
+    "sha256": "2b674866a3b0fd91677597ea74604e2a6ed69ac20ca8fe89e8782c42529010ef"
+  },
+  {
+    "path": "build/InitialRealizationCodes.receipt.json",
+    "bytes": 2625,
+    "sha256": "42b9502cc8965f9bba4bc6362ff77596c36b8b015ca92c68975df19060c37e6e"
+  },
+  {
+    "path": "build/InitialThetaFiveCompositionAudit.log",
+    "bytes": 119,
+    "sha256": "3aa14beb3139d93d1e3a048820fe1e50f35e1d24cceec648e5232def68bfbef1"
+  },
+  {
+    "path": "build/InitialThetaFiveCompositionAudit.olean",
+    "bytes": 27384,
+    "sha256": "80d68e922ce35c51613a40a04995b67978311efe55587a3a49766e84ff45fd10"
+  },
+  {
+    "path": "build/InitialThetaFiveCompositionAudit.pid",
+    "bytes": 6,
+    "sha256": "a414d77b979258e8a779ce6aae9076da1332f4ee7a7d79c425a427eea5621341"
+  },
+  {
+    "path": "build/InitialThetaFiveCompositionAudit.receipt.json",
+    "bytes": 2636,
+    "sha256": "d18efd9aee619ebccaad5990d374baf88a6239996424072bd3f8e66d63abdee5"
+  },
+  {
+    "path": "build/InitialThetaFiveCoordinates.log",
+    "bytes": 306,
+    "sha256": "a119f73dd354278f3d1565f4d5b05fcd58273235f86e93269eb42e0497b0bd35"
+  },
+  {
+    "path": "build/InitialThetaFiveCoordinates.olean",
+    "bytes": 474776,
+    "sha256": "c6cc4ee2b8d770626e0526d10c9ab3b4075087b2502181a171276059d0265f1a"
+  },
+  {
+    "path": "build/InitialThetaFiveCoordinates.pid",
+    "bytes": 6,
+    "sha256": "449c943c1cd1a626e1a975cc94dec4e12c421757f9e0813421e5e3d9056fd8cd"
+  },
+  {
+    "path": "build/InitialThetaFiveCoordinates.receipt.json",
+    "bytes": 2630,
+    "sha256": "60beb2ebfa1f96a44d611ffbaf178e2c90ff8f3b95e686de518eb2dcf600acf4"
+  },
+  {
+    "path": "build/InitialThetaFiveCopy.log",
+    "bytes": 609,
+    "sha256": "9c1bc9ee95c41154c56ab532858f4d37adf530133693ea5c73cc8421488e6065"
+  },
+  {
+    "path": "build/InitialThetaFiveCopy.olean",
+    "bytes": 374352,
+    "sha256": "63b8b390f57d351828b997da7c8f9924db3d38e8fcdfbb836dff3c008149f6b1"
+  },
+  {
+    "path": "build/InitialThetaFiveCopy.pid",
+    "bytes": 6,
+    "sha256": "9b558e8cbaf8e9d3fde2093c86bf7020e2b4127836ada3fa56f9de30548346e0"
+  },
+  {
+    "path": "build/InitialThetaFiveCopy.receipt.json",
+    "bytes": 2624,
+    "sha256": "3d93de4ec087cf08b0da9ff7e07a96027699060165875c10012340407c49a9f8"
+  },
+  {
+    "path": "build/InitialThetaFiveGeometry.log",
+    "bytes": 325,
+    "sha256": "4452405934b2e4a42756d552e58b1570c05ac04bd3216d1738284969fa8bfee2"
+  },
+  {
+    "path": "build/InitialThetaFiveGeometry.olean",
+    "bytes": 362816,
+    "sha256": "4f086abb7169a5fe410054aa8f84ba26832014603556f38e08fa830840178ca9"
+  },
+  {
+    "path": "build/InitialThetaFiveGeometry.pid",
+    "bytes": 6,
+    "sha256": "5159385044361a3fe44cc2652d8925abbcda1e5c6de02a42274754d4d4a9224a"
+  },
+  {
+    "path": "build/InitialThetaFiveGeometry.receipt.json",
+    "bytes": 2629,
+    "sha256": "6f6473d6bcc02df6173a0605b959b56e2ad18117b7003123e855eb227d3dcc11"
+  },
+  {
+    "path": "build/InitialThetaFiveInline.log",
+    "bytes": 4246,
+    "sha256": "3d05f9b796eded22e2240ae1741cf01617b523043a0797dd7628e02c4be9a37f"
+  },
+  {
+    "path": "build/InitialThetaFiveInline.olean",
+    "bytes": 5729144,
+    "sha256": "7eac68595181954a65946c82e9074ca33eb7b7d2034ce69a88e85d6a964a4243"
+  },
+  {
+    "path": "build/InitialThetaFiveInline.pid",
+    "bytes": 6,
+    "sha256": "72c24a4dccc0b96a23f59ef887384b53e6748c37ad3dd9e58344e72029463dfc"
+  },
+  {
+    "path": "build/InitialThetaFiveInline.receipt.json",
+    "bytes": 2627,
+    "sha256": "48ab09fafbff51b56cb7b7adba3c675e7b19211ce0397d39c5bb428f412c8593"
+  },
+  {
+    "path": "build/InitialThetaFiveInterfaceAudit.log",
+    "bytes": 240,
+    "sha256": "cc8b14265cb91a97f5a398937d3999f2793b4e9ec96c4e0303419e2725a4ede8"
+  },
+  {
+    "path": "build/InitialThetaFiveInterfaceAudit.olean",
+    "bytes": 33576,
+    "sha256": "3dbf942f19c5074a39743eceab0325a78bbb84bbbfeec2bf1196e7222ca429e5"
+  },
+  {
+    "path": "build/InitialThetaFiveInterfaceAudit.pid",
+    "bytes": 6,
+    "sha256": "5146798d6dcb25c7c0f89ce520463a0a138bd7aff8d9fc8b99d7678a555d44cd"
+  },
+  {
+    "path": "build/InitialThetaFiveInterfaceAudit.receipt.json",
+    "bytes": 2633,
+    "sha256": "e322e7bfb00d814beb524fed3923b3702de04e86fbeca54a1c827b3d6465173f"
+  },
+  {
+    "path": "build/history/InitialThetaFiveCoordinates-1796839509417894000.log",
+    "bytes": 2380,
+    "sha256": "84e74b6b8ed7eebc37550934a64a9aa8b496a06946c263e4ef247c7699887d98"
+  },
+  {
+    "path": "build/history/InitialThetaFiveCoordinates-1796839509417894000.receipt.json",
+    "bytes": 2569,
+    "sha256": "dc15c45c04a22dbd77f7b31f1e52688b34be591c619f9d35ab7ac185838ed7ad"
+  },
+  {
+    "path": "build/history/InitialThetaFiveGeometry-1796839282124780000.log",
+    "bytes": 720,
+    "sha256": "0478a839efc2ab3bae1105c2c6724bb27aad33cb87084d28877f56199022644d"
+  },
+  {
+    "path": "build/history/InitialThetaFiveGeometry-1796839282124780000.receipt.json",
+    "bytes": 2567,
+    "sha256": "69472aeb4773967e1f11df8768e3e0318b065bab24bab2eaace47e82d7dda8a4"
+  },
+  {
+    "path": "compile.py",
+    "bytes": 2744,
+    "sha256": "973e8ac99588dd0960ddfd238eb7aa9a23389373493acc4466b2a14ad781be8f"
+  }
+]

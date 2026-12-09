@@ -1,0 +1,18 @@
+[
+  {
+    "q": "distinct cycle supports vertex transitive",
+    "url": "https://wiki.lefttosolve.com/api/search?q=distinct+cycle+supports+vertex+transitive&status=proved&problem=Erdos64.erdos_64&limit=15",
+    "status": 200,
+    "bytes": 12304,
+    "sha256": "279c03cf3bfda3d86ff59af6223bda578d35737daec1fa2036c93e619801423f",
+    "at": "2026-12-09T17:42:12.920006+00:00"
+  },
+  {
+    "q": "copiesAt_card_eq support range transport",
+    "url": "https://wiki.lefttosolve.com/api/search?q=copiesAt_card_eq+support+range+transport&status=proved&problem=Erdos64.erdos_64&limit=15",
+    "status": 200,
+    "bytes": 11704,
+    "sha256": "1555e617043abbda5c346a172ae4ca900f204de5a4bfc3087f19181598561be1",
+    "at": "2026-12-09T17:42:13.788157+00:00"
+  }
+]

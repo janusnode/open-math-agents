@@ -1,0 +1,16 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/Prefix12ActualTransition.lean:24:12: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/Prefix12ActualTransition.lean:22:52: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/Prefix12ActualTransition.lean:13:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'OddContact.Prefix12Actual.next_copy' does not depend on any axioms

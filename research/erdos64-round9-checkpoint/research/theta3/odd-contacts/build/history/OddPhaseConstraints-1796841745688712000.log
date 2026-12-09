@@ -1,0 +1,13 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPhaseConstraints.lean:73:44: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Eq V (mate hm ((f.comp (A a)) i)) ((f.comp (A a)) (i + 1))
+but is expected to have type
+  @Eq V (mate hm (f ((A a) i))) (f ((A a) (i + 1)))
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPhaseConstraints.lean:73:44: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Eq V (mate hm ((f.comp (A a)) i)) ((f.comp (A a)) (i + 11))
+but is expected to have type
+  @Eq V (mate hm (f ((A a) i))) (f ((A a) (i + 11)))
+'OddContact.stored_phases_of_constraints' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

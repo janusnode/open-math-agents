@@ -1,0 +1,3 @@
+'TurnVertexBridge.RigidK4.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.RigidK4.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnVertexBridge.RigidK4.rejected_when_missing' depends on axioms: [propext, Classical.choice, Quot.sound]

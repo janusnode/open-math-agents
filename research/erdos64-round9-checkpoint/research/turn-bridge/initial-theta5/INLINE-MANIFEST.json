@@ -1,0 +1,57 @@
+{
+  "output": "InitialThetaFiveInline.lean",
+  "bytes": 163708,
+  "sha256": "5096c2cfce1332afdc8cd3182a4444df11f1c369444cfec705939f7226e11a64",
+  "sources": [
+    {
+      "path": ".oma/erdos64-round6/theta3/ThetaTripleMissingPublic.lean",
+      "sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd",
+      "bytes": 120628
+    },
+    {
+      "path": ".oma/erdos64-round9/theta5-missing/ThetaFiveMissingMatching.lean",
+      "sha256": "f5ccd1e1094c7c26ce9a4e16a42f3a59c88e84b4699e067a1c968bbd4330f067",
+      "bytes": 3812
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/incidence/DistinctSupportIncidence.lean",
+      "sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011",
+      "bytes": 6009
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveGeometry.lean",
+      "sha256": "2f3c67fc3b3a3825d0f36c05337d7dc950027a39a703a7c840f3c9d1a490715d",
+      "bytes": 10586
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCoordinates.lean",
+      "sha256": "3744b674f3ce9823570d5c41cfbc00c8c94102c397325fc87f39f8142a3502d4",
+      "bytes": 6342
+    },
+    {
+      "path": ".oma/erdos64-round9/theta5-missing/FiniteGraphHelpers.lean",
+      "sha256": "5c44e80fcc09ec75c4288bc5f4162583ecc192c07407a134205866b0aa409869",
+      "bytes": 1092
+    },
+    {
+      "path": ".oma/erdos64-round9/theta5-missing/InitialPatchModelsStandalone.lean",
+      "sha256": "039d7f029d66f1be7e639d993de0eeecbf3be65c0707025c86dac9e677bd2351",
+      "bytes": 6327
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/initial-theta5/InitialRealizationCodes.lean",
+      "sha256": "459a892c9f8259ba081cbe51286fbd47aa4c47256ebf51be227c71212527ef86",
+      "bytes": 714
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveCopy.lean",
+      "sha256": "0d3ef6101604b38bb4cdf9dc5cc213bb74044bc1ff9c9a26c5f955a9ea0f7cf4",
+      "bytes": 5918
+    },
+    {
+      "path": ".oma/erdos64-round9/turn-bridge/initial-theta5/InitialThetaFiveInterfaceAudit.lean",
+      "sha256": "322d8726d533abdcde662fa023dc09ceb196e15d6e5bcded4995457c7ff1d981",
+      "bytes": 1995
+    }
+  ]
+}

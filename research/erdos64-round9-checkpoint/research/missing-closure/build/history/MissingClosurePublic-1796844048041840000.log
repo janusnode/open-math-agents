@@ -1,0 +1,252 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/missing-closure/MissingClosurePublic.lean:89:9: error(lean.unknownIdentifier): Unknown identifier `initial_three_seed_copies`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/missing-closure/MissingClosurePublic.lean:89:80: error: Tactic `rcases` failed: `x✝ : ?m.208` is not an inductive datatype
+'MissingSeedClosure.context_of_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.raw_initial_seeds_no_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.missing_forces_16_or_32' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@MissingSeedClosure.missing_forces_16_or_32.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V] (G : SimpleGraph.{u_1} V)
+  [inst_1 : @DecidableRel.{u_1 + 1, u_1 + 1} V V (@SimpleGraph.Adj.{u_1} V G)]
+  (hdeg :
+    ∀ (v : V),
+      @Eq.{1} Nat
+        (@SimpleGraph.degree.{u_1} V G v
+          (@Subtype.fintype.{u_1} V
+            (@Membership.mem.{u_1, u_1} V (Set.{u_1} V) (@Set.instMembership.{u_1} V)
+              (@SimpleGraph.neighborSet.{u_1} V G v))
+            (fun (a : V) => @SimpleGraph.neighborSet.memDecidable.{u_1} V G v inst_1 a) inst))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+  (hvt :
+    ∀ (x y : V),
+      @Exists.{u_1 + 1} (@SimpleGraph.Iso.{u_1, u_1} V V G G) fun (g : @SimpleGraph.Iso.{u_1, u_1} V V G G) =>
+        @Eq.{u_1 + 1} V
+          (@DFunLike.coe.{u_1 + 1, u_1 + 1, u_1 + 1} (@SimpleGraph.Iso.{u_1, u_1} V V G G) V (fun (x : V) => V)
+            (@RelIso.instFunLike.{u_1, u_1} V V (@SimpleGraph.Adj.{u_1} V G) (@SimpleGraph.Adj.{u_1} V G)) g x)
+          y)
+  (hbip : @SimpleGraph.IsBipartite.{u_1} V G)
+  (h4 :
+    Not
+      (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) V
+        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) G))
+  (h6 :
+    Not
+      (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) V
+        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) G))
+  (h8 :
+    Not
+      (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) V
+        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) G))
+  (h10 :
+    Not
+      (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) V
+        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) G))
+  (htriple :
+    @Exists.{u_1 + 1} V fun (v : V) =>
+      @Exists.{u_1 + 1}
+        (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+        fun
+          (c :
+            @SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G) =>
+        @Exists.{u_1 + 1}
+          (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+          fun
+            (d :
+              @SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G) =>
+          @Exists.{u_1 + 1}
+            (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+            fun
+              (e :
+                @SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                  (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G) =>
+            And
+              (@Membership.mem.{u_1, u_1} V (Set.{u_1} V) (@Set.instMembership.{u_1} V)
+                (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                  (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                    (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                    (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                    (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                    c))
+                v)
+              (And
+                (@Membership.mem.{u_1, u_1} V (Set.{u_1} V) (@Set.instMembership.{u_1} V)
+                  (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                    (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                      (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        V (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                      (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                      (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                      d))
+                  v)
+                (And
+                  (@Membership.mem.{u_1, u_1} V (Set.{u_1} V) (@Set.instMembership.{u_1} V)
+                    (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                      (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                        (@SimpleGraph.Copy.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                        (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        e))
+                    v)
+                  (And
+                    (@Ne.{u_1 + 1} (Set.{u_1} V)
+                      (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                          (@SimpleGraph.Copy.{0, u_1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                          (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                          c))
+                      (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                          (@SimpleGraph.Copy.{0, u_1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                          (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                          d)))
+                    (And
+                      (@Ne.{u_1 + 1} (Set.{u_1} V)
+                        (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                            (@SimpleGraph.Copy.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                            (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                            (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            c))
+                        (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                            (@SimpleGraph.Copy.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                            (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                            (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            e)))
+                      (@Ne.{u_1 + 1} (Set.{u_1} V)
+                        (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                            (@SimpleGraph.Copy.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                            (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                            (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            d))
+                        (@Set.range.{u_1, 1} V (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                            (@SimpleGraph.Copy.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                            (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                            (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            e))))))))
+  (hmissing :
+    Not
+      (∀ (u v w : V),
+        @SimpleGraph.Adj.{u_1} V G u v →
+          @SimpleGraph.Adj.{u_1} V G v w →
+            @Ne.{u_1 + 1} V u w →
+              @Exists.{u_1 + 1}
+                (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                  (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                fun
+                  (c :
+                    @SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G) =>
+                And
+                  (@Eq.{u_1 + 1} V
+                    (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                      (@SimpleGraph.Copy.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        V (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                      (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                      (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                        (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                      c
+                      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (nat_lit 0)
+                        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                          (nat_lit 0))))
+                    u)
+                  (And
+                    (@Eq.{u_1 + 1} V
+                      (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                        (@SimpleGraph.Copy.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                        (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        c
+                        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (nat_lit 1)
+                          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                            (nat_lit 1))))
+                      v)
+                    (@Eq.{u_1 + 1} V
+                      (@DFunLike.coe.{u_1 + 1, 1, u_1 + 1}
+                        (@SimpleGraph.Copy.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                        (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                        (@SimpleGraph.Copy.instFunLike.{0, u_1}
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                          (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        c
+                        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          (nat_lit 2)
+                          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                            (nat_lit 2))))
+                      w)))),
+  Or
+    (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) V
+      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) G)
+    (@SimpleGraph.IsContained.{0, u_1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) V
+      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) G)

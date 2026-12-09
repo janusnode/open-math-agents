@@ -1,0 +1,6 @@
+'OddLeafInterfaceAudit.parses_support_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLeafInterfaceAudit.parses_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLeafInterfaceAudit.parses_cycle16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLeafInterfaceAudit.parses_next_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLeafInterfaceAudit.extra_tail_not_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLeafInterfaceAudit.checked_row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

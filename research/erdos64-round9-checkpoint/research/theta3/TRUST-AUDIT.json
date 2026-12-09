@@ -1,0 +1,15 @@
+{
+  "status": "static source plus successful kernel axiom audits",
+  "imports": [
+    "import Mathlib"
+  ],
+  "forbidden_tokens": [],
+  "axioms_seen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "no_new_axioms_or_trust_bypasses": true,
+  "all_source_and_compiled_hashes_match_receipts": true,
+  "first_block_byte_identical": true
+}

@@ -1,0 +1,78 @@
+{
+  "status": "Static source/type audit only; no new Lean invocation and no new theorem claimed.",
+  "generated_at_utc": "2026-12-09T17:23:38.516140+00:00",
+  "current": {
+    "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+    "bytes": 166828,
+    "sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+    "definitions": {
+      "H1": {
+        "start_line": 3151,
+        "end_line": 3161,
+        "source_text": "def H1 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (x : V),\n    (∀ v : V, ∃ c : (cycleGraph 12).Copy G, v ∈ Set.range c) →\n    (∀ (c d : (cycleGraph 12).Copy G) (v : V),\n      v ∈ Set.range c → v ∈ Set.range d → Set.range c = Set.range d) →\n    (∀ v, G.degree v = 3) →\n    (∀ m : ℕ, 1 ≤ m → ¬ cycleGraph (2 * m + 1) ⊑ G) →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G\n",
+        "source_text_sha256": "28630b1a0b26980489067d5663d396d0cd4e23fff878f7fd0e9e45cb6234f114"
+      },
+      "H2": {
+        "start_line": 3165,
+        "end_line": 3181,
+        "source_text": "def H2 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    (∀ v, G.degree v=3) → G.IsBipartite →\n    (¬ cycleGraph 4 ⊑ G) → (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) → (¬ cycleGraph 10 ⊑ G) →\n    (¬ cycleGraph 16 ⊑ G) →\n    (∀ x v y, G.Adj x v → G.Adj v y → x≠y →\n      ∃ E : (cycleGraph 12).Copy G, E 0=x ∧ E 1=v ∧ E 2=y) →\n    (∃ A B : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, A i∈Set.range B ↔ i.val≤2) ∧\n      (∀ i : Fin 12, i.val≤2 → A i=B i)) →\n    (¬ ∃ A B : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, A i∈Set.range B ↔ i.val≤3) ∧\n      (∀ i : Fin 12, i.val≤3 → A i=B i)) →\n    (¬ ∃ A B : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, A i∈Set.range B ↔ i.val≤5) ∧\n      (∀ i : Fin 12, i.val≤5 → A i=B i)) →\n    cycleGraph 32 ⊑ G\n",
+        "source_text_sha256": "319bf64376a296aa76dd1fd410ceb7ad64ad3cf630c8c9555b83c307504bd2f9"
+      },
+      "H3": {
+        "start_line": 3185,
+        "end_line": 3225,
+        "source_text": "def H3 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    G.Connected →\n    (∀ ⦃a b⦄, G.Adj a b → ¬ G.IsBridge s(a, b)) →\n    (∀ x, G.degree x = 3) →\n    (∀ x y, ∃ g : G ≃g G, g x = y) →\n    G.IsBipartite →\n    (∀ m : ℕ, 1 ≤ m → ¬ cycleGraph (2 * m + 1) ⊑ G) →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    cycleGraph 12 ⊑ G →\n    (¬ cycleGraph 16 ⊑ G) →\n    (∀ v : V, ∃ c : (cycleGraph 12).Copy G, c 0 = v) →\n    (∀ c : (cycleGraph 12).Copy G, ∃ w : Fin 12 ↪ V,\n      (∀ i j, c i ≠ w j) ∧\n      (∀ i, G.Adj (c i) (w i)) ∧\n      (∀ i j : Fin 12, ¬ G.Adj (w i) (w j)) ∧\n      (∀ u : V, (∀ i, u ≠ c i) → (∀ i, u ≠ w i) →\n        ∀ i j : Fin 12, G.Adj u (w i) → G.Adj u (w j) → i = j)) →\n    (∀ c1 c2 : (cycleGraph 12).Copy G,\n      c1 0 = c2 0 → c1 1 = c2 1 → c1 2 = c2 2 → c1 3 = c2 3 → c1 4 = c2 4 →\n      c1 5 = c2 5 ∨ c1 11 = c2 11) →\n    Even (Fintype.card V) →\n    126 ≤ Fintype.card V →\n    (∀ k : ℕ, Fintype.card V ≠ 2 ^ k) →\n    (∀ p : ℕ, p.Prime → Fintype.card V ≠ 2 * p) →\n    (¬ ∃ σ : G ≃g G, σ ≠ 1 ∧ (∀ x, σ (σ x) = x) ∧\n      (∀ x y, ∃ g : G ≃g G, g x = y ∧ ∀ z, g (σ z) = σ (g z))) →\n    (∃ v : V, ∃ c d e : (cycleGraph 12).Copy G,\n      v ∈ Set.range c ∧ v ∈ Set.range d ∧ v ∈ Set.range e ∧\n      Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →\n    (¬ ∀ c d : (cycleGraph 12).Copy G,\n      c 0 = d 0 → c 1 = d 1 → c 2 = d 2 → Set.range c = Set.range d) →\n    ((∃ A B : (cycleGraph 12).Copy G,\n        (∀ i : Fin 12, A i ∈ Set.range B ↔ i.val≤3) ∧\n        (∀ i : Fin 12, i.val≤3 → A i=B i)) ∨\n      ∃ A B : (cycleGraph 12).Copy G,\n        (∀ i : Fin 12, A i ∈ Set.range B ↔ i.val≤5) ∧\n        (∀ i : Fin 12, i.val≤5 → A i=B i)) →\n    ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G\n",
+        "source_text_sha256": "860d1adf9e30da66b024735927cfe6627e9bc2509c2a89bd1994728d8460a603"
+      },
+      "H4": {
+        "start_line": 3229,
+        "end_line": 3242,
+        "source_text": "def H4 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    (∀ v, G.degree v = 3) →\n    G.IsBipartite →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    (∀ c d : (cycleGraph 12).Copy G,\n      c 0 = d 0 → c 1 = d 1 → c 2 = d 2 → Set.range c = Set.range d) →\n    (∀ x y, ∃ g : G ≃g G, g x = y) →\n    (∃ v : V, ∃ c d e : (cycleGraph 12).Copy G,\n      v ∈ Set.range c ∧ v ∈ Set.range d ∧ v ∈ Set.range e ∧\n      Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →\n    cycleGraph 32 ⊑ G\n",
+        "source_text_sha256": "70ab5f392dd0146628c9d3f0b9af20e237634fb96ad951287c2ee3f5ec39d05a"
+      }
+    }
+  },
+  "historical_separated_theta_cases": {
+    "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round5/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+    "bytes": 79819,
+    "sha256": "243c99367a21f4a2aacff2de9cf0d1e2922175ecb0c39ac54e8dce4609aa32ef",
+    "definitions": {
+      "H1": {
+        "start_line": 1588,
+        "end_line": 1623,
+        "source_text": "def H1 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    G.Connected →\n    (∀ ⦃a b⦄, G.Adj a b → ¬ G.IsBridge s(a, b)) →\n    (∀ x, G.degree x = 3) →\n    (∀ x y, ∃ g : G ≃g G, g x = y) →\n    G.IsBipartite →\n    (∀ m : ℕ, 1 ≤ m → ¬ cycleGraph (2 * m + 1) ⊑ G) →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    cycleGraph 12 ⊑ G →\n    (¬ cycleGraph 16 ⊑ G) →\n    (∀ v : V, ∃ c : (cycleGraph 12).Copy G, c 0 = v) →\n    (∀ c : (cycleGraph 12).Copy G, ∃ w : Fin 12 ↪ V,\n      (∀ i j, c i ≠ w j) ∧\n      (∀ i, G.Adj (c i) (w i)) ∧\n      (∀ i j : Fin 12, ¬ G.Adj (w i) (w j)) ∧\n      (∀ u : V, (∀ i, u ≠ c i) → (∀ i, u ≠ w i) →\n        ∀ i j : Fin 12, G.Adj u (w i) → G.Adj u (w j) → i = j)) →\n    (∀ c1 c2 : (cycleGraph 12).Copy G,\n      c1 0 = c2 0 → c1 1 = c2 1 → c1 2 = c2 2 → c1 3 = c2 3 → c1 4 = c2 4 →\n      c1 5 = c2 5 ∨ c1 11 = c2 11) →\n    Even (Fintype.card V) →\n    126 ≤ Fintype.card V →\n    (∀ k : ℕ, Fintype.card V ≠ 2 ^ k) →\n    (∀ p : ℕ, p.Prime → Fintype.card V ≠ 2 * p) →\n    (¬ ∃ σ : G ≃g G, σ ≠ 1 ∧ (∀ x, σ (σ x) = x) ∧\n      (∀ x y, ∃ g : G ≃g G, g x = y ∧ ∀ z, g (σ z) = σ (g z))) →\n    (∃ v : V, ∃ c d e : (cycleGraph 12).Copy G,\n      v ∈ Set.range c ∧ v ∈ Set.range d ∧ v ∈ Set.range e ∧\n      Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →\n    (∃ a b : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, a i ∈ Set.range b ↔ i.val ≤ 2) ∧\n      (∀ i : Fin 12, i.val ≤ 2 → a i = b i)) →\n    ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G\n",
+        "source_text_sha256": "d09e80bf5e512094e66e52ffb0bf994b21b195dde21120553d7d6caab5352c3f"
+      },
+      "H2": {
+        "start_line": 1627,
+        "end_line": 1662,
+        "source_text": "def H2 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    G.Connected →\n    (∀ ⦃a b⦄, G.Adj a b → ¬ G.IsBridge s(a, b)) →\n    (∀ x, G.degree x = 3) →\n    (∀ x y, ∃ g : G ≃g G, g x = y) →\n    G.IsBipartite →\n    (∀ m : ℕ, 1 ≤ m → ¬ cycleGraph (2 * m + 1) ⊑ G) →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    cycleGraph 12 ⊑ G →\n    (¬ cycleGraph 16 ⊑ G) →\n    (∀ v : V, ∃ c : (cycleGraph 12).Copy G, c 0 = v) →\n    (∀ c : (cycleGraph 12).Copy G, ∃ w : Fin 12 ↪ V,\n      (∀ i j, c i ≠ w j) ∧\n      (∀ i, G.Adj (c i) (w i)) ∧\n      (∀ i j : Fin 12, ¬ G.Adj (w i) (w j)) ∧\n      (∀ u : V, (∀ i, u ≠ c i) → (∀ i, u ≠ w i) →\n        ∀ i j : Fin 12, G.Adj u (w i) → G.Adj u (w j) → i = j)) →\n    (∀ c1 c2 : (cycleGraph 12).Copy G,\n      c1 0 = c2 0 → c1 1 = c2 1 → c1 2 = c2 2 → c1 3 = c2 3 → c1 4 = c2 4 →\n      c1 5 = c2 5 ∨ c1 11 = c2 11) →\n    Even (Fintype.card V) →\n    126 ≤ Fintype.card V →\n    (∀ k : ℕ, Fintype.card V ≠ 2 ^ k) →\n    (∀ p : ℕ, p.Prime → Fintype.card V ≠ 2 * p) →\n    (¬ ∃ σ : G ≃g G, σ ≠ 1 ∧ (∀ x, σ (σ x) = x) ∧\n      (∀ x y, ∃ g : G ≃g G, g x = y ∧ ∀ z, g (σ z) = σ (g z))) →\n    (∃ v : V, ∃ c d e : (cycleGraph 12).Copy G,\n      v ∈ Set.range c ∧ v ∈ Set.range d ∧ v ∈ Set.range e ∧\n      Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →\n    (∃ a b : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, a i ∈ Set.range b ↔ i.val ≤ 3) ∧\n      (∀ i : Fin 12, i.val ≤ 3 → a i = b i)) →\n    ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G\n",
+        "source_text_sha256": "887fd3e79614e3aeaa0a42fdaaa33f0bcd36827346fbd8c6b57c700c99433501"
+      },
+      "H3": {
+        "start_line": 1666,
+        "end_line": 1701,
+        "source_text": "def H3 : Prop :=\n  ∀ (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    G.Connected →\n    (∀ ⦃a b⦄, G.Adj a b → ¬ G.IsBridge s(a, b)) →\n    (∀ x, G.degree x = 3) →\n    (∀ x y, ∃ g : G ≃g G, g x = y) →\n    G.IsBipartite →\n    (∀ m : ℕ, 1 ≤ m → ¬ cycleGraph (2 * m + 1) ⊑ G) →\n    (¬ cycleGraph 4 ⊑ G) →\n    (¬ cycleGraph 6 ⊑ G) →\n    (¬ cycleGraph 8 ⊑ G) →\n    (¬ cycleGraph 10 ⊑ G) →\n    cycleGraph 12 ⊑ G →\n    (¬ cycleGraph 16 ⊑ G) →\n    (∀ v : V, ∃ c : (cycleGraph 12).Copy G, c 0 = v) →\n    (∀ c : (cycleGraph 12).Copy G, ∃ w : Fin 12 ↪ V,\n      (∀ i j, c i ≠ w j) ∧\n      (∀ i, G.Adj (c i) (w i)) ∧\n      (∀ i j : Fin 12, ¬ G.Adj (w i) (w j)) ∧\n      (∀ u : V, (∀ i, u ≠ c i) → (∀ i, u ≠ w i) →\n        ∀ i j : Fin 12, G.Adj u (w i) → G.Adj u (w j) → i = j)) →\n    (∀ c1 c2 : (cycleGraph 12).Copy G,\n      c1 0 = c2 0 → c1 1 = c2 1 → c1 2 = c2 2 → c1 3 = c2 3 → c1 4 = c2 4 →\n      c1 5 = c2 5 ∨ c1 11 = c2 11) →\n    Even (Fintype.card V) →\n    126 ≤ Fintype.card V →\n    (∀ k : ℕ, Fintype.card V ≠ 2 ^ k) →\n    (∀ p : ℕ, p.Prime → Fintype.card V ≠ 2 * p) →\n    (¬ ∃ σ : G ≃g G, σ ≠ 1 ∧ (∀ x, σ (σ x) = x) ∧\n      (∀ x y, ∃ g : G ≃g G, g x = y ∧ ∀ z, g (σ z) = σ (g z))) →\n    (∃ v : V, ∃ c d e : (cycleGraph 12).Copy G,\n      v ∈ Set.range c ∧ v ∈ Set.range d ∧ v ∈ Set.range e ∧\n      Set.range c ≠ Set.range d ∧ Set.range c ≠ Set.range e ∧ Set.range d ≠ Set.range e) →\n    (∃ a b : (cycleGraph 12).Copy G,\n      (∀ i : Fin 12, a i ∈ Set.range b ↔ i.val ≤ 5) ∧\n      (∀ i : Fin 12, i.val ≤ 5 → a i = b i)) →\n    ∃ k : ℕ, 2 ≤ k ∧ cycleGraph (2 ^ k) ⊑ G\n",
+        "source_text_sha256": "8e59f248c25868c3ce462ed40a46601815dbeaaf6a23dcc8d8a8eb1df426c53f"
+      }
+    }
+  },
+  "current_roles": {
+    "H1": "Unique C12 vertex support case; retained proof file exists.",
+    "H2": "Pure theta2 finite-graph theorem; exact R8 proof independently checked by root.",
+    "H3": "Full original global premise prefix, failure of UniqueTwo, and clean theta3 OR clean theta5; unresolved.",
+    "H4": "UniqueTwo plus triple support case; retained proof file exists."
+  },
+  "historical_roles": {
+    "H1": "Clean theta2",
+    "H2": "Clean theta3",
+    "H3": "Clean theta5"
+  },
+  "important_boundaries": [
+    "CleanTheta is exact support intersection plus aligned equality; it does not assert the union is induced.",
+    "The current H3 has no full ordered two-path coverage premise.",
+    "The current H3 has no no-theta2, no-theta3 or no-theta5 premise.",
+    "The current H3 goal is a dyadic cycle of some exponent at least two, not specifically C32.",
+    "The proposed covered theta3/no-theta5 C32 theorem is stronger than a subcase of H3 and is currently conjectural."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-12-09T19:25:51.715717+00:00",
+  "author": "janusnode",
+  "whole_erdos64_proved": false,
+  "missing_coverage_native_proved": true,
+  "theorem": "MissingSeedClosure.missing_forces_16_or_32",
+  "source_sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69",
+  "native_modules": 106,
+  "native_source_bytes": 1645171,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "original_pending_pr": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+  "original_pending_head": "69422a0437ebf8929a532c3af3abda22caca051e",
+  "new_site_submission": false,
+  "routing": "Exact H3 metadata HTTP200 unsolved; desk checkout HTTP404 not_found_or_solved. Wiki claim released HTTP200. No lease bypass or new PR.",
+  "packaging": "Modular native proof is complete; no <=512KiB single-file final proof prepared. Proposed staged reductions are handoff material, not submitted proofs.",
+  "remaining": "Full-coverage clean-theta3 and clean-theta5 regimes remain open.",
+  "attribution": "Janus round6/7/8 theory reused. Covered-theta3 first/last-contact engine adapts Cameron-Lyons PR228811; see source comments and audit. Missing proof uses the new odd-contact engine."
+}

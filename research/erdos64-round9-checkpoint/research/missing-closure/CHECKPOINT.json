@@ -1,0 +1,80 @@
+{
+  "status": "frozen-strict-native-pass",
+  "modules": [
+    {
+      "module": "TerminalClosures",
+      "status": "passed",
+      "seconds": 7.607094959006645,
+      "peak_rss_bytes": 5865504768,
+      "source_bytes": 3163,
+      "source_sha256": "300e0b4170be3729dbd6ef7f01ecd1a836689d2ce5d858c9917ea66da7f77516",
+      "output_sha256": "a53cdf137e2e0c67269ba5f400e5cdb0a9fe1f518ea2af216004063535f8f234",
+      "log_sha256": "93164ee0e41fe46e127d8db3f32526640314c8755a8c325ee9b6c7109f33339c"
+    },
+    {
+      "module": "ConcreteTransitions",
+      "status": "passed",
+      "seconds": 7.317798541975208,
+      "peak_rss_bytes": 5891538944,
+      "source_bytes": 12939,
+      "source_sha256": "12ef5327e1a0b8fde08ccef1e2c08a00713b5851aa4611d2bb33fd3e208d68e8",
+      "output_sha256": "bdce33df1980533945ff0a65f8ef6722fd67868affc3d53d3c1345f0cedb7b9a",
+      "log_sha256": "87455a913101ffd6d837934ac6c89ae3791ca4d9df849e91671ef71b759c9eb8"
+    },
+    {
+      "module": "MissingSeedClosure",
+      "status": "passed",
+      "seconds": 7.306270917062648,
+      "peak_rss_bytes": 5899042816,
+      "source_bytes": 8406,
+      "source_sha256": "de6703eaaa76eb5192ab94534cc1b724b1e5e5106c372c1bfb2d7a610ca07074",
+      "output_sha256": "fef9ca16e2e04f9ada43282f125a83a9b82bd8b389b5f8a87bf8932007ded55c",
+      "log_sha256": "e7863981392a1c9258c043b122f90abae60f08d504fd33866af2b1c5b19006c6"
+    },
+    {
+      "module": "MissingClosurePublic",
+      "status": "passed",
+      "seconds": 7.410022291005589,
+      "peak_rss_bytes": 5893636096,
+      "source_bytes": 4640,
+      "source_sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69",
+      "output_sha256": "93379f1d682de2cbc5caf24c3d8e62f2ffe361bc6e852a463b0ad9cf68b28449",
+      "log_sha256": "c1a0981f488f0ffda70535c96fda40f8f6993bb2cb2cfedb9880e6243da9c1ca"
+    }
+  ],
+  "final_theorem": "MissingSeedClosure.missing_forces_16_or_32",
+  "hypotheses": [
+    "finite ambient vertex type",
+    "cubic",
+    "vertex-transitive",
+    "bipartite",
+    "no C4,C6,C8,C10",
+    "three pairwise distinct C12 vertex-support sets through one vertex",
+    "failure of ordered two-path C12 coverage"
+  ],
+  "conclusion": "cycleGraph 16 \u2291 G \u2228 cycleGraph 32 \u2291 G",
+  "no_extra_premises": [
+    "no theta3/theta5 exclusion",
+    "no clean theta premise",
+    "no HasMate premise",
+    "no phase/matching table premise",
+    "no transition/forbidden-target callback",
+    "no C16/C32 exclusions in final theorem"
+  ],
+  "stage_exports": {
+    "incidence_suffix_closed": "Context G \u2192 ClosedList G (targets.drop 16)",
+    "stage2_closed_of_suffix16": "Context G \u2192 ClosedList G (targets.drop 16) \u2192 ClosedList G (targets.drop 3)",
+    "seed_targets_closed_of_suffix3": "Context G \u2192 ClosedList G (targets.drop 3) \u2192 ClosedList G targets",
+    "initial_seeds_no_copies": "Context G \u2192 all three actual initial graph Copies forbidden",
+    "context_of_counterexample": "original raw graph assumptions + no16/no32 + triple + missing \u2192 Context G"
+  },
+  "source10": "actual Fin30 seed Copy \u2192 generic old-or-fresh split; all27 old-unlisted cases checked forbidden; Fin31 fresh-star Copy \u2192 both root ports RowInstance10",
+  "terminals": "target26/27/28 are checked Leaf090/094/127; C16/C32/full-turn outcomes contradict Context exclusions/missing",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "own_processes_remaining": false,
+  "remote_mutations": false
+}

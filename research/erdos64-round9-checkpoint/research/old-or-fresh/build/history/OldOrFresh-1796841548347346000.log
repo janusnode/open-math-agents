@@ -1,0 +1,38 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean:8:5: error: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean:8:22: error: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean:67:36: error: Application type mismatch: The argument
+  Copy.injective f hh
+has type
+  ⟨↑a, ha⟩ = ⟨↑b, hb⟩
+but is expected to have type
+  a = b
+in the application
+  congrArg Fin.val (Copy.injective f hh)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean:98:50: error: Application type mismatch: The argument
+  heq
+has type
+  ⟨↑a, hu⟩ = ⟨↑b, hv⟩
+but is expected to have type
+  a = b
+in the application
+  congrArg Fin.val heq
+<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean:132:43: error: Type mismatch: After simplification, term
+  hw
+ has type
+  @Adj V G (f.toHom.toFun root) w
+but is expected to have type
+  @Adj V G (f root) w
+'OldOrFresh.third_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OldOrFresh.freshStarCopy' depends on axioms: [propext, sorryAx, Quot.sound]
+'OldOrFresh.old_or_fresh_extension' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OldOrFresh.no_copy_of_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-09T17:32:37.066385+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=theta3+turn+structure&problem=Erdos64.erdos_64&status=proved&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/oma.sh",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796836690",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "bytes": 18736,
+  "sha256": "71426db8482d127aa2f5bc9037a33141a97b20a23a1cfe0420e7fba32495c148"
+}
