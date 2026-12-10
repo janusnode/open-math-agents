@@ -1,0 +1,48 @@
+Scope: ONLY ThetaThreeCore.k4NextGraph false true, the retained30-vertex model.
+The exact case is NOT yet closed. No other three K4 descendants are searched.
+
+Checked starting point
+- All ten graph geometry/positive-path metadata modules C3Meta00..09 strictly pass.
+- The generic complete overlap enumeration admits lengths1,2,3,6, excluding4 by noC16 and5 by the explicit noCleanTheta5 premise. No theta3 or matching exclusion is present.
+- Actual mandatory new C12 and old unused-neighbor absence are proved from raw FullTurns and girth; stored-face difference is proved by an omitted forced root label.
+- C3InitialTransition is checked, but exposes the entire nine-target suffix. Its finite stream uses only first four targets; that narrower bound is not claimed by the theorem.
+- CoveredEnumerationSplit and CoveredEvidenceRow provide checked prefix/suffix composition and actual-graph consequences of finite leaf evidence.
+- The exact original30-model adjacency bridge has been checked at every pair.
+- Independent statement audit found no ambient callback, matching, freshness, transitivity, or theta3-exclusion leaks.
+
+Finite dependency DAG (index, order, leaves, positive next maps)
+0:30,12leaves ->1,2,3,4
+1:38,442leaves ->5
+2:35,178leaves ->6,7
+3:36,172leaves ->none
+4:35,113leaves ->8,9
+5:43,223leaves ->none
+6:42,865leaves ->none
+7:40,405leaves ->none
+8:42,267leaves ->none
+9:41,139leaves ->none
+Total2816full leaves. These counts/streams are diagnostic until each corresponding Lean finite check passes.
+All NextMap targets are strictly later in the catalogue. Final backward induction closes every suffix, then the initial30copy, and discharges noC32 by contradiction. It assumes only GoodG, noCleanTheta5, FullTurns, and the initial actual graph copy.
+
+Isolated legal serialization pilot (NOT RUN)
+C3Split05Boxed.lean: same namespace/data/propositions as original C3Split05; root_prune and16-state prefix equality use PLift boxes with decide+kernel.
+C3Part05G00Boxed.lean: same namespace/data/propositions as original C3Part05G00; one26-leaf suffix checker uses the same boxed proof encoding.
+C3-BOXED-PILOT-MANIFEST.json records original/pilot hashes and exact proposition hashes.
+Old ordinary prefix attempt hit deliberate7.5GB cap at7.547GB/23.42s. That failure and the prior namespace-error receipt remain archived. No suffixpilot ran.
+The tiny PLiftKernelSyntax smoke test strictly passed7.45s/5.85GB, standard axioms.
+Wait for root's heavy queue release before running full pilots. Each heavy module remains limited600s and13.5GB; only one >8GB job across workers.
+
+If pilot passes
+1. Preserve the pilot modules as the implementation. Replace original C3Split05 and C3Part05G00 source with one-line imports of their Boxed implementation modules. This reuses the already checked constants without repeating the expensive finite checks; namespaces stay original and no declarations are duplicated.
+2. Apply the same boxed decide+kernel encoding to remaining CLOSED finite proof bodies only. Keep every proposition and every constant data literal unchanged. No checker/linter/trust setting changes.
+3. Check remaining five row5 suffix modules, then C3Evidence05. This yields the first completely closed actual43-vertex terminal graph after combining all223leaves; it is an honest milestone while the initial30case remains open.
+4. Check terminal row3, then rows7,9,8,6 and remaining nonterminal rows1,2,4. Ordering of finite checks may be changed for resource scheduling, but all nine later graph closures are required by the final theorem.
+5. Every row has one prefix frontier and independent suffix checker facts. Current plans have108suffix modules total, grouped by at most8partial states and approximately50positive leaves, except several unanchored single-state suffixes with53..101leaves. Each individual checkedNNN fact is separately boxed, so later facts reuse its checked kernel lemma.
+6. Compile C3Evidence01..09, then C3DAGClosure. The final raw theorem is retained_false_true_forces_C32. Verify its exact type and standard-three-axiom list before claiming this case closed.
+
+If a single prefix equality still exceeds bounds
+Split that exact finite prefix into two stages using the already checked enumerateStates_append identity. Check an earlier small frontier, then a separate later-prefix equality for each member. Assemble the final literal frontier with those checked equalities and a cheap equality between literal lists. This decomposes the same exhaustive enumeration, adding no graph premise and omitting no branch.
+If one suffix checker still exceeds bounds, split at another face with enumerationEvidence_split; if only one face remains, subdivide the finite candidate-pattern list and prove its concatenation covers the original list before combining checked fragments. No unverified table, partial enumeration, or callbacks may be substituted for these proofs.
+
+Publication constraints
+The raw native import closure is large and has not been pruned/minified for512KiB. Native mathematical closure remains useful even if a site-sized replay later needs further engineering. No new site reduction, PR, lease, or wiki POST is made by this worker. Root owns eligibility/publication/credit under janusnode.

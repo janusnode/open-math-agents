@@ -1,0 +1,12 @@
+{
+  "module": "CoveredEncodedInput",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.691543249995448,
+  "peak_rss_bytes": 5718425600,
+  "source_bytes": 523,
+  "source_sha256": "8fafbef2264c3d4214f2d36c8d0b0fb5fcdf56855054b095641cbef9daa68edd",
+  "output_sha256": "8c2e5498e1b71962a0cac912d52628a8aada9e0269548f27b3a92007830c14df",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

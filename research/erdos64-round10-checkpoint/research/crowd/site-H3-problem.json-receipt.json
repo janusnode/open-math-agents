@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-10T06:53:47.415322+00:00",
+  "url": "https://lefttosolve.com/api/problems/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:49 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=640,cfOrigin;dur=0,cfWorker;dur=1640",
+    "Access-Control-Allow-Origin": "*",
+    "Cache-Control": "public, s-maxage=15",
+    "Vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Interception-Id, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, X-Vinext-Rsc-State-Fingerprint",
+    "Vercel-CDN-Cache-Control": "max-age=15",
+    "x-robots-tag": "noindex",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pJFOBIR4Q9YVAffTwZSC%2BPIJw%2FCEVb8KfA7MZRXK7gnXVlmGDr83kalpgqJJK0c4O3PG82PV87D6pehh7owtakLYD3viCvVfZb5dOQL4Ici%2BMF5CCh90ZQmWOULQT%2Bl4RmSJY4N2YQThU6Px0OI%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a55a3f9ce5edc-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 1557,
+  "sha256": "a48b531d5cbc918b48d27513410caf1622dbf84af88c0f428abdb7af6bd9afa2"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "C3Prefix02Later03",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 11.904758792021312,
+  "peak_rss_bytes": 6646054912,
+  "rss_limit_bytes": 7500000000,
+  "source_bytes": 459,
+  "source_sha256": "7657079babfa167c29596d6332b4ed55d49e3f42faa5d87b89a8b0812a2c4234",
+  "output_sha256": "74baa62539d18a823b99daab67260546a7f1e92dd4d72c0c3e9fb449797ddfb0",
+  "log_sha256": "e92552b65482317d0ee1efd491cee80895c7368d70a8b9d10e4c3a4970de7497",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row02/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

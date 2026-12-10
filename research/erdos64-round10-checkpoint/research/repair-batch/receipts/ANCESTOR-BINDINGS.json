@@ -1,0 +1,78 @@
+{
+  "freshness_status": "all_current_main_verified",
+  "rows": [
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.lean",
+      "source": ".oma/erdos64-round9/external-replay/reductions/Erdos64.erdos_64.R4.lean",
+      "bytes": 121567,
+      "sha256": "89fde859c32e51253f799e7eed6c9a433184c9c0fcd3ffff3028e7fa7c8d5019",
+      "blob": "b95f27cb00fe32aad7e3e1dc6079854615a4ed93",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "b95f27cb00fe32aad7e3e1dc6079854615a4ed93",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.lean",
+      "source": ".oma/erdos64-round9/external-replay/reductions/Erdos64.erdos_64.R4.H2.R1.lean",
+      "bytes": 99837,
+      "sha256": "1ae71457d5e7facb95e4b5add54cc858c9e4ba25150083cb9125fc661b6f0ffc",
+      "blob": "6873dd364f9f09b27a0709125b48e7e97b731727",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "6873dd364f9f09b27a0709125b48e7e97b731727",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean",
+      "source": ".oma/erdos64-round9/external-replay/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean",
+      "bytes": 56287,
+      "sha256": "60dce7059269664e24882349c8b493677ff8f25f4ca04b980a436a6e66ab991c",
+      "blob": "09d7b002f2b11e276592d0dc5339258a173249f4",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "09d7b002f2b11e276592d0dc5339258a173249f4",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean",
+      "source": ".oma/erdos64-round9/external-replay/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean",
+      "bytes": 81566,
+      "sha256": "10881b546e994d961679b60b0b93e9213729fc1cd52731fee1a57748b3802646",
+      "blob": "bdc53ef35ce65f03b883a1495fd5e07a728873b5",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "bdc53ef35ce65f03b883a1495fd5e07a728873b5",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "bytes": 4314,
+      "sha256": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+      "blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "bytes": 4004,
+      "sha256": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+      "blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "fresh_current_main_verified": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "source": ".oma/erdos64-round9/external-replay/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "bytes": 166828,
+      "sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+      "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "current_main_freshness": "pending except three immediate prerequisites confirmed in action matrix",
+      "current_main_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "fresh_current_main_verified": true
+    }
+  ],
+  "authorization": "Root approved strict provisional checks; eligibility withheld until current-main ancestor blobs and proof absence are confirmed",
+  "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "complete_tree_receipt": "CURRENT-MAIN-ANCESTORS.json"
+}

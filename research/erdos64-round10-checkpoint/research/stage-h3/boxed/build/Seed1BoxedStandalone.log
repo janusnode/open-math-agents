@@ -1,0 +1,57 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10463:29: error: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors21, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10463:62: error: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors21, List.mem_cons, List.not_mem_nil] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10467:29: error: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors20, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10467:62: error: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors20, List.mem_cons, List.not_mem_nil] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10471:29: error: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors19, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10471:62: error: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors19, List.mem_cons, List.not_mem_nil] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10475:29: error: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors18, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/boxed/Seed1BoxedStandalone.lean:10475:62: error: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [successors18, List.mem_cons, List.not_mem_nil] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Seed1StandaloneAudit' depends on axioms: [propext, Classical.choice, Quot.sound]

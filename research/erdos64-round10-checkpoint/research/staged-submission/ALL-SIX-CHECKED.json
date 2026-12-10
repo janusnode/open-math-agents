@@ -1,0 +1,73 @@
+{
+  "status": "all_six_official_accepted",
+  "records": [
+    {
+      "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+      "source_bytes": 6400,
+      "source_sha256": "f100b1b11f81b3ae2101edc0d9977acf488a430a555d3e1a4960da8fd13b3d4b",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 15.932732583023608,
+      "peak_rss_bytes": 6046056448,
+      "sampled_tree_peak_rss_bytes": null
+    },
+    {
+      "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.lean",
+      "source_bytes": 5445,
+      "source_sha256": "2a1b8a7f47cfefc0291dc652ac232584bb694a83f7ef30d2aa3c52dd3b79b2b7",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 26.71135720901657,
+      "peak_rss_bytes": 6178635776,
+      "sampled_tree_peak_rss_bytes": null
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H1.lean",
+      "source_bytes": 165331,
+      "source_sha256": "de8e40ff54f010c1975aecb7bd664f481374e437185acf4960acc0ae945dd2e1",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 62.03003800008446,
+      "peak_rss_bytes": 7920631808,
+      "sampled_tree_peak_rss_bytes": null
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean",
+      "source_bytes": 458960,
+      "source_sha256": "6c69ccf304593beb49f14f9786be36c188e82e2598e5cee68416516c38b82458",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 229.71798345807474,
+      "peak_rss_bytes": 10531618816,
+      "sampled_tree_peak_rss_bytes": 11249795072
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H3.lean",
+      "source_bytes": 519982,
+      "source_sha256": "8a44b0ffa16921608a837185f74d0df37e7abd427dba846d91a775eee510940c",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 305.00301570806187,
+      "peak_rss_bytes": 11158568960,
+      "sampled_tree_peak_rss_bytes": 11876335616
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H4.lean",
+      "source_bytes": 520731,
+      "source_sha256": "1ae8b73a87a191f697b3cee9edb7dd2960336eeaddeec53aabb07f410a1dff22",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "exit_code": 0,
+      "seconds": 278.00502299994696,
+      "peak_rss_bytes": 10921771008,
+      "sampled_tree_peak_rss_bytes": 11642126336
+    }
+  ],
+  "whole_erdos64_proved": false,
+  "missing_coverage_branch_closed": true
+}

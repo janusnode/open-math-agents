@@ -1,0 +1,40 @@
+{
+  "status": "Generated sources require all fresh strict Lean checks",
+  "data_sha256": "17a581732a57263c38ca38940b0f2cd21e626e375d3a588162fda6632e1295f6",
+  "target_count": 6,
+  "leaf_count": 7,
+  "target_orders": [
+    29,
+    28,
+    25,
+    29,
+    28,
+    25
+  ],
+  "source_modules": {
+    "FirstTurnCheck": {
+      "bytes": 1135,
+      "sha256": "fd4b263a7643723270d2003cc5562d6ca14017ca144e0e3f87177ff44c90a970"
+    },
+    "FirstTurnGraphs": {
+      "bytes": 1012,
+      "sha256": "17b25a633e041b65da72464f1549007269519be59f470cb6973dd2fe74b0f629"
+    },
+    "FirstTurnTargets": {
+      "bytes": 1772,
+      "sha256": "cb0d821003b94aa73074932bb02866f1be4c4fd14cbf730b208c6d5a22383b14"
+    },
+    "FirstTurnMetadata": {
+      "bytes": 10753,
+      "sha256": "d9ed8454b45ff4c1108963fb16a7855bca468b7a9f685afb5f859fb7a4ecdeea"
+    },
+    "FirstTurnNormalization": {
+      "bytes": 1239,
+      "sha256": "7751909918fff1c1a6c7e1e2b0ba0036ef5716d7f10d37c4518298204e061ca5"
+    },
+    "FirstTurnRow": {
+      "bytes": 817,
+      "sha256": "256f90957dbfbcc52b87c4497e095c1e7777e85c1b75c52b189f75b2da9bca66"
+    }
+  }
+}

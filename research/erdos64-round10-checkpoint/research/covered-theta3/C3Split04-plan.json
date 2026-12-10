@@ -1,0 +1,926 @@
+{
+  "row": 4,
+  "prefixDepth": 4,
+  "frontierCount": 44,
+  "leafCount": 113,
+  "groups": [
+    {
+      "module": "C3Part04G00",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "leafCount": 26
+    },
+    {
+      "module": "C3Part04G01",
+      "indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "leafCount": 8
+    },
+    {
+      "module": "C3Part04G02",
+      "indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "leafCount": 27
+    },
+    {
+      "module": "C3Part04G03",
+      "indices": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "leafCount": 32
+    },
+    {
+      "module": "C3Part04G04",
+      "indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "leafCount": 16
+    },
+    {
+      "module": "C3Part04G05",
+      "indices": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "leafCount": 4
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 19,
+      "stream": "CW0BA9kjihgfedcTSRQPONM123456KLHIJCG0123CDEFghijk9ABCG0123CDEFGhijk9ABCG0BA9kjihgDEFGHIJCG0BA9kjihCDEFGHIJCG123CDedcTSRQPONMCG123CDedcTSRQPONMCG0BA9kjihCDEFGHIJCG0123CDEFGhijk9ABCG3456789ATcdeFEDCCG3456789ATcdeFEDCCG0BATcdefCDEFGHIJCG0BATcdefCDEFGHIJCG3456789ATcdefEDCCG3456789ATcdefEDCCG0123CDEFGfedcTABCG0123CDEFGfedcTABCG0BATcdefgDEFGHIJCG0123CDEFgfedcTAB"
+    },
+    {
+      "index": 1,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWghijk9AB"
+    },
+    {
+      "index": 2,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        31,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVhijk9AB"
+    },
+    {
+      "index": 3,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        31,
+        30,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUijk9AB"
+    },
+    {
+      "index": 4,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        34,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG0BATcdXY456KLHIJ"
+    },
+    {
+      "index": 5,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        34,
+        33,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedcTAB"
+    },
+    {
+      "index": 6,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        34,
+        33,
+        32,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedcTAB"
+    },
+    {
+      "index": 7,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        34,
+        33,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedcTAB"
+    },
+    {
+      "index": 8,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        32,
+        31,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVhijk9AB"
+    },
+    {
+      "index": 9,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        32,
+        31,
+        30,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUijk9AB"
+    },
+    {
+      "index": 10,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        32,
+        33,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXhijk9AB"
+    },
+    {
+      "index": 11,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        33,
+        32,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXfedcTAB"
+    },
+    {
+      "index": 12,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        33,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXfedcTAB"
+    },
+    {
+      "index": 13,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        31,
+        30,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUijk9AB"
+    },
+    {
+      "index": 14,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        31,
+        32,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVfedcTAB"
+    },
+    {
+      "index": 15,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWgfedcTAB"
+    },
+    {
+      "index": 16,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        30,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 2,
+      "stream": "CG123456789kjVUONMCG01234YXWVUgFGHIJ"
+    },
+    {
+      "index": 17,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 19,
+      "stream": "CW01234YXWVUOPQRSdefghijk9876KLHIJCG0123CDEFghijk9ABCG0123CDEFGhijk9ABCG01MNOPQRSdEFGHIJCG01MNOPQRSdEFGHIJCG34YXWVUOPQRSdeDCCG34YXWVUOPQRSdeDCCG0BA9kjihCDEFGHIJCG0123CDEFGhijk9ABCG01MNOPQRSdeFGHIJCG01MNOPQRSdeFGHIJCG0BATSdefCDEFGHIJCG0BATSdefCDEFGHIJCG123CDEfedSRQPONMCG123CDEfedSRQPONMCG0123CDEFGfedSTABCG0123CDEFGfedSTABCG0BATSdefgDEFGHIJCG0123CDEFgfedSTAB"
+    },
+    {
+      "index": 18,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        34,
+        33,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedSTAB"
+    },
+    {
+      "index": 19,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        34,
+        33,
+        32,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedSTAB"
+    },
+    {
+      "index": 20,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        34,
+        33,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXYedSTAB"
+    },
+    {
+      "index": 21,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        33,
+        32,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXfedSTAB"
+    },
+    {
+      "index": 22,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        33,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01MNOUVWXfedSTAB"
+    },
+    {
+      "index": 23,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        null,
+        32,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWgfedSTAB"
+    },
+    {
+      "index": 24,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        null,
+        30,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 2,
+      "stream": "CG123456789kjVUONMCG01234YXWVUgFGHIJ"
+    },
+    {
+      "index": 25,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 19,
+      "stream": "N30123456789ABCDEFGHIJKLMNOPQRSTUVWXYefghijkCG0123CDEFghijk9ABCG0123CDEFGhijk9ABCG0BA9kjihgDEFGHIJCG0BA9kjihCDEFGHIJCG01MNOPQReDEFGHIJCG01MNOPQReDEFGHIJCG01MNOPQReDEFGHIJCG0123CDEFGhijk9ABCG3456789ATSReFEDCCG3456789ATSReFEDCCG0BATSRefCDEFGHIJCG0BATSRefCDEFGHIJCG01MNOPQRefEFGHIJCG01MNOPQRefEFGHIJCG0123CDEFGfeRSTABCG0123CDEFGfeRSTABCG0BATSRefgDEFGHIJCG0123CDEFgfeRSTAB"
+    },
+    {
+      "index": 26,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        null,
+        null,
+        null,
+        30,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 2,
+      "stream": "CG123456789kjVUONMCG01234YXWVUgFGHIJ"
+    },
+    {
+      "index": 27,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        30,
+        null,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUijk9AB"
+    },
+    {
+      "index": 28,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        30,
+        31,
+        null,
+        null
+      ],
+      "leafCount": 1,
+      "stream": "CG123456789kjVUONM"
+    },
+    {
+      "index": 29,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 5,
+      "stream": "CW01234YXWVUOPQRSTcdefghij876KLHIJCG0123CDEFghij89ABCG0BA98jihgDEFGHIJCG123CDedcTSRQPONMCG3456789ATcdeFEDC"
+    },
+    {
+      "index": 30,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWghij89AB"
+    },
+    {
+      "index": 31,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        31,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVhij89AB"
+    },
+    {
+      "index": 32,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        32,
+        31,
+        30,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUij89AB"
+    },
+    {
+      "index": 33,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        34,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG0BATcdXY456KLHIJ"
+    },
+    {
+      "index": 34,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        32,
+        31,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVhij89AB"
+    },
+    {
+      "index": 35,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        32,
+        31,
+        30,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUij89AB"
+    },
+    {
+      "index": 36,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        31,
+        30,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUij89AB"
+    },
+    {
+      "index": 37,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 5,
+      "stream": "CW0BA98jihgfedSRQPOUVWXY43CDEFGHIJCG0123CDEFghij89ABCG01MNOPQRSdEFGHIJCG34YXWVUOPQRSdeDCCG01MNOPQRSdeFGHIJ"
+    },
+    {
+      "index": 38,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 5,
+      "stream": "N40123456789ABCDEFGHIJKLMNOPQRSTUVWXYefghijCG0123CDEFghij89ABCG0BA98jihgDEFGHIJCG01MNOPQReDEFGHIJCG3456789ATSReFEDC"
+    },
+    {
+      "index": 39,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        30,
+        null,
+        null,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234YXWVUij89AB"
+    },
+    {
+      "index": 40,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CW01MNOUVWXY43CDEFGHLK67ihgfedcTAB"
+    },
+    {
+      "index": 41,
+      "contact": [
+        9,
+        10,
+        29,
+        null,
+        null,
+        33,
+        34,
+        null,
+        null,
+        null,
+        7,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CG01234Yghi76KLHIJ"
+    },
+    {
+      "index": 42,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CW01MNOUVWXY43CDEFGHLK67ihgfedSTAB"
+    },
+    {
+      "index": 43,
+      "contact": [
+        9,
+        10,
+        29,
+        28,
+        27,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7,
+        8
+      ],
+      "leafCount": 1,
+      "stream": "CW01MNOUVWXY43CDEFGHLK67ihgfeRSTAB"
+    }
+  ]
+}

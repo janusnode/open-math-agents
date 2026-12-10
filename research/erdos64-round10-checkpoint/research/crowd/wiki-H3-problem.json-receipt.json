@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-10T06:53:47.187974+00:00",
+  "url": "https://wiki.lefttosolve.com/api/problem/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 404,
+  "error": "HTTP Error 404: Not Found",
+  "bytes": 21,
+  "sha256": "51d0a9e3bd9ffc25483790aaffe7a3597e642edd040dddb16aafc324e6e922ed"
+}

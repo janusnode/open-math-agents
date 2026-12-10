@@ -1,0 +1,80 @@
+{
+  "status": "ACTUAL43VERTEXMODELCLOSED; notinitial30case",
+  "emptyTargetMenu": true,
+  "leafCount": 223,
+  "finalTheorem": "C3Terminal05.forces32",
+  "exactTypeLog": "build/C3Terminal05Audit.log",
+  "originalDAGAdapter": "C3Evidence05.row",
+  "modules": [
+    {
+      "module": "C3Split05",
+      "source_sha256": "0cc332b95d77f330360db86e1eabd585af615d83e01fc9f80390b01c4a412317",
+      "source_bytes": 26,
+      "seconds": 23.807949791895226,
+      "peak_rss_bytes": 5711560704
+    },
+    {
+      "module": "C3Terminal05G00",
+      "source_sha256": "770895df548fb6ab146c6981f0eb6861449a6c929d92e8c1bb48096191ffa226",
+      "source_bytes": 1713,
+      "seconds": 24.81390345899854,
+      "peak_rss_bytes": 9052405760
+    },
+    {
+      "module": "C3Terminal05G01",
+      "source_sha256": "d2649dc699edeb9f61b9bb7948a9adee3e626c90061d9d4710fc789326004ddf",
+      "source_bytes": 3714,
+      "seconds": 44.15296512504574,
+      "peak_rss_bytes": 8962260992
+    },
+    {
+      "module": "C3Terminal05G02",
+      "source_sha256": "4beaf108ef838a7d974c4d98839ebdbfe24d8ac5aef2ff087484745473fc5716",
+      "source_bytes": 1713,
+      "seconds": 22.870586124947295,
+      "peak_rss_bytes": 8865087488
+    },
+    {
+      "module": "C3Terminal05G03",
+      "source_sha256": "cff143a8ee2bb8ae6bbaf1da9eddc538a1a4647ab1b8fe84924520c5221152ce",
+      "source_bytes": 3680,
+      "seconds": 43.31590070796665,
+      "peak_rss_bytes": 8777465856
+    },
+    {
+      "module": "C3Terminal05G04",
+      "source_sha256": "94960c36cbc95b72359b18643bea3a7f52ae2342677fdeaeeed5614a95145c4c",
+      "source_bytes": 4329,
+      "seconds": 57.14566716691479,
+      "peak_rss_bytes": 8905457664
+    },
+    {
+      "module": "C3Terminal05G05",
+      "source_sha256": "ac5c415957f1342c458b6d8926cb21e2dbceda13ec7f7fa79dbd3c468de30856",
+      "source_bytes": 3397,
+      "seconds": 49.57876204198692,
+      "peak_rss_bytes": 8419475456
+    },
+    {
+      "module": "C3Terminal05",
+      "source_sha256": "6da6ff6d7e39bd7f0568a01a6ae5aa3900cd5c164df5a5d883ece4de1b38f812",
+      "source_bytes": 3151,
+      "seconds": 7.729683957993984,
+      "peak_rss_bytes": 5880266752
+    },
+    {
+      "module": "C3Evidence05",
+      "source_sha256": "74b847b795f50a3191927d8e4fa39b268bf07ab718d37d72c7581737bce2bece",
+      "source_bytes": 1247,
+      "seconds": 7.301126500009559,
+      "peak_rss_bytes": 5864570880
+    },
+    {
+      "module": "C3Terminal05Audit",
+      "source_sha256": "ac49526b3760e794bacc9a0c749b9c952d50c0867c4a4afee2a17cd6c082b345",
+      "source_bytes": 165,
+      "seconds": 7.196739583043382,
+      "peak_rss_bytes": 5719130112
+    }
+  ]
+}

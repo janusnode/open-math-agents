@@ -1,0 +1,13 @@
+{
+  "module": "ThetaThreeCore",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 12.787314207991585,
+  "peak_rss_bytes": 6154551296,
+  "user_seconds": 6.477729,
+  "system_seconds": 4.593147,
+  "source_bytes": 19130,
+  "source_sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4",
+  "log_sha256": "5b3ce701f0f9c6e9cdf6365b65a8b00080c9f0d9dfac537e01ff91939eca7578",
+  "output_sha256": "b9bbec4e43e895cf4b535cc3def342464546f1b9c76043142909845083702ec8"
+}

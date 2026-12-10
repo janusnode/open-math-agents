@@ -1,0 +1,8 @@
+{
+  "wiki-search-MissingSeedClosure.json": "https://wiki.lefttosolve.com/api/search?q=MissingSeedClosure&mode=text&problem=Erdos64.erdos_64&limit=50",
+  "wiki-search-fullturn.json": "https://wiki.lefttosolve.com/api/search?q=FullTurnCoverage&mode=text&problem=Erdos64.erdos_64&status=proved&limit=50",
+  "wiki-search-oddcontact.json": "https://wiki.lefttosolve.com/api/search?q=OddContact&mode=text&problem=Erdos64.erdos_64&limit=50",
+  "literature-2609.28594.html": "https://arxiv.org/abs/2609.28594",
+  "literature-2609.04686.html": "https://arxiv.org/abs/2609.04686",
+  "literature-2608.02675.html": "https://arxiv.org/abs/2608.02675"
+}

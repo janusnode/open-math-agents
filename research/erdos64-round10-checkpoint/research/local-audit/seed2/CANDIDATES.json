@@ -1,0 +1,100 @@
+{
+  "status": "Unverified candidates until exact-source strict PASS receipts",
+  "canonical_reduction_sha256": "2a1b8a7f47cfefc0291dc652ac232584bb694a83f7ef30d2aa3c52dd3b79b2b7",
+  "rows": [
+    {
+      "index": 2,
+      "successors": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_bytes": 12208,
+      "source_sha256": "03f3bbebcd98826496b071a955551f922451c1a6d0eb9f30d6c5e75fc5541946",
+      "instance_sha256": "7f688d9d8ab84370b281781b973aebfdeea5af059a99b9f64e15c3888f3114b3",
+      "old_source_sha256": "81d76b5c8247275780588667f4da13cef90132647cf1a289a82a431016bf26f1"
+    },
+    {
+      "index": 11,
+      "successors": [
+        22,
+        23
+      ],
+      "source_bytes": 14806,
+      "source_sha256": "da816b76c86681b749497c6c485ffde5a98d37ca4510b1530412e4b548658572",
+      "instance_sha256": "f2d0497e30db2f80f51b5f6cb834d49e39cef4b5cb44274331e4b64b650102fb",
+      "old_source_sha256": "4f99989def83fc5623a94611db8943db75a0872b2e8354edf3db932312c41cba"
+    },
+    {
+      "index": 12,
+      "successors": [],
+      "source_bytes": 14409,
+      "source_sha256": "16981f1a83a045749c8ba51e88b0e92a56b2609980ef64d709d50865476368e3",
+      "instance_sha256": "ad8160f4df7cf4aac6f28ae55ed092e56e3170840020eea37ef504dd51d172fd",
+      "old_source_sha256": "cc580f2f75ce5ce7373d44cdd27a6dd65cfe72d33738f2c88052d8324c8f708c"
+    },
+    {
+      "index": 13,
+      "successors": [],
+      "source_bytes": 16984,
+      "source_sha256": "e797c80d7c3fe187a4ae106537387d83dc95c8a033df157f21cc54e5ce148bdb",
+      "instance_sha256": "23c27d2cc61c52d1bc3add5cebf44c76c9c3a76cd442fe94d6ea7284de48687f",
+      "old_source_sha256": "7fdb4f6313e9f6a2e9f0ecc6a7400777bb143559e764a82df6ba3e4e18c24151"
+    },
+    {
+      "index": 14,
+      "successors": [
+        24
+      ],
+      "source_bytes": 14069,
+      "source_sha256": "e83f443f467ab7fc309b984b4be2212cf6c0a176ac64bec969074f769b39abd2",
+      "instance_sha256": "e79a0bf56fbde3dffa96b63ed5d26a28a5d677ab334c4f43698b282f98bb8056",
+      "old_source_sha256": "e123d4afd9a5de78392b03950570b3d7e5cd6c6578a3db65a064ae38a60c36f4"
+    },
+    {
+      "index": 15,
+      "successors": [
+        25
+      ],
+      "source_bytes": 15146,
+      "source_sha256": "09545be112f2c3cfef5aa8a9686e5cfd9b4dc27dbbdfb81fbdeefffa29016f3d",
+      "instance_sha256": "614e255d47d21b0b57bf8229e5c22992d0482fab29850b5a228a6b11ccc639cd",
+      "old_source_sha256": "75ce3f943a464c214923f4cb586d06ac66c88b106c109b4420e3daec310b5228"
+    },
+    {
+      "index": 22,
+      "successors": [],
+      "source_bytes": 17315,
+      "source_sha256": "f2bc13d4c9d4b757c0ff1eabba662a9d4ad21bfeeeb656d490e5a0a8e222654b",
+      "instance_sha256": "4a29e0b3183aefb0d14dde9e6b7302baa179c8e74aecdac9b146defcb465f168",
+      "old_source_sha256": "830ed0b1aabed050b8376af6553da3ea86e65dbc0772c4bbbd12a0c681bd6518"
+    },
+    {
+      "index": 23,
+      "successors": [],
+      "source_bytes": 18144,
+      "source_sha256": "563312f52e6aa133f2cd1b5850c07722306a41ff74c2b05bebe5ce2250abdf4d",
+      "instance_sha256": "8c084049187020f945f7791b18b6b3bf96f4341702187bfa766c697d298a8b4c",
+      "old_source_sha256": "da3d88e92cb70a9a78727f6735674049843c8cb1da25bb83fb414aef85c78d83"
+    },
+    {
+      "index": 24,
+      "successors": [],
+      "source_bytes": 16868,
+      "source_sha256": "f158ca40249e6139bd04b346874a8a6719002b6bea89f9f78bb9b6a512ca8ef7",
+      "instance_sha256": "28fcaaa71cdaceab43a46574ea40b18698d530820c485d6dfb91b03270f4706f",
+      "old_source_sha256": "53be982c53745be45d87e77100bf009db9ae82f6678ed2742e81d6af6a9675b5"
+    },
+    {
+      "index": 25,
+      "successors": [],
+      "source_bytes": 18400,
+      "source_sha256": "3b13d73873e5c76a6a973d028f8692a492f299f4d501b8ccadb81a4872806cbe",
+      "instance_sha256": "024430a0ac043a22a92037b2ebfd35c405573df02b98a7061bfe6617d28c10e6",
+      "old_source_sha256": "c122d933a9d0c5c97b8ff0c754d7dd9ce844e02526b662869a1c6390c5865b36"
+    }
+  ],
+  "source_bytes": 158349
+}

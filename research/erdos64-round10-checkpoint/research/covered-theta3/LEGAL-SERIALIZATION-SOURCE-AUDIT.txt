@@ -1,0 +1,28 @@
+Read-only primary-source audit, Lean 4.33.1, 2026-12-10.
+No proof-checker setting or source allowlist was changed. No pilot compiled by this worker.
+
+Observed source behavior
+1. Lean/Elab/Frontend.lean:291-292 overrides Elab.async to true for the CLI unless already explicitly set.
+2. Lean/Shell.lean:220-224 uses hardware concurrency as the default thread count.
+3. Lean/Elab/MutualDef.lean:1237-1243 sends a theorem with closed type to elabAsync, but sends a def/abbrev to elabSync. elabSync at1263 calls finishElab and processDeriving directly.
+4. Lean/Elab/PreDefinition/Basic.lean:184-214 constructs a safe Declaration.defnDecl for an ordinary def; it still calls addDecl, whose kernel check is not skipped.
+5. Lean/Linter/DefProp.lean:26 sets defProp=true. Lines42-50 warn on proof-valued definitions, except abbreviations. A plain `def foo : P := proof` is therefore unsuitable under warningAsError.
+6. Init/Prelude.lean:874 defines PLift (alpha : Sort u) : Type u, with down : alpha. Therefore `PLift P` for P : Prop is Type-valued ordinary data, not a proposition-valued def.
+7. Lean/Elab/Tactic/Decide.lean:86-97 ordinary decide first normalizes its decidable instance in Meta, returns a compact proof, and leaves the kernel to recompute the decision.
+8. Lean/Elab/Tactic/Decide.lean:100-119 decide +kernel builds the same standard mkDecideProof but creates a checked auxiliary lemma under internal Elab.async=false. It returns that lemma's constant. It does not use the native branch at lines55-65.
+9. Lean/Meta/Tactic/AuxLemma.lean:43-65 uses Declaration.thmDecl for safe proof type/value and calls addDecl. This is a standard checked lemma, not an added axiom.
+10. Lean/AddDecl.lean:178-194 executes doAddAndCommit directly when Elab.async=false. doAdd checks the declaration with Environment.addDeclAux. Lean/Environment.lean:701-714 invokes addDeclCheck by default; no debug.skipKernelTC is enabled.
+11. Lean/Environment.lean:33-75 documents linear kernel environment additions even while elaboration branches are concurrent. Forcing the checked environment joins prior branches.
+12. internal.cmdlineSnapshots is already enabled by CLI and reduces retained metadata; switching it off would be the wrong direction (CoreM.lean:55-60; Language/Lean.lean:686-689).
+
+Legitimate candidate encoding
+    def foo_box : PLift P := ⟨by decide +kernel⟩
+    theorem foo : P := foo_box.down
+The outer def body is elaborated synchronously, and the expensive decision is checked synchronously by the tactic's checked auxiliary lemma. Later kernel checking of the outer box/theorem reuses that proof constant. All hypotheses and proposition P remain unchanged.
+
+Trust and eligibility
+The current site's lint.py shared BANNED patterns prohibit native_decide, unsafe, compiler-trust helpers, Elab.* options, macros, and runtime effects. They do not prohibit ordinary def, PLift, or decide +kernel. The four-option allowlist does prohibit set_option Elab.async false, so that direct option is not eligible. No such option is introduced by the candidate source.
+Final proof eligibility still requires the normal unmodified static lint, strict Lean compile, exact raw theorem, and standard-three-axiom audit. RSS/time improvement is an inference from source behavior, not yet established by this audit.
+
+Alternative static observation
+An `abbrev foo : P := by decide +kernel` also has synchronous body elaboration and is explicitly exempted by defProp's hints.isAbbrev test. The selected PLift-box route makes the data/proof distinction explicit and preserves the original theorem's opaque interface.

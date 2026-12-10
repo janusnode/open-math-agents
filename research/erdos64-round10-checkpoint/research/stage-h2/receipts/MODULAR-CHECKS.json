@@ -1,0 +1,260 @@
+{
+  "status": "Strict modular raw H2 proof passed; self-contained and official monolithic checks still required",
+  "timestamp_utc": "2026-12-10T07:47:40.481382+00:00",
+  "canonical_source_bytes": 5445,
+  "canonical_sha256": "2a1b8a7f47cfefc0291dc652ac232584bb694a83f7ef30d2aa3c52dd3b79b2b7",
+  "raw_target_characters": 901,
+  "raw_target_text_identical": true,
+  "module_count": 22,
+  "maximum_native_peak_rss_bytes": 10282450944,
+  "source_bound_checks": [
+    {
+      "module": "OddPackedPathOracle",
+      "source_bytes": 696,
+      "source_sha256": "77bb9a1b132411778f955dfcaeeb1556eddf2446017d6409994e9c66d0b630f7",
+      "seconds": 7.331574875046499,
+      "peak_rss_bytes": 5719048192,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axiom_audits": []
+    },
+    {
+      "module": "PackedLeafInput",
+      "source_bytes": 454,
+      "source_sha256": "cbb59015b3668116f403d73f3b85d863d6d3cc5931a9e351d6a9d1e276375103",
+      "seconds": 7.429080542060547,
+      "peak_rss_bytes": 5718409216,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axiom_audits": []
+    },
+    {
+      "module": "PackedTraceSoundness",
+      "source_bytes": 2513,
+      "source_sha256": "7e6c26b78679e82e709b4decf656a90f710aa67f2c59546851a9a9811541628b",
+      "seconds": 7.754091874929145,
+      "peak_rss_bytes": 5874253824,
+      "log_sha256": "4d654161dadd1e0fa24b382eb2e4ed64de40b598ecb178c3fb0e2b29400a4fcc",
+      "axiom_audits": [
+        "'OddContact.traceOldPath_of_decreasing' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Closure",
+      "source_bytes": 2350,
+      "source_sha256": "409c6593849e125a18c82441ba112fbfc8e578f25099bb2975a9832f4e41a89b",
+      "seconds": 7.736452791956253,
+      "peak_rss_bytes": 5867044864,
+      "log_sha256": "2127ae3a72a0fa069af750deb373c602cf0b1f8659a40550d40dc091fbc50fc7",
+      "axiom_audits": [
+        "'StageH2.seed0_closed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.raw_h2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0PhaseCertificates",
+      "source_bytes": 11170,
+      "source_sha256": "35650c5520fe03c1f8fe03818c84a0d61f357b76d797b737bfd4acd59c8dff1a",
+      "seconds": 7.656671209027991,
+      "peak_rss_bytes": 5894029312,
+      "log_sha256": "7025e1e7a48df44522a89cf5d3af331791449db6ea610406fdc9fad4dfbc0020",
+      "axiom_audits": [
+        "'OddContact.RowPhaseCertificatesFast.R_incidence2_1.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0PrefixActual",
+      "source_bytes": 2663,
+      "source_sha256": "1b2e278bfd0fea6890f6554622b0151858eb40c4f5f3b6a15b0bf29bcaf64e75",
+      "seconds": 8.052247374900617,
+      "peak_rss_bytes": 5870731264,
+      "log_sha256": "f3945699368116b7fc9606456addbf26e85a3599852434ae614978f938b1a4f7",
+      "axiom_audits": [
+        "'StageH2.PrefixActual.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0PrefixPackets",
+      "source_bytes": 2961,
+      "source_sha256": "7e85ac004cd8405d76ed4e56e3662f909f22dbfdc4545846a03b27de24fcf1ad",
+      "seconds": 11.540238249930553,
+      "peak_rss_bytes": 6428393472,
+      "log_sha256": "b3d02b585146ddb8acd79b18d8a44aa6f65e4a9bad866ad38a93b66d81d2308c",
+      "axiom_audits": [
+        "'StageH2.PrefixPackets.enumeration9_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.PrefixPackets.enumeration14_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row03Data",
+      "source_bytes": 15631,
+      "source_sha256": "789df7e69bbef51d54d8b1b1e80642b18902202dd24f30505c1c3eb88f264bf3",
+      "seconds": 37.4125947089633,
+      "peak_rss_bytes": 9305423872,
+      "log_sha256": "60ace5f627529270034edf296f58db483bc35983bc636bee3755808ecf86f818",
+      "axiom_audits": [
+        "'StageH2.Row03.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row03.enumeration17_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row03.enumeration25_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row03Instance",
+      "source_bytes": 1864,
+      "source_sha256": "53be4f4bb8376027cb90e6de5e3c80690f4cf517421d8a3a258ba438c5f43427",
+      "seconds": 7.535560125019401,
+      "peak_rss_bytes": 5865947136,
+      "log_sha256": "e5349bcd91fbb92a8f4a2734e59fe1802bb1691e5c62160811cc8c17ae65b79b",
+      "axiom_audits": [
+        "'StageH2.Row03Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row04Data",
+      "source_bytes": 16092,
+      "source_sha256": "b5246cc54dfb64d988598f3f72db826160c0edd9565d571d9c3a55321eddc16f",
+      "seconds": 37.460347792017274,
+      "peak_rss_bytes": 8999108608,
+      "log_sha256": "954d60b4dcf18e2230203ceb5638b964670e7933ba124a2102c4f59b0c6d5fb1",
+      "axiom_audits": [
+        "'StageH2.Row04.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row04.enumeration17_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row04.enumeration25_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row04Instance",
+      "source_bytes": 1864,
+      "source_sha256": "4e74f3e79dfd4dab040ca9b500dde4b64e0500754a64b35bda1acfde6e7d83e8",
+      "seconds": 7.756455917027779,
+      "peak_rss_bytes": 5865947136,
+      "log_sha256": "d9608743d5938eb69f07c6146bf3c663916640977ab1e7fe85c3e4df9f81f04d",
+      "axiom_audits": [
+        "'StageH2.Row04Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row05Data",
+      "source_bytes": 19161,
+      "source_sha256": "0c5733ed9bce209ca1c0803ea2f347233f0af788538c3e3b37b901d18d373cef",
+      "seconds": 45.568370583001524,
+      "peak_rss_bytes": 9675800576,
+      "log_sha256": "624b90a273818edf4a8f2fefbce16e03a55bd2d4f0395664edcf6138e8b924cd",
+      "axiom_audits": [
+        "'StageH2.Row05.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row05.enumeration17_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row05.enumeration25_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row05Instance",
+      "source_bytes": 1864,
+      "source_sha256": "b5f50d36a46eef0d456d6fe9088c9d8e82d1b2ec5c4439fe317968d85031c7ae",
+      "seconds": 7.035167083959095,
+      "peak_rss_bytes": 5865717760,
+      "log_sha256": "c6f6d5bf4b136775d4befa69972430392061e14690985f30ca80bfa5220210f4",
+      "axiom_audits": [
+        "'StageH2.Row05Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row06Data",
+      "source_bytes": 15002,
+      "source_sha256": "703a17790936d436bc42fe697b9688bff3d3882d2221b69b89ce4aa81eaf5e15",
+      "seconds": 35.29376274999231,
+      "peak_rss_bytes": 9125904384,
+      "log_sha256": "769571c77659bfab63dfb7f82759825f16ed7f1108d5fbc1ae18bddd22812977",
+      "axiom_audits": [
+        "'StageH2.Row06.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row06.enumeration17_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row06.enumeration25_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row06Instance",
+      "source_bytes": 1864,
+      "source_sha256": "b6fb1e8aa56cdc0eb5f75b2bd8adcaf41e35e67f596f8f156866adb2c5c57e09",
+      "seconds": 7.1217856670264155,
+      "peak_rss_bytes": 5865406464,
+      "log_sha256": "aee178e93592e4d212d0640b4e9fa618c2d503004cec862d6799ebdc2a026210",
+      "axiom_audits": [
+        "'StageH2.Row06Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row16Data",
+      "source_bytes": 18074,
+      "source_sha256": "674a2acfac599d422d7bb65d9c95f283cd93cdb5b6a18518df03bcd1839c38bc",
+      "seconds": 51.40556916594505,
+      "peak_rss_bytes": 9976119296,
+      "log_sha256": "1163c22b26fa2fd51fb64eb7e3d830432c0e368679b4e970e8d81467cc7f87d0",
+      "axiom_audits": [
+        "'StageH2.Row16.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row16.enumeration7_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row16.enumeration31_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row16Instance",
+      "source_bytes": 1862,
+      "source_sha256": "01ad01ef6ca1ed10765f46e0ca41e7d232e8feb2c2788fc275b0828e591a7e7a",
+      "seconds": 7.046854624990374,
+      "peak_rss_bytes": 5864259584,
+      "log_sha256": "e72a8015c94b9c803548781242641de2967d8cbff5dccb0c1ff564c8369681b0",
+      "axiom_audits": [
+        "'StageH2.Row16Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row17Data",
+      "source_bytes": 16795,
+      "source_sha256": "94843a0de8f342ac0e59e941e0904b88287bf1d0ec67715a4c73a7328bdae63d",
+      "seconds": 47.5464391669957,
+      "peak_rss_bytes": 10282450944,
+      "log_sha256": "aeb3dcbb8e916bbf44b8db7604ac3f74f80ea979ddc7fe92157b45c854d93675",
+      "axiom_audits": [
+        "'StageH2.Row17.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row17.enumeration16_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'StageH2.Row17.enumeration26_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Row17Instance",
+      "source_bytes": 1864,
+      "source_sha256": "65cf7bef1f51f2bdadd14ca7a3841124fd2c97c9ff6134c612b692f0d8fa4799",
+      "seconds": 7.212227166979574,
+      "peak_rss_bytes": 5865488384,
+      "log_sha256": "5ccfd4d3e99f41150fd553eebc4e50453392442e7a16e566c6a6c830dc40ce46",
+      "axiom_audits": [
+        "'StageH2.Row17Instance.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "Seed0Targets",
+      "source_bytes": 2523,
+      "source_sha256": "25928b60fb3978d1782f336ef1e5156580479528a83bdf20ddc023b5e3b45374",
+      "seconds": 7.3334608329460025,
+      "peak_rss_bytes": 5725732864,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axiom_audits": []
+    },
+    {
+      "module": "StageH2Common",
+      "source_bytes": 3099,
+      "source_sha256": "783977323570300325b0128bd5f8814b4b0b27ec483c2ff94c008298219d98a1",
+      "seconds": 7.150769834057428,
+      "peak_rss_bytes": 5863620608,
+      "log_sha256": "651eeb5cbb3e9d0805755a43dbcdf49531a8d29489913cfdd018aacba4f1cdfb",
+      "axiom_audits": [
+        "'StageH2.context_of_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "StageH2Target",
+      "source_bytes": 1148,
+      "source_sha256": "3d09067ab334f95f7183f35f72f152600933db24261d57e812b34b40147e71fa",
+      "seconds": 7.3482186670880765,
+      "peak_rss_bytes": 5712232448,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "axiom_audits": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "module": "InitialThetaFiveCoordinates",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.666302083991468,
+  "peak_rss_bytes": 5904056320,
+  "source_bytes": 6342,
+  "source_sha256": "3744b674f3ce9823570d5c41cfbc00c8c94102c397325fc87f39f8142a3502d4",
+  "output_sha256": "c6cc4ee2b8d770626e0526d10c9ab3b4075087b2502181a171276059d0265f1a",
+  "log_sha256": "a119f73dd354278f3d1565f4d5b05fcd58273235f86e93269eb42e0497b0bd35",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/initial-theta5/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round8/theory/build:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

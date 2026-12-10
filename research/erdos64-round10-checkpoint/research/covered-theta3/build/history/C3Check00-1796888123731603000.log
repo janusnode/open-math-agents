@@ -1,0 +1,7 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Check00.lean:10:130: error: Ambiguous term
+  faceFunctions
+Possible interpretations:
+  OddContact.faceFunctions faces : List (Fin 12 → Fin 30)
+  
+  CoveredContact.faceFunctions faces : List (Fin 12 → Fin 30)
+'C3Check00.checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

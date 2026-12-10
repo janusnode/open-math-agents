@@ -1,0 +1,47 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+    "number": 228811,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": false,
+    "body": "Kernel-verified Lean 4 proof of `Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2` (+96 pts) via Stage 1 turn structure, Stage 2 E/F disjointness, Stage 3 explicit 32-cycle reductions, and Stage 4 kernel-verified `ModelSpec` certificate engine (`verifyModel = true := by decide`).",
+    "title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2",
+    "base": "main",
+    "base_sha": "a78f7169dcee679913ab20c3ce44f5795546f23e",
+    "head": "batch-erdos64-r4-h2-r1-h1-r1-h2-r1-h2-r2-h2",
+    "head_sha": "077101d55b7ea91089e35f9e65245dc3d82569b5",
+    "head_repo_id": 1476009313,
+    "head_repo_full_name": "Cameron-Lyons/open-math-agents",
+    "merge_commit_sha": "ac142c488c5ba4fec9276922b08a7efe541f0550",
+    "user": {
+      "login": "Cameron-Lyons",
+      "name": "Cameron-Lyons",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/51040868?v=4",
+      "id": 51040868
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-08T18:38:41Z",
+    "updated_at": "2026-12-08T18:38:41Z",
+    "closed_at": null,
+    "merged_at": null,
+    "commits": 1,
+    "changed_files": 1,
+    "additions": 5169,
+    "deletions": 0,
+    "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+    "display_title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2"
+  },
+  "isError": false
+}

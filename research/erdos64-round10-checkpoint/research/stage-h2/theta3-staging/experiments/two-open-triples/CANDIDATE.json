@@ -1,0 +1,19 @@
+{
+  "status": "Local candidate only, before native/official checks",
+  "child": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1",
+  "module": "R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1_H1_R1",
+  "namespace": "OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1_H1_R1",
+  "parent": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1",
+  "parent_module": "R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1",
+  "parent_source_sha256": "f100b1b11f81b3ae2101edc0d9977acf488a430a555d3e1a4960da8fd13b3d4b",
+  "parent_H1_literal_sha256": "5f869e24e807c29132a1c0b3f5b1fe1b9c40b5511a13211bf8d8217d8a36e5ea",
+  "reduction_bytes": 7145,
+  "reduction_sha256": "f2f62e2eda5ea433b0e763b7c0099ab2b4e3cbd583e0f2401fc1c6a325a401a8",
+  "H_lengths": {
+    "H1": 1098,
+    "H2": 1861,
+    "H3": 1861
+  },
+  "native_parent_audit": "Exact1901-character parent H1 is copied as a definition only. No parent proof is assumed. Official real-ancestor rooted guard remains mandatory.",
+  "leaf_scope": "H2/H3 omit canonical cleanTheta3/triple premises, so they are stronger no-copy statements. Main does not need any model-implied-triple theorem; no such implication is assumed."
+}

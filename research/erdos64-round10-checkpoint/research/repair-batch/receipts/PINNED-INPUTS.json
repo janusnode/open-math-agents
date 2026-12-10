@@ -1,0 +1,73 @@
+{
+  "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "complete": false,
+  "records": [
+    {
+      "path": "data/catalog.json",
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/b046fdb59c82d53f7c00d211ed23d66b74f30e76/data/catalog.json",
+      "status": 200,
+      "bytes": 3585891,
+      "sha256": "c7302b2a3c6110f884b380a4d9b26743a9e88dd47e6b8e3829fd575f4083e015",
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "3585891",
+        "Cache-Control": "max-age=300",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"ee88dac4858e7d1f1f34b1ddc57f75dcc1c55962c8f4ef81f84444aa54346187\"",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "X-GitHub-Request-Id": "9EBE:A019D:1019:3DF7:6B1A4DFD",
+        "x-github-edge-region": "westus2",
+        "Accept-Ranges": "bytes",
+        "Date": "Thu, 10 Dec 2026 07:00:15 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-bfi-krnt7300082-BFI",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1796886014.211107,VS0,VE1069",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "5adb4bf03a2b5f28f5b5444259e26f5b9bff47be",
+        "Expires": "Thu, 10 Dec 2026 07:05:15 GMT",
+        "Source-Age": "0"
+      },
+      "git_blob": "9c9b1d20803851094031450fef9edfa7c1ff393a",
+      "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.lean",
+      "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/b046fdb59c82d53f7c00d211ed23d66b74f30e76/reductions/Erdos64.erdos_64.R4.lean",
+      "status": 429,
+      "bytes": 313,
+      "sha256": "ed34c600de6e952234b278d7c8b8d05ec4790c0e1dec2ea2a86e5b3bfaa5b0a1",
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "313",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-GitHub-Request-Id": "BCDC:15E12:09C5:37FC:6B1A4E02",
+        "x-github-edge-region": "westus2",
+        "Accept-Ranges": "bytes",
+        "Date": "Thu, 10 Dec 2026 07:00:21 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-bfi-krnt7300027-BFI",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1796886019.699068,VS0,VE2549",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "3ecb04ceeff08dcb40caf52486e0142a6b2d6d18",
+        "Expires": "Thu, 10 Dec 2026 07:05:21 GMT"
+      }
+    }
+  ]
+}

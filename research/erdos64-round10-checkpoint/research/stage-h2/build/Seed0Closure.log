@@ -1,0 +1,2 @@
+'StageH2.seed0_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageH2.raw_h2' depends on axioms: [propext, Classical.choice, Quot.sound]

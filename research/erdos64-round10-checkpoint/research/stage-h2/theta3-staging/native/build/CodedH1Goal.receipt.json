@@ -1,0 +1,14 @@
+{
+  "module": "CodedH1Goal",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 8.704386417055503,
+  "source_bytes": 1331,
+  "source_sha256": "000e4d5ba5dbce556c9a3e35b84b622b03cfe48d17a1c4eebf7e5e71ed95d944",
+  "peak_rss_bytes": 5713821696,
+  "max_sampled_rss_bytes": 5691473920,
+  "rss_guard_bytes": 7500000000,
+  "output_sha256": "12bf92565ca3d6535da130871c8ee2aa38f2cad8473475a73033b30a0fda1329",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/theta3-staging/native/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/first-turn/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/theta3-staging/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

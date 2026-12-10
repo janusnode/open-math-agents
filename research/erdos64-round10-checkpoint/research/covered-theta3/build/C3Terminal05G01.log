@@ -1,0 +1,3 @@
+'C3Terminal05G01.checked001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Terminal05G01.checked002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Terminal05G01.checked003' depends on axioms: [propext, Classical.choice, Quot.sound]

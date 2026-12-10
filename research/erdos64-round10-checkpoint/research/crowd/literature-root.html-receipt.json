@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-10T06:53:47.415881+00:00",
+  "url": "https://www.erdosproblems.com/64",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:47 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Vary": "Accept-Encoding",
+    "Cache-Control": "no-store, max-age=0",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "X-Clacks-Overhead": "GNU Terry Pratchett",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qcJvMP2ITMBCT9Nl5NPuiAGH7UOiyPYJ4dKa4DJnCnN36N1KKEasYMGzHGt1lIfcs0isiIFh5NCiJCfyHwmpZi7ctWEEwo0eP7QXwo1X991VyRWsOHi4sT9ADlekV612k0YpQdj2itE43teXHyKs%2BMqnW60%3D\"}]}",
+    "Server": "cloudflare",
+    "cf-cache-status": "DYNAMIC",
+    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+    "CF-RAY": "a67a55a45d36c5d5-YVR"
+  },
+  "bytes": 34722,
+  "sha256": "cf2028e16fb013a1ee39af0be4e5346e470f6482eccc3221701940d9922e8b9e"
+}

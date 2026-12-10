@@ -1,0 +1,32 @@
+{
+  "number": 245631,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/245631",
+  "author": "janusnode",
+  "head": "2135158a43dc18af537dd49891d8ef77a04dbab8",
+  "base": "a19d3b8d0488340cfb3b390a8d2411a986e19444",
+  "title": "[batch] Erdos64: repair three prerequisite-blocked proofs",
+  "state": "open",
+  "merged": false,
+  "changed_files": 3,
+  "all_public_source_blobs_verified": true,
+  "same_as_original_submitted_sources": true,
+  "ci_acceptance_claimed": false,
+  "files": {
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": {
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "bytes": 135650
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": {
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "bytes": 41950
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": {
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "bytes": 85446
+    }
+  },
+  "intentional_repair_override": "Original partially merged batch202097 explicitly permits omitted files to be resent. The open identical copies acknowledge our earlier publication; source provenance is preserved."
+}

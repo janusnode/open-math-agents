@@ -1,0 +1,57 @@
+{
+  "status": "checked",
+  "active_pid": null,
+  "records": [
+    {
+      "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.lean",
+      "source_sha256": "f20f7d89e3dc67d9ca392d6c53587efa025ca7ca8704bdc101febdc87005d509",
+      "source_bytes": 4275,
+      "exit_code": 0,
+      "seconds": 36.97511408396531,
+      "peak_rss_bytes": 6046760960,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "guard_ok": true,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verdict_sha256": "b61deeb81aaec91a4c23157781589e35f7649f3e65d1acd515a408a3b9e4ba6f",
+      "timeout": false,
+      "memory_limited": false,
+      "sampled_tree_peak_rss_bytes": 6646464512,
+      "rss_guard_bytes": 13500000000
+    },
+    {
+      "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.lean",
+      "source_sha256": "ef54ae974b8877d0377dba63a3b85ac87223bdc56f56b2d31ada1bdf0bb97701",
+      "source_bytes": 7386,
+      "exit_code": 0,
+      "seconds": 22.593941875034943,
+      "peak_rss_bytes": 6175621120,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "guard_ok": true,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verdict_sha256": "eef6876cbb53268b2630fd58f68e0973d84e05f021bf696ca6d36d9ec965d01c",
+      "timeout": false,
+      "memory_limited": false,
+      "sampled_tree_peak_rss_bytes": 7077150720,
+      "rss_guard_bytes": 13500000000
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H1.lean",
+      "source_sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86",
+      "source_bytes": 308506,
+      "exit_code": 0,
+      "seconds": 75.87002362497151,
+      "peak_rss_bytes": 8366161920,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "guard_ok": true,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verdict_sha256": "e5457a97dfa4f414a70488a78d5f5dcc6c3b977a24585bafddb4e64728ee417d",
+      "timeout": false,
+      "memory_limited": false,
+      "sampled_tree_peak_rss_bytes": 9086697472,
+      "rss_guard_bytes": 13500000000
+    }
+  ]
+}

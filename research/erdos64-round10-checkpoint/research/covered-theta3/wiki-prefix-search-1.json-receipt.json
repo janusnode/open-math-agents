@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T07:43:34.362887+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=enumerateStates_append+foldEnumeration+split+LeafEvidence&mode=text&status=proved&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 07:43:34 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=229",
+    "Cache-Control": "no-store",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SE2H7RoBvpX5gkD%2BzdwWgwFYQ4DAqLGgJ4ohs7Izw8P3UeMicsWPnimbhC8ihFl%2FMDBhXeArHdhCsLADBkE3N80DLeYsALAuJWlUGi%2BceDaLE7SlNjF8KebE8RuEujXB1AknSeU05zb%2FcQdsFStS9AaNNQ%3D%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a9e915aa6df04-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 19282,
+  "sha256": "c207b86f29641ad607bfda49fefc8f80ea69496e823c0cee958c49516e36e13b"
+}

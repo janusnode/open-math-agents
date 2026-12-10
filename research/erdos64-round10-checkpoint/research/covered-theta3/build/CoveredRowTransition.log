@@ -1,0 +1,1 @@
+'CoveredContact.row_transition_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

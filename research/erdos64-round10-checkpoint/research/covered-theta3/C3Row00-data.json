@@ -1,0 +1,251 @@
+{
+  "status": "UNTRUSTED exact fixed-order generator; requires Lean kernel checks",
+  "row": 0,
+  "source": "contacts-next3-at1.json",
+  "N": 30,
+  "faceOrder": [
+    4,
+    0,
+    1,
+    2,
+    5,
+    3
+  ],
+  "frontierSizes": [
+    3,
+    4,
+    3,
+    5,
+    3,
+    12
+  ],
+  "leaves": [
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "certificate": "CW23CDEFGHLK6789ATSRQPONMXYZabcdef",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "certificate": "N00123456789ABCDEFGHIJKLMNOPQRSTYZabcdef",
+      "kind": "next1"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "certificate": "CW012fedcbaZOPQRSTA9876543CDEFGHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        null,
+        null,
+        null,
+        null
+      ],
+      "certificate": "CG23456789ATSRcdef",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12,
+        3
+      ],
+      "certificate": "CW0123456KLHGFEDCdcbaZYXMNOPQRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12,
+        3
+      ],
+      "certificate": "CW0123456789ATSRQPONYZabcdCDEFGHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12,
+        3
+      ],
+      "certificate": "N10123456789ABCDEFGHIJKLMNOPQRSTZabcd",
+      "kind": "next2"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        null,
+        null,
+        12,
+        3
+      ],
+      "certificate": "CG0BATSRcdCDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4,
+        3
+      ],
+      "certificate": "CW0123CDEFGHLK654dcbaZYXMNOPQRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4,
+        3
+      ],
+      "certificate": "N20123456789ABCDEFGHIJKLMNOPQRSTYZabcd",
+      "kind": "next3"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4,
+        3
+      ],
+      "certificate": "N30123456789ABCDEFGHIJKLMNOPQRSTZabcd",
+      "kind": "next4"
+    },
+    {
+      "contact": [
+        2,
+        1,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        null,
+        null,
+        4,
+        3
+      ],
+      "certificate": "CG0BATSRcd456KLHIJ",
+      "kind": "badCycle"
+    }
+  ],
+  "leafCount": 12,
+  "uniqueContacts": 12,
+  "statistics": {
+    "c32": 5,
+    "next1": 1,
+    "badCycle": 3,
+    "next2": 1,
+    "next3": 1,
+    "next4": 1
+  },
+  "stream": "CW23CDEFGHLK6789ATSRQPONMXYZabcdefN00123456789ABCDEFGHIJKLMNOPQRSTYZabcdefCW012fedcbaZOPQRSTA9876543CDEFGHIJCG23456789ATSRcdefCW0123456KLHGFEDCdcbaZYXMNOPQRSTABCW0123456789ATSRQPONYZabcdCDEFGHIJN10123456789ABCDEFGHIJKLMNOPQRSTZabcdCG0BATSRcdCDEFGHIJCW0123CDEFGHLK654dcbaZYXMNOPQRSTABN20123456789ABCDEFGHIJKLMNOPQRSTYZabcdN30123456789ABCDEFGHIJKLMNOPQRSTZabcdCG0BATSRcd456KLHIJ"
+}

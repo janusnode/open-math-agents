@@ -1,0 +1,17 @@
+[
+  {
+    "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.lean",
+    "bytes": 4275,
+    "sha256": "f20f7d89e3dc67d9ca392d6c53587efa025ca7ca8704bdc101febdc87005d509"
+  },
+  {
+    "file": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.lean",
+    "bytes": 7386,
+    "sha256": "ef54ae974b8877d0377dba63a3b85ac87223bdc56f56b2d31ada1bdf0bb97701"
+  },
+  {
+    "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H1.lean",
+    "bytes": 308506,
+    "sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86"
+  }
+]

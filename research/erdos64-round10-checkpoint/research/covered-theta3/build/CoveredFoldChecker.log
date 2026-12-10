@@ -1,0 +1,3 @@
+'CoveredContact.foldEnumeration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredContact.evidence_of_foldEnumeration_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredContact.leafEvidence_of_exact_enumeration_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

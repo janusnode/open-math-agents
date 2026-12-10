@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T06:53:48.373673+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=theta%20three&problem=Erdos64.erdos_64&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:48 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=20,cfOrigin;dur=0,cfWorker;dur=127",
+    "Cache-Control": "no-store",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Tz1cVqpqmo%2FMI53%2FsKJ0k85lF9DIj05029VJU%2By8Ejb3ISdLqxgQKuWDpZC2%2F%2FPLzTy8OQcnrIY25CMU80eo6jGSpJA8cpate4Qp%2BjIOI729H8%2BCKGlq%2F%2BOOFoV1vOej%2FHLDCWd01rOn5oZOlFuo55wbbw%3D%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a55a9fb831c21-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 16747,
+  "sha256": "4b36c098e96f3e41e1df8782656ae882fc031a45ec35ab262ccd126a27e98169"
+}

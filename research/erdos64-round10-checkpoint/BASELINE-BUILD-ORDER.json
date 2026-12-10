@@ -1,0 +1,962 @@
+{
+  "root": "NativeStatementAudit",
+  "modules": [
+    {
+      "module": "OddPatchBridge",
+      "source": "baseline-native/OddPatchBridge.lean",
+      "sha256": "21da37b67df75d7e07db81c5ce204c3a9fe5d724980e397d5707eb94e14511b5",
+      "bytes": 5338,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddPatchBridge.receipt.json"
+      ]
+    },
+    {
+      "module": "OddNatAdapter",
+      "source": "baseline-native/OddNatAdapter.lean",
+      "sha256": "aff79ac8327e249907fc0f77d8bd8f70e4835da8888434a5680d360df76a6ceb",
+      "bytes": 4581,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddNatAdapter.receipt.json"
+      ]
+    },
+    {
+      "module": "OddWitnesses",
+      "source": "baseline-native/OddWitnesses.lean",
+      "sha256": "ce1bf2c582b01ee9a3fe13d91745e3f87715e681871f8b0211d8ff01462dc734",
+      "bytes": 795,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/build/OddWitnesses.receipt.json"
+      ]
+    },
+    {
+      "module": "OddWitnessSemantics",
+      "source": "baseline-native/OddWitnessSemantics.lean",
+      "sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526",
+      "bytes": 6672,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/build/OddWitnessSemantics.receipt.json"
+      ]
+    },
+    {
+      "module": "OddNextPatch",
+      "source": "baseline-native/OddNextPatch.lean",
+      "sha256": "f9981c16b8c2e345932e20c4b008084520c1a780be8ea19bba6279306c8b7cea",
+      "bytes": 3182,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/build/OddNextPatch.receipt.json"
+      ]
+    },
+    {
+      "module": "OddActualExtension",
+      "source": "baseline-native/OddActualExtension.lean",
+      "sha256": "3636544bfdb8c0843cf0d4dc60a08c45390e1ceb0f4009089f9e4690e515abd1",
+      "bytes": 3205,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/build/OddActualExtension.receipt.json"
+      ]
+    },
+    {
+      "module": "OddSupportSemantics",
+      "source": "baseline-native/OddSupportSemantics.lean",
+      "sha256": "711df41905df817fc3276d69e00939004514026b75342acdd7c3c429041bc8c4",
+      "bytes": 3560,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/build/OddSupportSemantics.receipt.json"
+      ]
+    },
+    {
+      "module": "OddBasicWitnessParser",
+      "source": "baseline-native/OddBasicWitnessParser.lean",
+      "sha256": "5788ee83621a27bb0421302c1d09b67b0113aa02117f947d26ce0f144ad1f961",
+      "bytes": 4735,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/leaf/build/OddBasicWitnessParser.receipt.json"
+      ]
+    },
+    {
+      "module": "OddNextParser",
+      "source": "baseline-native/OddNextParser.lean",
+      "sha256": "20945c38a3683dd10c78f4b2bc7d4da81fb5a53172df7839e21a794b73539e82",
+      "bytes": 2933,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/leaf/build/OddNextParser.receipt.json"
+      ]
+    },
+    {
+      "module": "OddLeafEvidence",
+      "source": "baseline-native/OddLeafEvidence.lean",
+      "sha256": "cbddcf9b6093442bd6e4cbbb265e583c56ec5bc60eef5817e191bad98b2d8578",
+      "bytes": 4939,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/leaf/build/OddLeafEvidence.receipt.json"
+      ]
+    },
+    {
+      "module": "ThetaTripleMissingPublic",
+      "source": "baseline-native/ThetaTripleMissingPublic.lean",
+      "sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd",
+      "bytes": 120628,
+      "pass_receipts": []
+    },
+    {
+      "module": "OddContactIntervals",
+      "source": "baseline-native/OddContactIntervals.lean",
+      "sha256": "489c39021e7f642e849a23030b96a4a47f5d42b3d9c0aef84c15af034140749b",
+      "bytes": 7491,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddContactIntervals.receipt.json"
+      ]
+    },
+    {
+      "module": "OddPatternMerge",
+      "source": "baseline-native/OddPatternMerge.lean",
+      "sha256": "97aa968f9e330b7906f7f9f2c68e6414e04bef052e8d348dc46f5641e2219d90",
+      "bytes": 7753,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddPatternMerge.receipt.json"
+      ]
+    },
+    {
+      "module": "OddRootedPatterns",
+      "source": "baseline-native/OddRootedPatterns.lean",
+      "sha256": "6f4b300994a610e88777d98f829f08176607eaa479a9efaff733e073b62d9809",
+      "bytes": 3208,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddRootedPatterns.receipt.json"
+      ]
+    },
+    {
+      "module": "OddEnumeration",
+      "source": "baseline-native/OddEnumeration.lean",
+      "sha256": "93b6354e7c700c45aaef73a1141f04668e9cff37b4bf35d41eafc46de7b38cf0",
+      "bytes": 5635,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddEnumeration.receipt.json"
+      ]
+    },
+    {
+      "module": "OddGraphEnumeration",
+      "source": "baseline-native/OddGraphEnumeration.lean",
+      "sha256": "bc648d903da0739ea1474186b846a85a420a60fe6b38cff94a0ed7e4c126d4d2",
+      "bytes": 8316,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddGraphEnumeration.receipt.json"
+      ]
+    },
+    {
+      "module": "OddMatchingPhase",
+      "source": "baseline-native/OddMatchingPhase.lean",
+      "sha256": "b6eb305907be8917550d5f063deda025ac490f05bf92df4b7004d1ee6a392680",
+      "bytes": 4771,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddMatchingPhase.receipt.json"
+      ]
+    },
+    {
+      "module": "OddFilteredEnumeration",
+      "source": "baseline-native/OddFilteredEnumeration.lean",
+      "sha256": "f54048386eb669663991673edf6641254bb4d297f30bc699b60b7b4f62a21423",
+      "bytes": 7204,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddFilteredEnumeration.receipt.json"
+      ]
+    },
+    {
+      "module": "OddFoldChecker",
+      "source": "baseline-native/OddFoldChecker.lean",
+      "sha256": "f5b92c868cd07c4f5123f3ef6b4998dfd8347e10da91537726215f2635f3dd03",
+      "bytes": 6244,
+      "pass_receipts": [
+        ".oma/erdos64-round9/odd-witness/leaf/build/OddFoldChecker.receipt.json"
+      ]
+    },
+    {
+      "module": "RowTargets",
+      "source": "baseline-native/RowTargets.lean",
+      "sha256": "b9ea946a4b734a975772f87abc71778bcbb9e6c2bb68354cde01eda31bf2bfc9",
+      "bytes": 9166,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowTargets.receipt.json"
+      ]
+    },
+    {
+      "module": "FiniteGraphHelpers",
+      "source": "baseline-native/FiniteGraphHelpers.lean",
+      "sha256": "5c44e80fcc09ec75c4288bc5f4162583ecc192c07407a134205866b0aa409869",
+      "bytes": 1092,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/FiniteGraphHelpers.receipt.json"
+      ]
+    },
+    {
+      "module": "TurnVertexBridgeStandalone",
+      "source": "baseline-native/TurnVertexBridgeStandalone.lean",
+      "sha256": "70192a0884e2552a17459e08758b40ae06e98810c8fa9692efd07a79b846985d",
+      "bytes": 8357,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/build/TurnVertexBridgeStandalone.receipt.json"
+      ]
+    },
+    {
+      "module": "RemainingLeafCertificatesStandalone",
+      "source": "baseline-native/RemainingLeafCertificatesStandalone.lean",
+      "sha256": "28df67a47ff54d74a0d3816735a371378e95e5bc9e3f07555d26b9061558ca6b",
+      "bytes": 206694,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RemainingLeafCertificatesStandalone.receipt.json"
+      ]
+    },
+    {
+      "module": "OldOrFresh",
+      "source": "baseline-native/OldOrFresh.lean",
+      "sha256": "072c7147438db963449cbe597f45ce230960955e54926fd71c58e3d45742715f",
+      "bytes": 6934,
+      "pass_receipts": [
+        ".oma/erdos64-round9/old-or-fresh/build/OldOrFresh.receipt.json"
+      ]
+    },
+    {
+      "module": "NoCopiesClosure",
+      "source": "baseline-native/NoCopiesClosure.lean",
+      "sha256": "52c1997414be65446acd209c4c27f28a92e9f4e73f9886fc10f4e4790be55bb1",
+      "bytes": 2616,
+      "pass_receipts": [
+        ".oma/erdos64-round9/old-or-fresh/build/NoCopiesClosure.receipt.json"
+      ]
+    },
+    {
+      "module": "TerminalClosures",
+      "source": "baseline-native/TerminalClosures.lean",
+      "sha256": "300e0b4170be3729dbd6ef7f01ecd1a836689d2ce5d858c9917ea66da7f77516",
+      "bytes": 3163,
+      "pass_receipts": [
+        ".oma/erdos64-round9/missing-closure/build/TerminalClosures.receipt.json"
+      ]
+    },
+    {
+      "module": "InitialPatchModelsStandalone",
+      "source": "baseline-native/InitialPatchModelsStandalone.lean",
+      "sha256": "039d7f029d66f1be7e639d993de0eeecbf3be65c0707025c86dac9e677bd2351",
+      "bytes": 6327,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/InitialPatchModelsStandalone.receipt.json"
+      ]
+    },
+    {
+      "module": "OddNecessaryPrunes",
+      "source": "baseline-native/OddNecessaryPrunes.lean",
+      "sha256": "ebcc9a32097f7d0253e5a73d217bbcfa758f828dd11b22928d1fd5ea5e1e1c96",
+      "bytes": 8738,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddNecessaryPrunes.receipt.json"
+      ]
+    },
+    {
+      "module": "OddShortLengthPrune",
+      "source": "baseline-native/OddShortLengthPrune.lean",
+      "sha256": "7b4ebc600fac95dc6d7adc0fbfd850b5575bf71ce4b7f71fa10759e0d9cdd6f1",
+      "bytes": 5199,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddShortLengthPrune.receipt.json"
+      ]
+    },
+    {
+      "module": "OddAllPrunes",
+      "source": "baseline-native/OddAllPrunes.lean",
+      "sha256": "82372d3cbf989d97967acc02f949eb2c1902df5ff4ca2c955992c7ddbc75b1bf",
+      "bytes": 1657,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddAllPrunes.receipt.json"
+      ]
+    },
+    {
+      "module": "OddRowRoots",
+      "source": "baseline-native/OddRowRoots.lean",
+      "sha256": "94dc52a8b07aa7cffeb9bc101d9d620a0e45393075826f23b84ba8666aed76e7",
+      "bytes": 2661,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddRowRoots.receipt.json"
+      ]
+    },
+    {
+      "module": "RowPrefix12Data",
+      "source": "baseline-native/RowPrefix12Data.lean",
+      "sha256": "f510ff806dcf7d4093c1488abaeec568a7961d73477179d167bb0bb3c721c3ce",
+      "bytes": 15340,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowPrefix12Data.receipt.json"
+      ]
+    },
+    {
+      "module": "ThetaFiveMissingMatching",
+      "source": "baseline-native/ThetaFiveMissingMatching.lean",
+      "sha256": "f5ccd1e1094c7c26ce9a4e16a42f3a59c88e84b4699e067a1c968bbd4330f067",
+      "bytes": 3812,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/ThetaFiveMissingMatching.receipt.json"
+      ]
+    },
+    {
+      "module": "CycleOrientation",
+      "source": "baseline-native/CycleOrientation.lean",
+      "sha256": "02ec35e4fccc5109b53642122b54b7d1438ea2c21617dd2fabe06f035b73e89d",
+      "bytes": 1580,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/CycleOrientation.receipt.json"
+      ]
+    },
+    {
+      "module": "DistinctSupportIncidence",
+      "source": "baseline-native/DistinctSupportIncidence.lean",
+      "sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011",
+      "bytes": 6009,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/incidence/build/DistinctSupportIncidence.receipt.json"
+      ]
+    },
+    {
+      "module": "OddSupportChoice",
+      "source": "baseline-native/OddSupportChoice.lean",
+      "sha256": "fe87ea74e839d1c50c7422dd58dc0677fd871a99b34f85cf38fd581046261942",
+      "bytes": 4285,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddSupportChoice.receipt.json"
+      ]
+    },
+    {
+      "module": "OddMateFromFaces",
+      "source": "baseline-native/OddMateFromFaces.lean",
+      "sha256": "74a79089482d7cc738cc40a126c12ec9ddc0969abf53d4031c3c58c1612b4596",
+      "bytes": 1958,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddMateFromFaces.receipt.json"
+      ]
+    },
+    {
+      "module": "OddPhaseConstraints",
+      "source": "baseline-native/OddPhaseConstraints.lean",
+      "sha256": "8ebe4500676317b6ef3986884eadd7152f4eb0ab648c3fea2e1150b1c51c9799",
+      "bytes": 4564,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddPhaseConstraints.receipt.json"
+      ]
+    },
+    {
+      "module": "OddRowTransition",
+      "source": "baseline-native/OddRowTransition.lean",
+      "sha256": "9cf21d0365f71e0f126ef85ebe3de9d54ce7bc78013f08f9e2e898d571345480",
+      "bytes": 4743,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddRowTransition.receipt.json"
+      ]
+    },
+    {
+      "module": "Prefix12ActualContacts",
+      "source": "baseline-native/Prefix12ActualContacts.lean",
+      "sha256": "0adf4b655e5cdc5a1d8e40e882d4925d91179e1be42204101108dc545d3923f6",
+      "bytes": 8692,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/Prefix12ActualContacts.receipt.json"
+      ]
+    },
+    {
+      "module": "Prefix12LeafPackets",
+      "source": "baseline-native/Prefix12LeafPackets.lean",
+      "sha256": "db22831e673c02c72b5ff0e2ba810a471e758fe3efb718aecc3dceccd9bf6541",
+      "bytes": 2690,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/Prefix12LeafPackets.receipt.json"
+      ]
+    },
+    {
+      "module": "Prefix12ActualTransitionFast",
+      "source": "baseline-native/Prefix12ActualTransitionFast.lean",
+      "sha256": "ef18044350fae7aa2677ffecdffa9889f078047543370bff65a2624f4ac5bdad",
+      "bytes": 2649,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/Prefix12ActualTransitionFast.receipt.json"
+      ]
+    },
+    {
+      "module": "GraphRealization",
+      "source": "baseline-native/GraphRealization.lean",
+      "sha256": "23951384b86e70439af98f355e138ebfaa9fcbd121e750e642a29356897a7df8",
+      "bytes": 2319,
+      "pass_receipts": [
+        ".oma/erdos64-round9/old-or-fresh/build/GraphRealization.receipt.json"
+      ]
+    },
+    {
+      "module": "DegreeTwoOldCases",
+      "source": "baseline-native/DegreeTwoOldCases.lean",
+      "sha256": "800bdcf3956ac80d2a52d53e7da0a7b5235e799fe92dea394588d6ebbd15589a",
+      "bytes": 3722,
+      "pass_receipts": [
+        ".oma/erdos64-round9/old-or-fresh/build/DegreeTwoOldCases.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData01",
+      "source": "baseline-native/RowData01.lean",
+      "sha256": "781409a390c6b9d770ba3b71dea662eabd3aba9045c10c1ad3ce3aca866827b5",
+      "bytes": 22762,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData01.receipt.json"
+      ]
+    },
+    {
+      "module": "RootCaseCover",
+      "source": "baseline-native/RootCaseCover.lean",
+      "sha256": "bc0ed3eecc7a45c626638064b5e55942240557e82ea1162d8dad5b26b2299dce",
+      "bytes": 2469,
+      "pass_receipts": [
+        ".oma/erdos64-round9/old-or-fresh/build/RootCaseCover.receipt.json"
+      ]
+    },
+    {
+      "module": "OddActualRow",
+      "source": "baseline-native/OddActualRow.lean",
+      "sha256": "245e759a355ac1d3856d1d09c6196a3cf92d5e7bf457755dd3a1f46532286698",
+      "bytes": 5887,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddActualRow.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance01",
+      "source": "baseline-native/RowInstance01.lean",
+      "sha256": "0ff287082ca52020b71524ed3d113a647da74894d56f7365143ff33e7f673435",
+      "bytes": 1865,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowInstance01.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData02",
+      "source": "baseline-native/RowData02.lean",
+      "sha256": "81d76b5c8247275780588667f4da13cef90132647cf1a289a82a431016bf26f1",
+      "bytes": 22777,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData02.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance02",
+      "source": "baseline-native/RowInstance02.lean",
+      "sha256": "00c055d601fffbb253d4bf6d9ea25eea5d8d77913d664ddbbea68f220644f861",
+      "bytes": 1865,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowInstance02.receipt.json",
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance02.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData03",
+      "source": "baseline-native/RowData03.lean",
+      "sha256": "e6178e9189c982f031d50d8b5b6d61cf6dd047c9d4584605a47027e1bf3429b7",
+      "bytes": 35907,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData03.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance03",
+      "source": "baseline-native/RowInstance03.lean",
+      "sha256": "285f674724d404ce2792988a4d6adffe6e1a6dd2635447a13cf13e7a31fe0c32",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowInstance03.receipt.json",
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance03.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData04",
+      "source": "baseline-native/RowData04.lean",
+      "sha256": "dac4140297a13a14fd5ca7572dfbda96b27337a0b472059426c35403bfb2bd00",
+      "bytes": 36495,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData04.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance04",
+      "source": "baseline-native/RowInstance04.lean",
+      "sha256": "597ae09075d513f466bc73086c278ab9fe20fea4b572dd7df9d7f2ae7e9f3471",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowInstance04.receipt.json",
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance04.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData05",
+      "source": "baseline-native/RowData05.lean",
+      "sha256": "23eb9840c358aeb20d6284fcc6f8b7b1057f2fdd04307e95c082282fc8cf4fc8",
+      "bytes": 43200,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData05.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance05",
+      "source": "baseline-native/RowInstance05.lean",
+      "sha256": "a5717d53148759df7f27b68bcecad34eb28a1caf6a9b2aa73ec9522b8e2871a2",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowInstance05.receipt.json",
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance05.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData06",
+      "source": "baseline-native/RowData06.lean",
+      "sha256": "049bbd76bd9275787e310cdfdad9ca4309695bbbac74bab6d24bfe6b3de93df1",
+      "bytes": 35358,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData06.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance06",
+      "source": "baseline-native/RowInstance06.lean",
+      "sha256": "50757dd4cdf99b55d26bc32c054c2c1f243a3b3f384bf68c9461f48aa7ca05b1",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance06.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData07",
+      "source": "baseline-native/RowData07.lean",
+      "sha256": "dfb39c801aa266b591340a81df293ca66d59edc6d0193c0bf2a4d87801d83398",
+      "bytes": 31679,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData07.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance07",
+      "source": "baseline-native/RowInstance07.lean",
+      "sha256": "1a1a39284a4a5e462f2e11a8be5b6c5d9fc9365fef573b7ae9482579b7ba2b40",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance07.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData08",
+      "source": "baseline-native/RowData08.lean",
+      "sha256": "8d2e313c64c5440db1735b48b2cfb2a2bc638e47815012bb8dbb3499a2eb29b2",
+      "bytes": 32738,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData08.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance08",
+      "source": "baseline-native/RowInstance08.lean",
+      "sha256": "c14b6fb946fb3eb83b2a9e27018dad5127c4d9b7268fd7eb957e2213b7436e9a",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance08.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData09",
+      "source": "baseline-native/RowData09.lean",
+      "sha256": "0ba580b3281efe7ce8f5aa3dbbda7409f4feb1bb80ac8821565c46f3660ff36f",
+      "bytes": 37609,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData09.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance09",
+      "source": "baseline-native/RowInstance09.lean",
+      "sha256": "d3a7f3d37f9d2fd046e30d1a5e745e8b9249fb5dce783c94ee18946c336fea39",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance09.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData10",
+      "source": "baseline-native/RowData10.lean",
+      "sha256": "82427e6d572818ca412ccc8f38704daf6f41c7ab4ed99c867300a52f55a1aca7",
+      "bytes": 33802,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData10.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance10",
+      "source": "baseline-native/RowInstance10.lean",
+      "sha256": "96089e6477bf1f64270735057caa8ecf0228eec4ad871f8e83de718f8876a2b9",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance10.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData11",
+      "source": "baseline-native/RowData11.lean",
+      "sha256": "4f99989def83fc5623a94611db8943db75a0872b2e8354edf3db932312c41cba",
+      "bytes": 31989,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData11.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance11",
+      "source": "baseline-native/RowInstance11.lean",
+      "sha256": "daad5084d7435ab52269793a57bee1b4f1c9959aa23a3ac528d9dd76db73b642",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance11.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData12",
+      "source": "baseline-native/RowData12.lean",
+      "sha256": "cc580f2f75ce5ce7373d44cdd27a6dd65cfe72d33738f2c88052d8324c8f708c",
+      "bytes": 31606,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData12.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance12",
+      "source": "baseline-native/RowInstance12.lean",
+      "sha256": "2fc4ba2311a35c0fbae716f344748f2164858e202617cb08c57be3bf3397bff8",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance12.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData13",
+      "source": "baseline-native/RowData13.lean",
+      "sha256": "7fdb4f6313e9f6a2e9f0ecc6a7400777bb143559e764a82df6ba3e4e18c24151",
+      "bytes": 37159,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData13.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance13",
+      "source": "baseline-native/RowInstance13.lean",
+      "sha256": "fadb4e2db1137307f9746c29541d4d7bd74759ccb4f6ded06d52af1a315b9077",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance13.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData14",
+      "source": "baseline-native/RowData14.lean",
+      "sha256": "e123d4afd9a5de78392b03950570b3d7e5cd6c6578a3db65a064ae38a60c36f4",
+      "bytes": 31397,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData14.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance14",
+      "source": "baseline-native/RowInstance14.lean",
+      "sha256": "3d4199fa2206e27cda16b9f494472d734443d23117553e9916c15223ae751c9c",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance14.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData15",
+      "source": "baseline-native/RowData15.lean",
+      "sha256": "75ce3f943a464c214923f4cb586d06ac66c88b106c109b4420e3daec310b5228",
+      "bytes": 35634,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData15.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance15",
+      "source": "baseline-native/RowInstance15.lean",
+      "sha256": "951d42c37761acef615e30bc7555d76e4930295665079df63fb6b3b5f39b404c",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance15.receipt.json"
+      ]
+    },
+    {
+      "module": "OddPhaseLabels",
+      "source": "baseline-native/OddPhaseLabels.lean",
+      "sha256": "9a2e2104bff0d1b7d859d7d986f8ac42c09bc8e095c5aa84c5fbda01fe3b7103",
+      "bytes": 2637,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/OddPhaseLabels.receipt.json"
+      ]
+    },
+    {
+      "module": "RowPhaseCertificatesFast",
+      "source": "baseline-native/RowPhaseCertificatesFast.lean",
+      "sha256": "baaf9c4f51d37d7c5a12d1e9b05859d4d6e336d813106172737e33b35421c998",
+      "bytes": 48163,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowPhaseCertificatesFast.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData16",
+      "source": "baseline-native/RowData16.lean",
+      "sha256": "91811075ea01cdeb0c0de206bf7331f5d63550d14783a003599dbd6209c0834e",
+      "bytes": 43983,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData16.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance16",
+      "source": "baseline-native/RowInstance16.lean",
+      "sha256": "7995c67fd0f5784e621951f52405817e3d16d41c621f498b62621dc7cc99a747",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance16.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData17",
+      "source": "baseline-native/RowData17.lean",
+      "sha256": "c6b2ced6f1b3d81683241de488c144207a675d41c320d3fdb7be5ced0978b1b7",
+      "bytes": 42861,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData17.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance17",
+      "source": "baseline-native/RowInstance17.lean",
+      "sha256": "ae190d50294426587b4074fbe20a3c6f31133262fa926e27971456b604fea213",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance17.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData18",
+      "source": "baseline-native/RowData18.lean",
+      "sha256": "680ad897d5e779e65fb3d22ef64a8d2f85c2e49a4cf4de6d3614d6d5aaf6762c",
+      "bytes": 45264,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData18.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance18",
+      "source": "baseline-native/RowInstance18.lean",
+      "sha256": "bda580f88ee9e7815234c43872a8e29f9c3d87a9a3245e1f367dd69d15d3640a",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance18.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData19",
+      "source": "baseline-native/RowData19.lean",
+      "sha256": "e93b991fc959ad46612801037cdb249c579a7af716fe031b8ab735d2d3a02162",
+      "bytes": 44213,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData19.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance19",
+      "source": "baseline-native/RowInstance19.lean",
+      "sha256": "e8a24c4f51d7138a3dd2ac6b862d080d7a8fdb359b723333b3b65d4f498d8360",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance19.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData20",
+      "source": "baseline-native/RowData20.lean",
+      "sha256": "6901e542ef6d48b84c1b3aca044a7e32aa633e6989a21d2c7d8107eb0d22379c",
+      "bytes": 44213,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData20.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance20",
+      "source": "baseline-native/RowInstance20.lean",
+      "sha256": "a035a0430ac18a8175d95b02a1c0c0a02a27e755bb791ee019f4acce19bf4242",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance20.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData21",
+      "source": "baseline-native/RowData21.lean",
+      "sha256": "e5230cd9dc563d0d4896584313f5d3b519c3002ab0fbfaed4ffc40469c496304",
+      "bytes": 48798,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData21.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance21",
+      "source": "baseline-native/RowInstance21.lean",
+      "sha256": "376622da4f4951287d8c4464f6820aea91d01568c2310a40e65440c76bce2d66",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance21.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData22",
+      "source": "baseline-native/RowData22.lean",
+      "sha256": "830ed0b1aabed050b8376af6553da3ea86e65dbc0772c4bbbd12a0c681bd6518",
+      "bytes": 43211,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData22.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance22",
+      "source": "baseline-native/RowInstance22.lean",
+      "sha256": "6979c421caa030b1a5903ca6ce426518938d36e1b9e636dec825ac95fdc7de35",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance22.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData23",
+      "source": "baseline-native/RowData23.lean",
+      "sha256": "da3d88e92cb70a9a78727f6735674049843c8cb1da25bb83fb414aef85c78d83",
+      "bytes": 44198,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData23.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance23",
+      "source": "baseline-native/RowInstance23.lean",
+      "sha256": "981815a7cb4c28afde649c5245c179fbe6a3223eec697a07fc76fe088a7d0247",
+      "bytes": 1867,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance23.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData24",
+      "source": "baseline-native/RowData24.lean",
+      "sha256": "53be982c53745be45d87e77100bf009db9ae82f6678ed2742e81d6af6a9675b5",
+      "bytes": 43046,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData24.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance24",
+      "source": "baseline-native/RowInstance24.lean",
+      "sha256": "f5ac3d7149d34134241ad588a354d8183cd3f0c86285741fd677d4759646bf1c",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance24.receipt.json"
+      ]
+    },
+    {
+      "module": "RowData25",
+      "source": "baseline-native/RowData25.lean",
+      "sha256": "c122d933a9d0c5c97b8ff0c754d7dd9ce844e02526b662869a1c6390c5865b36",
+      "bytes": 52602,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta5-missing/build/RowData25.receipt.json"
+      ]
+    },
+    {
+      "module": "RowInstance25",
+      "source": "baseline-native/RowInstance25.lean",
+      "sha256": "b435998726044b185bb866950fb2e8fd6ddf0ab00f4278f1af1c5453749fdfc5",
+      "bytes": 1869,
+      "pass_receipts": [
+        ".oma/erdos64-round9/theta3/odd-contacts/build/RowInstance25.receipt.json"
+      ]
+    },
+    {
+      "module": "ConcreteTransitions",
+      "source": "baseline-native/ConcreteTransitions.lean",
+      "sha256": "12ef5327e1a0b8fde08ccef1e2c08a00713b5851aa4611d2bb33fd3e208d68e8",
+      "bytes": 12939,
+      "pass_receipts": [
+        ".oma/erdos64-round9/missing-closure/build/ConcreteTransitions.receipt.json"
+      ]
+    },
+    {
+      "module": "MissingSeedClosure",
+      "source": "baseline-native/MissingSeedClosure.lean",
+      "sha256": "de6703eaaa76eb5192ab94534cc1b724b1e5e5106c372c1bfb2d7a610ca07074",
+      "bytes": 8406,
+      "pass_receipts": [
+        ".oma/erdos64-round9/missing-closure/build/MissingSeedClosure.receipt.json"
+      ]
+    },
+    {
+      "module": "InitialThetaFiveGeometry",
+      "source": "baseline-native/InitialThetaFiveGeometry.lean",
+      "sha256": "2f3c67fc3b3a3825d0f36c05337d7dc950027a39a703a7c840f3c9d1a490715d",
+      "bytes": 10586,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/initial-theta5/build/InitialThetaFiveGeometry.receipt.json"
+      ]
+    },
+    {
+      "module": "InitialThetaFiveCoordinates",
+      "source": "baseline-native/InitialThetaFiveCoordinates.lean",
+      "sha256": "3744b674f3ce9823570d5c41cfbc00c8c94102c397325fc87f39f8142a3502d4",
+      "bytes": 6342,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/initial-theta5/build/InitialThetaFiveCoordinates.receipt.json"
+      ]
+    },
+    {
+      "module": "InitialRealizationCodes",
+      "source": "baseline-native/InitialRealizationCodes.lean",
+      "sha256": "459a892c9f8259ba081cbe51286fbd47aa4c47256ebf51be227c71212527ef86",
+      "bytes": 714,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/initial-theta5/build/InitialRealizationCodes.receipt.json"
+      ]
+    },
+    {
+      "module": "InitialThetaFiveCopy",
+      "source": "baseline-native/InitialThetaFiveCopy.lean",
+      "sha256": "0d3ef6101604b38bb4cdf9dc5cc213bb74044bc1ff9c9a26c5f955a9ea0f7cf4",
+      "bytes": 5918,
+      "pass_receipts": [
+        ".oma/erdos64-round9/turn-bridge/initial-theta5/build/InitialThetaFiveCopy.receipt.json"
+      ]
+    },
+    {
+      "module": "MissingClosurePublic",
+      "source": "baseline-native/MissingClosurePublic.lean",
+      "sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69",
+      "bytes": 4640,
+      "pass_receipts": [
+        ".oma/erdos64-round9/missing-closure/build/MissingClosurePublic.receipt.json"
+      ]
+    },
+    {
+      "module": "NativeStatementAudit",
+      "source": "baseline-native/NativeStatementAudit.lean",
+      "sha256": "3bcdd0d0b004f566c52a0e6d375a9c41898ebb49015bd730e150dd69a8b5bd20",
+      "bytes": 1123,
+      "pass_receipts": [
+        ".oma/erdos64-round9/missing-closure/build/NativeStatementAudit.receipt.json"
+      ]
+    }
+  ],
+  "source_bytes": 1645171
+}

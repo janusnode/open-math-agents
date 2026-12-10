@@ -1,0 +1,50 @@
+[
+  {
+    "module": "C3Part01G00",
+    "source_sha256": "1719f0c3f985bab1757922a64e5553d74180a21dce7061e5f6ad61812f722747",
+    "object_sha256": "8323fdaea603b771a1da4b73e42c3dc83f5497bc07ebf04e4560ed5d6318a9e8",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G00.receipt.json"
+  },
+  {
+    "module": "C3Part01G01",
+    "source_sha256": "0882b5c2f44e480718e22846a319333f364a0ba3dbe4c1d95d6464058d809365",
+    "object_sha256": "aaee48ab659b83a0884a43103a9442c067a05c48a8d9546b7cc8de12ff158ad4",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G01.receipt.json"
+  },
+  {
+    "module": "C3Part01G02",
+    "source_sha256": "d62336a9dac3e5bbbaa90caf3a7e5eb691590dacb6a584e0ac3850d5e7ae8e94",
+    "object_sha256": "c842456fc4a47c6eb314b82486fbf355b60fbe274383dd3d8c5f8a0b4d7b64a0",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G02.receipt.json"
+  },
+  {
+    "module": "C3Part01G03",
+    "source_sha256": "ced7d215086e7368d781a7c634637c68a115c6425e47fa1be7524defb7646511",
+    "object_sha256": "d73b784df38aed797ff4a274de70de80f76c021a05e71d5fc63084dc188d0f34",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G03.receipt.json"
+  },
+  {
+    "module": "C3Part01G04",
+    "source_sha256": "8425c6f555fff81a096346197da4c3854ce3ddc05e5e41596cbfc2baf17975d7",
+    "object_sha256": "0fa845a413f2d2b5232be0e23a01439b9e7a2d25e189d24c6f995328ab29d4fc",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G04.receipt.json"
+  },
+  {
+    "module": "C3Part01G05",
+    "source_sha256": "bbd4b9dcdfa58cd359ea269333528878e375e8df8b8e255cd7ed2add7e1bb671",
+    "object_sha256": "8e1050cef7c7e1b6bf8bcf700f26ef41f929edf95ec0830a8cf05c49f81116fc",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G05.receipt.json"
+  },
+  {
+    "module": "C3Part01G06",
+    "source_sha256": "69ae81aa45ce6303714ffe372c6ba7b28c89ff87f3373c644a1f43901709d54e",
+    "object_sha256": "b891b3562d6616d3355f460d9428752d18793add37067bdb5f108b7dcff4c72c",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G06.receipt.json"
+  },
+  {
+    "module": "C3Part01G07",
+    "source_sha256": "51368cf49094c438696b2af4e7327a872fd78dac20918844c7df4e587866a31f",
+    "object_sha256": "04851232c82b2f108393ddcdfb11cf9ec01e604ac59025e2d2ec906295c6c77d",
+    "foreignReceipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G07.receipt.json"
+  }
+]

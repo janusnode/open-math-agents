@@ -1,0 +1,12 @@
+{
+  "module": "OddNecessaryPrunes",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.602151707978919,
+  "peak_rss_bytes": 5892194304,
+  "source_bytes": 8738,
+  "source_sha256": "ebcc9a32097f7d0253e5a73d217bbcfa758f828dd11b22928d1fd5ea5e1e1c96",
+  "output_sha256": "582f9606583645272c4ef2dcf78740f1a2877c3f4488b5335e2447f9d8e862ab",
+  "log_sha256": "af193e0a30780840889051892a5f82f48b716e22b9a38cc51896bd90aeb7c714",
+  "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+}

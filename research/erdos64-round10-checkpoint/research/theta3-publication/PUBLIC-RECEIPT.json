@@ -1,0 +1,34 @@
+{
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245631",
+  "head": "cfe6ec9e3d29921e705b38d9cf518a88d6458bd0",
+  "author": "janusnode",
+  "title": "[batch] Erdos64: repairs, missing-coverage proof, theta3 normalization",
+  "body_verified": true,
+  "all_twelve_public_file_blobs_verified": true,
+  "state": "open",
+  "merged": false,
+  "site_acceptance_claimed": false,
+  "whole_erdos64_proved": false,
+  "covered_theta3_cases_remaining": 3,
+  "files": {
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.lean": {
+      "sha256": "f20f7d89e3dc67d9ca392d6c53587efa025ca7ca8704bdc101febdc87005d509",
+      "blob": "3917ec626b2b12c561b485cc012170bdaa095d51",
+      "bytes": 4275,
+      "receipt_sha256": "baeb0db3e5dcc50f7dafaf233308f5e50f9e5935f151fcd48a4d0631570edadc"
+    },
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.lean": {
+      "sha256": "ef54ae974b8877d0377dba63a3b85ac87223bdc56f56b2d31ada1bdf0bb97701",
+      "blob": "41d0634bd90f5cbd1b71c56bab408c96e431c765",
+      "bytes": 7386,
+      "receipt_sha256": "a7a47ff01bf6b52e68b9dc71f4245fba826a89ce911116d80611d9cac35f6a00"
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H1.lean": {
+      "sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86",
+      "blob": "64503d1a5b090218ee4b0dd11fb47c6ef1ae74d3",
+      "bytes": 308506,
+      "receipt_sha256": "d10e5cf6d49c750d17a145a418248de7d6d45f63ff6bdee9903520aae4738127"
+    }
+  },
+  "checked_at": "2026-12-10T16:16:47.225560+00:00"
+}

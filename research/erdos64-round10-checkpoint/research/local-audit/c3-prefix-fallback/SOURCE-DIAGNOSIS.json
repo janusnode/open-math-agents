@@ -1,0 +1,171 @@
+{
+  "status": "Diagnostic only; all concrete enumeration equations still require Lean checks",
+  "row": 5,
+  "face_order": [
+    0,
+    1,
+    4,
+    6,
+    2,
+    5,
+    3,
+    7
+  ],
+  "exact16_contact_order_preserved": true,
+  "candidate_splits": [
+    {
+      "depth": 2,
+      "early_states": 3,
+      "prefix_candidate_counts": [
+        32,
+        128
+      ],
+      "prefix_total": 160,
+      "later": [
+        {
+          "frontier_sizes": [
+            1,
+            3,
+            2,
+            8
+          ],
+          "candidate_pattern_counts": [
+            1153,
+            32,
+            96,
+            64
+          ],
+          "total": 1345
+        },
+        {
+          "frontier_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            1153,
+            32,
+            32,
+            32
+          ],
+          "total": 1249
+        },
+        {
+          "frontier_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            1153,
+            32,
+            32,
+            32
+          ],
+          "total": 1249
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "early_states": 5,
+      "prefix_candidate_counts": [
+        32,
+        128,
+        3459,
+        96
+      ],
+      "prefix_total": 3715,
+      "later": [
+        {
+          "frontier_sizes": [
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            32,
+            32
+          ],
+          "total": 64
+        },
+        {
+          "frontier_sizes": [
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            32,
+            32
+          ],
+          "total": 64
+        },
+        {
+          "frontier_sizes": [
+            0,
+            0
+          ],
+          "candidate_pattern_counts": [
+            32,
+            0
+          ],
+          "total": 32
+        },
+        {
+          "frontier_sizes": [
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            32,
+            32
+          ],
+          "total": 64
+        },
+        {
+          "frontier_sizes": [
+            1,
+            4
+          ],
+          "candidate_pattern_counts": [
+            32,
+            32
+          ],
+          "total": 64
+        }
+      ]
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05.lean",
+      "sha256": "593be4c91117fe1cdbc1b8de69a8d51d24bbb304f84a588a34dd7c1d7fda9aa7"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05Boxed.lean",
+      "sha256": "c14c6c08fe7f543c0f82436eb4ed83a8db75dd17119735407bc0ae6a84e80575"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05-plan.json",
+      "sha256": "f733e71b8c209d6adf57cffac76421df509d982166ed42ca7fc0e293f61c1aa7"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Row05-data.json",
+      "sha256": "0e5016fe29f95c3cfdd531aae9705ba1a49a6c564505bdc7d9e8d01ed1e8ad13"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Meta05.lean",
+      "sha256": "49149b6b0efa816c9a4efbd337f5a2d94f84483380730a9b12e9429223d5e4c5"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean",
+      "sha256": "d5f25432d65ffd64c7f2eec0496c00de5518e0190d4c97176422451c9223ce9a"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/generate_c3.py",
+      "sha256": "123b43182f22b163a81248ed798a0106418cfec376bc14e4a462e4933875495f"
+    }
+  ]
+}

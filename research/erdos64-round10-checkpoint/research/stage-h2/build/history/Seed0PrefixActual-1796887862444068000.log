@@ -1,0 +1,32 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:13:82: error: unexpected token 'set_option'; expected 'lemma'
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:19:80: error: Type mismatch
+  some target
+has type
+  Option NextTarget
+but is expected to have type
+  Option OddContact.NextTarget
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:20:31: error(lean.invalidField): Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  target
+has type `NextTarget` which does not have the necessary form.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:20:50: error(lean.invalidField): Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  target
+has type `NextTarget` which does not have the necessary form.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:17:13: error: Function expected at
+  AvoidsBadWitnesses
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  G
+
+Hint: The identifier `AvoidsBadWitnesses` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:22:13: error(lean.unknownIdentifier): Unknown identifier `PartialState`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:23:17: error(lean.unknownIdentifier): Unknown identifier `checkLeaf`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:25:17: error(lean.unknownIdentifier): Unknown identifier `PartialState`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:26:4: error(lean.unknownIdentifier): Unknown identifier `LeafEvidence`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:30:10: error(lean.unknownIdentifier): Unknown identifier `leafEvidence_of_checked`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:33:16: error(lean.unknownIdentifier): Unknown identifier `foldStates`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:36:17: error(lean.unknownIdentifier): Unknown identifier `foldStates`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:39:20: error(lean.unknownIdentifier): Unknown identifier `actual_extension_realization`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0PrefixActual.lean:39:9: error: Tactic `rcases` failed: `x✝ : Prop` is not an inductive datatype
+'StageH2.PrefixActual.next_copy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

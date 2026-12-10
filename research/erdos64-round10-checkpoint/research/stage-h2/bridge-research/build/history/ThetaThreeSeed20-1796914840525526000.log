@@ -1,0 +1,63 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:56:24: error: Type mismatch: After simplification, term
+  hij
+ has type
+  @Eq V (A ⟨↑i, hi⟩) (A ⟨↑j, hj⟩)
+but is expected to have type
+  @Eq V (A.toHom ⟨↑i, hi⟩) (A.toHom ⟨↑j, hj⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:57:38: error: Application type mismatch: The argument
+  h
+has type
+  ⟨↑i, hi⟩ = ⟨↑j, hj⟩
+but is expected to have type
+  i = j
+in the application
+  congrArg Fin.val h
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:64:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  12 ≤ d ≤ 19
+  0 ≤ c ≤ 3
+  c - d ≤ -1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑j - 8, ⋯⟩
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:72:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  0 ≤ d ≤ 3
+  12 ≤ c ≤ 19
+  c - d ≥ 1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑i - 8, ⋯⟩
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:75:24: error: Type mismatch: After simplification, term
+  hij
+ has type
+  @Eq V (B ⟨↑i - 8, ⋯⟩) (B ⟨↑j - 8, ⋯⟩)
+but is expected to have type
+  @Eq V (B.toHom ⟨↑i - 8, ⋯⟩) (B.toHom ⟨↑j - 8, ⋯⟩)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:78:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  12 ≤ d ≤ 19
+  12 ≤ c ≤ 19
+  c - d ≤ -1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑j - 8, ⋯⟩
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:89:8: error: Type mismatch: After simplification, term
+  A.toHom.map_rel' hij
+ has type
+  @Adj V G (A.toHom.toFun i) (A.toHom.toFun j)
+but is expected to have type
+  @Adj V G (A i) (A j)
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:90:8: error: Type mismatch: After simplification, term
+  B.toHom.map_rel' hij
+ has type
+  @Adj V G (B.toHom.toFun i) (B.toHom.toFun j)
+but is expected to have type
+  @Adj V G (B i) (B j)
+'ThetaThreeSeed20.copy_of_clean_theta_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,210 @@
+import PackedLeafInput
+import Seed2PhaseCertificates
+import PackedTraceSoundness
+import Seed2Targets
+import FiniteGraphHelpers
+import OddAllPrunes
+import OddRowRoots
+import OddSupportChoice
+import OddPhaseConstraints
+
+namespace StageH4.Row12
+open SimpleGraph Function OddContact DistinctSupportIncidence
+open Fin.NatCast
+
+def edges : List (ℕ × ℕ) := [(0,4),(0,10),(0,13),(1,9),(1,12),(1,14),(2,11),(2,12),(2,18),(3,13),(3,17),(3,23),(4,5),(5,6),(6,7),(6,29),(7,8),(8,9),(10,11),(12,24),(14,15),(15,16),(16,17),(18,19),(19,20),(20,21),(21,22),(22,23),(24,25),(25,26),(26,27),(27,28),(28,29)]
+abbrev H := OddContact.natEdgeGraph 30 edges
+def center : Fin 30 := 3
+def anchor : Fin 30 := 13
+def neighbors : Fin 30 → Finset (Fin 30) := ![{4,10,13},{9,12,14},{11,12,18},{13,17,23},{0,5},{4,6},{5,7,29},{6,8},{7,9},{1,8},{0,11},{2,10},{1,2,24},{0,3},{1,15},{14,16},{15,17},{3,16},{2,19},{18,20},{19,21},{20,22},{21,23},{3,22},{12,25},{24,26},{25,27},{26,28},{27,29},{6,28}]
+
+def face0Labels : Fin 12 → Fin 30 := ![0,10,11,2,12,1,14,15,16,17,3,13]
+def face0 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face0Labels (by decide) (by decide)
+
+def face1Labels : Fin 12 → Fin 30 := ![0,10,11,2,18,19,20,21,22,23,3,13]
+def face1 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face1Labels (by decide) (by decide)
+
+def face2Labels : Fin 12 → Fin 30 := ![0,4,5,6,7,8,9,1,12,2,11,10]
+def face2 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face2Labels (by decide) (by decide)
+
+def face3Labels : Fin 12 → Fin 30 := ![1,9,8,7,6,29,28,27,26,25,24,12]
+def face3 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face3Labels (by decide) (by decide)
+
+def indexed : Fin 4 → (cycleGraph 12).Copy H := ![face0,face1,face2,face3]
+def copies : List ((cycleGraph 12).Copy H) := [face0,face1,face2,face3]
+def faces : List (Fin 12 → Fin 30) := faceFunctions copies
+def links : List (PhaseConstraint 4) := [(0,3,1,3),(2,3,3,4)]
+def stored : Fin 4 → Fin 2 := ![0,0,1,1]
+set_option maxRecDepth 100000 in
+theorem links_shared : ∀ c∈links, SharedPhaseConstraint (fun a i => indexed a i) c := by
+  unfold SharedPhaseConstraint
+  decide
+set_option maxRecDepth 100000 in
+theorem phases_unique : ∀ sigma : Fin 4 → Fin 2,
+    phaseConstraintsBool (fun a i => indexed a i) links sigma=true → sigma=stored := by
+  intro sigma hs
+  apply OddContact.RowPhaseCertificatesFast.R_incidence1_9.unique sigma
+  change phaseConstraintsBool (fun a i => (indexed a i).val) links sigma=true
+  rw [phaseConstraintsBool_map Fin.val Fin.val_injective]
+  exact hs
+
+def phase (A : Fin 12 → Fin 30) : Fin 2 := if A=face0Labels then 0 else (if A=face1Labels then 0 else (if A=face2Labels then 1 else (if A=face3Labels then 1 else (0))))
+
+set_option maxRecDepth 100000 in
+theorem phase_binding : ∀ a, phase (fun i => indexed a i)=stored a := by decide
+theorem copies_indexed : ∀ A∈copies, ∃ a : Fin 4, A=indexed a := by
+  intro A hA
+  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA
+  rcases hA with rfl | rfl | rfl | rfl
+  · exact ⟨0,rfl⟩
+  · exact ⟨1,rfl⟩
+  · exact ⟨2,rfl⟩
+  · exact ⟨3,rfl⟩
+
+private theorem family_ne01 : Set.range face0≠Set.range face1 := by
+  intro h
+  have hy : (12 : Fin 30)∈Set.range face0 := by decide
+  have hn : (12 : Fin 30)∉Set.range face1 := by decide
+  rw [h] at hy
+  exact hn hy
+
+private theorem family_ne02 : Set.range face0≠Set.range face2 := by
+  intro h
+  have hy : (14 : Fin 30)∈Set.range face0 := by decide
+  have hn : (14 : Fin 30)∉Set.range face2 := by decide
+  rw [h] at hy
+  exact hn hy
+
+private theorem family_ne12 : Set.range face1≠Set.range face2 := by
+  intro h
+  have hy : (18 : Fin 30)∈Set.range face1 := by decide
+  have hn : (18 : Fin 30)∉Set.range face2 := by decide
+  rw [h] at hy
+  exact hn hy
+
+def supportVertex : Fin 30 := 0
+def family : SupportFamily H supportVertex 3 :=
+  familyOfTriple face0 face1 face2 (by decide) (by decide) (by decide) family_ne01 family_ne02 family_ne12
+def known : Fin 2 → (cycleGraph 12).Copy H := ![face0,face1]
+theorem known_at_center : ∀ A∈copies, center∈Set.range A →
+    ∃ j : Fin 2, Set.range A=Set.range (known j) := by
+  intro A hA hm
+  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA
+  rcases hA with rfl | rfl | rfl | rfl
+  · exact ⟨0,rfl⟩
+  · exact ⟨1,rfl⟩
+  · exact False.elim ((by decide : center∉Set.range face2) hm)
+  · exact False.elim ((by decide : center∉Set.range face3) hm)
+
+def codes : Fin 30 → ℕ := ![97301312882437641474710677233461673980183320869511808,218945750811021816678993013899727594080065999718629452,267958669719538815145380294848014936105892435205038859,316229238594913692229165456891511840057465033831797837,121626622977939406760072590430159296825712055402102784,145951956227632345472034323860674247896228251047051652,705434454820106764483553735177965682274490983986254277,145951956317543289131833099099428280990314416479699462,170277285217529144023967844273372165995308351315808839,194561036761793871251386590698130887285461066421899329,1020727408496798690530944034482647587681764160192,240212594702004299122693033874782923042302349009232010,33067240084952364704890098098926603141700930062524482,1061940184267959332068792674785182459101184,24325326050444810601462360626101316685055845103046721,340554564637572148210688652739642281567334126705501072,364879890683062450208165945226709717140894646091969489,72977184450680922134133773986087183872065344908309507,48650652096998260080408780371651610154442030290837634,437855868819533348245999197582096771204492479605843090,462181194865023646235023554203309320234867191591548115,534397006562572885997923556641443063056075816263304470,559470621446371078042602759447786389668110082296862039,72975978143544968728504137313897544649242769867157699,608133151110354997204291243174619285742019088573580044,632458475710190639546502070430467472378889557235566104,656783708984580912998131183025217699171535744391288409,681103097680366453831501443912700484387980173911369372,705048433300161607447541478475165147977212483798939357,705054372091970333089087950888031062570652822085853574]
+def oracle : Fin 30 → Fin 30 → Option (List (Fin 30)) := packedTraceOracle (by decide) codes
+def distance : Fin 30 → Fin 30 → ℕ := ![![0,5,3,2,1,2,3,4,5,6,1,2,4,1,6,5,4,3,4,5,6,5,4,3,5,6,7,6,5,4],![5,0,2,5,6,5,4,3,2,1,4,3,1,6,1,2,3,4,3,4,5,6,7,6,2,3,4,5,6,5],![3,2,0,5,4,5,6,5,4,3,2,1,1,4,3,4,5,6,1,2,3,4,5,6,2,3,4,5,6,7],![2,5,5,0,3,4,5,6,7,6,3,4,6,1,4,3,2,1,6,5,4,3,2,1,7,8,9,8,7,6],![1,6,4,3,0,1,2,3,4,5,2,3,5,2,7,6,5,4,5,6,7,6,5,4,6,7,6,5,4,3],![2,5,5,4,1,0,1,2,3,4,3,4,6,3,6,7,6,5,6,7,8,7,6,5,7,6,5,4,3,2],![3,4,6,5,2,1,0,1,2,3,4,5,5,4,5,6,7,6,7,8,9,8,7,6,6,5,4,3,2,1],![4,3,5,6,3,2,1,0,1,2,5,6,4,5,4,5,6,7,6,7,8,9,8,7,5,6,5,4,3,2],![5,2,4,7,4,3,2,1,0,1,6,5,3,6,3,4,5,6,5,6,7,8,9,8,4,5,6,5,4,3],![6,1,3,6,5,4,3,2,1,0,5,4,2,7,2,3,4,5,4,5,6,7,8,7,3,4,5,6,5,4],![1,4,2,3,2,3,4,5,6,5,0,1,3,2,5,6,5,4,3,4,5,6,5,4,4,5,6,7,6,5],![2,3,1,4,3,4,5,6,5,4,1,0,2,3,4,5,6,5,2,3,4,5,6,5,3,4,5,6,7,6],![4,1,1,6,5,6,5,4,3,2,3,2,0,5,2,3,4,5,2,3,4,5,6,7,1,2,3,4,5,6],![1,6,4,1,2,3,4,5,6,7,2,3,5,0,5,4,3,2,5,6,5,4,3,2,6,7,8,7,6,5],![6,1,3,4,7,6,5,4,3,2,5,4,2,5,0,1,2,3,4,5,6,7,6,5,3,4,5,6,7,6],![5,2,4,3,6,7,6,5,4,3,6,5,3,4,1,0,1,2,5,6,7,6,5,4,4,5,6,7,8,7],![4,3,5,2,5,6,7,6,5,4,5,6,4,3,2,1,0,1,6,7,6,5,4,3,5,6,7,8,9,8],![3,4,6,1,4,5,6,7,6,5,4,5,5,2,3,2,1,0,7,6,5,4,3,2,6,7,8,9,8,7],![4,3,1,6,5,6,7,6,5,4,3,2,2,5,4,5,6,7,0,1,2,3,4,5,3,4,5,6,7,8],![5,4,2,5,6,7,8,7,6,5,4,3,3,6,5,6,7,6,1,0,1,2,3,4,4,5,6,7,8,9],![6,5,3,4,7,8,9,8,7,6,5,4,4,5,6,7,6,5,2,1,0,1,2,3,5,6,7,8,9,10],![5,6,4,3,6,7,8,9,8,7,6,5,5,4,7,6,5,4,3,2,1,0,1,2,6,7,8,9,10,9],![4,7,5,2,5,6,7,8,9,8,5,6,6,3,6,5,4,3,4,3,2,1,0,1,7,8,9,10,9,8],![3,6,6,1,4,5,6,7,8,7,4,5,7,2,5,4,3,2,5,4,3,2,1,0,8,9,10,9,8,7],![5,2,2,7,6,7,6,5,4,3,4,3,1,6,3,4,5,6,3,4,5,6,7,8,0,1,2,3,4,5],![6,3,3,8,7,6,5,6,5,4,5,4,2,7,4,5,6,7,4,5,6,7,8,9,1,0,1,2,3,4],![7,4,4,9,6,5,4,5,6,5,6,5,3,8,5,6,7,8,5,6,7,8,9,10,2,1,0,1,2,3],![6,5,5,8,5,4,3,4,5,6,7,6,4,7,6,7,8,9,6,7,8,9,10,9,3,2,1,0,1,2],![5,6,6,7,4,3,2,3,4,5,6,7,5,6,7,8,9,8,7,8,9,10,9,8,4,3,2,1,0,1],![4,5,7,6,3,2,1,2,3,4,5,6,6,5,6,7,8,7,8,9,10,9,8,7,5,4,3,2,1,0]]
+def lengths (u v : Fin 30) : Option ℕ := some (distance u v)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem neighbors_valid : ∀ u v, v∈neighbors u → H.Adj u v := by decide
+
+def next (u v : Fin 30) : Fin 30 :=
+  ⟨packedCell codes u v % 30, Nat.mod_lt _ (by decide)⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem distance_zero : ∀ u v : Fin 30, distance u v=0 ↔ u=v := by decide
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem distance_bound : ∀ u v : Fin 30, distance u v ≤ 30 := by decide
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem local_step : ∀ u v : Fin 30, u≠v →
+    H.Adj u (next u v) ∧ distance (next u v) v+1=distance u v := by
+  intro u
+  fin_cases u <;> decide
+
+theorem oracle_facts (u v : Fin 30) : ∃ p,
+    oracle u v=some p ∧ OldPathValid H u v p ∧ p.length-1=distance u v := by
+  obtain ⟨p,hp,hvalid,hlen,_⟩ := traceOldPath_of_decreasing H v next
+    (fun x => distance x v) (fun x => distance_zero x v)
+    (fun x hx => (local_step x v hx).1) (fun x hx => (local_step x v hx).2)
+    30 u (distance_bound u v)
+  refine ⟨p,?_,hvalid,hlen⟩
+  dsimp only [oracle,packedTraceOracle,packedHop,next]
+  dsimp only [next] at hp
+  exact hp
+
+theorem oracle_valid : OracleValid H oracle := by
+  intro u v
+  obtain ⟨p,hp,hvalid,_⟩ := oracle_facts u v
+  simpa only [hp,OracleEntryValid] using hvalid
+
+theorem lengths_valid : LengthSummaryValid oracle lengths := by
+  intro u v d hd
+  obtain ⟨p,hp,_,hlen⟩ := oracle_facts u v
+  refine ⟨p,hp,?_⟩
+  change some (distance u v)=some d at hd
+  exact hlen.trans (Option.some.inj hd)
+
+
+
+def S : Finset (Fin 30) := {3, 13, 17, 23}
+def rootM (other : Fin 30) : Fin 12 → Option (Fin 30) :=
+  rowRootAssignment center anchor other
+def allow (A : Fin 12 → Fin 30) (p : OverlapPattern) : Bool := patternMatePhase (phase A) p
+def prune (state : PartialState (Fin 30)) : Bool := allNecessaryPrune neighbors anchor lengths state
+def stream (other : Fin 30) : List (PartialState (Fin 30)) :=
+  enumerateFilteredStates allow prune S (rootM other) faces
+
+def portP : Fin 30 := 17
+def portQ : Fin 30 := 23
+def centerFace : Fin 4 := 0
+def centerPos : Fin 12 := 10
+theorem centerFace_eq : indexed centerFace centerPos=center := by decide
+theorem centerMate_eq : phaseNeighbor (fun i => indexed centerFace i) (stored centerFace) centerPos=anchor := by decide
+set_option maxRecDepth 100000 in
+theorem faces_cover : supportAfter S faces=Finset.univ := by decide
+theorem root_supportP : rowRootSupport center anchor portP portQ=S := by decide
+theorem root_supportQ : rowRootSupport center anchor portQ portP=S := by decide
+theorem adj_anchor : H.Adj center anchor := by decide
+theorem adj_portP : H.Adj center portP := by decide
+theorem adj_portQ : H.Adj center portQ := by decide
+theorem anchor_ne_portP : anchor≠portP := by decide
+theorem anchor_ne_portQ : anchor≠portQ := by decide
+theorem ports_ne : portP≠portQ := by decide
+
+def expected17 : List (PartialState (Fin 30)) := [(Finset.univ,![some 3,some 13,none,none,none,none,none,none,none,none,some 16,some 17]),(Finset.univ,![some 3,some 13,none,none,none,none,some 29,some 28,none,none,some 16,some 17]),(Finset.univ,![some 3,some 13,some 0,some 10,none,none,none,none,none,none,some 16,some 17]),(Finset.univ,![some 3,some 13,none,none,none,none,none,none,some 14,some 15,some 16,some 17])]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem stream17_exact : stream 17=expected17 := by decide
+def input17 : List Char := OddContact.leafChars 120 0x3608628e494e04920718510040c3435d65544d208b2a28e49669d03ce04c61969b71d18510080c3608628dd71b69960c0924d45565c34503ce04920718510080c38f4279a59238a180d0d759551348231865a6dc7461c824180c
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem leaves17_checked : foldStates (fun state => checkLeaf StageH4.successors12
+    (extensionEdges edges (cycleLabel state.2)) [] (cycleLabel state.2)) expected17 input17=some [] := by decide
+theorem enumeration17_checked : checkEnumeration StageH4.successors12
+    edges [] allow prune S (rootM 17) faces input17=some [] := by
+  rw [checkEnumeration,←foldFilteredEnumeration_eq,show enumerateFilteredStates allow prune S (rootM 17) faces=expected17 from stream17_exact]
+  exact leaves17_checked
+
+def expected23 : List (PartialState (Fin 30)) := [(Finset.univ,![some 3,some 13,none,none,none,none,none,none,none,none,some 22,some 23]),(Finset.univ,![some 3,some 13,none,none,none,none,some 29,some 28,none,none,some 22,some 23]),(Finset.univ,![some 3,some 13,none,none,none,none,some 27,some 26,none,none,some 22,some 23]),(Finset.univ,![some 3,some 13,none,none,none,none,some 9,some 8,none,none,some 22,some 23]),(Finset.univ,![some 3,some 13,none,none,none,none,none,none,some 20,some 21,some 22,some 23]),(Finset.univ,![some 3,some 13,some 0,some 10,none,none,none,none,none,none,some 22,some 23])]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem stream23_exact : stream 23=expected23 := by decide
+def input23 : List Char := OddContact.leafChars 188 0x3434503ce04920719d71b69960c0924d45569e69648e228080c3608628e49545565c34503ce04920719d71b69960c08b28080c28b0924d45569e620718510040c28b0924d45569e669960c04e3d04433608628db71d18510080c3608628dd71b69960c0924d45565c34503ce04920718510080c3608628e49669d65c34503ce04920719d71b69960c08b28080c
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+theorem leaves23_checked : foldStates (fun state => checkLeaf StageH4.successors12
+    (extensionEdges edges (cycleLabel state.2)) [] (cycleLabel state.2)) expected23 input23=some [] := by decide
+theorem enumeration23_checked : checkEnumeration StageH4.successors12
+    edges [] allow prune S (rootM 23) faces input23=some [] := by
+  rw [checkEnumeration,←foldFilteredEnumeration_eq,show enumerateFilteredStates allow prune S (rootM 23) faces=expected23 from stream23_exact]
+  exact leaves23_checked
+
+#print axioms oracle_valid
+#print axioms enumeration17_checked
+#print axioms enumeration23_checked
+end StageH4.Row12

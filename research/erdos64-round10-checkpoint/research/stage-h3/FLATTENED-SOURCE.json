@@ -1,0 +1,530 @@
+{
+  "status": "Generated; full standalone check pending",
+  "modules": [
+    {
+      "module": "OddPatchBridge",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPatchBridge.lean",
+      "source_bytes": 5338,
+      "source_sha256": "21da37b67df75d7e07db81c5ce204c3a9fe5d724980e397d5707eb94e14511b5",
+      "flattened_bytes": 4929,
+      "flattened_sha256": "4eaa05902cdada4b0c58474349e733a1ee82beb5e08a1076a51b46cd0ae9d254"
+    },
+    {
+      "module": "ThetaTripleMissingPublic",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/ThetaTripleMissingPublic.lean",
+      "source_bytes": 120628,
+      "source_sha256": "db29825e43f9431229de88fd731fc0f9ee54afd361c41c5e18ed19c069c4d7fd",
+      "flattened_bytes": 113902,
+      "flattened_sha256": "8384bc605794369eea611d1887cfe3b270d6d813d37c42efb87fac5d335a964f"
+    },
+    {
+      "module": "OddContactIntervals",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddContactIntervals.lean",
+      "source_bytes": 7491,
+      "source_sha256": "489c39021e7f642e849a23030b96a4a47f5d42b3d9c0aef84c15af034140749b",
+      "flattened_bytes": 6962,
+      "flattened_sha256": "0ffcddf54827b4a36ca5ba225c728510cf7d94a56e2e7589ef4e45bd53739458"
+    },
+    {
+      "module": "OddMatchingPhase",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean",
+      "source_bytes": 4771,
+      "source_sha256": "b6eb305907be8917550d5f063deda025ac490f05bf92df4b7004d1ee6a392680",
+      "flattened_bytes": 4215,
+      "flattened_sha256": "04dd7eea4dcb1e0f6b696940a0adb746a6e50d125a0ab900c0cf19c87faf5faf"
+    },
+    {
+      "module": "OddPatternMerge",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPatternMerge.lean",
+      "source_bytes": 7753,
+      "source_sha256": "97aa968f9e330b7906f7f9f2c68e6414e04bef052e8d348dc46f5641e2219d90",
+      "flattened_bytes": 7332,
+      "flattened_sha256": "b4e9163f27a183860b652177354358b9dcad802c746666b50ca76290ef618a73"
+    },
+    {
+      "module": "OddRootedPatterns",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddRootedPatterns.lean",
+      "source_bytes": 3208,
+      "source_sha256": "6f4b300994a610e88777d98f829f08176607eaa479a9efaff733e073b62d9809",
+      "flattened_bytes": 2791,
+      "flattened_sha256": "7d1f8f0a400d68f7430d4532e7aea974a44a46abe1d8c39fe9f8d6899eafe956"
+    },
+    {
+      "module": "OddEnumeration",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddEnumeration.lean",
+      "source_bytes": 5635,
+      "source_sha256": "93b6354e7c700c45aaef73a1141f04668e9cff37b4bf35d41eafc46de7b38cf0",
+      "flattened_bytes": 5193,
+      "flattened_sha256": "a203cfe0d44c472cf29fe951ec977f1f4dd32b9ee151886a0c197268400fc2b2"
+    },
+    {
+      "module": "OddNatAdapter",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddNatAdapter.lean",
+      "source_bytes": 4581,
+      "source_sha256": "aff79ac8327e249907fc0f77d8bd8f70e4835da8888434a5680d360df76a6ceb",
+      "flattened_bytes": 4165,
+      "flattened_sha256": "72e9677c205797a50ed8691a547739f9ebcc033edcacb40c94ffb078d337d235"
+    },
+    {
+      "module": "OddGraphEnumeration",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddGraphEnumeration.lean",
+      "source_bytes": 8316,
+      "source_sha256": "bc648d903da0739ea1474186b846a85a420a60fe6b38cff94a0ed7e4c126d4d2",
+      "flattened_bytes": 7142,
+      "flattened_sha256": "d79378046ab893a5a9b9a688c4b9a9b2f06fa57c875e410952703187f135f252"
+    },
+    {
+      "module": "DistinctSupportIncidence",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/DistinctSupportIncidence.lean",
+      "source_bytes": 6009,
+      "source_sha256": "4ea529a614a7e6ed3ec47746db9e8f1d02fc4587c33e74d0acaec5c1e41dd011",
+      "flattened_bytes": 4910,
+      "flattened_sha256": "136e9145f3727673e6dc842bf207cb02fda237f7709c6f09b8dee2355aeae923"
+    },
+    {
+      "module": "OddSupportChoice",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddSupportChoice.lean",
+      "source_bytes": 4285,
+      "source_sha256": "fe87ea74e839d1c50c7422dd58dc0677fd871a99b34f85cf38fd581046261942",
+      "flattened_bytes": 3756,
+      "flattened_sha256": "72ff31f6d2a34756ad8975e31ad469178391d8d7fbaa8dda96cd1fe1b417e75d"
+    },
+    {
+      "module": "OddMateFromFaces",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddMateFromFaces.lean",
+      "source_bytes": 1958,
+      "source_sha256": "74a79089482d7cc738cc40a126c12ec9ddc0969abf53d4031c3c58c1612b4596",
+      "flattened_bytes": 1539,
+      "flattened_sha256": "2e43d0c7d9a21f9702f45ccf8bafb1fdcdc3710ea247513131d2a05cc5c7cd26"
+    },
+    {
+      "module": "OddPhaseConstraints",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPhaseConstraints.lean",
+      "source_bytes": 4564,
+      "source_sha256": "8ebe4500676317b6ef3986884eadd7152f4eb0ab648c3fea2e1150b1c51c9799",
+      "flattened_bytes": 4104,
+      "flattened_sha256": "3ae404511f5684fb9442dd21938bc6d1edf18455d765e166aaab45dc719216bf"
+    },
+    {
+      "module": "OddFilteredEnumeration",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddFilteredEnumeration.lean",
+      "source_bytes": 7204,
+      "source_sha256": "f54048386eb669663991673edf6641254bb4d297f30bc699b60b7b4f62a21423",
+      "flattened_bytes": 6658,
+      "flattened_sha256": "82f04a8dfb75ba95c9af08ef04efe8425018afa8ac88e4002dd3da93091221c3"
+    },
+    {
+      "module": "OddNecessaryPrunes",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddNecessaryPrunes.lean",
+      "source_bytes": 8738,
+      "source_sha256": "ebcc9a32097f7d0253e5a73d217bbcfa758f828dd11b22928d1fd5ea5e1e1c96",
+      "flattened_bytes": 8497,
+      "flattened_sha256": "0b87cd9c3ba22eadfbe34db31a06ae848e1fbf85c4dca7fe6215e03ec19a7196"
+    },
+    {
+      "module": "OddShortLengthPrune",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddShortLengthPrune.lean",
+      "source_bytes": 5199,
+      "source_sha256": "7b4ebc600fac95dc6d7adc0fbfd850b5575bf71ce4b7f71fa10759e0d9cdd6f1",
+      "flattened_bytes": 4922,
+      "flattened_sha256": "e42414176d9a53b48f304e3f087bd7018d6201ef118085c57d493e5e875ac359"
+    },
+    {
+      "module": "OddAllPrunes",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddAllPrunes.lean",
+      "source_bytes": 1657,
+      "source_sha256": "82372d3cbf989d97967acc02f949eb2c1902df5ff4ca2c955992c7ddbc75b1bf",
+      "flattened_bytes": 1398,
+      "flattened_sha256": "4704fe7b5c7a54f266e1f0728734c4b878b72cddc2aeb1081484766fc3427b8e"
+    },
+    {
+      "module": "OddWitnesses",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddWitnesses.lean",
+      "source_bytes": 795,
+      "source_sha256": "ce1bf2c582b01ee9a3fe13d91745e3f87715e681871f8b0211d8ff01462dc734",
+      "flattened_bytes": 616,
+      "flattened_sha256": "6aeaf318b9994f3eee2e0b7145cfd967e112cf902f596458499946a9276badc4"
+    },
+    {
+      "module": "OddWitnessSemantics",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddWitnessSemantics.lean",
+      "source_bytes": 6672,
+      "source_sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526",
+      "flattened_bytes": 6494,
+      "flattened_sha256": "7a9d27c4a2f2be1b3d7ce0d1414518ad4017e31d5da90998e23b119eec1e0101"
+    },
+    {
+      "module": "OddNextPatch",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddNextPatch.lean",
+      "source_bytes": 3182,
+      "source_sha256": "f9981c16b8c2e345932e20c4b008084520c1a780be8ea19bba6279306c8b7cea",
+      "flattened_bytes": 2997,
+      "flattened_sha256": "09fe7da074c6b27526884ab98b9a038b64af6970e951229897186f9d6043fa1b"
+    },
+    {
+      "module": "OddActualExtension",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddActualExtension.lean",
+      "source_bytes": 3205,
+      "source_sha256": "3636544bfdb8c0843cf0d4dc60a08c45390e1ceb0f4009089f9e4690e515abd1",
+      "flattened_bytes": 2872,
+      "flattened_sha256": "9cfdbea09cdd2cacfcfea4a04ae12dfbf7a504a97b2eee23ace6227f14eb4def"
+    },
+    {
+      "module": "OddSupportSemantics",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddSupportSemantics.lean",
+      "source_bytes": 3560,
+      "source_sha256": "711df41905df817fc3276d69e00939004514026b75342acdd7c3c429041bc8c4",
+      "flattened_bytes": 3196,
+      "flattened_sha256": "9ba26909038dca83d317c541eac3df57849b04b1528dc46c64e1a4641938556c"
+    },
+    {
+      "module": "OddBasicWitnessParser",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddBasicWitnessParser.lean",
+      "source_bytes": 4735,
+      "source_sha256": "5788ee83621a27bb0421302c1d09b67b0113aa02117f947d26ce0f144ad1f961",
+      "flattened_bytes": 4623,
+      "flattened_sha256": "82eb7e989d96eb78cdeaa12bc2376cb5deb9b768ad326dd3fbe6766e4bef8189"
+    },
+    {
+      "module": "OddNextParser",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddNextParser.lean",
+      "source_bytes": 2933,
+      "source_sha256": "20945c38a3683dd10c78f4b2bc7d4da81fb5a53172df7839e21a794b73539e82",
+      "flattened_bytes": 2904,
+      "flattened_sha256": "78e2bfaa568c51c7440cbfcb3801c9cdc259dc88e92f0fa4c04192dd3213593d"
+    },
+    {
+      "module": "OddLeafEvidence",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddLeafEvidence.lean",
+      "source_bytes": 4939,
+      "source_sha256": "cbddcf9b6093442bd6e4cbbb265e583c56ec5bc60eef5817e191bad98b2d8578",
+      "flattened_bytes": 4611,
+      "flattened_sha256": "424131909592c946bfe5fb7628aa3b2a7d54c0ab4ea534018176aa9398906897"
+    },
+    {
+      "module": "OddFoldChecker",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/OddFoldChecker.lean",
+      "source_bytes": 6244,
+      "source_sha256": "f5b92c868cd07c4f5123f3ef6b4998dfd8347e10da91537726215f2635f3dd03",
+      "flattened_bytes": 5840,
+      "flattened_sha256": "dca1ea488f676493a46ed9a57b5ee73f16de861d61354b136e8ffe7ef89ae47e"
+    },
+    {
+      "module": "OddRowTransition",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddRowTransition.lean",
+      "source_bytes": 4743,
+      "source_sha256": "9cf21d0365f71e0f126ef85ebe3de9d54ce7bc78013f08f9e2e898d571345480",
+      "flattened_bytes": 4101,
+      "flattened_sha256": "3e6796235ecfde2f11a0600ef6994dbccb50605c9630dcece1c922e754b41d77"
+    },
+    {
+      "module": "OldOrFresh",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/OldOrFresh.lean",
+      "source_bytes": 6934,
+      "source_sha256": "072c7147438db963449cbe597f45ce230960955e54926fd71c58e3d45742715f",
+      "flattened_bytes": 6782,
+      "flattened_sha256": "abbdeb0c74fb2d6e89116dabbab0db2a3aaedb885e948329e78b3619cb867e70"
+    },
+    {
+      "module": "OddRowRoots",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddRowRoots.lean",
+      "source_bytes": 2661,
+      "source_sha256": "94dc52a8b07aa7cffeb9bc101d9d620a0e45393075826f23b84ba8666aed76e7",
+      "flattened_bytes": 2295,
+      "flattened_sha256": "6777494ae2de94374219a2ee6176e35d138c1d831553c0684aea7b4a93148b52"
+    },
+    {
+      "module": "RootCaseCover",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/RootCaseCover.lean",
+      "source_bytes": 2469,
+      "source_sha256": "bc0ed3eecc7a45c626638064b5e55942240557e82ea1162d8dad5b26b2299dce",
+      "flattened_bytes": 2212,
+      "flattened_sha256": "e883b3cba85b38febc14a80eeaa1dcb52d6a21a0d4384f54e4a61ec67da8863d"
+    },
+    {
+      "module": "ThetaFiveMissingMatching",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/ThetaFiveMissingMatching.lean",
+      "source_bytes": 3812,
+      "source_sha256": "f5ccd1e1094c7c26ce9a4e16a42f3a59c88e84b4699e067a1c968bbd4330f067",
+      "flattened_bytes": 3418,
+      "flattened_sha256": "7efd0cf3db90e5b880e1481fef5c35b5feadee5ec71489e5853c2481d5770c0c"
+    },
+    {
+      "module": "CycleOrientation",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/CycleOrientation.lean",
+      "source_bytes": 1580,
+      "source_sha256": "02ec35e4fccc5109b53642122b54b7d1438ea2c21617dd2fabe06f035b73e89d",
+      "flattened_bytes": 1277,
+      "flattened_sha256": "f8c703e6611ce6483fb8803d7feccabec7cf98ba0f7ff1d036a445def24ab9ad"
+    },
+    {
+      "module": "OddActualRow",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean",
+      "source_bytes": 5887,
+      "source_sha256": "245e759a355ac1d3856d1d09c6196a3cf92d5e7bf457755dd3a1f46532286698",
+      "flattened_bytes": 5355,
+      "flattened_sha256": "314d9af2fdb8269e9e2505b6e7370bb688457bf481040767fed629027dfecc00"
+    },
+    {
+      "module": "StageH3Common",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/StageH3Common.lean",
+      "source_bytes": 3099,
+      "source_sha256": "3be7144460fcd9bf3cb61cc83e8774b9dac703af63f54b25e26fc2db7961fb5f",
+      "flattened_bytes": 2936,
+      "flattened_sha256": "5976b3347d9f7eda3745ab757270ee4512f8887cb48dfbcb383ddf9635adc3f7"
+    },
+    {
+      "module": "RawSeed1Target",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/RawSeed1Target.lean",
+      "source_bytes": 1066,
+      "source_sha256": "afa83e345374d6f335a11ffd2a3e43fef46080f70b15144f81611969241376df",
+      "flattened_bytes": 1051,
+      "flattened_sha256": "0b820ccbb7386ad155d1cf8d586bf034a2d7f3ea352dfb28e068e83fd49be721"
+    },
+    {
+      "module": "FiniteGraphHelpers",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/FiniteGraphHelpers.lean",
+      "source_bytes": 1092,
+      "source_sha256": "5c44e80fcc09ec75c4288bc5f4162583ecc192c07407a134205866b0aa409869",
+      "flattened_bytes": 897,
+      "flattened_sha256": "9ab9e780a87070cc13c502a0886b4f38df21196658e5963566718bb0199aac9c"
+    },
+    {
+      "module": "TurnVertexBridgeStandalone",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/TurnVertexBridgeStandalone.lean",
+      "source_bytes": 8357,
+      "source_sha256": "70192a0884e2552a17459e08758b40ae06e98810c8fa9692efd07a79b846985d",
+      "flattened_bytes": 7248,
+      "flattened_sha256": "fd449bd080a0c722c34dfc7da7f81dc8e8dbd7665aebf612107bcd5525e4a3fe"
+    },
+    {
+      "module": "TerminalTurnCertificates",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/TerminalTurnCertificates.lean",
+      "source_bytes": 5146,
+      "source_sha256": "f0c02d2b31a18b769a95d4d9c13539e706c0376e5498cf9c41d06561d157b6a8",
+      "flattened_bytes": 4861,
+      "flattened_sha256": "08c79c02f27080ec69e37346de7377fea0e068cd21b71e01ae459c5af1f79ff4"
+    },
+    {
+      "module": "GraphRealization",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/GraphRealization.lean",
+      "source_bytes": 2319,
+      "source_sha256": "23951384b86e70439af98f355e138ebfaa9fcbd121e750e642a29356897a7df8",
+      "flattened_bytes": 2127,
+      "flattened_sha256": "7932e2d4f9b7f27b08211ac3d1e32072f419e7cf711f33bc2133d9159c530be0"
+    },
+    {
+      "module": "DegreeTwoOldCases",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/DegreeTwoOldCases.lean",
+      "source_bytes": 3722,
+      "source_sha256": "800bdcf3956ac80d2a52d53e7da0a7b5235e799fe92dea394588d6ebbd15589a",
+      "flattened_bytes": 3575,
+      "flattened_sha256": "318e37a610cf013e3a059a08adff58648a71bccca44057754efc7f275a0bb127"
+    },
+    {
+      "module": "PackedLeafInput",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedLeafInput.lean",
+      "source_bytes": 454,
+      "source_sha256": "cbb59015b3668116f403d73f3b85d863d6d3cc5931a9e351d6a9d1e276375103",
+      "flattened_bytes": 358,
+      "flattened_sha256": "8198873e4fed4bb6c060bd987373541c1042624df0eb4a5704de9b9c4ebb4b5c"
+    },
+    {
+      "module": "OddPhaseLabels",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/OddPhaseLabels.lean",
+      "source_bytes": 2637,
+      "source_sha256": "9a2e2104bff0d1b7d859d7d986f8ac42c09bc8e095c5aa84c5fbda01fe3b7103",
+      "flattened_bytes": 2179,
+      "flattened_sha256": "0b8239b89c8e0c10bc9a7514bd0655e1eedec686a6121b62ffa0146cdb2b6dea"
+    },
+    {
+      "module": "Seed1PhaseCertificates",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1PhaseCertificates.lean",
+      "source_bytes": 16834,
+      "source_sha256": "5fa0b916aed5441ebc8adeba3ff6afa7f9e9685ab1b4f62d4358cdcdcc2261ce",
+      "flattened_bytes": 20066,
+      "flattened_sha256": "65d6032d02815dc3d61884b1de569950f5246d20af5d23a99241124bfb71f7f3"
+    },
+    {
+      "module": "OddPackedPathOracle",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/OddPackedPathOracle.lean",
+      "source_bytes": 696,
+      "source_sha256": "77bb9a1b132411778f955dfcaeeb1556eddf2446017d6409994e9c66d0b630f7",
+      "flattened_bytes": 439,
+      "flattened_sha256": "2d1c472f1a33406e9d17117719fbb38ae4078b14cbf2b7608e9cbcd39651b7d3"
+    },
+    {
+      "module": "PackedTraceSoundness",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedTraceSoundness.lean",
+      "source_bytes": 2513,
+      "source_sha256": "7e6c26b78679e82e709b4decf656a90f710aa67f2c59546851a9a9811541628b",
+      "flattened_bytes": 2277,
+      "flattened_sha256": "72a757bc3ff04e89d0d2c8aabbb1a625651aaf24dd74b2b37e0c78f29e8c68a2"
+    },
+    {
+      "module": "Seed1Targets",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Targets.lean",
+      "source_bytes": 3837,
+      "source_sha256": "7ff8972dfbf1ba99adabce16a2715fc3675eba8bba308d49bd085338f4a9ae24",
+      "flattened_bytes": 3814,
+      "flattened_sha256": "25a3b1d72ce7d05afb21c35be77326fe2b7efa3bf4f30d086220c586e94e9b7f"
+    },
+    {
+      "module": "Seed1Data01",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data01.lean",
+      "source_bytes": 12229,
+      "source_sha256": "543dc5026d40c51422baea1434d8c59a92d1d722acf7c3ac4a9048e62ecbda65",
+      "flattened_bytes": 11911,
+      "flattened_sha256": "b6550ba71d4fae5dcd7c8fc9adfd5dff7544380a839e7781ccaff6460d4b996f"
+    },
+    {
+      "module": "Seed1Instance01",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance01.lean",
+      "source_bytes": 1843,
+      "source_sha256": "8395faf1ae15464192f7844a755fecd6ade5b79e30788a9e1767f03b705a1d87",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "ea7b149f5894d91b7c8c0f49a443bab4a948f234caf296f5aec4e9f0744bd884"
+    },
+    {
+      "module": "Seed1Data07",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data07.lean",
+      "source_bytes": 14509,
+      "source_sha256": "3645052f148899a3e2fb707f4bcfee1788493f084a2e933dd5e51393e1e4e37b",
+      "flattened_bytes": 14190,
+      "flattened_sha256": "44c8b7b63daf752f027905115d5517004dcd5109d184ab19dd21ca8e82932d43"
+    },
+    {
+      "module": "Seed1Instance07",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance07.lean",
+      "source_bytes": 1845,
+      "source_sha256": "aba6f96e90b25407b82be6a81029ab98d6a8f6011dae85e653e90a92746ce86a",
+      "flattened_bytes": 1781,
+      "flattened_sha256": "37464f8991c8af6ed29dfcb7c165334776d4eea06e316b72ea82bcb9c3ff3355"
+    },
+    {
+      "module": "Seed1Data08",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data08.lean",
+      "source_bytes": 15501,
+      "source_sha256": "fea73ddaf7f215555962ad5469af94f0cfd2ca3802da62b208de8cb502995949",
+      "flattened_bytes": 15182,
+      "flattened_sha256": "44b6971a723bde86b642a2e99987d0a86dd317ed2f682bab53e164a3fb4c3cc1"
+    },
+    {
+      "module": "Seed1Instance08",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance08.lean",
+      "source_bytes": 1845,
+      "source_sha256": "94ea737eae6ea1c63f4fd3f2a7a1b94903d9a4f462da66e969139eede829ae5c",
+      "flattened_bytes": 1781,
+      "flattened_sha256": "b1fc8ce3a8f44ac4368d19793ec3e7d6c19963cfea81ab6b560f99e283c9d526"
+    },
+    {
+      "module": "Seed1Data09",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data09.lean",
+      "source_bytes": 17241,
+      "source_sha256": "278b07447bfa3a2984b93cfbd0edb5bd04c31676deaa00a5e37defab0cd5245a",
+      "flattened_bytes": 16922,
+      "flattened_sha256": "8338e8154d76e8f15c7f2d1782bffb766077908b902b5b4227c0c77ebcaf9d87"
+    },
+    {
+      "module": "Seed1Instance09",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance09.lean",
+      "source_bytes": 1845,
+      "source_sha256": "ba36f2bfa8b8ae2c3e5fccc2d099acb45287d4da5516da4e0a7c791c2e777f3d",
+      "flattened_bytes": 1781,
+      "flattened_sha256": "1409625fcca8614e2c88c14708126ae4c71b0fde338a504f105a1cbbf7c701b2"
+    },
+    {
+      "module": "Seed1Data10",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data10.lean",
+      "source_bytes": 15475,
+      "source_sha256": "f32f89b33ff127dd039e54da4be83af8697d663b340c901bb6367639d355eb69",
+      "flattened_bytes": 15157,
+      "flattened_sha256": "cec5858b7bee08fefb0a8d520395928e19ee274b28ac8ddc85ce4ecd9e692c36"
+    },
+    {
+      "module": "Seed1Instance10",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance10.lean",
+      "source_bytes": 1843,
+      "source_sha256": "2832ed292055fa95b16e94c997e616515ca22b5b1edd4ab7002a53827063eb7c",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "896967238c2526f69b27bb38b7915e72bacf7e7ffd3146921da937e576f49de5"
+    },
+    {
+      "module": "Seed1Data18",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data18.lean",
+      "source_bytes": 19169,
+      "source_sha256": "7d033169573b35338d9bdf4e8ab679f4314f0b645628a2dbe8c2d9d5cf804815",
+      "flattened_bytes": 18829,
+      "flattened_sha256": "f01a4c635813ae4bfc0e39c5f3a070027fb1b6fffe55f929cc6ac5c2ce5bfa0f"
+    },
+    {
+      "module": "Seed1Instance18",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance18.lean",
+      "source_bytes": 1843,
+      "source_sha256": "ffcd209bb09060ac04d9ee273503986a06103704d710cbe75bc2bc04a9541edb",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "206146bda0e0b5dcb44be5caa2e6f2870fa48ad03cf560a75958e1d71e8e7e9f"
+    },
+    {
+      "module": "Seed1Data19",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data19.lean",
+      "source_bytes": 17912,
+      "source_sha256": "60bd63c6ec2a00eec9cb0ef0654fa79615dee49ed68b18cee283d30ab7e7f63e",
+      "flattened_bytes": 17572,
+      "flattened_sha256": "e1d9f5c87cab93401a0b7056dd832d758fef979567ccf28ac4e5e238443fd489"
+    },
+    {
+      "module": "Seed1Instance19",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance19.lean",
+      "source_bytes": 1843,
+      "source_sha256": "3874d38da34475928d14e4415fe1008164d7c5deac4ca40db6f6440a2884dbf3",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "035bbd59b16be9a66de0dd08774756b0460a5e2b62b045a1689519ea450c4c5d"
+    },
+    {
+      "module": "Seed1Data20",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data20.lean",
+      "source_bytes": 17925,
+      "source_sha256": "7adf445c1657454b9a448292231c2ffd39d81040e74737bc6d8e4b919ca397f3",
+      "flattened_bytes": 17585,
+      "flattened_sha256": "459a121f23b67bd99a35b71393dde3f05df853c4593643ee1e6b493fc4011925"
+    },
+    {
+      "module": "Seed1Instance20",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance20.lean",
+      "source_bytes": 1843,
+      "source_sha256": "e29aeb9e6af1cab9d039d756f468e773a57b467966fe6bda8d87c301581ccfd4",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "6c4f92a75c4357bd0c0251492f20ac1548fde5a3406b5ac7b861ca1d227977dc"
+    },
+    {
+      "module": "Seed1Data21",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Data21.lean",
+      "source_bytes": 19047,
+      "source_sha256": "63a226796915ddfed1e95ee3f31fb09e03fef1c382c926aab7a15dac3307b174",
+      "flattened_bytes": 18707,
+      "flattened_sha256": "e68c0fa8fc1462fcd0c624ca7f7657e4e1efc960545e41fe7b574315dadd6718"
+    },
+    {
+      "module": "Seed1Instance21",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Instance21.lean",
+      "source_bytes": 1843,
+      "source_sha256": "0418e4d9784dba4f835f0295d1d37fb1f47606ac0c160ae648e6109d29e13a79",
+      "flattened_bytes": 1779,
+      "flattened_sha256": "bf335f0207f08fb8ba4e000a48696fc5f2b6535c662da1b2662367c525072f82"
+    },
+    {
+      "module": "Seed1Closure",
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h3/Seed1Closure.lean",
+      "source_bytes": 7382,
+      "source_sha256": "4faddbd1417dffa1f99299ccc3a5a56aa00320f572bfbf094a222e257403ef98",
+      "flattened_bytes": 6965,
+      "flattened_sha256": "d6899ba031fbc694637c9d746139d150cb5786e80e4c93794ac8b87b52f02d12"
+    }
+  ],
+  "site_bytes": 474297,
+  "site_sha256": "367828d1c1b488f4250bb1816d55a7d90a1fd5690d75efd00dcfcc9f816f4738",
+  "native_bytes": 474231,
+  "raw_source_bytes": 496441,
+  "proof": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/staged-submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H3.lean"
+}

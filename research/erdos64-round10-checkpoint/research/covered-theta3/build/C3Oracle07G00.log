@@ -1,0 +1,8 @@
+'C3Meta07.row_good00' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good01' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good02' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good03' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good04' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good05' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good06' depends on axioms: [propext, Quot.sound]
+'C3Meta07.row_good07' depends on axioms: [propext, Quot.sound]

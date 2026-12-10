@@ -1,0 +1,130 @@
+{
+  "status": "Generated candidates; exact finite checks and assembly pending",
+  "row": 2,
+  "n": 35,
+  "cut": 3,
+  "prefix_depth": 4,
+  "early_count": 12,
+  "later_counts": [
+    19,
+    19,
+    19,
+    1,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "full_frontier": 78,
+  "exact_order_diagnostic": true,
+  "module_order": [
+    "C3Split02Data",
+    "C3Prefix02StageData",
+    "C3Prefix02First",
+    "C3Prefix02Later00",
+    "C3Prefix02Later01",
+    "C3Prefix02Later02",
+    "C3Prefix02Later03",
+    "C3Prefix02Later04",
+    "C3Prefix02Later05",
+    "C3Prefix02Later06",
+    "C3Prefix02Later07",
+    "C3Prefix02Later08",
+    "C3Prefix02Later09",
+    "C3Prefix02Later10",
+    "C3Prefix02Later11",
+    "C3Prefix02Assembly"
+  ],
+  "owner_data_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row02/C3Split02Data.lean",
+  "owner_data_sha256": "751500a84adfe47801cbc0240955c84306f3ea76325d16e6bc50d98db9094793",
+  "original_owner_split_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split02.lean",
+  "original_owner_split_sha256": "1180c4928af887384fbbe2d0fcc42c07774a7bc2710767bacf440b9e2a6d6d29",
+  "canonical_data_install_path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split02Data.lean",
+  "source_bytes": 18280,
+  "files": [
+    {
+      "module": "C3Split02Data",
+      "bytes": 7429,
+      "sha256": "751500a84adfe47801cbc0240955c84306f3ea76325d16e6bc50d98db9094793"
+    },
+    {
+      "module": "C3Prefix02StageData",
+      "bytes": 3220,
+      "sha256": "438109b0242badf5d9db98f7cee94095a10b356afbaa290a3030110cacfd7686"
+    },
+    {
+      "module": "C3Prefix02First",
+      "bytes": 479,
+      "sha256": "0b8cef11797ff781e7651194f1c5f99edb2c94dceddb35f5fa9799393bec8300"
+    },
+    {
+      "module": "C3Prefix02Later00",
+      "bytes": 459,
+      "sha256": "aa8406eda90b73e44b041e70a221094111468dab70a9dad04700bf1af70a5168"
+    },
+    {
+      "module": "C3Prefix02Later01",
+      "bytes": 459,
+      "sha256": "e2a2e653115248458645f36efbee90e996a87d3bf79caf5e20c21e41afbf4f39"
+    },
+    {
+      "module": "C3Prefix02Later02",
+      "bytes": 459,
+      "sha256": "7e4083b8522ab9bf6fd439c6f25de2b74d7303b19ff697599ec1947de5f755f3"
+    },
+    {
+      "module": "C3Prefix02Later03",
+      "bytes": 459,
+      "sha256": "7657079babfa167c29596d6332b4ed55d49e3f42faa5d87b89a8b0812a2c4234"
+    },
+    {
+      "module": "C3Prefix02Later04",
+      "bytes": 459,
+      "sha256": "0f7d1d779546824d6870c7193453596aa23f220e23d36964f0ff0a0cadcb048e"
+    },
+    {
+      "module": "C3Prefix02Later05",
+      "bytes": 459,
+      "sha256": "d1bdaec812abc95d0cdf26bdd51b24deec75c8d4bebacc5e50d5aade783eff7f"
+    },
+    {
+      "module": "C3Prefix02Later06",
+      "bytes": 459,
+      "sha256": "ca9bf2e09eff0fa683aed0dac77c18ba77c03cd23f7df69ba2797cfae5ac7f8a"
+    },
+    {
+      "module": "C3Prefix02Later07",
+      "bytes": 459,
+      "sha256": "18651a85d6f04ab1128f8613badb4b09fd374a22833383384fc47ed5163d4c64"
+    },
+    {
+      "module": "C3Prefix02Later08",
+      "bytes": 459,
+      "sha256": "a6476f4e7d038c0fcb7859184136fd28a4b5fe8855c7e39953bb628926837ec5"
+    },
+    {
+      "module": "C3Prefix02Later09",
+      "bytes": 459,
+      "sha256": "a10b0a732f824b15996cbbfa8052f3b3ff01ad7d1ec26634c463059c32e6c01d"
+    },
+    {
+      "module": "C3Prefix02Later10",
+      "bytes": 465,
+      "sha256": "49558a559eae4668a65c04c80f730ceca1cfaed6368fe35efd0a32becb1aa158"
+    },
+    {
+      "module": "C3Prefix02Later11",
+      "bytes": 465,
+      "sha256": "c6753a2faabdb5ae69164b718a0ec355fcb6c97dbb865e803fe0e69c43f941cd"
+    },
+    {
+      "module": "C3Prefix02Assembly",
+      "bytes": 1632,
+      "sha256": "b4323192bf3584ac23ee239b7035ce5a75d01d59ba7e257fc7cd30b24ed336be"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "Exact original data and closed root prune PASS",
+  "row": 7,
+  "source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row07/C3Split07Data.lean",
+  "canonical_data_install_path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split07Data.lean",
+  "receipt": {
+    "module": "C3Split07Data",
+    "status": "passed",
+    "seconds": 7.840232416987419,
+    "peak_rss_bytes": 5932204032,
+    "rss_limit_bytes": 7500000000,
+    "source_bytes": 13756,
+    "source_sha256": "4747c911e4ed2783645b64c4bdbdeaa3249936639815ce2e4f7d7b1f1cee3604",
+    "output_sha256": "59989998738c43c0e9f703b2924c713446e889fe9cd088c974afad1e7cf1d02d",
+    "log_sha256": "a38e46759f8c40acbac76cd1dc0132194274423aaa97ba586d4badaf50e24f38"
+  }
+}

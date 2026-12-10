@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T06:56:37.710894+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=MissingSeedClosure&mode=text&problem=Erdos64.erdos_64&limit=50",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:56:38 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=80",
+    "Cache-Control": "no-store",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=En%2BtSSLZhsY7h15q4SWSYztCfgqykvlQ77yWVAHxSHzKdgTveF%2FdETrW0g%2FfyYd9ruklFplX9XhaBFukXf%2Fr5Hoht2lQN3SjIIAJgiIvLMvZLZonrEXiOUK%2BQVSCNRhyeZ4T2x5Qy0FvNpM2YnWMS9ifjw%3D%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a59ccf81358a4-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 63,
+  "sha256": "0d06488623fa2072652df5057a3e59cc7cc548ae31c07b9264fe09f200b7cd6e"
+}

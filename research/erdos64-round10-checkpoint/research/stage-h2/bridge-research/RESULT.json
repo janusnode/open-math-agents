@@ -1,0 +1,67 @@
+{
+  "status": "Three strict native modules passed; reusable research lemmas only, no site submission or complete covered-theta3 proof claimed",
+  "timestamp_utc": "2026-12-10T15:08:15.169363+00:00",
+  "modules": [
+    {
+      "module": "ThetaThreeSeed20",
+      "source_bytes": 4489,
+      "sha256": "69ad2f121d0ab5506155946aaa5ba6321a5274f7c918cbff30fc7111386ac6c5",
+      "seconds": 10.894938499899581,
+      "peak_rss_bytes": 6289539072,
+      "receipt": ".oma/erdos64-round10/stage-h2/bridge-research/build/ThetaThreeSeed20.receipt.json",
+      "axiom_audits": [
+        "'ThetaThreeSeed20.copy_of_clean_theta_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "ThetaThreeFreshPorts",
+      "source_bytes": 6909,
+      "sha256": "1786fb77c850ca9227076acf67f1327d89f89b20a2188afa78178ef538a119c4",
+      "seconds": 7.95207829202991,
+      "peak_rss_bytes": 5882494976,
+      "receipt": ".oma/erdos64-round10/stage-h2/bridge-research/build/ThetaThreeFreshPorts.receipt.json",
+      "axiom_audits": [
+        "'ThetaThreeSeed20.fresh_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeSeed20.two_distinct_fresh_ports_raw' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeSeed20.dangling_ports_of_clean_theta_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "ThetaThreePortStatementAudit",
+      "source_bytes": 1035,
+      "sha256": "0b390af7e638800cd6590fadd1e64a95a99440c1021f0f6fe74e79c577ae0e28",
+      "seconds": 7.442687707953155,
+      "peak_rss_bytes": 5852332032,
+      "receipt": ".oma/erdos64-round10/stage-h2/bridge-research/build/ThetaThreePortStatementAudit.receipt.json",
+      "axiom_audits": [
+        "'ThetaThreeSeed20.seed20_of_named_clean_theta_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeSeed20.ports_of_named_clean_theta_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
+  "total_source_bytes": 12433,
+  "maximum_peak_rss_bytes": 6289539072,
+  "rss_guard_bytes": 7500000000,
+  "theorems": [
+    "literal aligned cleanTheta3 \u21d2 Nonempty20seed.CopyG, no ambient assumptions",
+    "20seed.CopyG + cubic + girth\u226512 \u21d2 fresh third neighbor at shared vertex1, and at2",
+    "same + bipartite \u21d2 two distinct fresh neighbors, both outside the complete20seed",
+    "cubic+bipartite+noC4/noC6/noC8/noC10+literalCleanTheta3 \u21d2 copy of22-vertex seed with dangling edges(1,20),(2,21)",
+    "actual named ThetaThreeCore.CleanThetaG3 is definitionally accepted by both constructors"
+  ],
+  "excluded_assumptions": [
+    "vertex transitivity",
+    "matching",
+    "noC16",
+    "noC32",
+    "no cleanTheta5",
+    "full ordered-turn coverage",
+    "callback/oracle",
+    "pre-existing K4copy"
+  ],
+  "shape_warning": "twoDanglingPortsGraph has old21edges plus two leaf edges; it is not the saturated K422 with the new length3 path6\u201320\u201321\u201317. No arbitrary-theta3\u2192K4 bridge has been proved.",
+  "official_H2_proof_unchanged": true,
+  "official_H2_sha256": "6c69ccf304593beb49f14f9786be36c188e82e2598e5cee68416516c38b82458",
+  "remaining_math": "Need a faithful exhaustive continuation from the actual20seed/two-port seed under full retained\u0393, or a real \u0393+FullTurns+cleanTheta3+noTheta5+noC32\u2192K4copy bridge. Closing k4NextGraph false true alone does not imply canonicalH1.",
+  "diagnostic": "../normalization-audit/SEED20-DIAGNOSTIC.json is untrusted only:15first-turn leaves,11residual labelled models,7weighted subdivision shapes; no global counterexample or Lean exhaustion claimed."
+}

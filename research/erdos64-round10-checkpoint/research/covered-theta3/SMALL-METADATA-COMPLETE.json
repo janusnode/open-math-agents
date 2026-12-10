@@ -1,0 +1,475 @@
+{
+  "status": "All67remainingmodulesstrictPASS;sourcehashesandstandardaxiomschecked",
+  "modules": [
+    {
+      "module": "C3OracleData01",
+      "source_bytes": 6500,
+      "source_sha256": "5bd1b34e6059e98edff704132aafe872d5b5bc581724897513b67fec840ba397",
+      "seconds": 7.826615541009232,
+      "peak_rss_bytes": 5772148736
+    },
+    {
+      "module": "C3Oracle01G00",
+      "source_bytes": 1186,
+      "source_sha256": "e4f647413c29f3f90c99278736cd0623d7d4e0b4461960f031fd5d86c841f2a6",
+      "seconds": 10.497536625014618,
+      "peak_rss_bytes": 6042714112
+    },
+    {
+      "module": "C3Oracle01G01",
+      "source_bytes": 1192,
+      "source_sha256": "9641b2c6ffbe2ac13b3cc1cdbefbebfe73087c010d0eac98ba45f235b3cf20c2",
+      "seconds": 11.79696674994193,
+      "peak_rss_bytes": 6142689280
+    },
+    {
+      "module": "C3Oracle01G02",
+      "source_bytes": 1194,
+      "source_sha256": "093a0958e4cd89226165a220409e41c1debf7187eaf4cb230d605da6cac48e57",
+      "seconds": 27.702497540973127,
+      "peak_rss_bytes": 6139150336
+    },
+    {
+      "module": "C3Oracle01G03",
+      "source_bytes": 1194,
+      "source_sha256": "a509c8670a5cbfe29ff2aafaf0030c0cb1523cecf1b5ae2915524af57a3e485d",
+      "seconds": 17.406357124913484,
+      "peak_rss_bytes": 6227230720
+    },
+    {
+      "module": "C3Oracle01G04",
+      "source_bytes": 916,
+      "source_sha256": "3f8ca9890efca71bd8cfea1a3fd779ca365b7d3b4a18fc9ba540e7d2700d4fb1",
+      "seconds": 13.976363957975991,
+      "peak_rss_bytes": 6148620288
+    },
+    {
+      "module": "C3OracleFacts01",
+      "source_bytes": 2306,
+      "source_sha256": "c61dd4f227e53a88ae67d987e2ca961c1c30e12c38ff2295924f3f6dd3838bdd",
+      "seconds": 9.010395749937743,
+      "peak_rss_bytes": 5888475136
+    },
+    {
+      "module": "C3Meta01",
+      "source_bytes": 2581,
+      "source_sha256": "b89409e39b83b9174307e382c361b17ecc014854dc97325f8187688191f97846",
+      "seconds": 13.621695999987423,
+      "peak_rss_bytes": 6204194816
+    },
+    {
+      "module": "C3OracleData02",
+      "source_bytes": 5619,
+      "source_sha256": "bfe25e1a7e391cd7e6f9ef4bdd78153a1d0ac3c09dccf8a22c8af4e4c92c7d9d",
+      "seconds": 9.658637959044427,
+      "peak_rss_bytes": 5767184384
+    },
+    {
+      "module": "C3Oracle02G00",
+      "source_bytes": 1186,
+      "source_sha256": "50db4cb4310032e3a97d99c87e5be253a8ea6dc15c9687889d2442a3f9add605",
+      "seconds": 13.005237958044745,
+      "peak_rss_bytes": 6042288128
+    },
+    {
+      "module": "C3Oracle02G01",
+      "source_bytes": 1192,
+      "source_sha256": "cc58eb01731c6a3f1d031b6e1b5303a8f2fc78fc5b294d9cdee295b1a0eb361a",
+      "seconds": 17.53986624989193,
+      "peak_rss_bytes": 6125010944
+    },
+    {
+      "module": "C3Oracle02G02",
+      "source_bytes": 1194,
+      "source_sha256": "8e176675ad193cca3b49f618cb457ae1989602262615a83f4e0bb14afc0c5d29",
+      "seconds": 19.742891834001057,
+      "peak_rss_bytes": 6118391808
+    },
+    {
+      "module": "C3Oracle02G03",
+      "source_bytes": 1194,
+      "source_sha256": "c0849e089381d0f19a999e7cc23cb4b513d30a7321eaaa024542c2254e3d5260",
+      "seconds": 21.94824962504208,
+      "peak_rss_bytes": 6293962752
+    },
+    {
+      "module": "C3Oracle02G04",
+      "source_bytes": 499,
+      "source_sha256": "f6fb64abda366702553dd7c589b252f35b17ec42e8d7a4c337fac7050341e10c",
+      "seconds": 19.171533667016774,
+      "peak_rss_bytes": 6073810944
+    },
+    {
+      "module": "C3OracleFacts02",
+      "source_bytes": 2240,
+      "source_sha256": "f092fdaba3af5decd733edbdcf5424071eef21ff1212247709c2860551e9f774",
+      "seconds": 18.90606533398386,
+      "peak_rss_bytes": 5884477440
+    },
+    {
+      "module": "C3Meta02",
+      "source_bytes": 2557,
+      "source_sha256": "43e2ecc5a7abd7bb184a087f6f0ec4d59b2766083e46def7915f0b28268b3c23",
+      "seconds": 13.076416458934546,
+      "peak_rss_bytes": 6194135040
+    },
+    {
+      "module": "C3OracleData03",
+      "source_bytes": 5893,
+      "source_sha256": "30cba20676dc47ff2c04906d73da7c7facb438196993bf7ddffe9b876fe9102d",
+      "seconds": 9.051055041025393,
+      "peak_rss_bytes": 5766971392
+    },
+    {
+      "module": "C3Oracle03G00",
+      "source_bytes": 1186,
+      "source_sha256": "ba7b71b65f0ba81a6c685ae5c269fefd70d6f411b2f39c0ffc1de3f832b26983",
+      "seconds": 11.554283209028654,
+      "peak_rss_bytes": 6066929664
+    },
+    {
+      "module": "C3Oracle03G01",
+      "source_bytes": 1192,
+      "source_sha256": "49f93010402e25b8fc583f4f9906778c89fa4dc48c9c37033071a9164bd92e37",
+      "seconds": 11.129533000057563,
+      "peak_rss_bytes": 6083526656
+    },
+    {
+      "module": "C3Oracle03G02",
+      "source_bytes": 1194,
+      "source_sha256": "e7cdfd79e5e5236fb8745eee66869260c1f183c21a93bfb5de8418c9eaec7e30",
+      "seconds": 12.427436458063312,
+      "peak_rss_bytes": 6140362752
+    },
+    {
+      "module": "C3Oracle03G03",
+      "source_bytes": 1194,
+      "source_sha256": "8f1cd63479dc5548af7a411b1962819dd69e59705ca2749af0963e1ab70d52f6",
+      "seconds": 12.942660083062947,
+      "peak_rss_bytes": 6136840192
+    },
+    {
+      "module": "C3Oracle03G04",
+      "source_bytes": 638,
+      "source_sha256": "a604b46177447c1d461f297e9d0906356ba6a37d643220bfd97d55784095c9d7",
+      "seconds": 10.810401124996133,
+      "peak_rss_bytes": 6101024768
+    },
+    {
+      "module": "C3OracleFacts03",
+      "source_bytes": 2262,
+      "source_sha256": "91c869cd2c43624939ca349cb122bc836cbfc7b4ff92b49a5d630ffb06ae3f0d",
+      "seconds": 8.07825566700194,
+      "peak_rss_bytes": 5888294912
+    },
+    {
+      "module": "C3Meta03",
+      "source_bytes": 2563,
+      "source_sha256": "03e2ea30bc2177e472e311dee9b68333aefd33d6e43e4c0f3c4017a62af8477f",
+      "seconds": 10.094880042015575,
+      "peak_rss_bytes": 6209781760
+    },
+    {
+      "module": "C3OracleData04",
+      "source_bytes": 5613,
+      "source_sha256": "1787aab80876e5939798b7607f5f9adca9a05f13b2473ff712c80f331c5d062a",
+      "seconds": 7.955727750086226,
+      "peak_rss_bytes": 5767299072
+    },
+    {
+      "module": "C3Oracle04G00",
+      "source_bytes": 1186,
+      "source_sha256": "02b779d3eb46877a145f41966ca6135fb4cda648b278b4ba2694874ad8d6aed4",
+      "seconds": 10.002032916992903,
+      "peak_rss_bytes": 6038110208
+    },
+    {
+      "module": "C3Oracle04G01",
+      "source_bytes": 1192,
+      "source_sha256": "54563bf53a702c40b9a174f6fda75e68bbdff29cb8f225bb3250dc6c68e42787",
+      "seconds": 11.157371500041336,
+      "peak_rss_bytes": 6099451904
+    },
+    {
+      "module": "C3Oracle04G02",
+      "source_bytes": 1194,
+      "source_sha256": "48763ad9ae1bf678ea95de9f9bd2f4b23ad3e98cfa1495a9be6a0df3de094720",
+      "seconds": 11.462398709030822,
+      "peak_rss_bytes": 6114394112
+    },
+    {
+      "module": "C3Oracle04G03",
+      "source_bytes": 1194,
+      "source_sha256": "cced642c68312c7717d441b6923f0dd21bd650025ac619ea32d201455622b845",
+      "seconds": 12.650804875069298,
+      "peak_rss_bytes": 6165512192
+    },
+    {
+      "module": "C3Oracle04G04",
+      "source_bytes": 499,
+      "source_sha256": "95eb343158732e31cf5fadd8f3b7180ff49b440eea9abc1e86af765b68859521",
+      "seconds": 9.151121750008315,
+      "peak_rss_bytes": 6080757760
+    },
+    {
+      "module": "C3OracleFacts04",
+      "source_bytes": 2240,
+      "source_sha256": "fd21f3bee15e0482a9a5f1e48af04c48db8ddffc7f2f1fe9abf318523c7312c3",
+      "seconds": 7.737412250018679,
+      "peak_rss_bytes": 5884739584
+    },
+    {
+      "module": "C3Meta04",
+      "source_bytes": 2555,
+      "source_sha256": "8d351d45a9fb459e3f99cd2eed0e6f03483cade989867b7787e6dbcfc31735e9",
+      "seconds": 9.547705166973174,
+      "peak_rss_bytes": 6197100544
+    },
+    {
+      "module": "C3OracleData06",
+      "source_bytes": 7816,
+      "source_sha256": "b6dcc67bed6725c40a8009f86711fe544e16ab35e30d85500c21a11dabbe8fd6",
+      "seconds": 7.963750291033648,
+      "peak_rss_bytes": 5782306816
+    },
+    {
+      "module": "C3Oracle06G00",
+      "source_bytes": 1186,
+      "source_sha256": "7fa42c36ea85d7c9ac7422e6516d4cff119e5addf57c50823e74164fe417b7fb",
+      "seconds": 11.038411334040575,
+      "peak_rss_bytes": 6029754368
+    },
+    {
+      "module": "C3Oracle06G01",
+      "source_bytes": 1192,
+      "source_sha256": "27e85dd3b9184223bfdb6a464e29dfcaba5adde1d89371032d0f86c815044dd8",
+      "seconds": 12.031008999911137,
+      "peak_rss_bytes": 6138560512
+    },
+    {
+      "module": "C3Oracle06G02",
+      "source_bytes": 1194,
+      "source_sha256": "232131ee786ae232d8dbc31e59bcd141985d212ad338598ef5c2537e02d610c0",
+      "seconds": 13.377868250012398,
+      "peak_rss_bytes": 6251659264
+    },
+    {
+      "module": "C3Oracle06G03",
+      "source_bytes": 1194,
+      "source_sha256": "0eedec282d18cb332565cf32105ecb8fb4da0566273bc088408ba435ef31ba68",
+      "seconds": 14.227512583020143,
+      "peak_rss_bytes": 6259785728
+    },
+    {
+      "module": "C3Oracle06G04",
+      "source_bytes": 1194,
+      "source_sha256": "25a555eb7b3ca37bed59585174c6c07de9a736de35a19098fc5b4b2c34e8e9e7",
+      "seconds": 15.30251358402893,
+      "peak_rss_bytes": 6293078016
+    },
+    {
+      "module": "C3Oracle06G05",
+      "source_bytes": 360,
+      "source_sha256": "0860cb5628036459eeaeb811902154e3a0834ddd657d92067c3dcfdd422e0a03",
+      "seconds": 9.24528754199855,
+      "peak_rss_bytes": 6094651392
+    },
+    {
+      "module": "C3OracleFacts06",
+      "source_bytes": 2415,
+      "source_sha256": "e48cbf7dcb3cc2589c69deae9706236a6dded7c0e2b66f1bd4ab4fd67da87a83",
+      "seconds": 7.648333334014751,
+      "peak_rss_bytes": 5890228224
+    },
+    {
+      "module": "C3Meta06",
+      "source_bytes": 2858,
+      "source_sha256": "eecc666ce7b84f1e1e6735b1c18ef6f3b14edbaa1bcd6a42ae71ee89eaf75c8d",
+      "seconds": 9.879695874988101,
+      "peak_rss_bytes": 6375800832
+    },
+    {
+      "module": "C3OracleData07",
+      "source_bytes": 7088,
+      "source_sha256": "b140364021c2dd682af713e6b9ed056d533c0debb792c6e2c398bb3a4a1553f5",
+      "seconds": 7.967105541960336,
+      "peak_rss_bytes": 5777719296
+    },
+    {
+      "module": "C3Oracle07G00",
+      "source_bytes": 1186,
+      "source_sha256": "2d609da42d3b3b34aeb92d21e41653c93ec5351da291ae84861eb2757a0f3c5e",
+      "seconds": 11.41394883301109,
+      "peak_rss_bytes": 6072156160
+    },
+    {
+      "module": "C3Oracle07G01",
+      "source_bytes": 1192,
+      "source_sha256": "cda86e60562386a0373225f9efde0d7d2507add2aed8a19d59ef0ea69a56ca7e",
+      "seconds": 11.50673937506508,
+      "peak_rss_bytes": 6151258112
+    },
+    {
+      "module": "C3Oracle07G02",
+      "source_bytes": 1194,
+      "source_sha256": "63e21bfcfbedcc3f5f7430c8c3959506bd7a9fe0db46de9b9679aa53cdf5616b",
+      "seconds": 12.954836790915579,
+      "peak_rss_bytes": 6148620288
+    },
+    {
+      "module": "C3Oracle07G03",
+      "source_bytes": 1194,
+      "source_sha256": "618bd0bfc0f2bac6fbf2a2da88c196967e5450df32ac0adfc650d09335b4a3d8",
+      "seconds": 17.249238958000205,
+      "peak_rss_bytes": 6200950784
+    },
+    {
+      "module": "C3Oracle07G04",
+      "source_bytes": 1194,
+      "source_sha256": "300a203caa40a2df135d18b0233709a623b95c43c9fd06fbcd1cbd94e216119f",
+      "seconds": 14.35531708295457,
+      "peak_rss_bytes": 6240468992
+    },
+    {
+      "module": "C3OracleFacts07",
+      "source_bytes": 2350,
+      "source_sha256": "080f810f219e3f23850dccce0df2a11acc83a2066599e1b58cd87ade1ad7f604",
+      "seconds": 7.330780916963704,
+      "peak_rss_bytes": 5889097728
+    },
+    {
+      "module": "C3Meta07",
+      "source_bytes": 2840,
+      "source_sha256": "326f20212e564e7dc335d241e410bc486c5accfbfa05a419ff1eb4084d8355ef",
+      "seconds": 10.079818541998975,
+      "peak_rss_bytes": 6352142336
+    },
+    {
+      "module": "C3OracleData08",
+      "source_bytes": 7799,
+      "source_sha256": "eb73dfcef2d6005aa36ed101cae39cd25f975e739209d5d783122b589af52c54",
+      "seconds": 8.162737792008556,
+      "peak_rss_bytes": 5782683648
+    },
+    {
+      "module": "C3Oracle08G00",
+      "source_bytes": 1186,
+      "source_sha256": "f622c6f27452ce57ee22ce7aa885a348dc70ea952ffe9f3fc9c18d9414af3f5f",
+      "seconds": 12.159912874922156,
+      "peak_rss_bytes": 6118375424
+    },
+    {
+      "module": "C3Oracle08G01",
+      "source_bytes": 1192,
+      "source_sha256": "76fce87443d6e7f9645f4ad98f24bd3204513c921caeac7475b911618e98640c",
+      "seconds": 12.456431625061668,
+      "peak_rss_bytes": 6179799040
+    },
+    {
+      "module": "C3Oracle08G02",
+      "source_bytes": 1194,
+      "source_sha256": "4330018411d1d293bc8699b430f7870f6fddb3211f043426f72b212121de514a",
+      "seconds": 13.620216625044122,
+      "peak_rss_bytes": 6146506752
+    },
+    {
+      "module": "C3Oracle08G03",
+      "source_bytes": 1194,
+      "source_sha256": "f185d904af8642d6491d8324d56dc1255f71078a86d99bf31cca3b522a81da45",
+      "seconds": 16.947385250008665,
+      "peak_rss_bytes": 6238863360
+    },
+    {
+      "module": "C3Oracle08G04",
+      "source_bytes": 1194,
+      "source_sha256": "4a3b48433d8ae68f77363aec77a9290e8c79a6101e688436f4bcdfe735e4ca2e",
+      "seconds": 17.21026683296077,
+      "peak_rss_bytes": 6358171648
+    },
+    {
+      "module": "C3Oracle08G05",
+      "source_bytes": 360,
+      "source_sha256": "521e12bfc5af7a72240d7a2eb22f146917c85761dc2bf9c5a36e124bff9020fa",
+      "seconds": 12.491151166963391,
+      "peak_rss_bytes": 6160760832
+    },
+    {
+      "module": "C3OracleFacts08",
+      "source_bytes": 2415,
+      "source_sha256": "89b45513844809f2fcc07b3a55df078ecf08255088a37504652d337679e2f5a0",
+      "seconds": 13.862971709109843,
+      "peak_rss_bytes": 5890932736
+    },
+    {
+      "module": "C3Meta08",
+      "source_bytes": 2852,
+      "source_sha256": "174512ee15fa41d681e98fb66ff646156ba55a6405992a8b25076b43dd0e9a85",
+      "seconds": 10.409707583021373,
+      "peak_rss_bytes": 6368854016
+    },
+    {
+      "module": "C3OracleData09",
+      "source_bytes": 7423,
+      "source_sha256": "41590d6f657ef841d2ff0728060c5df3bdb4257f9e9136a5e028a6aa6694eece",
+      "seconds": 7.6549150419887155,
+      "peak_rss_bytes": 5781274624
+    },
+    {
+      "module": "C3Oracle09G00",
+      "source_bytes": 1186,
+      "source_sha256": "691d759e17e13732600bc96c74d2d542cdbcf5f0ceb137eb2707388315f1d21b",
+      "seconds": 10.62168300000485,
+      "peak_rss_bytes": 6082281472
+    },
+    {
+      "module": "C3Oracle09G01",
+      "source_bytes": 1192,
+      "source_sha256": "24ee01efdd5a9b06b1f8b1f92e47b066485bac3cd7129a7e0d60985c3a88264b",
+      "seconds": 12.329629292013124,
+      "peak_rss_bytes": 6132219904
+    },
+    {
+      "module": "C3Oracle09G02",
+      "source_bytes": 1194,
+      "source_sha256": "6b97ee348c95771086fa2db80c484ac880da88bc562632b05dd5347f55b23099",
+      "seconds": 12.320505416952074,
+      "peak_rss_bytes": 6169591808
+    },
+    {
+      "module": "C3Oracle09G03",
+      "source_bytes": 1194,
+      "source_sha256": "24f627581e3f992c1fd72310e2ece53b559bb84234dc0d7fcefd4356205c5560",
+      "seconds": 13.395370917045511,
+      "peak_rss_bytes": 6202032128
+    },
+    {
+      "module": "C3Oracle09G04",
+      "source_bytes": 1194,
+      "source_sha256": "5c9f5c27809dbc8534dede96243690b316991d11aa92c9b4ff3eb9f5d941d42d",
+      "seconds": 14.870300958980806,
+      "peak_rss_bytes": 6277742592
+    },
+    {
+      "module": "C3Oracle09G05",
+      "source_bytes": 221,
+      "source_sha256": "4c8f426c464c333c3a15191511575a0be63b95a2190e3ee79649b644e88a39ed",
+      "seconds": 8.276692374958657,
+      "peak_rss_bytes": 5991153664
+    },
+    {
+      "module": "C3OracleFacts09",
+      "source_bytes": 2393,
+      "source_sha256": "34f7c8710e9b914c063b9ad565bf528ca478166f6d890e716bc9160f3dad0e78",
+      "seconds": 7.445071875001304,
+      "peak_rss_bytes": 5890490368
+    },
+    {
+      "module": "C3Meta09",
+      "source_bytes": 2843,
+      "source_sha256": "cf6719c78b74b374d980bc49fca58f0c5950dd966d3fc65693d547c0e579f4dc",
+      "seconds": 10.098571125068702,
+      "peak_rss_bytes": 6293520384
+    }
+  ],
+  "maxRSS": 6375800832
+}

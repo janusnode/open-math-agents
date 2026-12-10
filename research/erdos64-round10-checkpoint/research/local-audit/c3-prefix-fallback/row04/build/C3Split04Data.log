@@ -1,0 +1,1 @@
+'C3Split04.root_prune' depends on axioms: [propext, Classical.choice, Quot.sound]

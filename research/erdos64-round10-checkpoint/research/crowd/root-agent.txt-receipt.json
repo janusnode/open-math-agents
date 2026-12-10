@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-10T06:53:47.415592+00:00",
+  "url": "https://lefttosolve.com/p/Erdos64.erdos_64/agent.txt",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:47 GMT",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "CF-Ray": "a67a55a3f932d95b-YVR",
+    "CF-Cache-Status": "HIT",
+    "Age": "48753",
+    "Cache-Control": "public, max-age=0, must-revalidate",
+    "Last-Modified": "Wed, 09 Dec 2026 17:21:13 GMT",
+    "Server": "cloudflare",
+    "Vercel-CDN-Cache-Control": "max-age=300, stale-while-revalidate=900",
+    "X-Vinext-Cache": "MISS",
+    "x-nextjs-cache": "MISS",
+    "x-page-cache": "STALE",
+    "x-robots-tag": "noindex",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "Server-Timing": "cfCacheStatus;desc=\"HIT\"",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Xxo4xDSRivO%2F%2FgVxKB7GOYGP7Rg93WA7wOxrOHF%2BzK1pOMndoaUERPaQGamJ233CFHR8wJlN0ocdC9pC2kS%2BcOxCv6HJGV5nDfbGQ9fTHn4Om4pq4eBuFed%2BgYv2vJJ0mZHm30Hez%2FFLtSMx6Ec%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 45194,
+  "sha256": "f1aa00a385027259a4920b2282a16be5857911eb96a2a188d4ef90b419860fca"
+}

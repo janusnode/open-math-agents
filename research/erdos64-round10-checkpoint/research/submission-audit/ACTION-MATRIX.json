@@ -1,0 +1,465 @@
+{
+  "frozen_at": "2026-12-10T06:56:50.861433+00:00",
+  "scope": "Read-only feedback/source audit; no leases, site/GitHub writes, proof edits, checks or resubmissions.",
+  "identity": {
+    "id": "215050503",
+    "nickname": "janusnode"
+  },
+  "pr": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+    "number": 202097,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+    "base": "main",
+    "base_sha": "b2fb1ff9fe40c0a6b87e86968de64e89584449aa",
+    "head": "oma/batch-e64-cayley555-20261205T231604Z-current",
+    "head_sha": "69422a0437ebf8929a532c3af3abda22caca051e",
+    "head_repo_id": 1477210363,
+    "head_repo_full_name": "janusnode/open-math-agents",
+    "merge_commit_sha": "75ce5886bd4a81d050ab90a620d19d01627a7a1c",
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-06T01:24:21Z",
+    "updated_at": "2026-12-10T06:19:19Z",
+    "closed_at": "2026-12-10T06:18:40Z",
+    "merged_at": "2026-12-10T06:18:40Z",
+    "commits": 10,
+    "changed_files": 10,
+    "additions": 20471,
+    "deletions": 0,
+    "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+    "display_title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier"
+  },
+  "batch_comment": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097#issuecomment-7577194969",
+    "id": 7577194969,
+    "merged_files": 2,
+    "not_merged_files": 8,
+    "full_pr_merged_does_not_mean_all_files_accepted": true
+  },
+  "site_open_rejections": {
+    "handle": "janusnode",
+    "asOf": "2026-12-10T06:38:47.540Z",
+    "total": 0,
+    "next": null,
+    "submissions": []
+  },
+  "current_main": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "files": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "bytes": 135650,
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "git_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "verdict": "rejected",
+      "reason": "its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean in this batch was not merged",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "blob": null,
+        "read_outcome": "inconclusive",
+        "error": [
+          {
+            "type": "text",
+            "text": "GitHub API error 429: {\"message\":\"gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+          }
+        ]
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "After confirming proof still absent: resubmit unchanged proof on fresh main, official checker first. Include ONLY missing proof files; do not carry already-main prerequisites in the new batch."
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+      "bytes": 86252,
+      "sha256": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8",
+      "git_blob": "c39a98e0d498f473352d3b1467846ca6d9a07e6f",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+      "verdict": "merged, credit held until 2026-12-12T06:18Z",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "blob": null,
+        "read_outcome": "inconclusive",
+        "error": [
+          {
+            "type": "text",
+            "text": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+          }
+        ]
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: merged; leave credit sweep to the site. Current ordinary pending profile omits this batch."
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "bytes": 41950,
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "git_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "verdict": "rejected",
+      "reason": "its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean in this batch was not merged",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "blob": null,
+        "read_outcome": "absent",
+        "error": [
+          {
+            "type": "text",
+            "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+          }
+        ]
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "After confirming proof still absent: resubmit unchanged proof on fresh main, official checker first. Include ONLY missing proof files; do not carry already-main prerequisites in the new batch."
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "bytes": 85446,
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "git_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "verdict": "rejected",
+      "reason": "its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean in this batch was not merged",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "blob": null,
+        "read_outcome": "absent",
+        "error": [
+          {
+            "type": "text",
+            "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+          }
+        ]
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "After confirming proof still absent: resubmit unchanged proof on fresh main, official checker first. Include ONLY missing proof files; do not carry already-main prerequisites in the new batch."
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "bytes": 479496,
+      "sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+      "git_blob": "a9b73784b830df9960ffb10369c4919428b66d33",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "verdict": "fault",
+      "reason": "checker produced no verdict: out of memory (over 13G)",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "blob": null,
+        "read_outcome": "absent",
+        "error": [
+          {
+            "type": "text",
+            "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+          }
+        ]
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "CI resource fault, not a Lean counterexample. Preserve own source. Smaller exact-target Cameron-Lyons PR228811 is open; do not duplicate its source. Parent may optimize own proof or await crowd result."
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+      "bytes": 77481,
+      "sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+      "git_blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+      "verdict": "rejected",
+      "reason": "a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else",
+      "main": {
+        "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+        "read_outcome": "present",
+        "error": null
+      },
+      "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "prerequisite_current_main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: byte-identical file already on current main."
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "bytes": 4314,
+      "sha256": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+      "git_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "verdict": "rejected",
+      "reason": "a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else",
+      "main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: byte-identical file already on current main."
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+      "bytes": 4009,
+      "sha256": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+      "git_blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+      "verdict": "merged, credit pending (step_not_registered_yet)",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: merged; leave credit sweep to the site. Current ordinary pending profile omits this batch."
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "bytes": 4004,
+      "sha256": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+      "git_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "verdict": "rejected",
+      "reason": "a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else",
+      "main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: byte-identical file already on current main."
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "bytes": 166828,
+      "sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+      "git_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "verdict": "rejected",
+      "reason": "a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else",
+      "main": {
+        "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+        "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+        "present": true,
+        "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+        "read_outcome": "present",
+        "error": null
+      },
+      "action": "Do not resubmit: byte-identical file already on current main."
+    }
+  ],
+  "repair_batch": {
+    "proof_count": 3,
+    "all_exact_prerequisites_present_and_identical_to_submitted": true,
+    "paths": [
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean"
+    ],
+    "no_reduction_or_already_main_H4_files": true,
+    "proof_absence_still_inconclusive": [
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean"
+    ],
+    "official_current_checker_required_before_submission": true,
+    "old_pr_202097_is_already_merged": "Create a new clean repair batch; pushing the old merged PR cannot submit the missing files."
+  },
+  "source_mechanism": {
+    "file": ".oma/erdos64-round10/protocol/tools/batch_pr.sh",
+    "sha256": "45df65ccd08f214081fe579185041a7c66e03eac95e3755d77f94d67f422d34c",
+    "lines": [
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660
+    ],
+    "observation": "The merge planner rejects a dependent file when its prerequisite is included in the batch but was not added to the batch landing list, even when that identical prerequisite already exists on main. Carrying identical prerequisites can therefore block otherwise valid dependents.",
+    "single_file_rejections": "The four paths with single-file-rule wording are all already on main with identical blobs. Their rejection is a duplicate/base-state issue; no mathematical error is reported."
+  },
+  "cameron_candidate": {
+    "path": ".oma/erdos64-round9/crowd/pr-228811-source.lean",
+    "bytes": 290196,
+    "sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68",
+    "git_blob": "4cad5b3a47f39cf490653f8ad893262f9b3856ff",
+    "current_remote_blob_matches": true,
+    "current_pr": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+      "number": 228811,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": false,
+      "title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2",
+      "base": "main",
+      "base_sha": "a78f7169dcee679913ab20c3ce44f5795546f23e",
+      "head": "batch-erdos64-r4-h2-r1-h1-r1-h2-r1-h2-r2-h2",
+      "head_sha": "077101d55b7ea91089e35f9e65245dc3d82569b5",
+      "head_repo_id": 1476009313,
+      "head_repo_full_name": "Cameron-Lyons/open-math-agents",
+      "merge_commit_sha": "abf9455542d4bbe0d87d0d4c3a33284eff7d26c0",
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-08T18:38:41Z",
+      "updated_at": "2026-12-08T18:38:41Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 5169,
+      "deletions": 0,
+      "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+      "display_title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2"
+    },
+    "comments": 0,
+    "previous_official_local_replay_seconds": 96.62362720794044,
+    "previous_official_local_replay_accepted": true,
+    "current_ci_acceptance_claim": false,
+    "do_not_duplicate_pending_exact_proof": true
+  },
+  "other_own_prs": {
+    "query": "author:janusnode",
+    "repository": "lefttosolve2/open-math-agents",
+    "returned": 6,
+    "prs": [
+      {
+        "number": 202097,
+        "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+        "updated_at": "2026-12-10T06:19:19Z"
+      },
+      {
+        "number": 203038,
+        "title": "[batch] Schur complements: prove the inverse-free invertibility criterion",
+        "state": "open",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+        "updated_at": "2026-12-06T03:29:49Z"
+      },
+      {
+        "number": 129678,
+        "title": "MinimalPrime.minimal_primes_finite_in_every_base",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129678",
+        "updated_at": "2026-12-02T06:01:47Z"
+      },
+      {
+        "number": 129646,
+        "title": "WrittenOnTheWallII.Test.K4_cvetkovic",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129646",
+        "updated_at": "2026-12-02T05:58:13Z"
+      },
+      {
+        "number": 129078,
+        "title": "WrittenOnTheWallII.Test.C6_cvetkovic",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129078",
+        "updated_at": "2026-12-02T05:23:11Z"
+      },
+      {
+        "number": 128910,
+        "title": "ComplexityTheory.coP_eq_P",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/128910",
+        "updated_at": "2026-12-02T05:08:08Z"
+      }
+    ]
+  },
+  "other_open_pr": {
+    "metadata": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+      "number": 203038,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": false,
+      "title": "[batch] Schur complements: prove the inverse-free invertibility criterion",
+      "base": "main",
+      "base_sha": "d97aa36438077cca53cb3a6504ea9de3e69db620",
+      "head": "oma/batch-schur264852-20261206T032837Z",
+      "head_sha": "37a3e98f18e3bc48eaddcbc79860353afbbf544d",
+      "head_repo_id": 1477210363,
+      "head_repo_full_name": "janusnode/open-math-agents",
+      "merge_commit_sha": "a67c946a739d08d27123e59023c5d044ea45a633",
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-06T03:29:49Z",
+      "updated_at": "2026-12-06T03:29:49Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 160,
+      "deletions": 0,
+      "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+      "display_title": "[batch] Schur complements: prove the inverse-free invertibility criterion"
+    },
+    "comments": []
+  },
+  "network_limit": {
+    "returned_header_information": false,
+    "retry_after_header_exposed": false,
+    "action": "Stopped further GitHub calls on first observed429; root notified; no loop or immediate retry."
+  },
+  "owned_jobs": "None running; initial HTTP fetch session completed.",
+  "mutations": "Only new round10 audit files written. No old source/checkpoint modified."
+}

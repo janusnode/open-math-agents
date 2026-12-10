@@ -1,0 +1,31 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:65:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  12 ≤ d ≤ 19
+  0 ≤ c ≤ 3
+  c - d ≤ -1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑j - 8, ⋯⟩
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:73:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  0 ≤ d ≤ 3
+  12 ≤ c ≤ 19
+  c - d ≥ 1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑i - 8, ⋯⟩
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/bridge-research/ThetaThreeSeed20.lean:79:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 11
+  12 ≤ d ≤ 19
+  12 ≤ c ≤ 19
+  c - d ≤ -1
+where
+ c := ↑↑i
+ d := ↑↑j
+ e := ↑↑⟨↑j - 8, ⋯⟩
+'ThetaThreeSeed20.copy_of_clean_theta_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

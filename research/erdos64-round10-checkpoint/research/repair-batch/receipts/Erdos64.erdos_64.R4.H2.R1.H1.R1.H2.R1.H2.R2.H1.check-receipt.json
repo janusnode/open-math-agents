@@ -1,0 +1,18 @@
+{
+  "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+  "exit_code": 0,
+  "seconds": 22.97583933302667,
+  "source_bytes": 85446,
+  "source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verdict_sha256": "019125f47061dcd10b9e7459b4638c044bdf35c4750965b6d1253cb7d5af313c",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "target": "OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2.H1",
+  "prerequisite": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+  "guard_ok": true,
+  "standard_axioms_only": true,
+  "peak_rss_bytes": 6859931648,
+  "resource_method": "wait4 child resource usage; platform-specific, not a Linux cgroup peak",
+  "outer_timeout": false
+}

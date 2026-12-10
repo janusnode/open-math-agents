@@ -1,0 +1,121 @@
+{
+  "status": "REVIEW READY: all3source lints and strict native modular/type/main checks pass; actual unchanged official whole-file guard/resource checks remain required",
+  "timestamp_utc": "2026-12-10T15:50:38.411692+00:00",
+  "files": [
+    {
+      "path": ".oma/erdos64-round10/stage-h2/theta3-staging/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.lean",
+      "bytes": 4275,
+      "sha256": "f20f7d89e3dc67d9ca392d6c53587efa025ca7ca8704bdc101febdc87005d509",
+      "git_blob_sha1": "3917ec626b2b12c561b485cc012170bdaa095d51"
+    },
+    {
+      "path": ".oma/erdos64-round10/stage-h2/theta3-staging/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.lean",
+      "bytes": 7386,
+      "sha256": "ef54ae974b8877d0377dba63a3b85ac87223bdc56f56b2d31ada1bdf0bb97701",
+      "git_blob_sha1": "41d0634bd90f5cbd1b71c56bab408c96e431c765"
+    },
+    {
+      "path": ".oma/erdos64-round10/stage-h2/theta3-staging/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H1.lean",
+      "bytes": 308506,
+      "sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86",
+      "git_blob_sha1": "64503d1a5b090218ee4b0dd11fb47c6ef1ae74d3"
+    }
+  ],
+  "H_lengths": {
+    "H1": 1020,
+    "H2": 1861
+  },
+  "singleton_H_lengths": [
+    1790,
+    1790,
+    1790
+  ],
+  "native_passes": [
+    {
+      "module": "ExactParentType",
+      "source_sha256": "5e34f63cc8f4998a9601817f9246cb780fa684205f0c269cf6116e850e5b2f98",
+      "seconds": 8.390906207961962,
+      "peak_rss_bytes": 5713117184,
+      "axiom_audits": []
+    },
+    {
+      "module": "CandidateReduction",
+      "source_sha256": "832dd27035c04955c5c8170a2ebf2c99b0dd76cd0965ae6583080a0ad86a7b60",
+      "seconds": 7.663141250028275,
+      "peak_rss_bytes": 5856477184,
+      "axiom_audits": []
+    },
+    {
+      "module": "CodedH1Goal",
+      "source_sha256": "000e4d5ba5dbce556c9a3e35b84b622b03cfe48d17a1c4eebf7e5e71ed95d944",
+      "seconds": 8.704386417055503,
+      "peak_rss_bytes": 5713821696,
+      "axiom_audits": []
+    },
+    {
+      "module": "CodedH3Goal",
+      "source_sha256": "87d49ae5c8e980877bf106648e6f77c83d31e490873eb665373b8e9d35322633",
+      "seconds": 8.562643124954775,
+      "peak_rss_bytes": 5712920576,
+      "axiom_audits": []
+    },
+    {
+      "module": "CodedModels",
+      "source_sha256": "e18ce96eb87ef0ca2d6e161a87b20ec2fabb685de30325ca6b6f7d25a9bb16e5",
+      "seconds": 44.70647833298426,
+      "peak_rss_bytes": 7009484800,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurnCoded.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeFirstTurnCoded.mirror_solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "CodedH1ThreeGoal",
+      "source_sha256": "ca22e34a6930d0908c04d449333bb2ade7236445f27b5b27c9c73cfb8d35d4f2",
+      "seconds": 7.253688500029966,
+      "peak_rss_bytes": 5714198528,
+      "axiom_audits": []
+    },
+    {
+      "module": "FundamentalNormalization",
+      "source_sha256": "3157fdd8dedce3ab34e67593eb06dc070e98ac8bad8da415b8a314a683ceadfa",
+      "seconds": 7.47645441594068,
+      "peak_rss_bytes": 5862244352,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurnCoded.solution_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "ExactH1Audit",
+      "source_sha256": "40d1332cdbbebc75cc2adb89289037e93ddfb8655dd96df8780747c7da92fe90",
+      "seconds": 7.257097041001543,
+      "peak_rss_bytes": 5853429760,
+      "axiom_audits": [
+        "'CandidateH1Audit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1_H1_R1.main' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+      ]
+    },
+    {
+      "module": "CandidateSingletonSplit",
+      "source_sha256": "acc4b87b47b93cf5dd93b569ab4aa451d63f71b27aafcf5b50051a9c6bdc0023",
+      "seconds": 7.372426124988124,
+      "peak_rss_bytes": 5857148928,
+      "axiom_audits": []
+    }
+  ],
+  "maximum_native_peak_rss_bytes": 7009484800,
+  "whole_flat_native_run": false,
+  "actual_parent_type_binding": {
+    "parent_source_sha256": "f100b1b11f81b3ae2101edc0d9977acf488a430a555d3e1a4960da8fd13b3d4b",
+    "parent_H1_literal_sha256": "5f869e24e807c29132a1c0b3f5b1fe1b9c40b5511a13211bf8d8217d8a36e5ea",
+    "native_audit_scope": "Exact1901-character parent H1 is copied as a definition only. No parent proof is assumed. Official real-ancestor rooted guard remains mandatory."
+  },
+  "faithfulness": {
+    "H1": "Strong raw covered cleanTheta3 normalization proved. It returns only3fundamental models after6independent code bridges and3exact graph isomorphisms, while the complete6labelled enumeration remains unchanged.",
+    "H2": "Original canonical global premises retained except cleanTheta3/triple; the full power-of-two-cycle conclusion is negated. These no-copy statements are stronger by omitting those premises, and main does not need or assume any model-implies-triple theorem. VT/collar/bridge/connectedness/cardinality/prefix hypotheses are retained.",
+    "singleton_split": "Purelogic split ofH2 into3independent NoCopy hypotheses for the29/28/25models, same complete retained context andNoGoal. No singleton proof claimed.",
+    "no_helper_defs_in_reductions": "Only Hdefinitions plus main occur; every decoder is a transparent ordinary local let within its H.",
+    "no_extra_math": "No22-port strengthening, catalogue closure, new descendant search, symmetry assumption, or K4funnel."
+  },
+  "publication": "No remote action. Root owns exact review, real-ancestor official guarded checks, staging copy and any submission."
+}

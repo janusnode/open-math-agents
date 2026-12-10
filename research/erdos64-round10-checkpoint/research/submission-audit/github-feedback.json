@@ -1,0 +1,57 @@
+{
+  "fetched_at": "2026-12-10T06:53:15.786Z",
+  "pr": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+    "number": 202097,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+    "base": "main",
+    "base_sha": "b2fb1ff9fe40c0a6b87e86968de64e89584449aa",
+    "head": "oma/batch-e64-cayley555-20261205T231604Z-current",
+    "head_sha": "69422a0437ebf8929a532c3af3abda22caca051e",
+    "head_repo_id": 1477210363,
+    "head_repo_full_name": "janusnode/open-math-agents",
+    "merge_commit_sha": "75ce5886bd4a81d050ab90a620d19d01627a7a1c",
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-06T01:24:21Z",
+    "updated_at": "2026-12-10T06:19:19Z",
+    "closed_at": "2026-12-10T06:18:40Z",
+    "merged_at": "2026-12-10T06:18:40Z",
+    "commits": 10,
+    "changed_files": 10,
+    "additions": 20471,
+    "deletions": 0,
+    "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+    "display_title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier"
+  },
+  "comments": [
+    {
+      "id": 7577194969,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097#issuecomment-7577194969",
+      "body": "**Batch #202097**: 10 files, 2 merged in 75ce5886bd4a81d050ab90a620d19d01627a7a1c, 8 not merged.\n\n| File | Verdict | Reason |\n|---|---|---|\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean` | rejected | its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean in this batch was not merged |\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean` | merged, credit held until 2026-12-12T06:18Z | kernel accepted; axioms within propext, Classical.choice, Quot.sound  |\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean` | rejected | its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean in this batch was not merged |\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean` | rejected | its prerequisite reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean in this batch was not merged |\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean` | fault | checker produced no verdict: out of memory (over 13G)  |\n| `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean` | rejected | a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else  |\n| `reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean` | rejected | a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else  |\n| `reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean` | merged, credit pending (step_not_registered_yet) | kernel accepted; axioms within propext, Classical.choice, Quot.sound  |\n| `reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean` | rejected | a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else  |\n| `reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean` | rejected | a pull request must add exactly one file under proofs/, reductions/ or statements/ and change nothing else  |\n\nFiles not merged can be sent again, in a new batch or on their own.\n\nA proof or reduction of a statement that reached main less than 48 hours earlier (in this batch or otherwise) is credited once the statement is 48 hours old, if it has not been flagged in review meanwhile (sent automatically).\n\nPending credit can be sent again by a maintainer: batch-pr with credit_only.\n",
+      "user": "github-actions[bot]",
+      "created_at": "2026-12-10T06:19:19Z",
+      "updated_at": "2026-12-10T06:19:19Z"
+    }
+  ],
+  "files": [
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean"
+  ],
+  "identity": {
+    "id": "215050503",
+    "nickname": "janusnode"
+  }
+}

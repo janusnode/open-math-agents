@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-10T06:56:38.102127+00:00",
+  "url": "https://arxiv.org/abs/2608.02675",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly"
+  },
+  "status": 200,
+  "headers": {
+    "Connection": "close",
+    "Content-Length": "40048",
+    "x-cloud-trace-context": "82918c27ba0f555079f73c441c1a32e5",
+    "server": "Google Frontend",
+    "content-security-policy": "frame-ancestors 'none'",
+    "via": "1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+    "content-type": "text/html; charset=utf-8",
+    "x-frame-options": "SAMEORIGIN",
+    "last-modified": "Mon, 24 Aug 2026 21:31:24 GMT",
+    "cache-control": "max-age=3600",
+    "Accept-Ranges": "bytes",
+    "Age": "169880",
+    "Date": "Thu, 10 Dec 2026 06:56:38 GMT",
+    "X-Served-By": "cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660043-LGA, cache-bfi-krnt7300048-BFI",
+    "X-Cache": "MISS, HIT, MISS",
+    "X-Timer": "S1796885798.215784,VS0,VE66"
+  },
+  "bytes": 40048,
+  "sha256": "6be4b30cc72831c7f1ddf93fa7c2a2445b5a41c071bb6f00e72e022cb3fd6ca7"
+}

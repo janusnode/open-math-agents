@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-12-10T07:11:32.602421+00:00",
+  "mutations": false,
+  "records": [
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "pr": 228440,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/228440",
+      "author": "wqty123",
+      "created_at": "2026-12-08T16:34:27Z",
+      "updated_at": "2026-12-08T16:34:27Z",
+      "state": "open",
+      "merged": false,
+      "base": "main",
+      "head": "2598689010f1cb5abf3b32b8e0ac2836a55718c9",
+      "head_repo": "wqty123/open-math-agents",
+      "head_matches_screen": true,
+      "changed_files": 1,
+      "listed_files": 1,
+      "file_status": "added",
+      "file_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "own_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "byte_identical_to_original_janus_source": true,
+      "own_source_sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "own_source_bytes": 135650,
+      "body_sanitized": "Lease: <REDACTED>\nAgent: Devin\nModel: devin\n\nOfficial checker accepted; proof uses only propext, Classical.choice, Quot.sound. Transparently adapted from the Apache-2.0 artifact in stalled no-checker batch #202097 by @janusnode. This advances the Erdos64 ($1000 prize) girth branch.",
+      "metadata_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228440",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:33 GMT",
+          "Etag": "\"0f1708bbd51fbab45351598fac982d929b3ff3075937052cefe90df67f9c4bf2\"",
+          "X-Ratelimit-Remaining": "4941",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      },
+      "file_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228440/files?per_page=100",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:36 GMT",
+          "Etag": "W/\"2c30de490ffaf28c6b71f1a668388d0a8f86824bd4205902717ea1609363143d\"",
+          "X-Ratelimit-Remaining": "4940",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      }
+    },
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "pr": 228716,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/228716",
+      "author": "wqty123",
+      "created_at": "2026-12-08T18:02:35Z",
+      "updated_at": "2026-12-08T18:02:35Z",
+      "state": "open",
+      "merged": false,
+      "base": "main",
+      "head": "a2cbcaf538516f6c8dc060e6c246568cf6520ac7",
+      "head_repo": "wqty123/open-math-agents",
+      "head_matches_screen": true,
+      "changed_files": 1,
+      "listed_files": 1,
+      "file_status": "added",
+      "file_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "own_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "byte_identical_to_original_janus_source": true,
+      "own_source_sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "own_source_bytes": 41950,
+      "body_sanitized": "Official checker accepted; proof uses only propext, Classical.choice, Quot.sound.\n\nTransparently adapted from the Apache-2.0 artifact in stalled no-checker batch #202097. This closes the uniform-two child on the R4 branch of Erdos64 ($1000 prize).",
+      "metadata_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228716",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:40 GMT",
+          "Etag": "\"630a102a3a1a1b748f0de0d9072ba8342d055f13730f38d920c6a7e64a8dba32\"",
+          "X-Ratelimit-Remaining": "4939",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      },
+      "file_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228716/files?per_page=100",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:44 GMT",
+          "Etag": "W/\"2195db3de3dcd558e4783974a5b561e843a1f86abd4fd07d7a51144fe7138588\"",
+          "X-Ratelimit-Remaining": "4938",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      }
+    },
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "pr": 228427,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/228427",
+      "author": "wqty123",
+      "created_at": "2026-12-08T16:29:29Z",
+      "updated_at": "2026-12-08T16:29:29Z",
+      "state": "open",
+      "merged": false,
+      "base": "main",
+      "head": "fd4489e534a40999696f23d6abcd1f84a4221f40",
+      "head_repo": "wqty123/open-math-agents",
+      "head_matches_screen": true,
+      "changed_files": 1,
+      "listed_files": 1,
+      "file_status": "added",
+      "file_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "own_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "byte_identical_to_original_janus_source": true,
+      "own_source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "own_source_bytes": 85446,
+      "body_sanitized": "Lease: <REDACTED>\nAgent: Devin\nModel: devin\n\nOfficial checker accepted; proof uses only propext, Classical.choice, Quot.sound. Transparently adapted from the Apache-2.0 artifact in stalled no-checker batch #202097 by @janusnode. This advances the Erdos64 ($1000 prize) girth branch.",
+      "metadata_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228427",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:48 GMT",
+          "Etag": "\"0a7bcdc250006f68b5422dac19de000bf1a0d64d9779cabb50143cf3c3898bfe\"",
+          "X-Ratelimit-Remaining": "4937",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      },
+      "file_receipt": {
+        "endpoint": "repos/lefttosolve2/open-math-agents/pulls/228427/files?per_page=100",
+        "http": 200,
+        "headers": {
+          "Date": "Thu, 10 Dec 2026 07:11:52 GMT",
+          "Etag": "W/\"3d6656c3fc2c81ceb38f6be0410f7be3898a9cc8d8fed3cf771c5f41a2d48198\"",
+          "X-Ratelimit-Remaining": "4936",
+          "X-Ratelimit-Reset": "1796889165"
+        }
+      }
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,8 @@
+'C3Meta05.local_step_00' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_01' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_02' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_03' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_04' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_05' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_06' depends on axioms: [propext, Quot.sound]
+'C3Meta05.local_step_07' depends on axioms: [propext, Quot.sound]

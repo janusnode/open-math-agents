@@ -1,0 +1,11 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40LocalProfile.lean:41:2: error: Type mismatch: After simplification, term
+  hp
+ has type
+  @Eq (Option (List (Fin 40))) (traceOldPath (fun x y => some ⟨packedCell codes x y % 40, ⋯⟩) v 40 u) (some p)
+but is expected to have type
+  @Eq (Option (List (Fin 40))) (traceOldPath (packedHop oracle._proof_1 codes) v 40 u) (some p)
+'R10PackedOracle40Local.distance_zero' depends on axioms: [propext]
+'R10PackedOracle40Local.distance_bound' depends on axioms: [propext]
+'R10PackedOracle40Local.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R10PackedOracle40Local.oracle_valid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R10PackedOracle40Local.lengths_valid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+@CoveredThetaThree.no_source : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj],
+  OddContact.AvoidsBadWitnesses G →
+    ¬OddContact.CleanThetaData G 5 →
+      (∀ (x v y : V), G.Adj x v → G.Adj v y → x ≠ y → ∃ E, E 0 = x ∧ E 1 = v ∧ E 2 = y) →
+        ¬(OddContact.natEdgeGraph 30 C3Targets.edges00).IsContained G
+@CoveredThetaThree.source_forces_C32 : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj],
+  (∀ (v : V), G.degree v ≤ 3) →
+    (∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length) →
+      G.IsBipartite →
+        ¬(SimpleGraph.cycleGraph 16).IsContained G →
+          ¬OddContact.CleanThetaData G 5 →
+            (∀ (x v y : V), G.Adj x v → G.Adj v y → x ≠ y → ∃ E, E 0 = x ∧ E 1 = v ∧ E 2 = y) →
+              ∀ (f : (OddContact.natEdgeGraph 30 C3Targets.edges00).Copy G), (SimpleGraph.cycleGraph 32).IsContained G
+'CoveredThetaThree.source_forces_C32' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CoveredThetaThree.retained_false_true_forces_C32 : ∀ {V : Type} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj],
+  ThetaThreeCore.GoodG G →
+    ¬ThetaThreeCore.CleanTheta G 5 →
+      ThetaThreeCore.FullTurns G →
+        ∀ (f : (ThetaThreeCore.k4NextGraph false true).Copy G), (SimpleGraph.cycleGraph 32).IsContained G
+'CoveredThetaThree.retained_false_true_forces_C32' depends on axioms: [propext, Classical.choice, Quot.sound]

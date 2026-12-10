@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T06:53:48.384054+00:00",
+  "url": "https://wiki.lefttosolve.com/api/search?q=missing_forces_16_or_32&limit=30",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:48 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=14,cfOrigin;dur=0,cfWorker;dur=219",
+    "Cache-Control": "no-store",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ESvmc9kPiKOlcPgoGapwU7q5dr7qH3icByo44s0Vgkv0zN0upj5%2BPAxhPTgCm2PR0SJ7cCpK6NKw8ZkhIQ%2Bf9jEFViljXdtbPxhogrNhUrlizX8HsTBPjJhpm8g69c4jd%2BdNvWrj80%2FAYiIAfz%2FTFLUrQg%3D%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a55aa0ea3803b-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 18436,
+  "sha256": "9f08362b80714ab060e51497f1f7755ec88d46596ae3d58702f665575e229778"
+}

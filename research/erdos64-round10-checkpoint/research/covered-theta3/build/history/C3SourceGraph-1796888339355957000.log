@@ -1,0 +1,8 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:13:67: error: failed to synthesize
+  Decidable
+    (∀ (u v : Fin 30),
+      (ThetaThreeCore.k4NextGraph false true).Adj u v ↔ (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj u v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'CoveredThetaThree.source_adj' depends on axioms: [propext, sorryAx, Quot.sound]
+'CoveredThetaThree.sourceCopy' depends on axioms: [propext, sorryAx, Quot.sound]

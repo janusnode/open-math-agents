@@ -1,0 +1,2 @@
+'C3Meta02.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Meta02.lengths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

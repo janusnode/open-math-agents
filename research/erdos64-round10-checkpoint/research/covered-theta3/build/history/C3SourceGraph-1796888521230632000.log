@@ -1,0 +1,242 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨0, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨0, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨1, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨1, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨2, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨2, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨3, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨3, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨4, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨4, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨5, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨5, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨6, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨6, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨7, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨7, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨8, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨8, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨9, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨9, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨10, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨10, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨11, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨11, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨12, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨12, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨13, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨13, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨14, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨14, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨15, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨15, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨16, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨16, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨17, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨17, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨18, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨18, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨19, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨19, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨20, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨20, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨21, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨21, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨22, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨22, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨23, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨23, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨24, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨24, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨25, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨25, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨26, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨26, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨27, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨27, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨28, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨28, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean:16:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 30),
+      (ThetaThreeCore.edgeGraph (ThetaThreeCore.k4NextSize true) (ThetaThreeCore.k4NextEdges false true)).Adj
+          ((fun i => i) ⟨29, ⋯⟩) v ↔
+        (OddContact.natEdgeGraph 30 C3Targets.edges00).Adj ((fun i => i) ⟨29, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'CoveredThetaThree.source_adj' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CoveredThetaThree.sourceCopy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

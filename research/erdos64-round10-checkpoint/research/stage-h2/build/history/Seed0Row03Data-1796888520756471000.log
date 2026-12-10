@@ -1,0 +1,252 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:24:2: error: Ambiguous term
+  copyOfNext
+Possible interpretations:
+  ThetaFiveMissing.copyOfNext H face0Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+  
+  OddContact.copyOfNext H face0Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:28:2: error: Ambiguous term
+  copyOfNext
+Possible interpretations:
+  ThetaFiveMissing.copyOfNext H face1Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+  
+  OddContact.copyOfNext H face1Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:32:2: error: Ambiguous term
+  copyOfNext
+Possible interpretations:
+  ThetaFiveMissing.copyOfNext H face2Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+  
+  OddContact.copyOfNext H face2Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:36:2: error: Ambiguous term
+  copyOfNext
+Possible interpretations:
+  ThetaFiveMissing.copyOfNext H face3Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+  
+  OddContact.copyOfNext H face3Labels ?m.8 ?m.9 : (cycleGraph (10 + 2)).Copy H
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:46:2: error: Tactic `decide` failed for proposition
+  ∀ c ∈ links, (fun a i => (indexed a) i) c.1 c.2.1 = (fun a i => (indexed a) i) c.2.2.1 c.2.2.2
+because its `Decidable` instance
+  Fintype.decidableForallFintype
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `forall_prop_decidable`, `instDecidableEqBool`, `instDecidableEqFin`, `instDecidableEqNat`, `Bool.decEq`, `Finset.decidableDforallFinset`, `Fintype.decidableForallFintype`, `List.decidableBAll`, `List.instDecidableMemOfLawfulBEq`, `Multiset.decidableDforallMultiset`, `Multiset.decidableForallMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h :
+    (↑((fun a i => (indexed a) i)
+            (↑⟨((fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩), ⋯⟩).1
+            (↑⟨((fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩), ⋯⟩).2.1)).beq
+      ↑((fun a i => (indexed a) i)
+          (↑⟨((fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩), ⋯⟩).2.2.1
+          (↑⟨((fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨1, ⋯⟩), ⋯⟩).2.2.2) with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:52:2: error: 'change' tactic failed, pattern
+  phaseConstraintsBool (fun a i => ↑((indexed a) i)) links sigma = true
+is not definitionally equal to target
+  phaseConstraintsBool RowPhaseCertificatesFast.R_incidence1_0.faces RowPhaseCertificatesFast.R_incidence1_0.constraints
+      sigma =
+    true
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:59:73: error: Tactic `decide` failed for proposition
+  ∀ (a : Fin 4), (phase fun i => (indexed a) i) = stored a
+because its `Decidable` instance
+  Nat.decidableForallFin fun a => (phase fun i => (indexed a) i) = stored a
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDforallFinset`, `Fintype.decidablePiFintype`, `List.decidableBAll`, `Multiset.decidableDforallMultiset`, `Multiset.decidableForallMultiset`, `Nat.decEq`, `Nat.decidableBallLT`, and `Nat.decidableForallFin`, reduction got stuck at the `Decidable` instance
+  match h : (↑(phase fun i => (indexed ⟨0, ⋯⟩) i)).beq ↑(stored ⟨0, ⋯⟩) with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:71:48: error: Tactic `decide` failed for proposition
+  12 ∈ Set.range ⇑face0
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face0) 12
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face0 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑12 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:72:48: error: Tactic `decide` failed for proposition
+  12 ∉ Set.range ⇑face1
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face1 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑12 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:78:48: error: Tactic `decide` failed for proposition
+  14 ∈ Set.range ⇑face0
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face0) 14
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face0 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑14 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:79:48: error: Tactic `decide` failed for proposition
+  14 ∉ Set.range ⇑face2
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face2 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑14 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:85:48: error: Tactic `decide` failed for proposition
+  18 ∈ Set.range ⇑face1
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face1) 18
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face1 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑18 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:86:48: error: Tactic `decide` failed for proposition
+  18 ∉ Set.range ⇑face2
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face2 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑18 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:92:39: error: Tactic `decide` failed for proposition
+  supportVertex ∈ Set.range ⇑face0
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face0) supportVertex
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face0 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑supportVertex with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:92:51: error: Tactic `decide` failed for proposition
+  supportVertex ∈ Set.range ⇑face1
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face1) supportVertex
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face1 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑supportVertex with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:92:63: error: Tactic `decide` failed for proposition
+  supportVertex ∈ Set.range ⇑face2
+because its `Decidable` instance
+  Fintype.decidableMemRangeFintype (⇑face2) supportVertex
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face2 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑supportVertex with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:101:26: error: Tactic `decide` failed for proposition
+  center ∉ Set.range ⇑face2
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face2 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑center with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:102:26: error: Tactic `decide` failed for proposition
+  center ∉ Set.range ⇑face3
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Finset.decidableDExistsFinset`, `Finset.decidableExistsAndFinset`, `Finset.decidableExistsAndFinsetCoe`, `Fintype.decidableExistsFintype`, `Fintype.decidableMemRangeFintype`, `List.decidableBEx`, `Multiset.decidableDexistsMultiset`, `Multiset.decidableExistsMultiset`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(face3 ↑⟨(fun i => i) ⟨0, ⋯⟩, ⋯⟩)).beq ↑center with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:167:66: error: Tactic `decide` failed for proposition
+  (indexed centerFace) centerPos = center
+because its `Decidable` instance
+  instDecidableEqFin 32 ((indexed centerFace) centerPos) center
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑((indexed centerFace) centerPos)).beq ↑center with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:168:113: error: Tactic `decide` failed for proposition
+  phaseNeighbor (fun i => (indexed centerFace) i) (stored centerFace) centerPos = anchor
+because its `Decidable` instance
+  instDecidableEqFin 32 (phaseNeighbor (fun i => (indexed centerFace) i) (stored centerFace) centerPos) anchor
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (↑(phaseNeighbor (fun i => (indexed centerFace) i) (stored centerFace) centerPos)).beq ↑anchor with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:170:61: error: Tactic `decide` failed for proposition
+  supportAfter S faces = Finset.univ
+because its `Decidable` instance
+  (supportAfter S faces).decidableEq Finset.univ
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `decidable_of_decidable_of_iff`, `decidable_of_iff`, `decidable_of_iff'`, `instDecidableEqBool`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `Bool.decEq`, `Finset.decidableEq`, `List.decidableBAll`, `List.decidablePerm`, `Multiset.decidableEq`, `Multiset.instDecidableRListOfDecidableEq`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match
+    (((((List.insert 3 (List.insert 13 (List.insert 17 [25]))).union
+                      (List.map ((fun A i => A i) face0) (List.finRange 12)).dedup).union
+                  (List.map ((fun A i => A i) face1) (List.finRange 12)).dedup).union
+              (List.map ((fun A i => A i) face2) (List.finRange 12)).dedup).union
+          (List.map ((fun A i => A i) face3) (List.finRange 12)).dedup).isPerm
+      (List.finRange 32),
+    true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:183:52: error: Tactic `decide` failed for proposition
+  stream 17 = expected17
+because its `Decidable` instance
+  instDecidableEqList (stream 17) expected17
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqList`, `instDecidableEqNat`, `Nat.decEq`, and `Option.instDecidableEq`, reduction got stuck at the `Decidable` instance
+  match stream 17 with
+  | [] =>
+    match expected17 with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match expected17 with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | isTrue hab =>
+        match as.hasDecEq bs with
+        | isTrue habs => isTrue ⋯
+        | isFalse nabs => isFalse ⋯
+      | isFalse nab => isFalse ⋯
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0Row03Data.lean:197:52: error: Tactic `decide` failed for proposition
+  stream 25 = expected25
+because its `Decidable` instance
+  instDecidableEqList (stream 25) expected25
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqList`, `instDecidableEqNat`, `Nat.decEq`, and `Option.instDecidableEq`, reduction got stuck at the `Decidable` instance
+  match stream 25 with
+  | [] =>
+    match expected25 with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match expected25 with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | isTrue hab =>
+        match as.hasDecEq bs with
+        | isTrue habs => isTrue ⋯
+        | isFalse nabs => isFalse ⋯
+      | isFalse nab => isFalse ⋯
+'StageH2.Row03.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageH2.Row03.enumeration17_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'StageH2.Row03.enumeration25_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

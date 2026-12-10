@@ -1,0 +1,25 @@
+import C3Meta09
+import CoveredEnumerationSplit
+import CoveredEncodedInput
+namespace C3Split09
+open CoveredContact
+open OddContact (allNecessaryPrune)
+open C3Meta09
+def targets := C3Targets.targets.drop 10
+def prune := allNecessaryPrune neighbors center lengths
+def front := (CoveredContact.faceFunctions faces).take 7
+def back := (CoveredContact.faceFunctions faces).drop 7
+def support : Finset (Fin 41) := {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34}
+def contacts : Fin 43 → Fin 12 → Option (Fin 41) := ![![some 5,some 4,some 34,none,none,none,none,none,none,none,none,none],![some 5,some 4,some 34,none,none,some 28,some 29,none,none,none,none,none],![some 5,some 4,some 34,none,none,some 28,some 27,none,none,none,none,none],![some 5,some 4,some 34,none,none,some 28,some 27,some 26,none,none,none,none],![some 5,some 4,some 34,none,none,some 28,some 27,some 26,some 25,none,none,none],![some 5,some 4,some 34,none,none,none,some 27,some 28,none,none,none,none],![some 5,some 4,some 34,none,none,none,some 27,some 26,none,none,none,none],![some 5,some 4,some 34,none,none,none,some 27,some 26,some 25,none,none,none],![some 5,some 4,some 34,none,none,none,some 29,some 28,none,none,none,none],![some 5,some 4,some 34,none,none,none,some 29,some 28,some 27,none,none,none],![some 5,some 4,some 34,none,none,none,some 29,some 28,some 27,some 26,none,none],![some 5,some 4,some 34,none,none,none,none,some 26,some 27,none,none,none],![some 5,some 4,some 34,none,none,none,none,some 26,some 25,none,none,none],![some 5,some 4,some 34,none,none,none,none,some 28,some 27,none,none,none],![some 5,some 4,some 34,none,none,none,none,some 28,some 27,some 26,none,none],![some 5,some 4,some 34,none,none,none,none,none,some 25,some 26,none,none],![some 5,some 4,some 34,none,none,none,none,none,some 27,some 26,none,none],![some 5,some 4,some 34,some 33,none,none,none,none,none,none,none,none],![some 5,some 4,some 34,some 33,none,none,some 29,some 28,none,none,none,none],![some 5,some 4,some 34,some 33,none,none,some 29,some 28,some 27,none,none,none],![some 5,some 4,some 34,some 33,none,none,some 29,some 28,some 27,some 26,none,none],![some 5,some 4,some 34,some 33,none,none,none,some 28,some 27,none,none,none],![some 5,some 4,some 34,some 33,none,none,none,some 28,some 27,some 26,none,none],![some 5,some 4,some 34,some 33,none,none,none,none,some 25,some 26,none,none],![some 5,some 4,some 34,some 33,none,none,none,none,some 27,some 26,none,none],![some 5,some 4,some 34,some 33,some 32,none,none,none,none,none,none,none],![some 5,some 4,some 34,some 33,some 32,none,none,none,some 25,some 26,none,none],![some 5,some 4,some 34,some 33,some 32,some 31,some 30,some 24,some 25,none,none,none],![some 5,some 4,some 34,some 33,some 32,some 31,some 30,some 24,some 25,some 26,none,none],![some 5,some 4,some 34,none,none,none,none,none,none,none,some 7,some 6],![some 5,some 4,some 34,none,none,some 28,some 29,none,none,none,some 7,some 6],![some 5,some 4,some 34,some 33,none,none,none,none,none,none,some 7,some 6],![some 5,some 4,some 34,some 33,some 32,none,none,none,none,none,some 7,some 6],![some 5,some 4,some 34,none,none,none,none,none,none,none,some 20,some 6],![some 5,some 4,some 34,none,none,some 28,some 27,none,none,none,some 20,some 6],![some 5,some 4,some 34,none,none,some 28,some 27,some 26,none,none,some 20,some 6],![some 5,some 4,some 34,none,none,some 28,some 27,some 26,some 25,none,some 20,some 6],![some 5,some 4,some 34,none,none,none,some 27,some 26,none,none,some 20,some 6],![some 5,some 4,some 34,none,none,none,some 27,some 26,some 25,none,some 20,some 6],![some 5,some 4,some 34,none,none,none,none,some 26,some 25,none,some 20,some 6],![some 5,some 4,some 34,some 33,none,none,none,none,none,none,some 20,some 6],![some 5,some 4,some 34,some 33,some 32,none,none,none,none,none,some 20,some 6],![some 5,some 4,some 34,some 33,some 32,some 31,some 30,some 24,some 25,none,some 20,some 6]]
+def state (i : Fin 43) : CoveredContact.PartialState (Fin 41) := (support,contacts i)
+def frontier : List (CoveredContact.PartialState (Fin 41)) := (List.finRange 43).map state
+set_option maxRecDepth 1000000 in
+set_option maxHeartbeats 8000000 in
+theorem root_prune : prune (S,rootContact portP center portQ)=true := by decide
+set_option maxRecDepth 1000000 in
+set_option maxHeartbeats 8000000 in
+theorem frontier_checked : enumerateStates prune S (rootContact portP center portQ) front=frontier := by decide
+theorem faces_split : front++back=CoveredContact.faceFunctions faces := List.take_append_drop _ _
+#print axioms root_prune
+#print axioms frontier_checked
+end C3Split09

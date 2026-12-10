@@ -1,0 +1,12 @@
+{
+  "module": "C3Prefix08First",
+  "status": "memory_limit",
+  "seconds": 14.960660958080553,
+  "peak_rss_bytes": 7548321792,
+  "rss_limit_bytes": 7500000000,
+  "source_bytes": 479,
+  "source_sha256": "fe61b1e39c198fcf5bd83dc8d0055184bd392825f23697216a3d0be4d08950c8",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "row": 8,
+  "unchanged_source_retry_cap": 13500000000
+}

@@ -1,0 +1,3 @@
+'ThetaThreeFirstTurn.Meta.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeFirstTurn.Meta.lengths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaThreeFirstTurn.Meta.face_miss' depends on axioms: [propext, Classical.choice, Quot.sound]

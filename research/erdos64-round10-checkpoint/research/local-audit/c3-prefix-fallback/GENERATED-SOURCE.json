@@ -1,0 +1,110 @@
+{
+  "status": "Generated candidates; each concrete equality and final assembly remain unverified",
+  "row": 5,
+  "cut": 2,
+  "total_front_depth": 6,
+  "early_support": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    17,
+    18,
+    19,
+    20,
+    21,
+    37
+  ],
+  "early_contacts": [
+    [
+      3,
+      2,
+      37,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      3,
+      2,
+      37,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4
+    ],
+    [
+      3,
+      2,
+      37,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      5,
+      4
+    ]
+  ],
+  "later_chunk_lengths": [
+    8,
+    4,
+    4
+  ],
+  "exact16_state_order": true,
+  "owner_data_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05Data.lean",
+  "owner_data_sha256": "bb016a2c005823307d37b14b2a59dd63fca2494db47d5e65482dd8e5e1538014",
+  "files": [
+    {
+      "module": "C3Prefix05Later02",
+      "bytes": 459,
+      "sha256": "fc73858794e6850f8d18239a99435be54d361b6ac0da396097c35dbe78b8853b"
+    },
+    {
+      "module": "C3Prefix05Later00",
+      "bytes": 459,
+      "sha256": "ca29141647bb6c1cb230aab8ef77a01b3e0e36c05ccbfb49710e8a8670b17e9c"
+    },
+    {
+      "module": "C3Prefix05EarlyData",
+      "bytes": 1300,
+      "sha256": "4db7d5209137af42c03e0c58c3e341c5692c59570c59456c41ddc83b65719e23"
+    },
+    {
+      "module": "C3Prefix05First",
+      "bytes": 479,
+      "sha256": "8316929988bed3637f704e1094e378f1c6d945f6bc6141715509075a9a17fd89"
+    },
+    {
+      "module": "C3Prefix05Later01",
+      "bytes": 459,
+      "sha256": "f5de89e969b635f10b3fc988d01447e73a3c0ccb99b2ab161cdc764f3397cb8e"
+    },
+    {
+      "module": "C3Prefix05Assembly",
+      "bytes": 1145,
+      "sha256": "f0153bab1c5fe8590e2a52d0d1f219e542fda03dd131cb4e9d02c15a3d0b67b6"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "Read-only statement and premise audit; no new compilation; nine-row DAG not yet verified",
+  "timestamp_utc": "2026-12-10T13:34:02.641424+00:00",
+  "files": {
+    "C3InitialTransition": {
+      "path": ".oma/erdos64-round10/covered-theta3/C3InitialTransition.lean",
+      "bytes": 1285,
+      "sha256": "fd8e6a2212242da23068165dd77b5ed2108f99061006baf6b5e1a8c81a6e7a63"
+    },
+    "CoveredEvidenceRow": {
+      "path": ".oma/erdos64-round10/covered-theta3/CoveredEvidenceRow.lean",
+      "bytes": 6466,
+      "sha256": "28ee38a2fcd42ca77d9f6bfaee80318357783e9cb06616252a52d24ed378b568"
+    },
+    "CoveredActualRow": {
+      "path": ".oma/erdos64-round10/covered-theta3/CoveredActualRow.lean",
+      "bytes": 4537,
+      "sha256": "9f45909a953d934255a2f97fb14395bd5028c2155730da9a2c36d7d33ef4cb1f"
+    },
+    "CoveredRowTransition": {
+      "path": ".oma/erdos64-round10/covered-theta3/CoveredRowTransition.lean",
+      "bytes": 2576,
+      "sha256": "cef718bd8a59c470d700a490bf7d9c5faf459b746ff2ad57d4e564220ab877fb"
+    },
+    "CoveredEvidenceRowClosure": {
+      "path": ".oma/erdos64-round10/covered-theta3/CoveredEvidenceRowClosure.lean",
+      "bytes": 721,
+      "sha256": "903e682c9ca1cdde6ec9a2f76a0ef7d3f962ca47e4479362d7bcb45e45855f3c"
+    },
+    "C3DAGClosure": {
+      "path": ".oma/erdos64-round10/covered-theta3/C3DAGClosure.lean",
+      "bytes": 4213,
+      "sha256": "bd691fcded8125ed820bf728511ddf1f64fc73c51453bb5dc8eae2fc2f585f01"
+    },
+    "C3SourceGraph": {
+      "path": ".oma/erdos64-round10/covered-theta3/C3SourceGraph.lean",
+      "bytes": 1105,
+      "sha256": "02356537abff04de9f02cac8ff00f76b58d3429e83370d689e736923cce4681b"
+    },
+    "C3Targets": {
+      "path": ".oma/erdos64-round10/covered-theta3/C3Targets.lean",
+      "bytes": 3806,
+      "sha256": "d3fc14883c072a4c7b4f6e29c339c2550a58816f168a52ffdbcec38e09024551"
+    },
+    "C3ClosedList": {
+      "path": ".oma/erdos64-round10/covered-theta3/C3ClosedList.lean",
+      "bytes": 1410,
+      "sha256": "b7567a3a2b1329e8536c2148c8256745f4cfd62b671d7b17622678fe4331e92e"
+    }
+  },
+  "findings": [
+    "No extra ambient matching, vertex-transitivity, theta3-exclusion, freshness, or model-transition callback is present in either actual-row interface or final DAG theorem.",
+    "Clean theta5 exclusion and full ordered nonbacktracking two-path C12 coverage remain explicit; these are genuine covered-case premises, not silently discharged.",
+    "GoodG has cubic/bipartite/noC4/noC6/noC8/noC10/noC16 only; final C32 is not assumed. no_source uses noC32 only through AvoidsBadWitnesses, and retained_false_true_forces_C32 discharges it by contradiction.",
+    "RootExact is established from actual forced positions0/1/2 and the old unused third neighbor is proved absent using girth-induced C12 geometry. Newness of each selected cycle follows from a forced label missing from each stored face.",
+    "CertifiedEvidenceRow contains only fixed finite graph metadata and universally quantified finite enumeration evidence. No graph-dependent continuation or freshness oracle is an external premise of no_source.",
+    "C3Targets exact order/n values match every backward suffix in C3DAGClosure:30,38,35,36,35,43,42,40,42,41. Each evidence row uses targets.drop(i+1).",
+    "initial_transition faithfully exposes all nine suffix targets; the narrower first-four output bound has not been claimed. Its finite source adjacency bridge uses checked all-pairs adjacency equivalence, not trusted search.",
+    "Final result is restricted to k4NextGraph false true; it does not settle all covered-theta3 configurations or Erd\u0151s64.",
+    "C3InitialTransition,C3SourceGraph,CoveredEvidenceRow,CoveredEvidenceRowClosure current pass receipts match current source SHA; C3DAGClosure has no current pass receipt and must remain unclaimed until all nine rows close."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T06:53:46.846521+00:00",
+  "url": "https://wiki.lefttosolve.com/api/frontier/Erdos64.erdos_64",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly",
+    "X-Attempt": "codex-Erdos64.erdos_64-1796885500",
+    "X-Agent": "codex",
+    "X-Model": "gpt-6 (exact runtime model ID unavailable)"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:47 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Server-Timing": "cfEdge;dur=6,cfOrigin;dur=0,cfWorker;dur=80",
+    "Cache-Control": "no-store",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=gEcB6FONYpjgy%2BTArE2B%2Fygg7eiHE2sCTy9pITyxk5DQfL4PFAZIOwmUzh2PMcJfk3INCJ1D1Q0RpjBaq67J51dxpKZtcgPTM1ySZfuEt2u2sk%2FueJc%2B1dsATBppQMfFrqRZUjOoZdOE73aTJw3Yzs037A%3D%3D\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67a55a12cb05768-YVR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 1720,
+  "sha256": "a661dda8e1e4d246b6cc74e0e733d2019ebe206aca8f4f0e5eec9e60e25de23b"
+}

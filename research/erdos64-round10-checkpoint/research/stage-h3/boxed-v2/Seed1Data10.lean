@@ -1,0 +1,335 @@
+import PackedLeafInput
+import Seed1PhaseCertificates
+import PackedTraceSoundness
+import Seed1Targets
+import FiniteGraphHelpers
+import OddAllPrunes
+import OddRowRoots
+import OddSupportChoice
+import OddPhaseConstraints
+
+namespace R10Seed1.Data10
+open SimpleGraph Function OddContact DistinctSupportIncidence
+open Fin.NatCast
+
+def edges : List (ℕ × ℕ) := [(0,2),(0,4),(0,13),(1,9),(1,10),(1,16),(2,12),(2,18),(3,15),(3,17),(3,23),(4,5),(5,6),(6,7),(7,8),(8,9),(10,11),(10,29),(11,12),(13,14),(14,15),(15,24),(16,17),(18,19),(19,20),(20,21),(21,22),(22,23),(24,25),(25,26),(26,27),(27,28),(28,29),(4,30)]
+abbrev H := OddContact.natEdgeGraph 31 edges
+def center : Fin 31 := 4
+def anchor : Fin 31 := 5
+def neighbors : Fin 31 → Finset (Fin 31) := ![{2,4,13},{9,10,16},{0,12,18},{15,17,23},{0,5,30},{4,6},{5,7},{6,8},{7,9},{1,8},{1,11,29},{10,12},{2,11},{0,14},{13,15},{3,14,24},{1,17},{3,16},{2,19},{18,20},{19,21},{20,22},{21,23},{3,22},{15,25},{24,26},{25,27},{26,28},{27,29},{10,28},{4}]
+
+def face0Labels : Fin 12 → Fin 31 := ![0,2,12,11,10,1,9,8,7,6,5,4]
+def face0 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face0Labels (by decide) (by decide)
+
+def face1Labels : Fin 12 → Fin 31 := ![0,2,12,11,10,1,16,17,3,15,14,13]
+def face1 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face1Labels (by decide) (by decide)
+
+def face2Labels : Fin 12 → Fin 31 := ![0,2,18,19,20,21,22,23,3,15,14,13]
+def face2 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face2Labels (by decide) (by decide)
+
+def face3Labels : Fin 12 → Fin 31 := ![1,10,29,28,27,26,25,24,15,3,17,16]
+def face3 : (cycleGraph 12).Copy H :=
+  ThetaFiveMissing.copyOfNext (n := 10) H face3Labels (by decide) (by decide)
+
+def indexed : Fin 4 → (cycleGraph 12).Copy H := ![face0,face1,face2,face3]
+def copies : List ((cycleGraph 12).Copy H) := [face0,face1,face2,face3]
+def faces : List (Fin 12 → Fin 31) := faceFunctions copies
+def links : List (PhaseConstraint 4) := [(0,0,1,0),(2,8,3,9)]
+def stored : Fin 4 → Fin 2 := ![0,0,0,0]
+set_option maxRecDepth 100000 in
+theorem links_shared : ∀ c∈links, SharedPhaseConstraint (fun a i => indexed a i) c := by
+  unfold SharedPhaseConstraint
+  decide
+set_option maxRecDepth 100000 in
+theorem phases_unique : ∀ sigma : Fin 4 → Fin 2,
+    phaseConstraintsBool (fun a i => indexed a i) links sigma=true → sigma=stored := by
+  intro sigma hs
+  apply OddContact.RowPhaseCertificatesFast.R_incidence1_7.unique sigma
+  change phaseConstraintsBool (fun a i => (indexed a i).val) links sigma=true
+  rw [phaseConstraintsBool_map Fin.val Fin.val_injective]
+  exact hs
+
+def phase (A : Fin 12 → Fin 31) : Fin 2 := if A=face0Labels then 0 else (if A=face1Labels then 0 else (if A=face2Labels then 0 else (if A=face3Labels then 0 else (0))))
+
+set_option maxRecDepth 100000 in
+theorem phase_binding : ∀ a, phase (fun i => indexed a i)=stored a := by decide
+theorem copies_indexed : ∀ A∈copies, ∃ a : Fin 4, A=indexed a := by
+  intro A hA
+  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA
+  rcases hA with rfl | rfl | rfl | rfl
+  · exact ⟨0,rfl⟩
+  · exact ⟨1,rfl⟩
+  · exact ⟨2,rfl⟩
+  · exact ⟨3,rfl⟩
+
+private theorem family_ne01 : Set.range face0≠Set.range face1 := by
+  intro h
+  have hy : (9 : Fin 31)∈Set.range face0 := by decide
+  have hn : (9 : Fin 31)∉Set.range face1 := by decide
+  rw [h] at hy
+  exact hn hy
+
+private theorem family_ne02 : Set.range face0≠Set.range face2 := by
+  intro h
+  have hy : (12 : Fin 31)∈Set.range face0 := by decide
+  have hn : (12 : Fin 31)∉Set.range face2 := by decide
+  rw [h] at hy
+  exact hn hy
+
+private theorem family_ne12 : Set.range face1≠Set.range face2 := by
+  intro h
+  have hy : (12 : Fin 31)∈Set.range face1 := by decide
+  have hn : (12 : Fin 31)∉Set.range face2 := by decide
+  rw [h] at hy
+  exact hn hy
+
+def supportVertex : Fin 31 := 0
+def family : SupportFamily H supportVertex 3 :=
+  familyOfTriple face0 face1 face2 (by decide) (by decide) (by decide) family_ne01 family_ne02 family_ne12
+def known : Fin 1 → (cycleGraph 12).Copy H := ![face0]
+theorem known_at_center : ∀ A∈copies, center∈Set.range A →
+    ∃ j : Fin 1, Set.range A=Set.range (known j) := by
+  intro A hA hm
+  simp only [copies,List.mem_cons,List.not_mem_nil,or_false] at hA
+  rcases hA with rfl | rfl | rfl | rfl
+  · exact ⟨0,rfl⟩
+  · exact False.elim ((by decide : center∉Set.range face1) hm)
+  · exact False.elim ((by decide : center∉Set.range face2) hm)
+  · exact False.elim ((by decide : center∉Set.range face3) hm)
+
+def codes : Fin 31 → ℕ := ![6178633836285777454637635923911571689950400657392672896,14035713128383831062199688740982163702383687400022909002,291902799020926134945101521416173533692125449990185728,23400203489325578232941728287909669206523254111436862543,45974866225976665750750410814509275508653675372204785664,6227283467645516630789473792590914727079517381031117188,7832754801060366884828016603040823609007439354659099077,9389575850660158496211445339039079089928783390532723206,10946396720470634699858978218917491144992374896351015495,12284289652972601166205797598585811710105851021284872257,17562885404209663828407338873807844855020437146972762187,18633199750845569466532205003691051173157227628887327372,3332569655183049247562913828316700326304763359896543938,83143204255837028780872634168024040916900302553088,20239431436286850619219490325540261749276442820968502221,21535895297860157837775265093135243182972214938054746318,1556820890109817845151978846257546463922511334886084673,4986614634921558392357998347013916448201378114873078787,3113641733828775976797102834672269977391920274658041986,28022775604405532798696245686287662076341796678910682258,29579596656903713497215462856394706889631528201059906771,31136429215828191215736357168426169932041046788952114580,32741888857229937292963081742943188440942044955734267349,4670462600741211543803545218764825095505460136417964227,23595566264099749812827045727721711121845612986161230799,37412351456491523240146830722037888029108423948945688088,38969172230631802371956806861782956884289366744514270937,40525987160192779872903257638278891902028645377581369114,45147419118410230715217053275831285031952399553946048349,16030009780752274837002623658781061674521386797033366154,46072167530158626948106496340042628472601458689138770180]
+def oracle : Fin 31 → Fin 31 → Option (List (Fin 31)) := packedTraceOracle (by decide) codes
+def distance : Fin 31 → Fin 31 → ℕ := ![![0,5,1,4,1,2,3,4,5,6,4,3,2,1,2,3,6,5,2,3,4,5,6,5,4,5,6,7,6,5,2],![5,0,4,3,6,5,4,3,2,1,1,2,3,6,5,4,1,2,5,6,7,6,5,4,5,6,5,4,3,2,7],![1,4,0,5,2,3,4,5,6,5,3,2,1,2,3,4,5,6,1,2,3,4,5,6,5,6,7,6,5,4,3],![4,3,5,0,5,6,7,6,5,4,4,5,6,3,2,1,2,1,6,5,4,3,2,1,2,3,4,5,6,5,6],![1,6,2,5,0,1,2,3,4,5,5,4,3,2,3,4,7,6,3,4,5,6,7,6,5,6,7,8,7,6,1],![2,5,3,6,1,0,1,2,3,4,6,5,4,3,4,5,6,7,4,5,6,7,8,7,6,7,8,9,8,7,2],![3,4,4,7,2,1,0,1,2,3,5,6,5,4,5,6,5,6,5,6,7,8,9,8,7,8,9,8,7,6,3],![4,3,5,6,3,2,1,0,1,2,4,5,6,5,6,7,4,5,6,7,8,9,8,7,8,9,8,7,6,5,4],![5,2,6,5,4,3,2,1,0,1,3,4,5,6,7,6,3,4,7,8,9,8,7,6,7,8,7,6,5,4,5],![6,1,5,4,5,4,3,2,1,0,2,3,4,7,6,5,2,3,6,7,8,7,6,5,6,7,6,5,4,3,6],![4,1,3,4,5,6,5,4,3,2,0,1,2,5,6,5,2,3,4,5,6,7,6,5,6,5,4,3,2,1,6],![3,2,2,5,4,5,6,5,4,3,1,0,1,4,5,6,3,4,3,4,5,6,7,6,7,6,5,4,3,2,5],![2,3,1,6,3,4,5,6,5,4,2,1,0,3,4,5,4,5,2,3,4,5,6,7,6,7,6,5,4,3,4],![1,6,2,3,2,3,4,5,6,7,5,4,3,0,1,2,5,4,3,4,5,6,5,4,3,4,5,6,7,6,3],![2,5,3,2,3,4,5,6,7,6,6,5,4,1,0,1,4,3,4,5,6,5,4,3,2,3,4,5,6,7,4],![3,4,4,1,4,5,6,7,6,5,5,6,5,2,1,0,3,2,5,6,5,4,3,2,1,2,3,4,5,6,5],![6,1,5,2,7,6,5,4,3,2,2,3,4,5,4,3,0,1,6,7,6,5,4,3,4,5,6,5,4,3,8],![5,2,6,1,6,7,6,5,4,3,3,4,5,4,3,2,1,0,7,6,5,4,3,2,3,4,5,6,5,4,7],![2,5,1,6,3,4,5,6,7,6,4,3,2,3,4,5,6,7,0,1,2,3,4,5,6,7,8,7,6,5,4],![3,6,2,5,4,5,6,7,8,7,5,4,3,4,5,6,7,6,1,0,1,2,3,4,7,8,9,8,7,6,5],![4,7,3,4,5,6,7,8,9,8,6,5,4,5,6,5,6,5,2,1,0,1,2,3,6,7,8,9,8,7,6],![5,6,4,3,6,7,8,9,8,7,7,6,5,6,5,4,5,4,3,2,1,0,1,2,5,6,7,8,9,8,7],![6,5,5,2,7,8,9,8,7,6,6,7,6,5,4,3,4,3,4,3,2,1,0,1,4,5,6,7,8,7,8],![5,4,6,1,6,7,8,7,6,5,5,6,7,4,3,2,3,2,5,4,3,2,1,0,3,4,5,6,7,6,7],![4,5,5,2,5,6,7,8,7,6,6,7,6,3,2,1,4,3,6,7,6,5,4,3,0,1,2,3,4,5,6],![5,6,6,3,6,7,8,9,8,7,5,6,7,4,3,2,5,4,7,8,7,6,5,4,1,0,1,2,3,4,7],![6,5,7,4,7,8,9,8,7,6,4,5,6,5,4,3,6,5,8,9,8,7,6,5,2,1,0,1,2,3,8],![7,4,6,5,8,9,8,7,6,5,3,4,5,6,5,4,5,6,7,8,9,8,7,6,3,2,1,0,1,2,9],![6,3,5,6,7,8,7,6,5,4,2,3,4,7,6,5,4,5,6,7,8,9,8,7,4,3,2,1,0,1,8],![5,2,4,5,6,7,6,5,4,3,1,2,3,6,7,6,3,4,5,6,7,8,7,6,5,4,3,2,1,0,7],![2,7,3,6,1,2,3,4,5,6,6,5,4,3,4,5,8,7,4,5,6,7,8,7,6,7,8,9,8,7,0]]
+def lengths (u v : Fin 31) : Option ℕ := some (distance u v)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def _sync1 : PLift (∀ u v, v∈neighbors u → H.Adj u v) := ⟨by decide +kernel⟩
+theorem neighbors_valid : ∀ u v, v∈neighbors u → H.Adj u v := _sync1.down
+def next (u v : Fin 31) : Fin 31 :=
+  ⟨packedCell codes u v % 31, Nat.mod_lt _ (by decide)⟩
+
+def RowGood (u : Fin 31) : Prop :=
+  (∀ v : Fin 31, distance u v=0 ↔ u=v) ∧
+  (∀ v : Fin 31, distance u v≤31) ∧
+  (∀ v : Fin 31, u≠v → H.Adj u (next u v) ∧ distance (next u v) v+1=distance u v)
+instance (u : Fin 31) : Decidable (RowGood u) := by
+  unfold RowGood
+  infer_instance
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b00 : PLift (RowGood 0) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b01 : PLift (RowGood 1) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b02 : PLift (RowGood 2) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b03 : PLift (RowGood 3) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b04 : PLift (RowGood 4) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b05 : PLift (RowGood 5) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b06 : PLift (RowGood 6) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b07 : PLift (RowGood 7) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b08 : PLift (RowGood 8) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b09 : PLift (RowGood 9) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b10 : PLift (RowGood 10) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b11 : PLift (RowGood 11) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b12 : PLift (RowGood 12) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b13 : PLift (RowGood 13) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b14 : PLift (RowGood 14) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b15 : PLift (RowGood 15) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b16 : PLift (RowGood 16) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b17 : PLift (RowGood 17) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b18 : PLift (RowGood 18) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b19 : PLift (RowGood 19) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b20 : PLift (RowGood 20) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b21 : PLift (RowGood 21) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b22 : PLift (RowGood 22) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b23 : PLift (RowGood 23) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b24 : PLift (RowGood 24) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b25 : PLift (RowGood 25) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b26 : PLift (RowGood 26) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b27 : PLift (RowGood 27) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b28 : PLift (RowGood 28) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b29 : PLift (RowGood 29) := ⟨by decide +kernel⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def b30 : PLift (RowGood 30) := ⟨by decide +kernel⟩
+theorem all_rows : ∀ u : Fin 31, RowGood u := by
+  intro u
+  fin_cases u
+  · exact b00.down
+  · exact b01.down
+  · exact b02.down
+  · exact b03.down
+  · exact b04.down
+  · exact b05.down
+  · exact b06.down
+  · exact b07.down
+  · exact b08.down
+  · exact b09.down
+  · exact b10.down
+  · exact b11.down
+  · exact b12.down
+  · exact b13.down
+  · exact b14.down
+  · exact b15.down
+  · exact b16.down
+  · exact b17.down
+  · exact b18.down
+  · exact b19.down
+  · exact b20.down
+  · exact b21.down
+  · exact b22.down
+  · exact b23.down
+  · exact b24.down
+  · exact b25.down
+  · exact b26.down
+  · exact b27.down
+  · exact b28.down
+  · exact b29.down
+  · exact b30.down
+theorem distance_zero (u v : Fin 31) : distance u v=0 ↔ u=v := (all_rows u).1 v
+theorem distance_bound (u v : Fin 31) : distance u v≤31 := (all_rows u).2.1 v
+theorem local_step (u v : Fin 31) (h : u≠v) : H.Adj u (next u v) ∧ distance (next u v) v+1=distance u v := (all_rows u).2.2 v h
+
+theorem oracle_facts (u v : Fin 31) : ∃ p,
+    oracle u v=some p ∧ OldPathValid H u v p ∧ p.length-1=distance u v := by
+  obtain ⟨p,hp,hvalid,hlen,_⟩ := traceOldPath_of_decreasing H v next
+    (fun x => distance x v) (fun x => distance_zero x v)
+    (fun x hx => (local_step x v hx).1) (fun x hx => (local_step x v hx).2)
+    31 u (distance_bound u v)
+  refine ⟨p,?_,hvalid,hlen⟩
+  dsimp only [oracle,packedTraceOracle,packedHop,next]
+  dsimp only [next] at hp
+  exact hp
+
+theorem oracle_valid : OracleValid H oracle := by
+  intro u v
+  obtain ⟨p,hp,hvalid,_⟩ := oracle_facts u v
+  simpa only [hp,OracleEntryValid] using hvalid
+
+theorem lengths_valid : LengthSummaryValid oracle lengths := by
+  intro u v d hd
+  obtain ⟨p,hp,_,hlen⟩ := oracle_facts u v
+  refine ⟨p,hp,?_⟩
+  change some (distance u v)=some d at hd
+  exact hlen.trans (Option.some.inj hd)
+
+
+
+def S : Finset (Fin 31) := {0, 4, 5, 30}
+def rootM (other : Fin 31) : Fin 12 → Option (Fin 31) :=
+  rowRootAssignment center anchor other
+def allow (A : Fin 12 → Fin 31) (p : OverlapPattern) : Bool := patternMatePhase (phase A) p
+def prune (state : PartialState (Fin 31)) : Bool := allNecessaryPrune neighbors anchor lengths state
+def stream (other : Fin 31) : List (PartialState (Fin 31)) :=
+  enumerateFilteredStates allow prune S (rootM other) faces
+
+def portP : Fin 31 := 0
+def portQ : Fin 31 := 30
+def centerFace : Fin 4 := 0
+def centerPos : Fin 12 := 11
+theorem centerFace_eq : indexed centerFace centerPos=center := by decide
+theorem centerMate_eq : phaseNeighbor (fun i => indexed centerFace i) (stored centerFace) centerPos=anchor := by decide
+set_option maxRecDepth 100000 in
+theorem faces_cover : supportAfter S faces=Finset.univ := by decide
+theorem root_supportP : rowRootSupport center anchor portP portQ=S := by decide
+theorem root_supportQ : rowRootSupport center anchor portQ portP=S := by decide
+theorem adj_anchor : H.Adj center anchor := by decide
+theorem adj_portP : H.Adj center portP := by decide
+theorem adj_portQ : H.Adj center portQ := by decide
+theorem anchor_ne_portP : anchor≠portP := by decide
+theorem anchor_ne_portQ : anchor≠portQ := by decide
+theorem ports_ne : portP≠portQ := by decide
+
+def expected0 : List (PartialState (Fin 31)) := [(Finset.univ,![some 4,some 5,none,none,none,none,none,none,none,none,some 2,some 0]),(Finset.univ,![some 4,some 5,none,none,some 27,some 26,none,none,none,none,some 2,some 0]),(Finset.univ,![some 4,some 5,none,none,none,none,none,none,some 19,some 18,some 2,some 0]),(Finset.univ,![some 4,some 5,none,none,some 27,some 26,none,none,some 19,some 18,some 2,some 0]),(Finset.univ,![some 4,some 5,none,none,none,none,some 21,some 20,some 19,some 18,some 2,some 0]),(Finset.univ,![some 4,some 5,some 6,some 7,none,none,none,none,none,none,some 2,some 0]),(Finset.univ,![some 4,some 5,some 6,some 7,none,none,none,none,some 19,some 18,some 2,some 0]),(Finset.univ,![some 4,some 5,some 6,some 7,none,none,some 21,some 20,some 19,some 18,some 2,some 0]),(Finset.univ,![some 4,some 5,none,none,none,none,none,none,some 11,some 12,some 2,some 0])]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def _sync2 : PLift (stream 0=expected0) := ⟨by decide +kernel⟩
+theorem stream0_exact : stream 0=expected0 := _sync2.down
+def input0 : List Char := OddContact.leafChars 194 0x34e3d865a6dc74a0504435d65544d208c2e69648e284510080c8e475c6da6585d65544d24503ce34c2ca2481c61440c20400974110d75955139a59231c824140ca1230008d4110d75959238a11461c824140c34e3d865a9664d45565c34500492071858626dc74a2cc08080c8628e496675c6da6585d65544d24503ce34c2ca2481c61440c2040017a1230008da1230008d
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def l0 : PLift (foldStates (fun state => checkLeaf (R10Seed1.successors10)
+    (extensionEdges edges (cycleLabel state.2)) [] (cycleLabel state.2)) expected0 input0=some []) := ⟨by decide +kernel⟩
+theorem enumeration0_checked : checkEnumeration (R10Seed1.successors10)
+    edges [] allow prune S (rootM 0) faces input0=some [] := by
+  rw [checkEnumeration,←foldFilteredEnumeration_eq,show enumerateFilteredStates allow prune S (rootM 0) faces=expected0 from stream0_exact]
+  exact l0.down
+
+def expected30 : List (PartialState (Fin 31)) := [(Finset.univ,![some 4,some 5,none,none,none,none,none,none,none,none,none,some 30]),(Finset.univ,![some 4,some 5,none,none,some 27,some 26,none,none,none,none,none,some 30]),(Finset.univ,![some 4,some 5,none,none,none,none,some 29,some 28,none,none,none,some 30]),(Finset.univ,![some 4,some 5,none,none,none,none,some 27,some 26,none,none,none,some 30]),(Finset.univ,![some 4,some 5,none,none,none,none,some 23,some 22,none,none,none,some 30]),(Finset.univ,![some 4,some 5,none,none,none,none,some 17,some 16,none,none,none,some 30]),(Finset.univ,![some 4,some 5,some 6,some 7,none,none,none,none,none,none,none,some 30]),(Finset.univ,![some 4,some 5,some 6,some 7,some 8,some 9,none,none,none,none,none,some 30])]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def _sync3 : PLift (stream 30=expected30) := ⟨by decide +kernel⟩
+theorem stream30_exact : stream 30=expected30 := _sync3.down
+def input30 : List Char := OddContact.leafChars 214 0x34e3c34500499669e8a5e10040c8e49669e8a5e75c6da6585d65544d24503ce34c2ca2481c61440c204005711ea689d04435d65544d208040c11ea689d65c345004a2cc08040c34e3d865a9e8a5e1058628e46dc74a0504435d65544d208080c34e3d865a6dc9e8a5e1058628e474a0504435d65544d208080c11ea689e695a6dc74a2cc08040c11ea689e69648e28451872090504433d865a6dc74a2cc08080c
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 8000000 in
+def l30 : PLift (foldStates (fun state => checkLeaf (R10Seed1.successors10)
+    (extensionEdges edges (cycleLabel state.2)) [] (cycleLabel state.2)) expected30 input30=some []) := ⟨by decide +kernel⟩
+theorem enumeration30_checked : checkEnumeration (R10Seed1.successors10)
+    edges [] allow prune S (rootM 30) faces input30=some [] := by
+  rw [checkEnumeration,←foldFilteredEnumeration_eq,show enumerateFilteredStates allow prune S (rootM 30) faces=expected30 from stream30_exact]
+  exact l30.down
+
+#print axioms oracle_valid
+#print axioms enumeration0_checked
+#print axioms enumeration30_checked
+end R10Seed1.Data10

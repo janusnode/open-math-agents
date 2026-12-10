@@ -1,0 +1,85 @@
+{
+  "status": "Three unchanged proofs accepted by current official checker; submission held for competing-PR policy decision",
+  "checker_pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "guard_blob": "b706f59bb5a3532a0bbff16dc0ca4003d4095aa2",
+  "ancestor_freshness": "all seven byte-identical current-main sources verified; no provisional dependency remains",
+  "main_proof_absence": "all three absent in full nontruncated pinned proof tree",
+  "proof_source_edits": false,
+  "checker_edits": false,
+  "official_verdicts": [
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "standard_axioms_only": true,
+      "seconds": 59.25421433302108,
+      "source_sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a"
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "standard_axioms_only": true,
+      "seconds": 30.740389084094204,
+      "source_sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114"
+    },
+    {
+      "file": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "verdict": "accepted",
+      "guard_ok": true,
+      "standard_axioms_only": true,
+      "seconds": 22.97583933302667,
+      "source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e"
+    }
+  ],
+  "measurement_note": "First accepted official verdict accompanied by optional time-wrapper exit1 from denied sysctl; no underlying checker exit status or RSS invented. Remaining direct checker exits0; wait4 resource observations are macOS measurements only.",
+  "competitors": [
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "prs": [
+        {
+          "number": 228440,
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/228440",
+          "head": "2598689010f1cb5abf3b32b8e0ac2836a55718c9",
+          "complete_changed_files": true
+        }
+      ]
+    },
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "prs": [
+        {
+          "number": 228716,
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/228716",
+          "head": "a2cbcaf538516f6c8dc060e6c246568cf6520ac7",
+          "complete_changed_files": true
+        }
+      ]
+    },
+    {
+      "target": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "prs": [
+        {
+          "number": 228427,
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/228427",
+          "head": "fd4489e534a40999696f23d6abcd1f84a4221f40",
+          "complete_changed_files": true
+        }
+      ]
+    }
+  ],
+  "submission_performed": false,
+  "github_or_site_mutations": false,
+  "repair_pairs": [],
+  "owned_jobs": "All checker and screening sessions finished; no worker processes left running",
+  "competitor_provenance": {
+    "complete": true,
+    "all_three_byte_identical_to_own_prior_published_sources": true,
+    "all_authors": "wqty123",
+    "all_three_bodies_acknowledge_original_PR202097": true,
+    "saved_own_public_readback_before_each_competitor": true,
+    "source": "receipts/COMPETITOR-PROVENANCE.json",
+    "original": "receipts/OWN-ORIGINAL-PUBLICATION.json",
+    "submission_decision": "Parent owns any intentional repair override; no mutation by this worker"
+  }
+}

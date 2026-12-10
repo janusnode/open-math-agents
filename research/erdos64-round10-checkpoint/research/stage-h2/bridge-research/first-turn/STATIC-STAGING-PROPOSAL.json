@@ -1,0 +1,68 @@
+{
+  "status": "STATIC proposal only; not a canonical reduction, no Lean coded bridges or reduction lint/compilation performed",
+  "timestamp_utc": "2026-12-10T15:26:13.615536+00:00",
+  "Hs": {
+    "H1": {
+      "characters": 1098,
+      "utf8_bytes": 1215,
+      "slack_to_2000_characters": 902,
+      "proposed_body": "let B : List (\u2115 \u00d7 \u2115) := [(0,1),(0,11),(0,19),(1,2),(1,20),(2,3),(3,4),(3,12),(4,5),(5,6),(6,7),(7,8),(8,9),(9,10),(10,11),(12,13),(13,14),(14,15),(15,16),(16,17),(17,18),(18,19)]\nlet F (n c : \u2115) : SimpleGraph (Fin n) :=\n  SimpleGraph.fromRel (fun u v : Fin n => (u.val,v.val)\u2208B \u2228\n    \u2203 i : Fin 12, u.val=(c/64^i.val)%64 \u2227 v.val=(c/64^((i.val+1)%12))%64)\n\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n(\u2200 v, G.degree v=3) \u2192\nG.IsBipartite \u2192\n(\u00accycleGraph 4 \u2291 G) \u2192 (\u00accycleGraph 6 \u2291 G) \u2192 (\u00accycleGraph 8 \u2291 G) \u2192\n(\u00accycleGraph 10 \u2291 G) \u2192 (\u00accycleGraph 16 \u2291 G) \u2192\n(\u2200 x v y, G.Adj x v \u2192 G.Adj v y \u2192 x\u2260y \u2192\n \u2203 E : (cycleGraph 12).Copy G, E 0=x \u2227 E 1=v \u2227 E 2=y) \u2192\n(\u00ac(\u2203 A B : (cycleGraph 12).Copy G, (\u2200 i : Fin 12, A i\u2208Set.range B \u2194 i.val\u22645) \u2227 (\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n(\u2203 A B : (cycleGraph 12).Copy G, (\u2200 i : Fin 12, A i\u2208Set.range B \u2194 i.val\u22643) \u2227 (\u2200 i : Fin 12, i.val\u22643 \u2192 A i=B i)) \u2192\ncycleGraph 32 \u2291 G \u2228 \u2203 p \u2208 [(29,0x4dc6da6585d6554040),(28,0x4d26da6585d6554040),(25,0x4d24503d85d6554040),(29,0x2dc6da6585d6554040),(28,0x2ca6da6585d6554040),(25,0x2ca2481d85d6554040)], (F p.1 p.2) \u2291 G"
+    },
+    "H2": {
+      "characters": 959,
+      "utf8_bytes": 1074,
+      "slack_to_2000_characters": 1041,
+      "proposed_body": "let B : List (\u2115 \u00d7 \u2115) := [(0,1),(0,11),(0,19),(1,2),(1,20),(2,3),(3,4),(3,12),(4,5),(5,6),(6,7),(7,8),(8,9),(9,10),(10,11),(12,13),(13,14),(14,15),(15,16),(16,17),(17,18),(18,19)]\nlet F (n c : \u2115) : SimpleGraph (Fin n) :=\n  SimpleGraph.fromRel (fun u v : Fin n => (u.val,v.val)\u2208B \u2228\n    \u2203 i : Fin 12, u.val=(c/64^i.val)%64 \u2227 v.val=(c/64^((i.val+1)%12))%64)\n\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n(\u2200 v, G.degree v=3) \u2192\n(\u2200 x y, \u2203 g : G \u2243g G, g x=y) \u2192\nG.IsBipartite \u2192\n(\u00accycleGraph 4 \u2291 G) \u2192 (\u00accycleGraph 6 \u2291 G) \u2192 (\u00accycleGraph 8 \u2291 G) \u2192\n(\u00accycleGraph 10 \u2291 G) \u2192 (\u00accycleGraph 16 \u2291 G) \u2192\n(\u2200 x v y, G.Adj x v \u2192 G.Adj v y \u2192 x\u2260y \u2192\n \u2203 E : (cycleGraph 12).Copy G, E 0=x \u2227 E 1=v \u2227 E 2=y) \u2192\n(\u00ac(\u2203 A B : (cycleGraph 12).Copy G, (\u2200 i : Fin 12, A i\u2208Set.range B \u2194 i.val\u22645) \u2227 (\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n(\u00ac\u2203 k : \u2115, 2\u2264k \u2227 cycleGraph (2^k) \u2291 G) \u2192\n\u2200 p \u2208 [(29,0x4dc6da6585d6554040),(28,0x4d26da6585d6554040),(25,0x4d24503d85d6554040)], \u00ac(F p.1 p.2) \u2291 G"
+    },
+    "H3": {
+      "characters": 959,
+      "utf8_bytes": 1074,
+      "slack_to_2000_characters": 1041,
+      "proposed_body": "let B : List (\u2115 \u00d7 \u2115) := [(0,1),(0,11),(0,19),(1,2),(1,20),(2,3),(3,4),(3,12),(4,5),(5,6),(6,7),(7,8),(8,9),(9,10),(10,11),(12,13),(13,14),(14,15),(15,16),(16,17),(17,18),(18,19)]\nlet F (n c : \u2115) : SimpleGraph (Fin n) :=\n  SimpleGraph.fromRel (fun u v : Fin n => (u.val,v.val)\u2208B \u2228\n    \u2203 i : Fin 12, u.val=(c/64^i.val)%64 \u2227 v.val=(c/64^((i.val+1)%12))%64)\n\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n(\u2200 v, G.degree v=3) \u2192\n(\u2200 x y, \u2203 g : G \u2243g G, g x=y) \u2192\nG.IsBipartite \u2192\n(\u00accycleGraph 4 \u2291 G) \u2192 (\u00accycleGraph 6 \u2291 G) \u2192 (\u00accycleGraph 8 \u2291 G) \u2192\n(\u00accycleGraph 10 \u2291 G) \u2192 (\u00accycleGraph 16 \u2291 G) \u2192\n(\u2200 x v y, G.Adj x v \u2192 G.Adj v y \u2192 x\u2260y \u2192\n \u2203 E : (cycleGraph 12).Copy G, E 0=x \u2227 E 1=v \u2227 E 2=y) \u2192\n(\u00ac(\u2203 A B : (cycleGraph 12).Copy G, (\u2200 i : Fin 12, A i\u2208Set.range B \u2194 i.val\u22645) \u2227 (\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n(\u00ac\u2203 k : \u2115, 2\u2264k \u2227 cycleGraph (2^k) \u2291 G) \u2192\n\u2200 p \u2208 [(29,0x2dc6da6585d6554040),(28,0x2ca6da6585d6554040),(25,0x2ca2481d85d6554040)], \u00ac(F p.1 p.2) \u2291 G"
+    }
+  },
+  "source_estimate_bytes": 5663,
+  "H1_flat_source_estimate": {
+    "status": "Static sanitized-source estimate only; no whole-file proof or coded bridge checked",
+    "module_count": 44,
+    "raw_bytes": 314436,
+    "estimated_flat_bytes": 295296,
+    "slack_to_524288": 228992
+  },
+  "feasibility": [
+    "Each model is exactly the common21-vertex base plus its own12-cycle of compact labels; decoder needs only70 or71 of the allowed72bits. No isomorphism quotient is used.",
+    "All existing old labels0..20 are unchanged by compacting; vertex orders are actual29/28/25, preventing extra isolated vertices from raw Fin33 encoding. Python undirected-edge comparisons match all6 literal Lean models; independent all-pairs Lean bridges remain mandatory.",
+    "Every data/decoder expression lies inside each H as ordinary let-bound lists/arithmetic/fromRel; no new helper definition or hidden theorem-data assumption is proposed outside the Hs.",
+    "H1 has exactly the raw weaker graph premises already proved, with no VT/matching/freshness/callback/No32 premise.",
+    "H2/H3 retain VT and negation of the entire canonical power-of-two-cycle conclusion, not merely noC32; noC32 is derived using k=5 when required.",
+    "The model copy itself supplies a clean\u03b83 and a triple of distinct C12supports (the old A/B cycles and the encoded new C12 through0-1-20), so those premises are omitted from H2/H3. Their explicit finite witness/adjacency bridges are pending. Other canonical connected/collar/cardinality hypotheses are omitted, so the proposed no-copy leaves are stronger graph statements than the original branch; root should decide whether retaining additional global premises is preferable."
+  ],
+  "main_plan": [
+    "Introduce every original canonical H1 premise unchanged, then argue by contradiction against its full power-of-two-cycle conclusion.",
+    "Apply proposed H1 using the canonical cubic/bipartite/no-small-cycles/full-turn/no\u03b85/clean\u03b83 premises.",
+    "C32 alternative contradicts the assumed negated goal via k=5.",
+    "For a catalogue copy, split membership in the six-pair list into the two three-pair lists and apply H2/H3 with canonical VT and the negated full goal. No transition, freshness, enumeration, or graph-isomorphism callback is assumed."
+  ],
+  "remaining_before_publication": [
+    "Root approval of exact new reduction statement/filename and scope.",
+    "Kernel-check all6 coded-vs-literal graph adjacency bridges and encoded source cycle/triple witnesses.",
+    "Build actual reduction main and run current lint, requiring each H\u22642000characters.",
+    "Build fresh complete coded-H1 proof and its actual rooted-target/axiom/resource checks.",
+    "No H2/H3 no-copy closure is claimed or attempted in this block."
+  ],
+  "preferred_full_context_leaves": {
+    "H2": {
+      "characters": 1861,
+      "utf8_bytes": 2137,
+      "slack_to_2000_characters": 139,
+      "proposed_body": "let B : List (\u2115 \u00d7 \u2115) := [(0,1),(0,11),(0,19),(1,2),(1,20),(2,3),(3,4),(3,12),(4,5),(5,6),(6,7),(7,8),(8,9),(9,10),(10,11),(12,13),(13,14),(14,15),(15,16),(16,17),(17,18),(18,19)]\nlet F (n c : \u2115) : SimpleGraph (Fin n) :=\n  SimpleGraph.fromRel (fun u v : Fin n => (u.val,v.val)\u2208B \u2228\n    \u2203 i : Fin 12, u.val=(c/64^i.val)%64 \u2227 v.val=(c/64^((i.val+1)%12))%64)\n\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\nG.Connected \u2192\n(\u2200 \u2983a b\u2984, G.Adj a b \u2192 \u00ac G.IsBridge s(a, b)) \u2192\n(\u2200 x, G.degree x = 3) \u2192\n(\u2200 x y, \u2203 g : G \u2243g G, g x = y) \u2192\nG.IsBipartite \u2192\n(\u2200 m : \u2115, 1 \u2264 m \u2192 \u00ac cycleGraph (2 * m + 1) \u2291 G) \u2192\n(\u00ac cycleGraph 4 \u2291 G) \u2192\n(\u00ac cycleGraph 6 \u2291 G) \u2192\n(\u00ac cycleGraph 8 \u2291 G) \u2192\n(\u00ac cycleGraph 10 \u2291 G) \u2192\ncycleGraph 12 \u2291 G \u2192\n(\u00ac cycleGraph 16 \u2291 G) \u2192\n(\u2200 v : V, \u2203 c : (cycleGraph 12).Copy G, c 0 = v) \u2192\n(\u2200 c : (cycleGraph 12).Copy G, \u2203 w : Fin 12 \u21aa V,\n(\u2200 i j, c i \u2260 w j) \u2227\n(\u2200 i, G.Adj (c i) (w i)) \u2227\n(\u2200 i j : Fin 12, \u00ac G.Adj (w i) (w j)) \u2227\n(\u2200 u : V, (\u2200 i, u \u2260 c i) \u2192 (\u2200 i, u \u2260 w i) \u2192\n\u2200 i j : Fin 12, G.Adj u (w i) \u2192 G.Adj u (w j) \u2192 i = j)) \u2192\n(\u2200 c1 c2 : (cycleGraph 12).Copy G,\nc1 0 = c2 0 \u2192 c1 1 = c2 1 \u2192 c1 2 = c2 2 \u2192 c1 3 = c2 3 \u2192 c1 4 = c2 4 \u2192\nc1 5 = c2 5 \u2228 c1 11 = c2 11) \u2192\nEven (Fintype.card V) \u2192\n126 \u2264 Fintype.card V \u2192\n(\u2200 k : \u2115, Fintype.card V \u2260 2 ^ k) \u2192\n(\u2200 p : \u2115, p.Prime \u2192 Fintype.card V \u2260 2 * p) \u2192\n(\u00ac \u2203 \u03c3 : G \u2243g G, \u03c3 \u2260 1 \u2227 (\u2200 x, \u03c3 (\u03c3 x) = x) \u2227\n(\u2200 x y, \u2203 g : G \u2243g G, g x = y \u2227 \u2200 z, g (\u03c3 z) = \u03c3 (g z))) \u2192\n(\u00ac \u2200 c d : (cycleGraph 12).Copy G,\nc 0 = d 0 \u2192 c 1 = d 1 \u2192 c 2 = d 2 \u2192 Set.range c = Set.range d) \u2192\n(\u2200 u v w, G.Adj u v \u2192 G.Adj v w \u2192 u \u2260 w \u2192\n\u2203 c : (cycleGraph 12).Copy G, c 0=u \u2227 c 1=v \u2227 c 2=w) \u2192\n(\u00ac(\u2203 A B : (cycleGraph 12).Copy G,\n(\u2200 i : Fin 12, A i \u2208 Set.range B \u2194 i.val\u22645) \u2227\n(\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n(\u00ac\u2203 k : \u2115, 2\u2264k \u2227 cycleGraph (2^k) \u2291 G) \u2192\n\u2200 p \u2208 [(29,0x4dc6da6585d6554040),(28,0x4d26da6585d6554040),(25,0x4d24503d85d6554040)], \u00ac(F p.1 p.2) \u2291 G"
+    },
+    "H3": {
+      "characters": 1861,
+      "utf8_bytes": 2137,
+      "slack_to_2000_characters": 139,
+      "proposed_body": "let B : List (\u2115 \u00d7 \u2115) := [(0,1),(0,11),(0,19),(1,2),(1,20),(2,3),(3,4),(3,12),(4,5),(5,6),(6,7),(7,8),(8,9),(9,10),(10,11),(12,13),(13,14),(14,15),(15,16),(16,17),(17,18),(18,19)]\nlet F (n c : \u2115) : SimpleGraph (Fin n) :=\n  SimpleGraph.fromRel (fun u v : Fin n => (u.val,v.val)\u2208B \u2228\n    \u2203 i : Fin 12, u.val=(c/64^i.val)%64 \u2227 v.val=(c/64^((i.val+1)%12))%64)\n\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\nG.Connected \u2192\n(\u2200 \u2983a b\u2984, G.Adj a b \u2192 \u00ac G.IsBridge s(a, b)) \u2192\n(\u2200 x, G.degree x = 3) \u2192\n(\u2200 x y, \u2203 g : G \u2243g G, g x = y) \u2192\nG.IsBipartite \u2192\n(\u2200 m : \u2115, 1 \u2264 m \u2192 \u00ac cycleGraph (2 * m + 1) \u2291 G) \u2192\n(\u00ac cycleGraph 4 \u2291 G) \u2192\n(\u00ac cycleGraph 6 \u2291 G) \u2192\n(\u00ac cycleGraph 8 \u2291 G) \u2192\n(\u00ac cycleGraph 10 \u2291 G) \u2192\ncycleGraph 12 \u2291 G \u2192\n(\u00ac cycleGraph 16 \u2291 G) \u2192\n(\u2200 v : V, \u2203 c : (cycleGraph 12).Copy G, c 0 = v) \u2192\n(\u2200 c : (cycleGraph 12).Copy G, \u2203 w : Fin 12 \u21aa V,\n(\u2200 i j, c i \u2260 w j) \u2227\n(\u2200 i, G.Adj (c i) (w i)) \u2227\n(\u2200 i j : Fin 12, \u00ac G.Adj (w i) (w j)) \u2227\n(\u2200 u : V, (\u2200 i, u \u2260 c i) \u2192 (\u2200 i, u \u2260 w i) \u2192\n\u2200 i j : Fin 12, G.Adj u (w i) \u2192 G.Adj u (w j) \u2192 i = j)) \u2192\n(\u2200 c1 c2 : (cycleGraph 12).Copy G,\nc1 0 = c2 0 \u2192 c1 1 = c2 1 \u2192 c1 2 = c2 2 \u2192 c1 3 = c2 3 \u2192 c1 4 = c2 4 \u2192\nc1 5 = c2 5 \u2228 c1 11 = c2 11) \u2192\nEven (Fintype.card V) \u2192\n126 \u2264 Fintype.card V \u2192\n(\u2200 k : \u2115, Fintype.card V \u2260 2 ^ k) \u2192\n(\u2200 p : \u2115, p.Prime \u2192 Fintype.card V \u2260 2 * p) \u2192\n(\u00ac \u2203 \u03c3 : G \u2243g G, \u03c3 \u2260 1 \u2227 (\u2200 x, \u03c3 (\u03c3 x) = x) \u2227\n(\u2200 x y, \u2203 g : G \u2243g G, g x = y \u2227 \u2200 z, g (\u03c3 z) = \u03c3 (g z))) \u2192\n(\u00ac \u2200 c d : (cycleGraph 12).Copy G,\nc 0 = d 0 \u2192 c 1 = d 1 \u2192 c 2 = d 2 \u2192 Set.range c = Set.range d) \u2192\n(\u2200 u v w, G.Adj u v \u2192 G.Adj v w \u2192 u \u2260 w \u2192\n\u2203 c : (cycleGraph 12).Copy G, c 0=u \u2227 c 1=v \u2227 c 2=w) \u2192\n(\u00ac(\u2203 A B : (cycleGraph 12).Copy G,\n(\u2200 i : Fin 12, A i \u2208 Set.range B \u2194 i.val\u22645) \u2227\n(\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n(\u00ac\u2203 k : \u2115, 2\u2264k \u2227 cycleGraph (2^k) \u2291 G) \u2192\n\u2200 p \u2208 [(29,0x2dc6da6585d6554040),(28,0x2ca6da6585d6554040),(25,0x2ca2481d85d6554040)], \u00ac(F p.1 p.2) \u2291 G"
+    }
+  },
+  "full_context_audit": "Retains EVERY canonical global premise, including connectedness, bridgelessness, VT, odd-cycle exclusion, C12 existence/coverage, collar, prefix uniqueness, evenness/order/cardinality exclusions, central-involution exclusion, nonuniqueness, FullTurns and noTheta5. Only cleanTheta3 and triple-support premises are omitted because every listed model supplies their explicit old/new C12 witnesses. NoGoal is added by main contradiction. Only indentation in the raw Pi context was trimmed; no source compiled."
+}

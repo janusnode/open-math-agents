@@ -1,0 +1,82 @@
+[
+  {
+    "row": 0,
+    "vertexCount": 30,
+    "suffixModules": 1,
+    "suffixChecked": 1,
+    "evidenceChecked": true,
+    "terminalClosed": false
+  },
+  {
+    "row": 1,
+    "vertexCount": 38,
+    "suffixModules": 14,
+    "suffixChecked": 14,
+    "evidenceChecked": true,
+    "terminalClosed": false
+  },
+  {
+    "row": 2,
+    "vertexCount": 35,
+    "suffixModules": 10,
+    "suffixChecked": 10,
+    "evidenceChecked": true,
+    "terminalClosed": false
+  },
+  {
+    "row": 3,
+    "vertexCount": 36,
+    "suffixModules": 10,
+    "suffixChecked": 10,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  },
+  {
+    "row": 4,
+    "vertexCount": 35,
+    "suffixModules": 6,
+    "suffixChecked": 6,
+    "evidenceChecked": true,
+    "terminalClosed": false
+  },
+  {
+    "row": 5,
+    "vertexCount": 43,
+    "suffixModules": 6,
+    "suffixChecked": 6,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  },
+  {
+    "row": 6,
+    "vertexCount": 42,
+    "suffixModules": 30,
+    "suffixChecked": 30,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  },
+  {
+    "row": 7,
+    "vertexCount": 40,
+    "suffixModules": 19,
+    "suffixChecked": 19,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  },
+  {
+    "row": 8,
+    "vertexCount": 42,
+    "suffixModules": 7,
+    "suffixChecked": 7,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  },
+  {
+    "row": 9,
+    "vertexCount": 41,
+    "suffixModules": 6,
+    "suffixChecked": 6,
+    "evidenceChecked": true,
+    "terminalClosed": true
+  }
+]

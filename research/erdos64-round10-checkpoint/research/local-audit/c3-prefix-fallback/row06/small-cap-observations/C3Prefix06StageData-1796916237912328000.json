@@ -1,0 +1,12 @@
+{
+  "module": "C3Prefix06StageData",
+  "status": "memory_limit",
+  "seconds": 13.886446374934167,
+  "peak_rss_bytes": 7601553408,
+  "rss_limit_bytes": 7500000000,
+  "source_bytes": 3767,
+  "source_sha256": "9286b4df4e9783777480b1d9b88d79b6a3ffc85723090e69c76d78684f5cee66",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "row": 6,
+  "unchanged_source_retry_cap": 13500000000
+}

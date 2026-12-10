@@ -1,0 +1,3 @@
+'CoveredContact.theta5_of_checked' depends on axioms: [propext, Quot.sound]
+'CoveredContact.leafEvidence_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredContact.next_of_leafEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]

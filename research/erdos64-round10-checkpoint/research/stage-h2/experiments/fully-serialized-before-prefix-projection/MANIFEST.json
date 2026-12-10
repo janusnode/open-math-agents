@@ -1,0 +1,81 @@
+{
+  "status": "Two missing .down projections in prefix actual-transition caller; all finite facts evaluated; strict exit1,218.25s,10.26GB",
+  "timestamp_utc": "2026-12-10T13:58:30.784335+00:00",
+  "files": [
+    {
+      "path": "Seed0FullySerializedStandalone.lean",
+      "bytes": 458883,
+      "sha256": "b703382a286895e2915c6f776832de9201a3a8a52bcdcc8102677199670721a2"
+    },
+    {
+      "path": "generate_fully_serialized.py",
+      "bytes": 4864,
+      "sha256": "26d7cca04425bc8aff6912a2e0ff78ed723f91007050c5a1dc7c14097ae077bd"
+    },
+    {
+      "path": "build/Seed0FullySerializedStandalone.log",
+      "bytes": 1918,
+      "sha256": "f462544ca061e322106a291a221323cffa5b5f7ea56697b6fa8fdfd6873dc850"
+    },
+    {
+      "path": "build/Seed0FullySerializedStandalone.receipt.json",
+      "bytes": 3015,
+      "sha256": "b86da6649a954af957318362bef7c337b67c153ce693c1747ea99cf874252731"
+    },
+    {
+      "path": "fully-serialized/Seed0Row04Data.lean",
+      "bytes": 21225,
+      "sha256": "2c605429dfd38082af676d0044f289f3551e7890f7e230600e54140be51a25f4"
+    },
+    {
+      "path": "fully-serialized/Seed0Row05Data.lean",
+      "bytes": 24584,
+      "sha256": "e231f89ddac157357d020bebaa358e4c6064fab86f954046938102b8711f1dd3"
+    },
+    {
+      "path": "fully-serialized/Seed0PrefixPackets.lean",
+      "bytes": 3007,
+      "sha256": "7c0e92959b994e4dc97e5e43c6c8079b7841186d3e34d418ddf2cc9ed5ea6fe9"
+    },
+    {
+      "path": "fully-serialized/Seed0Row03Data.lean",
+      "bytes": 20764,
+      "sha256": "870236f0a8617236895065dc039df86b1cd686cba6aa5545dd2354fab18da9cd"
+    },
+    {
+      "path": "fully-serialized/RowPrefix12Data.lean",
+      "bytes": 15732,
+      "sha256": "6a9116c6110c555b3c297eba121ad35440d9beee5468f173dfabf78a90ee2469"
+    },
+    {
+      "path": "fully-serialized/Seed0Row06Data.lean",
+      "bytes": 20135,
+      "sha256": "acbb7afdefdf9b38762f680bd9ea0d999402cbd4c58952655f443e8425f78a75"
+    },
+    {
+      "path": "fully-serialized/Seed0Row17Data.lean",
+      "bytes": 22508,
+      "sha256": "f76547cffcdc110b87925a27f9793d7acf4ae142b551399e4c14d34728cd8b96"
+    },
+    {
+      "path": "fully-serialized/Seed0Row16Data.lean",
+      "bytes": 23783,
+      "sha256": "94a6ee64c8d56578beabd389096fd9259c0f6ca453b21bd6241c9843cfed3c2b"
+    },
+    {
+      "path": "fully-serialized/FLATTENED-SOURCE.json",
+      "bytes": 32075,
+      "sha256": "2caafb492dedaec87c4bea3a5934ccfee4c0a9f03d013b1beed5daaa785e945e"
+    },
+    {
+      "path": "fully-serialized/STATIC-LINT.stdout.json",
+      "bytes": 594,
+      "sha256": "63ec5022b5e6a9edf1c32e16f26b9d13436cb2116c82068655b90b09249c547a"
+    },
+    {
+      "path": "fully-serialized/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean",
+      "bytes": 458950,
+      "sha256": "97a7d61bf06198ad19a6d26e477f33d61dcccf75e15bac7662c6c80dfa83578a"
+    }
+  ]
+}

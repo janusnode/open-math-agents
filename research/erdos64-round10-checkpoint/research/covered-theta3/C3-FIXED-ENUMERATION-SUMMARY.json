@@ -1,0 +1,294 @@
+[
+  {
+    "row": 0,
+    "N": 30,
+    "source": "contacts-next3-at1.json",
+    "faceOrder": [
+      4,
+      0,
+      1,
+      2,
+      5,
+      3
+    ],
+    "frontierSizes": [
+      3,
+      4,
+      3,
+      5,
+      3,
+      12
+    ],
+    "leafCount": 12,
+    "uniqueContacts": 12,
+    "statistics": {
+      "c32": 5,
+      "next1": 1,
+      "badCycle": 3,
+      "next2": 1,
+      "next3": 1,
+      "next4": 1
+    }
+  },
+  {
+    "row": 1,
+    "N": 38,
+    "source": "depth2-next3-leaf1.json",
+    "faceOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      442
+    ],
+    "leafCount": 442,
+    "uniqueContacts": 442,
+    "statistics": {
+      "c32": 8,
+      "badCycle": 432,
+      "next5": 1,
+      "theta5": 1
+    }
+  },
+  {
+    "row": 2,
+    "N": 35,
+    "source": "depth2-next3-leaf6.json",
+    "faceOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      178
+    ],
+    "leafCount": 178,
+    "uniqueContacts": 178,
+    "statistics": {
+      "c32": 7,
+      "badCycle": 169,
+      "next6": 1,
+      "next7": 1
+    }
+  },
+  {
+    "row": 3,
+    "N": 36,
+    "source": "depth2-next3-leaf9.json",
+    "faceOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      172
+    ],
+    "leafCount": 172,
+    "uniqueContacts": 172,
+    "statistics": {
+      "c32": 11,
+      "badCycle": 161
+    }
+  },
+  {
+    "row": 4,
+    "N": 35,
+    "source": "depth2-next3-leaf10.json",
+    "faceOrder": [
+      0,
+      4,
+      3,
+      5,
+      2
+    ],
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      44,
+      113
+    ],
+    "leafCount": 113,
+    "uniqueContacts": 113,
+    "statistics": {
+      "c32": 7,
+      "badCycle": 104,
+      "next8": 1,
+      "next9": 1
+    }
+  },
+  {
+    "row": 5,
+    "N": 43,
+    "source": "depth3-next3-leaf1-434.json",
+    "faceOrder": [
+      0,
+      1,
+      4,
+      6,
+      2,
+      5,
+      3,
+      7
+    ],
+    "frontierSizes": [
+      4,
+      3,
+      3,
+      5,
+      4,
+      16,
+      55,
+      223
+    ],
+    "leafCount": 223,
+    "uniqueContacts": 223,
+    "statistics": {
+      "c32": 14,
+      "badCycle": 209
+    }
+  },
+  {
+    "row": 6,
+    "N": 42,
+    "source": "depth3-next3-leaf6-94.json",
+    "faceOrder": [
+      1,
+      2,
+      6,
+      0,
+      4,
+      5,
+      3,
+      7
+    ],
+    "frontierSizes": [
+      3,
+      4,
+      3,
+      11,
+      11,
+      36,
+      151,
+      865
+    ],
+    "leafCount": 865,
+    "uniqueContacts": 865,
+    "statistics": {
+      "c32": 38,
+      "badCycle": 827
+    }
+  },
+  {
+    "row": 7,
+    "N": 40,
+    "source": "depth3-next3-leaf6-176.json",
+    "faceOrder": [
+      1,
+      2,
+      6,
+      0,
+      4,
+      5,
+      3,
+      7
+    ],
+    "frontierSizes": [
+      3,
+      4,
+      3,
+      11,
+      11,
+      36,
+      151,
+      405
+    ],
+    "leafCount": 405,
+    "uniqueContacts": 405,
+    "statistics": {
+      "c32": 9,
+      "badCycle": 396
+    }
+  },
+  {
+    "row": 8,
+    "N": 42,
+    "source": "depth3-next3-leaf10-63.json",
+    "faceOrder": [
+      2,
+      1,
+      6,
+      0,
+      4,
+      5,
+      3,
+      7
+    ],
+    "frontierSizes": [
+      3,
+      4,
+      3,
+      5,
+      3,
+      12,
+      43,
+      267
+    ],
+    "leafCount": 267,
+    "uniqueContacts": 267,
+    "statistics": {
+      "c32": 15,
+      "badCycle": 252
+    }
+  },
+  {
+    "row": 9,
+    "N": 41,
+    "source": "depth3-next3-leaf10-103.json",
+    "faceOrder": [
+      2,
+      1,
+      6,
+      0,
+      4,
+      5,
+      3,
+      7
+    ],
+    "frontierSizes": [
+      3,
+      4,
+      3,
+      5,
+      3,
+      12,
+      43,
+      139
+    ],
+    "leafCount": 139,
+    "uniqueContacts": 139,
+    "statistics": {
+      "c32": 9,
+      "badCycle": 130
+    }
+  }
+]

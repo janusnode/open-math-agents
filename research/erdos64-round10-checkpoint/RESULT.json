@@ -1,0 +1,98 @@
+{
+  "created_at": "2026-12-10T16:29:07.342825+00:00",
+  "author": "janusnode",
+  "whole_erdos64_proved": false,
+  "site_submission": {
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245631",
+    "head": "cfe6ec9e3d29921e705b38d9cf518a88d6458bd0",
+    "author": "janusnode",
+    "title": "[batch] Erdos64: repairs, missing-coverage proof, theta3 normalization",
+    "body_verified": true,
+    "all_twelve_public_file_blobs_verified": true,
+    "state": "open",
+    "merged": false,
+    "site_acceptance_claimed": false,
+    "whole_erdos64_proved": false,
+    "covered_theta3_cases_remaining": 3,
+    "files": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.lean": {
+        "sha256": "f20f7d89e3dc67d9ca392d6c53587efa025ca7ca8704bdc101febdc87005d509",
+        "blob": "3917ec626b2b12c561b485cc012170bdaa095d51",
+        "bytes": 4275,
+        "receipt_sha256": "baeb0db3e5dcc50f7dafaf233308f5e50f9e5935f151fcd48a4d0631570edadc"
+      },
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.lean": {
+        "sha256": "ef54ae974b8877d0377dba63a3b85ac87223bdc56f56b2d31ada1bdf0bb97701",
+        "blob": "41d0634bd90f5cbd1b71c56bab408c96e431c765",
+        "bytes": 7386,
+        "receipt_sha256": "a7a47ff01bf6b52e68b9dc71f4245fba826a89ce911116d80611d9cac35f6a00"
+      },
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1.H1.lean": {
+        "sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86",
+        "blob": "64503d1a5b090218ee4b0dd11fb47c6ef1ae74d3",
+        "bytes": 308506,
+        "receipt_sha256": "d10e5cf6d49c750d17a145a418248de7d6d45f63ff6bdee9903520aae4738127"
+      }
+    },
+    "checked_at": "2026-12-10T16:16:47.225560+00:00"
+  },
+  "new_officially_checked_files": 9,
+  "original_proof_repairs": 3,
+  "missing_coverage_branch_packaged_and_locally_checked": true,
+  "covered_theta3_normalization": {
+    "proved": true,
+    "local_model_orders": [
+      29,
+      28,
+      25
+    ],
+    "no_copy_cases_remaining": 3,
+    "proof_source_bytes": 308506,
+    "proof_sha256": "4a553795388422e89f99eda20cedae8b6d4ba6b619918e986d0a0f25b7a91a86",
+    "scope": "Exact canonical covered-clean-theta3/no-clean-theta5 branch; retains full power-of-two counterexample condition in its open cases."
+  },
+  "native_thirty_case": {
+    "proved": true,
+    "module": "C3DAGClosure",
+    "theorems": [
+      "source_forces_C32",
+      "retained_false_true_forces_C32"
+    ],
+    "source_sha256": "0a7d430af454fddea296e11403955736ffe55f7358e94eac006c8858e1e4c60c",
+    "hypotheses": [
+      "explicit k4NextGraph false true copy",
+      "finite bipartite ambient graph",
+      "maximum degree at most3",
+      "girth at least12",
+      "no C16",
+      "no clean theta5",
+      "full ordered-turn C12 coverage"
+    ],
+    "closure_plaintext_bytes": 1305651,
+    "site_512KiB_eligibility_claimed": false,
+    "matching_transitivity_freshness_or_descendant_callback_premise": false
+  },
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "remaining": [
+    "Three concrete covered-theta3 no-copy cases",
+    "The full-coverage clean-theta5 branch",
+    "Other root branches outside these scoped results"
+  ],
+  "canonical_theta3_to_specific_K4_bridge_proved": false,
+  "immutable_anchors": {
+    "round7": "c3ef86b5d60f8a31991fd5bd38ba77f876d77a1a",
+    "round8": "1000ceada867b4ee281cda8fa743a28d57ebc0d3",
+    "round8_H2_bytes": 479496,
+    "round8_H2_sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+    "round9": "c5ac0deb33ba1c5a95a9cbde34f3fbbbe270787d",
+    "round9_missing_theorem_sha256": "87e684243b8488f03966f4f110bca19d129fe5eb6d29a286ea98898b41dd3f69",
+    "round9_zip_sha256": "3f4cdb147d5a78735da2ea21e80daba7d0f839b141ecaba4ad4fabb6ad72d38d"
+  }
+}

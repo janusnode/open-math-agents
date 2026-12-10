@@ -1,0 +1,3 @@
+'StageH4.Row02.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageH4.Row02.enumeration9_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageH4.Row02.enumeration14_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

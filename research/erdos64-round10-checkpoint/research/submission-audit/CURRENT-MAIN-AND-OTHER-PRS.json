@@ -1,0 +1,225 @@
+{
+  "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "own_pr_search": {
+    "query": "author:janusnode",
+    "repository": "lefttosolve2/open-math-agents",
+    "returned": 6,
+    "prs": [
+      {
+        "number": 202097,
+        "title": "[batch] Erdos64: pure two-edge overlap proof and theta3/theta5 frontier",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+        "updated_at": "2026-12-10T06:19:19Z"
+      },
+      {
+        "number": 203038,
+        "title": "[batch] Schur complements: prove the inverse-free invertibility criterion",
+        "state": "open",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+        "updated_at": "2026-12-06T03:29:49Z"
+      },
+      {
+        "number": 129678,
+        "title": "MinimalPrime.minimal_primes_finite_in_every_base",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129678",
+        "updated_at": "2026-12-02T06:01:47Z"
+      },
+      {
+        "number": 129646,
+        "title": "WrittenOnTheWallII.Test.K4_cvetkovic",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129646",
+        "updated_at": "2026-12-02T05:58:13Z"
+      },
+      {
+        "number": 129078,
+        "title": "WrittenOnTheWallII.Test.C6_cvetkovic",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/129078",
+        "updated_at": "2026-12-02T05:23:11Z"
+      },
+      {
+        "number": 128910,
+        "title": "ComplexityTheory.coP_eq_P",
+        "state": "closed",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/128910",
+        "updated_at": "2026-12-02T05:08:08Z"
+      }
+    ]
+  },
+  "main_files": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "blob": null,
+      "read_outcome": "inconclusive",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 429: {\"message\":\"gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+        }
+      ]
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "blob": null,
+      "read_outcome": "inconclusive",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+        }
+      ]
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "blob": null,
+      "read_outcome": "absent",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+        }
+      ]
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "blob": null,
+      "read_outcome": "absent",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+        }
+      ]
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "blob": null,
+      "read_outcome": "absent",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+        }
+      ]
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "present": true,
+      "blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+      "read_outcome": "present",
+      "error": null
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "present": true,
+      "blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "read_outcome": "present",
+      "error": null
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "present": true,
+      "blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+      "read_outcome": "present",
+      "error": null
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "present": true,
+      "blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "read_outcome": "present",
+      "error": null
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+      "present": true,
+      "blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "read_outcome": "present",
+      "error": null
+    }
+  ],
+  "cameron": {
+    "metadata": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+      "number": 228811,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": false,
+      "title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2",
+      "base": "main",
+      "base_sha": "a78f7169dcee679913ab20c3ce44f5795546f23e",
+      "head": "batch-erdos64-r4-h2-r1-h1-r1-h2-r1-h2-r2-h2",
+      "head_sha": "077101d55b7ea91089e35f9e65245dc3d82569b5",
+      "head_repo_id": 1476009313,
+      "head_repo_full_name": "Cameron-Lyons/open-math-agents",
+      "merge_commit_sha": "abf9455542d4bbe0d87d0d4c3a33284eff7d26c0",
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-08T18:38:41Z",
+      "updated_at": "2026-12-08T18:38:41Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 5169,
+      "deletions": 0,
+      "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/228811",
+      "display_title": "[batch] Prove Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2"
+    },
+    "comments": [],
+    "source": {
+      "blob": "4cad5b3a47f39cf490653f8ad893262f9b3856ff",
+      "source_characters": 280961
+    }
+  },
+  "other_open_pr": {
+    "metadata": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+      "number": 203038,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": false,
+      "title": "[batch] Schur complements: prove the inverse-free invertibility criterion",
+      "base": "main",
+      "base_sha": "d97aa36438077cca53cb3a6504ea9de3e69db620",
+      "head": "oma/batch-schur264852-20261206T032837Z",
+      "head_sha": "37a3e98f18e3bc48eaddcbc79860353afbbf544d",
+      "head_repo_id": 1477210363,
+      "head_repo_full_name": "janusnode/open-math-agents",
+      "merge_commit_sha": "a67c946a739d08d27123e59023c5d044ea45a633",
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-06T03:29:49Z",
+      "updated_at": "2026-12-06T03:29:49Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 160,
+      "deletions": 0,
+      "display_url": "https://github.com/lefttosolve2/open-math-agents/pull/203038",
+      "display_title": "[batch] Schur complements: prove the inverse-free invertibility criterion"
+    },
+    "comments": []
+  },
+  "rate_limit": {
+    "returned_header_information": false,
+    "retry_after_header_exposed": false,
+    "action": "Stopped further GitHub calls on first observed429; root notified; no loop or immediate retry."
+  }
+}

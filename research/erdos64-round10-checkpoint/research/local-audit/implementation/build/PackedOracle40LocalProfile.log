@@ -1,0 +1,5 @@
+'R10PackedOracle40Local.distance_zero' depends on axioms: [propext]
+'R10PackedOracle40Local.distance_bound' depends on axioms: [propext]
+'R10PackedOracle40Local.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R10PackedOracle40Local.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R10PackedOracle40Local.lengths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

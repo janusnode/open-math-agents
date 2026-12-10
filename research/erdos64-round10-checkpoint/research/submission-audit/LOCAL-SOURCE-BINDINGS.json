@@ -1,0 +1,81 @@
+{
+  "own_files": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "bytes": 135650,
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "git_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "bytes": 41950,
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "git_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "bytes": 85446,
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "git_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean",
+      "bytes": 77481,
+      "sha256": "979fdf735ffa890716a5e22ad1fefc096a743d3f6d58408c2e17c02c29eee9ca",
+      "git_blob": "b75a3c9b1980375a4477e4eb9b9419d192b96ff9",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H4.lean"
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "bytes": 4314,
+      "sha256": "93594c8cf0ff409d914cfba3ac9c449347476fcacfeacdc3906637942d146ec3",
+      "git_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean"
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "bytes": 4004,
+      "sha256": "c3547064f31ecd30f163374e07efa0d6849b0ef36cf7a6a84e24826ac8279d85",
+      "git_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean"
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "bytes": 166828,
+      "sha256": "74a52930f0aabee968c37fbdabe4dc44f63f525f9ba8ef868fadc5ef24dce206",
+      "git_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean"
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean",
+      "bytes": 4009,
+      "sha256": "8ef1ba34e87e2790718f0a469aa6e6382b87b14b35992069ca1958df72b4c928",
+      "git_blob": "89395486f2fed3a24d547e95d167ecfc1936c9f3",
+      "local_source": ".oma/erdos64-round8/submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean",
+      "bytes": 86252,
+      "sha256": "00691245481e5a5af0749e447f16c73d5aa502549ef62192d2503867d688c6f8",
+      "git_blob": "c39a98e0d498f473352d3b1467846ca6d9a07e6f",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R2.H1.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean",
+      "bytes": 479496,
+      "sha256": "b403929b85b1dbc16ef8d828f25acffa0ef9b3f6c4f884f32e8f054d03508cbb",
+      "git_blob": "a9b73784b830df9960ffb10369c4919428b66d33",
+      "local_source": ".oma/erdos64-round8/submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H2.lean"
+    }
+  ],
+  "cameron": {
+    "path": ".oma/erdos64-round9/crowd/pr-228811-source.lean",
+    "bytes": 290196,
+    "sha256": "ead6c11f2fa984da0000e0daf663c69e37be253d09db364b33a789827ad50c68",
+    "git_blob": "4cad5b3a47f39cf490653f8ad893262f9b3856ff",
+    "current_remote_blob_matches": true
+  }
+}

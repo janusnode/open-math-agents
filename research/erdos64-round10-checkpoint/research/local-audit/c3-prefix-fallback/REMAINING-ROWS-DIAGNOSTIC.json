@@ -1,0 +1,1241 @@
+{
+  "status": "Untrusted work diagnostics; all facts still require Lean",
+  "rows": [
+    {
+      "row": 1,
+      "N": 38,
+      "depth": 4,
+      "full_frontier": 78,
+      "chosen": {
+        "cut": 3,
+        "early_count": 12,
+        "initial_weight": 256,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153
+        ],
+        "later_counts": [
+          19,
+          19,
+          19,
+          1,
+          5,
+          5,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "maximum_weight": 1153
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 4,
+          "initial_weight": 32,
+          "later_weights": [
+            4676,
+            4676,
+            4676,
+            32
+          ],
+          "later_counts": [
+            58,
+            16,
+            4,
+            0
+          ],
+          "maximum_weight": 4676
+        },
+        {
+          "cut": 2,
+          "early_count": 3,
+          "initial_weight": 160,
+          "later_weights": [
+            4644,
+            4644,
+            4644
+          ],
+          "later_counts": [
+            58,
+            16,
+            4
+          ],
+          "maximum_weight": 4644
+        },
+        {
+          "cut": 3,
+          "early_count": 12,
+          "initial_weight": 256,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153
+          ],
+          "later_counts": [
+            19,
+            19,
+            19,
+            1,
+            5,
+            5,
+            5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "maximum_weight": 1153
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "N": 35,
+      "depth": 4,
+      "full_frontier": 78,
+      "chosen": {
+        "cut": 3,
+        "early_count": 12,
+        "initial_weight": 256,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153
+        ],
+        "later_counts": [
+          19,
+          19,
+          19,
+          1,
+          5,
+          5,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "maximum_weight": 1153
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 4,
+          "initial_weight": 32,
+          "later_weights": [
+            4676,
+            4676,
+            4676,
+            32
+          ],
+          "later_counts": [
+            58,
+            16,
+            4,
+            0
+          ],
+          "maximum_weight": 4676
+        },
+        {
+          "cut": 2,
+          "early_count": 3,
+          "initial_weight": 160,
+          "later_weights": [
+            4644,
+            4644,
+            4644
+          ],
+          "later_counts": [
+            58,
+            16,
+            4
+          ],
+          "maximum_weight": 4644
+        },
+        {
+          "cut": 3,
+          "early_count": 12,
+          "initial_weight": 256,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153
+          ],
+          "later_counts": [
+            19,
+            19,
+            19,
+            1,
+            5,
+            5,
+            5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "maximum_weight": 1153
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "N": 36,
+      "depth": 4,
+      "full_frontier": 78,
+      "chosen": {
+        "cut": 3,
+        "early_count": 12,
+        "initial_weight": 256,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153,
+          1153
+        ],
+        "later_counts": [
+          19,
+          19,
+          19,
+          1,
+          5,
+          5,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "maximum_weight": 1153
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 4,
+          "initial_weight": 32,
+          "later_weights": [
+            4676,
+            4676,
+            4676,
+            32
+          ],
+          "later_counts": [
+            58,
+            16,
+            4,
+            0
+          ],
+          "maximum_weight": 4676
+        },
+        {
+          "cut": 2,
+          "early_count": 3,
+          "initial_weight": 160,
+          "later_weights": [
+            4644,
+            4644,
+            4644
+          ],
+          "later_counts": [
+            58,
+            16,
+            4
+          ],
+          "maximum_weight": 4644
+        },
+        {
+          "cut": 3,
+          "early_count": 12,
+          "initial_weight": 256,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153
+          ],
+          "later_counts": [
+            19,
+            19,
+            19,
+            1,
+            5,
+            5,
+            5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "maximum_weight": 1153
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "N": 35,
+      "depth": 4,
+      "full_frontier": 44,
+      "chosen": {
+        "cut": 3,
+        "early_count": 12,
+        "initial_weight": 256,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32
+        ],
+        "later_counts": [
+          17,
+          8,
+          2,
+          2,
+          8,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "maximum_weight": 1153
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 4,
+          "initial_weight": 32,
+          "later_weights": [
+            3555,
+            3555,
+            3555,
+            32
+          ],
+          "later_counts": [
+            29,
+            11,
+            4,
+            0
+          ],
+          "maximum_weight": 3555
+        },
+        {
+          "cut": 2,
+          "early_count": 3,
+          "initial_weight": 160,
+          "later_weights": [
+            3523,
+            3523,
+            3523
+          ],
+          "later_counts": [
+            29,
+            11,
+            4
+          ],
+          "maximum_weight": 3523
+        },
+        {
+          "cut": 3,
+          "early_count": 12,
+          "initial_weight": 256,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32
+          ],
+          "later_counts": [
+            17,
+            8,
+            2,
+            2,
+            8,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0
+          ],
+          "maximum_weight": 1153
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "N": 42,
+      "depth": 7,
+      "full_frontier": 151,
+      "chosen": {
+        "cut": 4,
+        "early_count": 11,
+        "initial_weight": 4836,
+        "later_weights": [
+          4676,
+          160,
+          3523,
+          3523,
+          160,
+          4676,
+          160,
+          3523,
+          3523,
+          160,
+          4676
+        ],
+        "later_counts": [
+          51,
+          9,
+          3,
+          3,
+          3,
+          38,
+          6,
+          3,
+          3,
+          3,
+          29
+        ],
+        "maximum_weight": 4836
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 3,
+          "initial_weight": 1153,
+          "later_weights": [
+            32347,
+            32,
+            64
+          ],
+          "later_counts": [
+            151,
+            0,
+            0
+          ],
+          "maximum_weight": 32347
+        },
+        {
+          "cut": 2,
+          "early_count": 4,
+          "initial_weight": 1249,
+          "later_weights": [
+            13227,
+            13227,
+            5861,
+            32
+          ],
+          "later_counts": [
+            69,
+            53,
+            29,
+            0
+          ],
+          "maximum_weight": 13227
+        },
+        {
+          "cut": 3,
+          "early_count": 3,
+          "initial_weight": 1377,
+          "later_weights": [
+            13195,
+            13195,
+            5829
+          ],
+          "later_counts": [
+            69,
+            53,
+            29
+          ],
+          "maximum_weight": 13195
+        },
+        {
+          "cut": 4,
+          "early_count": 11,
+          "initial_weight": 4836,
+          "later_weights": [
+            4676,
+            160,
+            3523,
+            3523,
+            160,
+            4676,
+            160,
+            3523,
+            3523,
+            160,
+            4676
+          ],
+          "later_counts": [
+            51,
+            9,
+            3,
+            3,
+            3,
+            38,
+            6,
+            3,
+            3,
+            3,
+            29
+          ],
+          "maximum_weight": 4836
+        },
+        {
+          "cut": 5,
+          "early_count": 11,
+          "initial_weight": 8551,
+          "later_weights": [
+            3523,
+            128,
+            3491,
+            3491,
+            128,
+            3523,
+            128,
+            3491,
+            3491,
+            128,
+            3523
+          ],
+          "later_counts": [
+            51,
+            9,
+            3,
+            3,
+            3,
+            38,
+            6,
+            3,
+            3,
+            3,
+            29
+          ],
+          "maximum_weight": 8551
+        },
+        {
+          "cut": 6,
+          "early_count": 36,
+          "initial_weight": 8903,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            32
+          ],
+          "later_counts": [
+            26,
+            15,
+            7,
+            3,
+            3,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            0,
+            22,
+            11,
+            3,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            0,
+            17,
+            8,
+            2,
+            2
+          ],
+          "maximum_weight": 8903
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "N": 40,
+      "depth": 7,
+      "full_frontier": 151,
+      "chosen": {
+        "cut": 4,
+        "early_count": 11,
+        "initial_weight": 4836,
+        "later_weights": [
+          4676,
+          160,
+          3523,
+          3523,
+          160,
+          4676,
+          160,
+          3523,
+          3523,
+          160,
+          4676
+        ],
+        "later_counts": [
+          51,
+          9,
+          3,
+          3,
+          3,
+          38,
+          6,
+          3,
+          3,
+          3,
+          29
+        ],
+        "maximum_weight": 4836
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 3,
+          "initial_weight": 1153,
+          "later_weights": [
+            32347,
+            32,
+            64
+          ],
+          "later_counts": [
+            151,
+            0,
+            0
+          ],
+          "maximum_weight": 32347
+        },
+        {
+          "cut": 2,
+          "early_count": 4,
+          "initial_weight": 1249,
+          "later_weights": [
+            13227,
+            13227,
+            5861,
+            32
+          ],
+          "later_counts": [
+            69,
+            53,
+            29,
+            0
+          ],
+          "maximum_weight": 13227
+        },
+        {
+          "cut": 3,
+          "early_count": 3,
+          "initial_weight": 1377,
+          "later_weights": [
+            13195,
+            13195,
+            5829
+          ],
+          "later_counts": [
+            69,
+            53,
+            29
+          ],
+          "maximum_weight": 13195
+        },
+        {
+          "cut": 4,
+          "early_count": 11,
+          "initial_weight": 4836,
+          "later_weights": [
+            4676,
+            160,
+            3523,
+            3523,
+            160,
+            4676,
+            160,
+            3523,
+            3523,
+            160,
+            4676
+          ],
+          "later_counts": [
+            51,
+            9,
+            3,
+            3,
+            3,
+            38,
+            6,
+            3,
+            3,
+            3,
+            29
+          ],
+          "maximum_weight": 4836
+        },
+        {
+          "cut": 5,
+          "early_count": 11,
+          "initial_weight": 8551,
+          "later_weights": [
+            3523,
+            128,
+            3491,
+            3491,
+            128,
+            3523,
+            128,
+            3491,
+            3491,
+            128,
+            3523
+          ],
+          "later_counts": [
+            51,
+            9,
+            3,
+            3,
+            3,
+            38,
+            6,
+            3,
+            3,
+            3,
+            29
+          ],
+          "maximum_weight": 8551
+        },
+        {
+          "cut": 6,
+          "early_count": 36,
+          "initial_weight": 8903,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            1153,
+            32,
+            32,
+            32,
+            1153,
+            1153,
+            1153,
+            32
+          ],
+          "later_counts": [
+            26,
+            15,
+            7,
+            3,
+            3,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            0,
+            22,
+            11,
+            3,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            0,
+            17,
+            8,
+            2,
+            2
+          ],
+          "maximum_weight": 8903
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "N": 42,
+      "depth": 7,
+      "full_frontier": 43,
+      "chosen": {
+        "cut": 6,
+        "early_count": 12,
+        "initial_weight": 2850,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32
+        ],
+        "later_counts": [
+          17,
+          8,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          7,
+          1,
+          1,
+          1
+        ],
+        "maximum_weight": 2850
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 3,
+          "initial_weight": 1153,
+          "later_weights": [
+            12074,
+            32,
+            64
+          ],
+          "later_counts": [
+            43,
+            0,
+            0
+          ],
+          "maximum_weight": 12074
+        },
+        {
+          "cut": 2,
+          "early_count": 4,
+          "initial_weight": 1249,
+          "later_weights": [
+            4740,
+            3683,
+            3619,
+            32
+          ],
+          "later_counts": [
+            29,
+            4,
+            10,
+            0
+          ],
+          "maximum_weight": 4740
+        },
+        {
+          "cut": 3,
+          "early_count": 3,
+          "initial_weight": 1377,
+          "later_weights": [
+            4708,
+            3651,
+            3587
+          ],
+          "later_counts": [
+            29,
+            4,
+            10
+          ],
+          "maximum_weight": 4708
+        },
+        {
+          "cut": 4,
+          "early_count": 5,
+          "initial_weight": 1473,
+          "later_weights": [
+            4676,
+            32,
+            3555,
+            32,
+            3555
+          ],
+          "later_counts": [
+            29,
+            0,
+            4,
+            0,
+            10
+          ],
+          "maximum_weight": 4676
+        },
+        {
+          "cut": 5,
+          "early_count": 3,
+          "initial_weight": 2754,
+          "later_weights": [
+            3523,
+            3523,
+            3523
+          ],
+          "later_counts": [
+            29,
+            4,
+            10
+          ],
+          "maximum_weight": 3523
+        },
+        {
+          "cut": 6,
+          "early_count": 12,
+          "initial_weight": 2850,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32
+          ],
+          "later_counts": [
+            17,
+            8,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            7,
+            1,
+            1,
+            1
+          ],
+          "maximum_weight": 2850
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "N": 41,
+      "depth": 7,
+      "full_frontier": 43,
+      "chosen": {
+        "cut": 6,
+        "early_count": 12,
+        "initial_weight": 2850,
+        "later_weights": [
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32,
+          1153,
+          1153,
+          1153,
+          32
+        ],
+        "later_counts": [
+          17,
+          8,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          7,
+          1,
+          1,
+          1
+        ],
+        "maximum_weight": 2850
+      },
+      "options": [
+        {
+          "cut": 1,
+          "early_count": 3,
+          "initial_weight": 1153,
+          "later_weights": [
+            12074,
+            32,
+            64
+          ],
+          "later_counts": [
+            43,
+            0,
+            0
+          ],
+          "maximum_weight": 12074
+        },
+        {
+          "cut": 2,
+          "early_count": 4,
+          "initial_weight": 1249,
+          "later_weights": [
+            4740,
+            3683,
+            3619,
+            32
+          ],
+          "later_counts": [
+            29,
+            4,
+            10,
+            0
+          ],
+          "maximum_weight": 4740
+        },
+        {
+          "cut": 3,
+          "early_count": 3,
+          "initial_weight": 1377,
+          "later_weights": [
+            4708,
+            3651,
+            3587
+          ],
+          "later_counts": [
+            29,
+            4,
+            10
+          ],
+          "maximum_weight": 4708
+        },
+        {
+          "cut": 4,
+          "early_count": 5,
+          "initial_weight": 1473,
+          "later_weights": [
+            4676,
+            32,
+            3555,
+            32,
+            3555
+          ],
+          "later_counts": [
+            29,
+            0,
+            4,
+            0,
+            10
+          ],
+          "maximum_weight": 4676
+        },
+        {
+          "cut": 5,
+          "early_count": 3,
+          "initial_weight": 2754,
+          "later_weights": [
+            3523,
+            3523,
+            3523
+          ],
+          "later_counts": [
+            29,
+            4,
+            10
+          ],
+          "maximum_weight": 3523
+        },
+        {
+          "cut": 6,
+          "early_count": 12,
+          "initial_weight": 2850,
+          "later_weights": [
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32,
+            1153,
+            1153,
+            1153,
+            32
+          ],
+          "later_counts": [
+            17,
+            8,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            7,
+            1,
+            1,
+            1
+          ],
+          "maximum_weight": 2850
+        }
+      ]
+    }
+  ]
+}

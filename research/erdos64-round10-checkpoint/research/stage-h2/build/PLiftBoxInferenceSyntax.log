@@ -1,0 +1,4 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/PLiftBoxInferenceSyntax.lean:6:18: error(lean.inferDefTypeFailed): Failed to infer type of theorem `unboxed`
+
+Note: All parameter types and holes (e.g., `_`) in the header of a theorem are resolved before the proof is processed; information from the proof cannot be used to infer what these values should be
+'Seed0BoxSyntax.unboxed' does not depend on any axioms

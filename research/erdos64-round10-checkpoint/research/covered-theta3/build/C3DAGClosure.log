@@ -1,0 +1,3 @@
+'CoveredThetaThree.source_forces_C32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredThetaThree.no_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredThetaThree.retained_false_true_forces_C32' depends on axioms: [propext, Classical.choice, Quot.sound]

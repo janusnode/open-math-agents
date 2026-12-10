@@ -1,0 +1,331 @@
+{
+  "status": "unverified current transformed candidates",
+  "modules": [
+    {
+      "module": "ThetaTripleMissingPublic",
+      "source": ".oma/erdos64-round6/theta3/ThetaTripleMissingPublic.lean",
+      "bytes": 120628
+    },
+    {
+      "module": "ThetaFiveMissingMatching",
+      "source": ".oma/erdos64-round9/theta5-missing/ThetaFiveMissingMatching.lean",
+      "bytes": 3812
+    },
+    {
+      "module": "OddPatchBridge",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddPatchBridge.lean",
+      "bytes": 5338
+    },
+    {
+      "module": "OddNatAdapter",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddNatAdapter.lean",
+      "bytes": 4581
+    },
+    {
+      "module": "OddWitnesses",
+      "source": ".oma/erdos64-round9/odd-witness/OddWitnesses.lean",
+      "bytes": 795
+    },
+    {
+      "module": "OddWitnessSemantics",
+      "source": ".oma/erdos64-round9/odd-witness/OddWitnessSemantics.lean",
+      "bytes": 6672
+    },
+    {
+      "module": "OddNextPatch",
+      "source": ".oma/erdos64-round9/odd-witness/OddNextPatch.lean",
+      "bytes": 3182
+    },
+    {
+      "module": "OldOrFresh",
+      "source": ".oma/erdos64-round9/old-or-fresh/OldOrFresh.lean",
+      "bytes": 6934
+    },
+    {
+      "module": "OddActualExtension",
+      "source": ".oma/erdos64-round9/odd-witness/OddActualExtension.lean",
+      "bytes": 3205
+    },
+    {
+      "module": "OddSupportSemantics",
+      "source": ".oma/erdos64-round9/odd-witness/OddSupportSemantics.lean",
+      "bytes": 3560
+    },
+    {
+      "module": "OddBasicWitnessParser",
+      "source": ".oma/erdos64-round9/odd-witness/leaf/OddBasicWitnessParser.lean",
+      "bytes": 4735
+    },
+    {
+      "module": "OddNextParser",
+      "source": ".oma/erdos64-round9/odd-witness/leaf/OddNextParser.lean",
+      "bytes": 2933
+    },
+    {
+      "module": "OddLeafEvidence",
+      "source": ".oma/erdos64-round9/odd-witness/leaf/OddLeafEvidence.lean",
+      "bytes": 4939
+    },
+    {
+      "module": "NoCopiesClosure",
+      "source": ".oma/erdos64-round9/old-or-fresh/NoCopiesClosure.lean",
+      "bytes": 2616
+    },
+    {
+      "module": "SeedClosureCommon",
+      "source": ".oma/erdos64-round10/local-audit/implementation/SeedClosureCommon.lean",
+      "bytes": 2237
+    },
+    {
+      "module": "SeedContext",
+      "source": ".oma/erdos64-round10/local-audit/implementation/SeedContext.lean",
+      "bytes": 1642
+    },
+    {
+      "module": "PackedLeafInput",
+      "source": ".oma/erdos64-round10/local-audit/implementation/PackedLeafInput.lean",
+      "bytes": 454
+    },
+    {
+      "module": "OddContactIntervals",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddContactIntervals.lean",
+      "bytes": 7491
+    },
+    {
+      "module": "OddMatchingPhase",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddMatchingPhase.lean",
+      "bytes": 4771
+    },
+    {
+      "module": "OddPatternMerge",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddPatternMerge.lean",
+      "bytes": 7753
+    },
+    {
+      "module": "OddRootedPatterns",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddRootedPatterns.lean",
+      "bytes": 3208
+    },
+    {
+      "module": "OddEnumeration",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddEnumeration.lean",
+      "bytes": 5635
+    },
+    {
+      "module": "OddGraphEnumeration",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddGraphEnumeration.lean",
+      "bytes": 8316
+    },
+    {
+      "module": "DistinctSupportIncidence",
+      "source": ".oma/erdos64-round9/turn-bridge/incidence/DistinctSupportIncidence.lean",
+      "bytes": 6009
+    },
+    {
+      "module": "OddSupportChoice",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddSupportChoice.lean",
+      "bytes": 4285
+    },
+    {
+      "module": "OddMateFromFaces",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddMateFromFaces.lean",
+      "bytes": 1958
+    },
+    {
+      "module": "OddPhaseConstraints",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddPhaseConstraints.lean",
+      "bytes": 4564
+    },
+    {
+      "module": "OddPhaseLabels",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddPhaseLabels.lean",
+      "bytes": 2637
+    },
+    {
+      "module": "Seed2PhaseCertificates",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2PhaseCertificates.lean",
+      "bytes": 18480
+    },
+    {
+      "module": "OddNecessaryPrunes",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddNecessaryPrunes.lean",
+      "bytes": 8738
+    },
+    {
+      "module": "OddPackedPathOracle",
+      "source": ".oma/erdos64-round10/local-audit/implementation/OddPackedPathOracle.lean",
+      "bytes": 696
+    },
+    {
+      "module": "PackedTraceSoundness",
+      "source": ".oma/erdos64-round10/local-audit/implementation/PackedTraceSoundness.lean",
+      "bytes": 2513
+    },
+    {
+      "module": "OddFilteredEnumeration",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddFilteredEnumeration.lean",
+      "bytes": 7204
+    },
+    {
+      "module": "OddFoldChecker",
+      "source": ".oma/erdos64-round9/odd-witness/leaf/OddFoldChecker.lean",
+      "bytes": 6244
+    },
+    {
+      "module": "Seed2Targets",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2Targets.lean",
+      "bytes": 3583
+    },
+    {
+      "module": "FiniteGraphHelpers",
+      "source": ".oma/erdos64-round9/theta5-missing/FiniteGraphHelpers.lean",
+      "bytes": 1092
+    },
+    {
+      "module": "OddShortLengthPrune",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddShortLengthPrune.lean",
+      "bytes": 5199
+    },
+    {
+      "module": "OddAllPrunes",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddAllPrunes.lean",
+      "bytes": 1657
+    },
+    {
+      "module": "OddRowRoots",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddRowRoots.lean",
+      "bytes": 2661
+    },
+    {
+      "module": "Seed2RowData02",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData02.lean",
+      "bytes": 12174
+    },
+    {
+      "module": "OddRowTransition",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddRowTransition.lean",
+      "bytes": 4743
+    },
+    {
+      "module": "RootCaseCover",
+      "source": ".oma/erdos64-round9/old-or-fresh/RootCaseCover.lean",
+      "bytes": 2469
+    },
+    {
+      "module": "CycleOrientation",
+      "source": ".oma/erdos64-round9/theta5-missing/CycleOrientation.lean",
+      "bytes": 1580
+    },
+    {
+      "module": "OddActualRow",
+      "source": ".oma/erdos64-round9/theta3/odd-contacts/OddActualRow.lean",
+      "bytes": 5887
+    },
+    {
+      "module": "Seed2RowInstance02",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance02.lean",
+      "bytes": 1840
+    },
+    {
+      "module": "Seed2RowData11",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData11.lean",
+      "bytes": 14755
+    },
+    {
+      "module": "Seed2RowInstance11",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance11.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData12",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData12.lean",
+      "bytes": 14358
+    },
+    {
+      "module": "Seed2RowInstance12",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance12.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData13",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData13.lean",
+      "bytes": 16933
+    },
+    {
+      "module": "Seed2RowInstance13",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance13.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData14",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData14.lean",
+      "bytes": 14018
+    },
+    {
+      "module": "Seed2RowInstance14",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance14.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData15",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData15.lean",
+      "bytes": 15095
+    },
+    {
+      "module": "Seed2RowInstance15",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance15.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData22",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData22.lean",
+      "bytes": 17247
+    },
+    {
+      "module": "Seed2RowInstance22",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance22.lean",
+      "bytes": 1840
+    },
+    {
+      "module": "Seed2RowData23",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData23.lean",
+      "bytes": 18076
+    },
+    {
+      "module": "Seed2RowInstance23",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance23.lean",
+      "bytes": 1840
+    },
+    {
+      "module": "Seed2RowData24",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData24.lean",
+      "bytes": 16800
+    },
+    {
+      "module": "Seed2RowInstance24",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance24.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2RowData25",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowData25.lean",
+      "bytes": 18332
+    },
+    {
+      "module": "Seed2RowInstance25",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RowInstance25.lean",
+      "bytes": 1842
+    },
+    {
+      "module": "Seed2Closure",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2Closure.lean",
+      "bytes": 3595
+    },
+    {
+      "module": "Seed2RawSolution",
+      "source": ".oma/erdos64-round10/local-audit/seed2/Seed2RawSolution.lean",
+      "bytes": 1347
+    }
+  ],
+  "bytes": 488780
+}

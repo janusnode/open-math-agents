@@ -1,0 +1,13 @@
+{
+  "module": "FirstLastTransition",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.388562208041549,
+  "peak_rss_bytes": 6062342144,
+  "user_seconds": 7.039398,
+  "system_seconds": 3.6186309999999997,
+  "source_bytes": 27426,
+  "source_sha256": "946697d61a9b95ef82c29d0a6229b0bc1b34eff4c68a6db4098ca2a36ca052fe",
+  "log_sha256": "fc9c3eb0d346bf23660b9422a28fa65c94763c55d01e03268aa11b9d9a0fcab7",
+  "output_sha256": "8327cd3b5524ca5c3d8e404cebbda9eb7c8f179e2a73f9fe44f5f3842e62c8e9"
+}

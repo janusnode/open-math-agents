@@ -1,0 +1,373 @@
+{
+  "status": "Diagnostic source/encoding audit only; ground Lean rechecks remain required",
+  "rows": [
+    {
+      "source_target": 2,
+      "successors": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "packets": [
+        {
+          "other": 9,
+          "leaf_count": 4,
+          "kinds": {
+            "cycle16": 1,
+            "next": 3
+          },
+          "old_target_offset": 3,
+          "new_targets": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "new_input_chars": 116,
+          "new_input_sha256": "d89b3c963d8663826bb3fe9619d65534a3dcb96dc978ddebb59eb0de57ef9460",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 14,
+          "leaf_count": 3,
+          "kinds": {
+            "cycle16": 1,
+            "next": 2
+          },
+          "old_target_offset": 3,
+          "new_targets": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "new_input_chars": 84,
+          "new_input_sha256": "c7414fcdb26b532b1ca241e823fdaae58cdedc260871a850ed2ee254665830a5",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 11,
+      "successors": [
+        22,
+        23
+      ],
+      "packets": [
+        {
+          "other": 17,
+          "leaf_count": 4,
+          "kinds": {
+            "cycle16": 2,
+            "cycle32": 1,
+            "next": 1
+          },
+          "old_target_offset": 12,
+          "new_targets": [
+            22,
+            23
+          ],
+          "new_input_chars": 108,
+          "new_input_sha256": "25153cf6c9ad262c1c17122d88978ffd760e3ada1f4fc652a4ab33f220961f4e",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 23,
+          "leaf_count": 9,
+          "kinds": {
+            "cycle16": 1,
+            "cycle32": 6,
+            "degree4": 1,
+            "next": 1
+          },
+          "old_target_offset": 12,
+          "new_targets": [
+            22,
+            23
+          ],
+          "new_input_chars": 266,
+          "new_input_sha256": "62425259f676fc637d4b94f804ec749753a883bab291ef5dbfa98580fd7ee71f",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 12,
+      "successors": [],
+      "packets": [
+        {
+          "other": 17,
+          "leaf_count": 4,
+          "kinds": {
+            "cycle16": 1,
+            "cycle32": 3
+          },
+          "old_target_offset": 13,
+          "new_targets": [],
+          "new_input_chars": 120,
+          "new_input_sha256": "8156cc39cbd2dd7e179b1e2c4be5db0fbe1a84887f131f33b000901dc3b70a8e",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 23,
+          "leaf_count": 6,
+          "kinds": {
+            "cycle16": 1,
+            "cycle32": 5
+          },
+          "old_target_offset": 13,
+          "new_targets": [],
+          "new_input_chars": 188,
+          "new_input_sha256": "b52f5aed0dd4d825d4914f4b034b9053d2df0f82350f70d1a6bc1ccc92b5e9d7",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 13,
+      "successors": [],
+      "packets": [
+        {
+          "other": 17,
+          "leaf_count": 7,
+          "kinds": {
+            "cycle16": 3,
+            "cycle32": 4
+          },
+          "old_target_offset": 14,
+          "new_targets": [],
+          "new_input_chars": 190,
+          "new_input_sha256": "b11f13dc90814b622a423015976864dd9f7e325319e63cae58e1e6d36daca191",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 23,
+          "leaf_count": 18,
+          "kinds": {
+            "cycle16": 5,
+            "cycle32": 12,
+            "degree4": 1
+          },
+          "old_target_offset": 14,
+          "new_targets": [],
+          "new_input_chars": 504,
+          "new_input_sha256": "eee1d0941085a7ac551f05ad9208442b83f815fceae4f1e4411800d2d1e67e7e",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 14,
+      "successors": [
+        24
+      ],
+      "packets": [
+        {
+          "other": 17,
+          "leaf_count": 3,
+          "kinds": {
+            "cycle16": 2,
+            "cycle32": 1
+          },
+          "old_target_offset": 15,
+          "new_targets": [
+            24
+          ],
+          "new_input_chars": 70,
+          "new_input_sha256": "22226e2750029b5b24f5216840eab7446c3c87b17bb43758529d2d522d862638",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 23,
+          "leaf_count": 5,
+          "kinds": {
+            "cycle16": 1,
+            "cycle32": 3,
+            "next": 1
+          },
+          "old_target_offset": 15,
+          "new_targets": [
+            24
+          ],
+          "new_input_chars": 158,
+          "new_input_sha256": "3b4519ad80b75a79eb7b8173fd470d1208b9f7c50fbc239d0abf27c9772232ec",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 15,
+      "successors": [
+        25
+      ],
+      "packets": [
+        {
+          "other": 17,
+          "leaf_count": 4,
+          "kinds": {
+            "cycle16": 2,
+            "cycle32": 1,
+            "next": 1
+          },
+          "old_target_offset": 16,
+          "new_targets": [
+            25
+          ],
+          "new_input_chars": 112,
+          "new_input_sha256": "39ab6d151d03e44025e6c3c440653741a79858839efbdc2ec95964f5a3c5b0e1",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 23,
+          "leaf_count": 8,
+          "kinds": {
+            "cycle16": 3,
+            "cycle32": 5
+          },
+          "old_target_offset": 16,
+          "new_targets": [
+            25
+          ],
+          "new_input_chars": 224,
+          "new_input_sha256": "1c5ae34145d67679c6185609866acd9cfad9d48f4d36d141eb27889a6831923b",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 22,
+      "successors": [],
+      "packets": [
+        {
+          "other": 7,
+          "leaf_count": 5,
+          "kinds": {
+            "cycle16": 3,
+            "cycle32": 2
+          },
+          "old_target_offset": 23,
+          "new_targets": [],
+          "new_input_chars": 122,
+          "new_input_sha256": "07736b309c3bbcfa4103750ea48081faa6c23ad4fdebe4cb640a9823d422a991",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 29,
+          "leaf_count": 11,
+          "kinds": {
+            "cycle32": 10,
+            "degree4": 1
+          },
+          "old_target_offset": 23,
+          "new_targets": [],
+          "new_input_chars": 346,
+          "new_input_sha256": "255cb5b5905d817734d2e8cf7c016370aa499baf7c77f6f0bd0c04d037d95496",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 23,
+      "successors": [],
+      "packets": [
+        {
+          "other": 7,
+          "leaf_count": 7,
+          "kinds": {
+            "cycle16": 4,
+            "cycle32": 3
+          },
+          "old_target_offset": 24,
+          "new_targets": [],
+          "new_input_chars": 174,
+          "new_input_sha256": "42da5ee42428948519e432ef980af9292c7651ab2001c94d315ef9fa4f8a6f89",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 29,
+          "leaf_count": 15,
+          "kinds": {
+            "cycle32": 13,
+            "degree4": 2
+          },
+          "old_target_offset": 24,
+          "new_targets": [],
+          "new_input_chars": 454,
+          "new_input_sha256": "ee7273c9d39fadc61879a395a45981d8b67594ec056ca942120c8ef1f08ad1a1",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 24,
+      "successors": [],
+      "packets": [
+        {
+          "other": 16,
+          "leaf_count": 4,
+          "kinds": {
+            "cycle32": 4
+          },
+          "old_target_offset": 25,
+          "new_targets": [],
+          "new_input_chars": 136,
+          "new_input_sha256": "d444f1cd597b92028271beaa15a57287920b69e83fe80ef8a613cad5bbed7dc8",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 24,
+          "leaf_count": 8,
+          "kinds": {
+            "cycle32": 8
+          },
+          "old_target_offset": 25,
+          "new_targets": [],
+          "new_input_chars": 272,
+          "new_input_sha256": "4b2e3f4ea7de5decda2616bf5c0a47c2aaf1dfa9f65c457665690763f23d3051",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    },
+    {
+      "source_target": 25,
+      "successors": [],
+      "packets": [
+        {
+          "other": 16,
+          "leaf_count": 5,
+          "kinds": {
+            "cycle32": 3,
+            "degree4": 2
+          },
+          "old_target_offset": 26,
+          "new_targets": [],
+          "new_input_chars": 114,
+          "new_input_sha256": "806f2a5de3d1fdc15f9d73d29ec8a4adee32c23a180ca7960327b9e307620010",
+          "python_numeric_roundtrip": true
+        },
+        {
+          "other": 24,
+          "leaf_count": 10,
+          "kinds": {
+            "cycle16": 2,
+            "cycle32": 6,
+            "degree4": 2
+          },
+          "old_target_offset": 26,
+          "new_targets": [],
+          "new_input_chars": 252,
+          "new_input_sha256": "f4d7dca13bdf09b2e82c89846414bb993e2a8006d2ca93cb2e85d1b3952aedc7",
+          "python_numeric_roundtrip": true
+        }
+      ]
+    }
+  ],
+  "seed": 2,
+  "forward_closed": true,
+  "terminal_models": [],
+  "forbidden_cross_seed_successors": []
+}

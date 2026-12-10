@@ -1,0 +1,94 @@
+{
+  "status": "All listed theory modules strictly kernel checked; finite C3 closure not yet checked",
+  "scope": "Only k4NextGraph false true",
+  "modules": [
+    {
+      "module": "CoveredPatchBridge",
+      "source_bytes": 5252,
+      "source_sha256": "d785b0c514eab960095ef0d84a7de14bc2acb0b436e09e50669cba1613fe4e5f",
+      "output_sha256": "4c6747af2b0a07c5f9dcb1d92dc331af8f1156d1e74de3956ea012bcfb31dde3",
+      "seconds": 7.487715166993439,
+      "peak_rss_bytes": 5867896832
+    },
+    {
+      "module": "CoveredContactIntervals",
+      "source_bytes": 7729,
+      "source_sha256": "a8787e8a068e104d1a1c647aca6aa486506fed1ad3cb2a8e597e8c83341320d1",
+      "output_sha256": "dfa3252fa2cd77d26806df0ce4a07055f11ca732ec5b2a848770f89d8be683b3",
+      "seconds": 9.7688011249993,
+      "peak_rss_bytes": 5913296896
+    },
+    {
+      "module": "CoveredPatternMerge",
+      "source_bytes": 7671,
+      "source_sha256": "e8f7fb9945e1a5c929a75d7842ac122cd4efc3f0646d56305ac46d863a5a3b40",
+      "output_sha256": "dd6aa8263384b093eb54cd52fe1ed81c792d2aa045efb23fd2e30ffd63db8fb9",
+      "seconds": 8.345209833001718,
+      "peak_rss_bytes": 5878628352
+    },
+    {
+      "module": "CoveredRootedPatterns",
+      "source_bytes": 3126,
+      "source_sha256": "1d41b117c1b191801e7a1a5b1b1866accd096f7c2c034a7aa63c4a79a0b8ec7b",
+      "output_sha256": "2ca5ece175ee093b46ad2c9fce3a3bceac516a838e3cb61c85097fc6dae0d39b",
+      "seconds": 8.911347624962218,
+      "peak_rss_bytes": 6116327424
+    },
+    {
+      "module": "CoveredEnumeration",
+      "source_bytes": 5557,
+      "source_sha256": "c6a75e585f288e9b5defad01a25728620fabd1bd147bcb5eb340acb8b9a06b3f",
+      "output_sha256": "a0ddddc2b2ccd8b67c8c4363635317bbf6ba9949e244a6d2083897ad07813432",
+      "seconds": 7.356775499996729,
+      "peak_rss_bytes": 5873614848
+    },
+    {
+      "module": "CoveredGraphEnumeration",
+      "source_bytes": 8366,
+      "source_sha256": "b7fe1e463135502368c7c03458b2606fd609b4a7886a8dbc9b902c1d5788c3bd",
+      "output_sha256": "1148c6b653b0c8d8a6a590745c12b56e04a96e9620f860a32d0ae0c67ac3507f",
+      "seconds": 7.513507541036233,
+      "peak_rss_bytes": 5879971840
+    },
+    {
+      "module": "CoveredLeafEvidence",
+      "source_bytes": 3548,
+      "source_sha256": "1d2aca29c40b41459cd581174f762f2044ae71f62d15da035e5568b9ad7dfb4d",
+      "output_sha256": "65b9943f65cce7d297c0950611acb2be9df40e844878c047c0de92bee3290395",
+      "seconds": 7.898652917006984,
+      "peak_rss_bytes": 5868257280
+    },
+    {
+      "module": "CoveredFoldChecker",
+      "source_bytes": 5650,
+      "source_sha256": "d4e6e84b679af1a3668329df469486f1a93b711c0d1ee90d6cf7e987e7a00c59",
+      "output_sha256": "e4ccc9a1d5ae99f8e4643b0a355f594a29ba5cfb241079a2ec7d605907cec4b7",
+      "seconds": 7.513885458000004,
+      "peak_rss_bytes": 5877760000
+    },
+    {
+      "module": "CoveredRowTransition",
+      "source_bytes": 2576,
+      "source_sha256": "cef718bd8a59c470d700a490bf7d9c5faf459b746ff2ad57d4e564220ab877fb",
+      "output_sha256": "137f9e86f9d28a936dded3c34fdaee8cc80dc8e7fc591d06ec19a4255564da56",
+      "seconds": 7.503703500027768,
+      "peak_rss_bytes": 5861326848
+    },
+    {
+      "module": "CoveredActualRow",
+      "source_bytes": 4537,
+      "source_sha256": "9f45909a953d934255a2f97fb14395bd5028c2155730da9a2c36d7d33ef4cb1f",
+      "output_sha256": "95e03f0c89858a33ebd608f767452ce4859b67c5717740152119e5f334f3591f",
+      "seconds": 8.280334832961671,
+      "peak_rss_bytes": 5879414784
+    },
+    {
+      "module": "CoveredEncodedInput",
+      "source_bytes": 523,
+      "source_sha256": "8fafbef2264c3d4214f2d36c8d0b0fb5fcdf56855054b095641cbef9daa68edd",
+      "output_sha256": "8c2e5498e1b71962a0cac912d52628a8aada9e0269548f27b3a92007830c14df",
+      "seconds": 7.691543249995448,
+      "peak_rss_bytes": 5718425600
+    }
+  ]
+}

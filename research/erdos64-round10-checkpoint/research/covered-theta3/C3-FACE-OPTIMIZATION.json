@@ -1,0 +1,46 @@
+[
+  {
+    "row": 1,
+    "newOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "orderedLeafListUnchanged": true
+  },
+  {
+    "row": 2,
+    "newOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "orderedLeafListUnchanged": true
+  },
+  {
+    "row": 3,
+    "newOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "orderedLeafListUnchanged": true
+  },
+  {
+    "row": 4,
+    "newOrder": [
+      0,
+      4,
+      3,
+      5,
+      2
+    ],
+    "orderedLeafListUnchanged": true
+  }
+]

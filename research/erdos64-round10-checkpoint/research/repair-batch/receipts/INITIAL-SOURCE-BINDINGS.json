@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "bytes": 135650,
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "bytes": 41950,
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "bytes": 85446,
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e"
+    }
+  ],
+  "checker_tools": {
+    "oma_stage.lean": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4",
+    "batch_check.sh": "f015a814500e4ccf792e75eab54646e51c05d368302e723149eaaec57fbe1dd2",
+    "proof_checkout.py": "138598dcd3775f86855808a73f195787438758b8ad52289a773706e3bde853b1",
+    "prooflen.py": "598722cd5a08e507ebcb471cf269f4a3af5cc799d2b794d668787c2cabc811b1",
+    "oma.sh": "ad0711382fd85d5950cd1b91fb1e81d4979a7ac0617d919f8385270897034c4a",
+    "large_proofs.txt": "7a9617c892e3ae0df7920a030c333b7e0b64b939b23035a7c17596a24b482c73",
+    "check.sh": "8ef391e77a1382cbb5089ff726b5632add236bfc97e76b48f471bd4329cffa98",
+    "oma_audit.lean": "d473a98797e10a52126c5960dcdd64c54fe1fb85124b8c4abecb6428d8da820f",
+    "batch_pr.sh": "45df65ccd08f214081fe579185041a7c66e03eac95e3755d77f94d67f422d34c",
+    "oma_guard.lean": "026b6e1bdd86b2653ee7ab580fd74037478e3eadae20ccc4942900ce3b9e2d8f",
+    "lint.py": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f"
+  },
+  "no_local_checks_env": "unset or zero; not modified",
+  "no_proof_edits": true
+}

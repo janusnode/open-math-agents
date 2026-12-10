@@ -1,0 +1,4 @@
+'MissingSeedClosure.terminal26_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal27_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal28_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSeedClosure.terminal_suffix_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

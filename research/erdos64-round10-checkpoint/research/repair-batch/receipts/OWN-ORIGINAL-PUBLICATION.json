@@ -1,0 +1,29 @@
+{
+  "owner": "janusnode",
+  "original_pr": "https://github.com/lefttosolve2/open-math-agents/pull/202097",
+  "head": "69422a0437ebf8929a532c3af3abda22caca051e",
+  "tree": "8980bdabbc4f042c477eadcacaf237e142c22c69",
+  "saved_public_readback_at": "2026-12-08T02:25:44.317791+00:00",
+  "verification_method": "Public immutable commit/tree, exact ten-file tree diff and git blob bindings; H2 blob bytes independently fetched and hashed",
+  "proofs": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "git_blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "source_url": "https://github.com/janusnode/open-math-agents/blob/69422a0437ebf8929a532c3af3abda22caca051e/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "git_blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "source_url": "https://github.com/janusnode/open-math-agents/blob/69422a0437ebf8929a532c3af3abda22caca051e/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "git_blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "source_url": "https://github.com/janusnode/open-math-agents/blob/69422a0437ebf8929a532c3af3abda22caca051e/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean"
+    }
+  ],
+  "limits": "The saved readback is provenance evidence, not a cryptographic publication timestamp. Each competitor independently acknowledges deriving its identical source from the original PR202097."
+}

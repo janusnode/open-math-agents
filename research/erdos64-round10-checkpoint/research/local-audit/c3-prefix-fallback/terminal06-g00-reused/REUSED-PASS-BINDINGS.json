@@ -1,0 +1,19 @@
+{
+  "status": "Reused owner strict PASS; no duplicate compilation",
+  "source_sha256": "96dddd21bc280c369d121c5e40eac429f5a67ea3975ef105e135d9398e4ac43c",
+  "source_bytes": 4760,
+  "owner_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Terminal06G00.lean",
+  "owner_object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build/C3Terminal06G00.olean",
+  "output_sha256": "89556d74ac395df5f38cd8f3376ea139d7d28c52691a6981485851a336876776",
+  "owner_receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build/C3Terminal06G00.receipt.json",
+  "log_sha256": "e79ef493da7a9e978e9217162b9505b966d32a734a72216fa270266eb6c72ab4",
+  "seconds": 33.62591754202731,
+  "peak_rss_bytes": 10310631424,
+  "rss_guard_bytes": 13500000000,
+  "exact_empty_menu_leaves": 101,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

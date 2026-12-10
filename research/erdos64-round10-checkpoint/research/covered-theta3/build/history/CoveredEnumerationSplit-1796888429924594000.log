@@ -1,0 +1,63 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:19:6: error(lean.unknownIdentifier): Unknown constant `List.singleton_flatMap`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:18:8: error: unsolved goals
+case nil
+U : Type u_1
+inst✝¹ : Fintype U
+inst✝ : DecidableEq U
+prune : PartialState U → Bool
+back : List (Fin 12 → U)
+S : Finset U
+m : Fin 12 → Option U
+hroot : prune (S, m) = true
+⊢ enumerateStates prune S m back = List.flatMap (fun state => enumerateStates prune state.1 state.2 back) [(S, m)]
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:27:49: error(lean.unknownIdentifier): Unknown constant `List.nil_flatMap`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:27:6: error: unsolved goals
+case pos.false
+U : Type u_1
+inst✝¹ : Fintype U
+inst✝ : DecidableEq U
+prune : PartialState U → Bool
+back : List (Fin 12 → U)
+A : Fin 12 → U
+rest : List (Fin 12 → U)
+ih :
+  ∀ (S : Finset U) (m : Fin 12 → Option U),
+    prune (S, m) = true →
+      enumerateStates prune S m (rest ++ back) =
+        List.flatMap (fun state => enumerateStates prune state.1 state.2 back) (enumerateStates prune S m rest)
+S : Finset U
+m : Fin 12 → Option U
+hroot : prune (S, m) = true
+p : OverlapPattern
+hc : Compatible S m (cycleSupport A) (patternAssignment A p)
+hp : prune (S ∪ cycleSupport A, mergeAssignment m (patternAssignment A p)) = false
+⊢ [] = List.flatMap (fun state => enumerateStates prune state.1 state.2 back) []
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:30:27: error(lean.unknownIdentifier): Unknown constant `List.nil_flatMap`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:30:4: error: unsolved goals
+case neg
+U : Type u_1
+inst✝¹ : Fintype U
+inst✝ : DecidableEq U
+prune : PartialState U → Bool
+back : List (Fin 12 → U)
+A : Fin 12 → U
+rest : List (Fin 12 → U)
+ih :
+  ∀ (S : Finset U) (m : Fin 12 → Option U),
+    prune (S, m) = true →
+      enumerateStates prune S m (rest ++ back) =
+        List.flatMap (fun state => enumerateStates prune state.1 state.2 back) (enumerateStates prune S m rest)
+S : Finset U
+m : Fin 12 → Option U
+hroot : prune (S, m) = true
+p : OverlapPattern
+hc : ¬Compatible S m (cycleSupport A) (patternAssignment A p)
+⊢ [] = List.flatMap (fun state => enumerateStates prune state.1 state.2 back) []
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:55:14: error: unexpected token 'partial'; expected '(', '[', '_', '{', '⦃' or identifier
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:55:22: error: unexpected token '∈'; expected 'lemma'
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:56:53: error: unexpected token '.'; expected 'lemma'
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:56:63: error: unexpected token '.'; expected 'lemma'
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:60:17: error: unexpected token ','; expected 'lemma'
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:61:21: error: unexpected identifier; expected 'lemma'
+'CoveredContact.enumerateStates_append' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEnumerationSplit.lean:64:14: error(lean.unknownIdentifier): Unknown constant `enumerationEvidence_split`

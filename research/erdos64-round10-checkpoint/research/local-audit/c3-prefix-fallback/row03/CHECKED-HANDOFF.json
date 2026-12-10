@@ -1,0 +1,213 @@
+{
+  "status": "All exact concrete equations and assembly PASS",
+  "row": 3,
+  "theorem": "C3Split03.frontier_checked",
+  "cut": 3,
+  "prefix_depth": 4,
+  "early_count": 12,
+  "later_counts": [
+    19,
+    19,
+    19,
+    1,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "exact_full_frontier": 78,
+  "additional_assumptions": [],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_bytes": 18280,
+  "maximum_peak_rss_bytes": 7104888832,
+  "owner_data_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row03/C3Split03Data.lean",
+  "owner_data_sha256": "3509cb4f62da1b6fb98a271ec0a4b7f44edce7555f1e9f0f94f4002797a801b6",
+  "canonical_data_install_path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split03Data.lean",
+  "modules": [
+    {
+      "module": "C3Split03Data",
+      "status": "passed",
+      "seconds": 7.741119625046849,
+      "peak_rss_bytes": 5902401536,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 7429,
+      "source_sha256": "3509cb4f62da1b6fb98a271ec0a4b7f44edce7555f1e9f0f94f4002797a801b6",
+      "output_sha256": "ef0f5e0cd0c04f6026a4ddc2ca15d2e8a4fc7b89ebc14b0f3061da39cb4748ae",
+      "log_sha256": "654b451229d5fa4f97ad467c0f7cbaa9e17630701ab64072a4cece157262dc8f"
+    },
+    {
+      "module": "C3Prefix03StageData",
+      "status": "passed",
+      "seconds": 12.332206750055775,
+      "peak_rss_bytes": 7008862208,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 3220,
+      "source_sha256": "5c6642e4cd5688e6b9c0634af3bb46638bab57f3661c08f25f764e177f7588a4",
+      "output_sha256": "6d15ee2912a6c2d0c1a74b77903a312595a0abd617760bc842c0f7ef46445a65",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "C3Prefix03First",
+      "status": "passed",
+      "seconds": 9.158931292011403,
+      "peak_rss_bytes": 6139346944,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 479,
+      "source_sha256": "72f4dd1ee63dcdc3ea2975093824ad2709e445d7a9cfac0c58c1778fad06e4da",
+      "output_sha256": "d72aecca25f219c349771bfeea50f1a1c641fd0c442a8a58ae4ce728cb9cfcaa",
+      "log_sha256": "1f6a820a77906f1c9c77f0340d228daa7eb56bd8203b1fd0e8ebb07b3f7c83ff"
+    },
+    {
+      "module": "C3Prefix03Later00",
+      "status": "passed",
+      "seconds": 13.985070375027135,
+      "peak_rss_bytes": 7037796352,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "9311fc8187d0b4e58d7212b6e9ffa7a577b96ac72373caf7e7471e2451187800",
+      "output_sha256": "ca9dc75a4bcd936a843675131f966315633941e7dcdcf2c4731ba09e80f40df8",
+      "log_sha256": "d72e64560bcb20e69217bc8f1be712c7417032fd3823678e8131053b70e7910d"
+    },
+    {
+      "module": "C3Prefix03Later01",
+      "status": "passed",
+      "seconds": 13.28492595802527,
+      "peak_rss_bytes": 7070367744,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "ec2d22ab3848260335ee3f48c19aa26887fbf4106dcae9ed6309d3e569ddaa78",
+      "output_sha256": "aed8c7a4bbc539fe710b93346831b0988452a58105309c4d09d61a9be6195af2",
+      "log_sha256": "461c537ee68bf159711f1f0b012486dddc41c26bf306129002fd9408cfcfe000"
+    },
+    {
+      "module": "C3Prefix03Later02",
+      "status": "passed",
+      "seconds": 13.09629124996718,
+      "peak_rss_bytes": 7104888832,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "85d4eb7a5058f51642ca67272e700c14b67b4d1ae5857a6b9d24639f60a3e989",
+      "output_sha256": "cad166099d6b631002d612d90d649a1e4e26cc07f339b7b2034de37e21dc396a",
+      "log_sha256": "397deaf8728aea7667d007f0b5734037eea9d336217b8f1821d8528b180342a0"
+    },
+    {
+      "module": "C3Prefix03Later03",
+      "status": "passed",
+      "seconds": 10.99308054195717,
+      "peak_rss_bytes": 6701940736,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "3a2a52039f14d00bedcbdb4154ca08d93b2262d2faa40977cb264bba0743e368",
+      "output_sha256": "85b749ebe6faa125b2dda4acdb279f8787a9095ff8ae0ab52ed3963fc7560133",
+      "log_sha256": "db944b8295dccdb257db6acc0fb5aeae3205389ffa01a111eee6499f78390fdc"
+    },
+    {
+      "module": "C3Prefix03Later04",
+      "status": "passed",
+      "seconds": 13.241249792044982,
+      "peak_rss_bytes": 6986121216,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "31551286eb21407e38d916cf1c7f63d0b61d4f33813311adf573b9c5fcffc4e5",
+      "output_sha256": "13889f3730c898806557cc36d3ad8c5ddbe30fd3fbe70a12ba22d424c146fc24",
+      "log_sha256": "f3f2267951c0753c39ced4022b66ba728008151465491cd4426652ab6b625e26"
+    },
+    {
+      "module": "C3Prefix03Later05",
+      "status": "passed",
+      "seconds": 12.86448583402671,
+      "peak_rss_bytes": 6963347456,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "236bdf135508921b12fd51e709626af61c3a771793b1129d5f2bc78c4dd68d66",
+      "output_sha256": "b0498f63ddea9f6ab63277d755f9cc0efd9f87ccb1e89db2e0fc7814b6c2e8d8",
+      "log_sha256": "6d630a4f92975f238534eb1755a93af32bb1be9a3ae384f670f11f60cc0fe77f"
+    },
+    {
+      "module": "C3Prefix03Later06",
+      "status": "passed",
+      "seconds": 12.456181582994759,
+      "peak_rss_bytes": 6929580032,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "7ccded743044af6748798abac32e8d709062608bb091135234d7193e4174e872",
+      "output_sha256": "8b95f850eb91b4ecc92df69c420e54a090421af81a0bcc05b9097b5bec30ff43",
+      "log_sha256": "28f2d9fd2bc06371dad1d5d42745928328e023249c20f55cfa970a8bb1095f74"
+    },
+    {
+      "module": "C3Prefix03Later07",
+      "status": "passed",
+      "seconds": 10.787116041989066,
+      "peak_rss_bytes": 6656180224,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "fb2094367d3cd9c1706978767b5602fec50dc43d0a9e1554517cd461182543dd",
+      "output_sha256": "458661c0b188a18d34457b56144b8b13fdc0431c3d9368dc1566d4e9aa91e6f5",
+      "log_sha256": "58eae224b38d823538b19f36f3d028d2e01fdf3f4da162fa0e3ac788815c3759"
+    },
+    {
+      "module": "C3Prefix03Later08",
+      "status": "passed",
+      "seconds": 12.444305415963754,
+      "peak_rss_bytes": 6870237184,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "df7ac6d3fa2517214e4997e4d94f84d3fb3e11a4ea5c65a16c9c8e557e1e6f36",
+      "output_sha256": "df332021d00fbba0c203c848790f766bbbad7745b6e94caecf1df29dc120deee",
+      "log_sha256": "36ee6f1207b7afb6c6a68c3aafbde639b440c50d6ae1614630608379814b15e3"
+    },
+    {
+      "module": "C3Prefix03Later09",
+      "status": "passed",
+      "seconds": 12.846989333978854,
+      "peak_rss_bytes": 6841352192,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 459,
+      "source_sha256": "75113c93d1402210a72e07f7ba71803b09ae874549d75f2335624697ae356dc3",
+      "output_sha256": "01cc8f7535376d75e6608f5c3f62a6d1945e9f6522078b4dcf5873de13d94231",
+      "log_sha256": "3c5b173fb772b35735c5bbb849d4e512e7f768bb1b30e7c6a0f09b2cf09a2cd9"
+    },
+    {
+      "module": "C3Prefix03Later10",
+      "status": "passed",
+      "seconds": 12.028702625073493,
+      "peak_rss_bytes": 6812680192,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 465,
+      "source_sha256": "a9f793a5ef168eda9c0d250a495e8a7ec29fd0ac3eab37ba95b52d5d94a9cd5c",
+      "output_sha256": "d63a1fa9ab268b2d2f510fbe51cfabce15d6471f5cd70793555597d1819c6557",
+      "log_sha256": "378e316f9923ca925228aeaf744dc2aa7ad91d698c068b6f932e6c89161849d3"
+    },
+    {
+      "module": "C3Prefix03Later11",
+      "status": "passed",
+      "seconds": 11.572031375020742,
+      "peak_rss_bytes": 6610976768,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 465,
+      "source_sha256": "1d252fe1577f7da49b79c0ab73a71175c5edadaaed11967cd3845c54c489fd34",
+      "output_sha256": "1df3e3160aef52a9a3486e8ddc5f35599102acb345034f41c39e206c799af49d",
+      "log_sha256": "2e23ac36d7979ff01f2949b479a5dd5ff46ccc2fd7019d7954e51abee452aa71"
+    },
+    {
+      "module": "C3Prefix03Assembly",
+      "status": "passed",
+      "seconds": 7.740567791974172,
+      "peak_rss_bytes": 5868617728,
+      "rss_limit_bytes": 7500000000,
+      "source_bytes": 1632,
+      "source_sha256": "58b4baceae0ffbb4a2551f84e77c9d9f8c027b5242b483703ed946f2b9215948",
+      "output_sha256": "31589020d7dedce1c5fc4ebe976893ab5e61bb06ca2346262dd9d1584600f2c2",
+      "log_sha256": "d49c8d479d78a690568da8641d9e8450124ab84d6705211a6c7bd51d4e5a7486"
+    }
+  ],
+  "whole_flat_source_profile": "Not performed; modular prefix proof only"
+}

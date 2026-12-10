@@ -1,0 +1,2 @@
+'CoveredThetaThree.source_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredThetaThree.sourceCopy' depends on axioms: [propext, Classical.choice, Quot.sound]

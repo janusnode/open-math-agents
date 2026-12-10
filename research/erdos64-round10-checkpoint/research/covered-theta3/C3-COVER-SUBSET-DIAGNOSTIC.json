@@ -1,0 +1,200 @@
+[
+  {
+    "row": 0,
+    "subsetOrder": [
+      4,
+      0,
+      2,
+      3
+    ],
+    "oldLeafCount": 12,
+    "newLeafCount": 22,
+    "frontierSizes": [
+      3,
+      4,
+      6,
+      22
+    ]
+  },
+  {
+    "row": 1,
+    "subsetOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "oldLeafCount": 442,
+    "newLeafCount": 442,
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      442
+    ]
+  },
+  {
+    "row": 2,
+    "subsetOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "oldLeafCount": 178,
+    "newLeafCount": 178,
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      178
+    ]
+  },
+  {
+    "row": 3,
+    "subsetOrder": [
+      0,
+      4,
+      3,
+      2,
+      5
+    ],
+    "oldLeafCount": 172,
+    "newLeafCount": 172,
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      78,
+      172
+    ]
+  },
+  {
+    "row": 4,
+    "subsetOrder": [
+      0,
+      4,
+      3,
+      5,
+      2
+    ],
+    "oldLeafCount": 113,
+    "newLeafCount": 113,
+    "frontierSizes": [
+      4,
+      3,
+      12,
+      44,
+      113
+    ]
+  },
+  {
+    "row": 5,
+    "subsetOrder": [
+      0,
+      1,
+      6,
+      5,
+      3,
+      7
+    ],
+    "oldLeafCount": 223,
+    "newLeafCount": 279,
+    "frontierSizes": [
+      4,
+      3,
+      5,
+      20,
+      65,
+      279
+    ]
+  },
+  {
+    "row": 6,
+    "subsetOrder": [
+      1,
+      2,
+      0,
+      5,
+      3,
+      7
+    ],
+    "oldLeafCount": 865,
+    "newLeafCount": 875,
+    "frontierSizes": [
+      3,
+      4,
+      12,
+      39,
+      154,
+      875
+    ]
+  },
+  {
+    "row": 7,
+    "subsetOrder": [
+      1,
+      2,
+      0,
+      5,
+      3,
+      7
+    ],
+    "oldLeafCount": 405,
+    "newLeafCount": 408,
+    "frontierSizes": [
+      3,
+      4,
+      12,
+      39,
+      154,
+      408
+    ]
+  },
+  {
+    "row": 8,
+    "subsetOrder": [
+      2,
+      1,
+      0,
+      5,
+      3,
+      7
+    ],
+    "oldLeafCount": 267,
+    "newLeafCount": 359,
+    "frontierSizes": [
+      3,
+      4,
+      6,
+      22,
+      60,
+      359
+    ]
+  },
+  {
+    "row": 9,
+    "subsetOrder": [
+      2,
+      1,
+      0,
+      5,
+      3,
+      7
+    ],
+    "oldLeafCount": 139,
+    "newLeafCount": 186,
+    "frontierSizes": [
+      3,
+      4,
+      6,
+      22,
+      60,
+      186
+    ]
+  }
+]

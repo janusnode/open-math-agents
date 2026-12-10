@@ -1,0 +1,5 @@
+import CandidateReduction
+import FundamentalNormalization
+theorem CandidateH1Audit : OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1_H1_R1.H1 := ThetaThreeFirstTurnCoded.solution_three
+#print axioms CandidateH1Audit
+#print axioms OMA.R_Erdos64_erdos_64_R4_H2_R1_H1_R1_H2_R1_H2_R2_H3_R1_H1_R1.main

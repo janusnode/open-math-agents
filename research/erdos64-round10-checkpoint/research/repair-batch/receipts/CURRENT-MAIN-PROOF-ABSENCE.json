@@ -1,0 +1,23 @@
+{
+  "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "tree_sha": "5e0c741e9497564491bfd5217236826f1159bb9b",
+  "truncated": false,
+  "entries": 59168,
+  "proofs": [
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+      "absent": true,
+      "source_sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+      "absent": true,
+      "source_sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114"
+    },
+    {
+      "path": "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean",
+      "absent": true,
+      "source_sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "module": "SaturatedK4Extension",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 10.217258999939077,
+  "peak_rss_bytes": 6229901312,
+  "user_seconds": 7.654857,
+  "system_seconds": 3.746347,
+  "source_bytes": 7858,
+  "source_sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c",
+  "log_sha256": "155ff5f3f83206c2806333726276c506666665f49e87b518753a96d0a87e155e",
+  "output_sha256": "fa8d919359e1400ab6fbf5d9eeda05face4a83d101b6905f6794bf3ffa16a48f"
+}

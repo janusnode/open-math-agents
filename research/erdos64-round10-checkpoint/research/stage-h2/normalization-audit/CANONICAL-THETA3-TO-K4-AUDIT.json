@@ -1,0 +1,65 @@
+{
+  "status": "Static checked-type audit; no arbitrary-theta3 normalization bridge found, not a disproof of such a bridge",
+  "timestamp_utc": "2026-12-10T15:01:37.133475+00:00",
+  "canonical_path": ".oma/erdos64-round10/staged-submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+  "canonical_sha256": "f100b1b11f81b3ae2101edc0d9977acf488a430a555d3e1a4960da8fd13b3d4b",
+  "canonical_H1_characters": 1901,
+  "canonical_H1_literal": "\u2200 (V : Type) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n    G.Connected \u2192\n    (\u2200 \u2983a b\u2984, G.Adj a b \u2192 \u00ac G.IsBridge s(a, b)) \u2192\n    (\u2200 x, G.degree x = 3) \u2192\n    (\u2200 x y, \u2203 g : G \u2243g G, g x = y) \u2192\n    G.IsBipartite \u2192\n    (\u2200 m : \u2115, 1 \u2264 m \u2192 \u00ac cycleGraph (2 * m + 1) \u2291 G) \u2192\n    (\u00ac cycleGraph 4 \u2291 G) \u2192\n    (\u00ac cycleGraph 6 \u2291 G) \u2192\n    (\u00ac cycleGraph 8 \u2291 G) \u2192\n    (\u00ac cycleGraph 10 \u2291 G) \u2192\n    cycleGraph 12 \u2291 G \u2192\n    (\u00ac cycleGraph 16 \u2291 G) \u2192\n    (\u2200 v : V, \u2203 c : (cycleGraph 12).Copy G, c 0 = v) \u2192\n    (\u2200 c : (cycleGraph 12).Copy G, \u2203 w : Fin 12 \u21aa V,\n      (\u2200 i j, c i \u2260 w j) \u2227\n      (\u2200 i, G.Adj (c i) (w i)) \u2227\n      (\u2200 i j : Fin 12, \u00ac G.Adj (w i) (w j)) \u2227\n      (\u2200 u : V, (\u2200 i, u \u2260 c i) \u2192 (\u2200 i, u \u2260 w i) \u2192\n        \u2200 i j : Fin 12, G.Adj u (w i) \u2192 G.Adj u (w j) \u2192 i = j)) \u2192\n    (\u2200 c1 c2 : (cycleGraph 12).Copy G,\n      c1 0 = c2 0 \u2192 c1 1 = c2 1 \u2192 c1 2 = c2 2 \u2192 c1 3 = c2 3 \u2192 c1 4 = c2 4 \u2192\n      c1 5 = c2 5 \u2228 c1 11 = c2 11) \u2192\n    Even (Fintype.card V) \u2192\n    126 \u2264 Fintype.card V \u2192\n    (\u2200 k : \u2115, Fintype.card V \u2260 2 ^ k) \u2192\n    (\u2200 p : \u2115, p.Prime \u2192 Fintype.card V \u2260 2 * p) \u2192\n    (\u00ac \u2203 \u03c3 : G \u2243g G, \u03c3 \u2260 1 \u2227 (\u2200 x, \u03c3 (\u03c3 x) = x) \u2227\n      (\u2200 x y, \u2203 g : G \u2243g G, g x = y \u2227 \u2200 z, g (\u03c3 z) = \u03c3 (g z))) \u2192\n    (\u2203 v : V, \u2203 c d e : (cycleGraph 12).Copy G,\n      v \u2208 Set.range c \u2227 v \u2208 Set.range d \u2227 v \u2208 Set.range e \u2227\n      Set.range c \u2260 Set.range d \u2227 Set.range c \u2260 Set.range e \u2227 Set.range d \u2260 Set.range e) \u2192\n    (\u00ac \u2200 c d : (cycleGraph 12).Copy G,\n      c 0 = d 0 \u2192 c 1 = d 1 \u2192 c 2 = d 2 \u2192 Set.range c = Set.range d) \u2192\n    (\u2200 u v w, G.Adj u v \u2192 G.Adj v w \u2192 u \u2260 w \u2192\n      \u2203 c : (cycleGraph 12).Copy G, c 0=u \u2227 c 1=v \u2227 c 2=w) \u2192\n    (\u2203 A B : (cycleGraph 12).Copy G,\n      (\u2200 i : Fin 12, A i \u2208 Set.range B \u2194 i.val\u22643) \u2227\n      (\u2200 i : Fin 12, i.val\u22643 \u2192 A i=B i)) \u2192\n    (\u00ac(\u2203 A B : (cycleGraph 12).Copy G,\n      (\u2200 i : Fin 12, A i \u2208 Set.range B \u2194 i.val\u22645) \u2227\n      (\u2200 i : Fin 12, i.val\u22645 \u2192 A i=B i))) \u2192\n    \u2203 k : \u2115, 2 \u2264 k \u2227 cycleGraph (2^k) \u2291 G",
+  "checked_sources": [
+    {
+      "module": "ThetaThreeCore",
+      "path": ".oma/erdos64-round9/theta3/ThetaThreeCore.lean",
+      "sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4",
+      "pass_receipt": ".oma/erdos64-round9/theta3/build/ThetaThreeCore.receipt.json",
+      "status": "passed",
+      "receipt_matches_source": true
+    },
+    {
+      "module": "SaturatedK4Extension",
+      "path": ".oma/erdos64-round9/theta3/SaturatedK4Extension.lean",
+      "sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c",
+      "pass_receipt": ".oma/erdos64-round9/theta3/build/SaturatedK4Extension.receipt.json",
+      "status": "passed",
+      "receipt_matches_source": true
+    },
+    {
+      "module": "K4FourTransition",
+      "path": ".oma/erdos64-round9/theta3/K4FourTransition.lean",
+      "sha256": "0867ed56d2337ba54ecbe1bf332e35fa7ad58912c15bf4404dbcb2aca075770f",
+      "pass_receipt": ".oma/erdos64-round9/theta3/build/K4FourTransition.receipt.json",
+      "status": "passed",
+      "receipt_matches_source": true
+    },
+    {
+      "module": "K4CoveredTransition",
+      "path": ".oma/erdos64-round9/theta3/K4CoveredTransition.lean",
+      "sha256": "89b5df89109f9a60bc3c797950732f504c32a7c9f2780c2f2436a9c876b82805",
+      "pass_receipt": ".oma/erdos64-round9/theta3/build/K4CoveredTransition.receipt.json",
+      "status": "passed",
+      "receipt_matches_source": true
+    },
+    {
+      "module": "K4StatementAudit",
+      "path": ".oma/erdos64-round9/theta3/K4StatementAudit.lean",
+      "sha256": "ad0f816501e357b142eeea29e81e1c56d5c10070f06303c0c03484ba395ec6eb",
+      "pass_receipt": ".oma/erdos64-round9/theta3/build/K4StatementAudit.receipt.json",
+      "status": "passed",
+      "receipt_matches_source": true
+    }
+  ],
+  "findings": [
+    "Canonical H1 retains every global premise in the preceding reduction, full ordered two-path C12 coverage, a clean aligned theta3, and no clean theta5. It concludes a power-of-two cycle. It does not assume a22-vertex k4Graph copy.",
+    "GoodG is legitimately weaker than the retained global premises: cubic,bipartite,noC4/noC6/noC8/noC10/noC16 only. FullTurns and both CleanTheta definitions match the raw canonical forms. These are not the missing bridge.",
+    "k4_covered_four_transition has explicit input f:k4Graph.Copy G; its output is C32 or a copy of one of four k4NextGraph branch hit models (30 or31 vertices).",
+    "k4_extend_third_neighbor and k4_extend_cycle also start from f:k4Graph.Copy G; they add a fresh vertex to the existing22-vertex K4, rather than produce that K4 from clean theta3.",
+    "No checked local theorem was found for even the weaker sufficient routing statement canonicalFullGamma + FullTurns + CleanTheta3 + noTheta5 \u21d2 C32 or K4copy, nor its noC32-counterexample form \u21d2 K4copy. The inspected K4 namespace has no producer of its required initial f.",
+    "No-theta3 results in the Cameron-Lyons exact-H2 source cannot be substituted here: that source explicitly assumes h3:\u00acCleanTheta G3, opposite to the present branch.",
+    "CleanTheta3 directly describes the20-vertex union of two C12s sharing0-1-2-3. The22-vertex K4 additionally contains a fresh length3 path6-20-21-17; that path is not supplied by the clean-theta3 witnesses. An explicit20-copy constructor has now been checked separately, directly from the literal clean-theta3 witnesses; see bridge-research/RESULT.json.",
+    "A first full-turn at seed vertex0 with ports11/19 and unused1 is supported by CoveredActualRow geometry, but bounded untrusted diagnostics retain11 local models beyond the two K422 relabelings. This is not a counterexample to canonical ambient full coverage/VT: the finite diagnostic models are partial cubic graphs.",
+    "A faithful next piece is a fresh third neighbor at internal shared-path vertex1 (and similarly2): both old C12s have the same two neighbors there, so the induced-cycle girth lemma excludes every old label. Two selected fresh ports must be distinct because a common neighbor of adjacent vertices1 and2 would form a triangle."
+  ],
+  "search_scope": "Read-only named-theorem/source search of R6/R7/R8/R9/R10 Lean artifacts, with complete inspection of current R9 K4 dependency signatures, R6 uncovered-turn theta3 results, and exact canonical H1; no remote claims or proof-elsewhere report.",
+  "new_checked_support": "../bridge-research/RESULT.json:20copy, fresh ports1/2, honest22dangling-port copy, and named CleanTheta3 compatibility. All strict native/std3, maximum6.29GB; this supplies no K4 normalization.",
+  "diagnostic_shape_count": 7,
+  "diagnostic_shapes_are_untrusted": true
+}

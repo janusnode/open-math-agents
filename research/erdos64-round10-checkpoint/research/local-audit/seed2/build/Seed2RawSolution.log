@@ -1,0 +1,507 @@
+'StageH4.raw_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+StageH4.raw_solution : ∀ (V : Type) (G : SimpleGraph.{0} V) [inst : Fintype.{0} V]
+  [inst_1 : @DecidableRel.{1, 1} V V (@SimpleGraph.Adj.{0} V G)],
+  (∀ (v : V),
+      @Eq.{1} Nat
+        (@SimpleGraph.degree.{0} V G v
+          (@Subtype.fintype.{0} V
+            (@Membership.mem.{0, 0} V (Set.{0} V) (@Set.instMembership.{0} V) (@SimpleGraph.neighborSet.{0} V G v))
+            (fun (a : V) => @SimpleGraph.neighborSet.memDecidable.{0} V G v inst_1 a) inst))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) →
+    (∀ (x y : V),
+        @Exists.{1} (@SimpleGraph.Iso.{0, 0} V V G G) fun (g : @SimpleGraph.Iso.{0, 0} V V G G) =>
+          @Eq.{1} V
+            (@DFunLike.coe.{1, 1, 1} (@SimpleGraph.Iso.{0, 0} V V G G) V (fun (x : V) => V)
+              (@RelIso.instFunLike.{0, 0} V V (@SimpleGraph.Adj.{0} V G) (@SimpleGraph.Adj.{0} V G)) g x)
+            y) →
+      @SimpleGraph.IsBipartite.{0} V G →
+        Not
+            (@SimpleGraph.IsContained.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) V
+              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) G) →
+          Not
+              (@SimpleGraph.IsContained.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) V
+                (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))) G) →
+            Not
+                (@SimpleGraph.IsContained.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) V
+                  (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))) G) →
+              Not
+                  (@SimpleGraph.IsContained.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10))))
+                    V (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) G) →
+                Not
+                    (@SimpleGraph.IsContained.{0, 0}
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) V
+                      (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) G) →
+                  (@Exists.{1} V fun (v : V) =>
+                      @Exists.{1}
+                        (@SimpleGraph.Copy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                          V (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                        fun
+                          (c :
+                            @SimpleGraph.Copy.{0, 0}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G) =>
+                        @Exists.{1}
+                          (@SimpleGraph.Copy.{0, 0}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) G)
+                          fun
+                            (d :
+                              @SimpleGraph.Copy.{0, 0}
+                                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                G) =>
+                          @Exists.{1}
+                            (@SimpleGraph.Copy.{0, 0}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                              (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                              G)
+                            fun
+                              (e :
+                                @SimpleGraph.Copy.{0, 0}
+                                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                  (SimpleGraph.cycleGraph
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                  G) =>
+                            And
+                              (@Membership.mem.{0, 0} V (Set.{0} V) (@Set.instMembership.{0} V)
+                                (@Set.range.{0, 1} V
+                                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                  (@DFunLike.coe.{1, 1, 1}
+                                    (@SimpleGraph.Copy.{0, 0}
+                                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (SimpleGraph.cycleGraph
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      G)
+                                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) => V)
+                                    (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                      (SimpleGraph.cycleGraph
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      G)
+                                    c))
+                                v)
+                              (And
+                                (@Membership.mem.{0, 0} V (Set.{0} V) (@Set.instMembership.{0} V)
+                                  (@Set.range.{0, 1} V
+                                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    (@DFunLike.coe.{1, 1, 1}
+                                      (@SimpleGraph.Copy.{0, 0}
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (SimpleGraph.cycleGraph
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        G)
+                                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                        V)
+                                      (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (SimpleGraph.cycleGraph
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        G)
+                                      d))
+                                  v)
+                                (And
+                                  (@Membership.mem.{0, 0} V (Set.{0} V) (@Set.instMembership.{0} V)
+                                    (@Set.range.{0, 1} V
+                                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                      (@DFunLike.coe.{1, 1, 1}
+                                        (@SimpleGraph.Copy.{0, 0}
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (SimpleGraph.cycleGraph
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          G)
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        (fun
+                                            (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                          V)
+                                        (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (SimpleGraph.cycleGraph
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          G)
+                                        e))
+                                    v)
+                                  (And
+                                    (@Ne.{1} (Set.{0} V)
+                                      (@Set.range.{0, 1} V
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        (@DFunLike.coe.{1, 1, 1}
+                                          (@SimpleGraph.Copy.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (fun
+                                              (x :
+                                                Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                            V)
+                                          (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          c))
+                                      (@Set.range.{0, 1} V
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        (@DFunLike.coe.{1, 1, 1}
+                                          (@SimpleGraph.Copy.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (fun
+                                              (x :
+                                                Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                            V)
+                                          (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          d)))
+                                    (And
+                                      (@Ne.{1} (Set.{0} V)
+                                        (@Set.range.{0, 1} V
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (@DFunLike.coe.{1, 1, 1}
+                                            (@SimpleGraph.Copy.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (fun
+                                                (x :
+                                                  Fin
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                              V)
+                                            (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            c))
+                                        (@Set.range.{0, 1} V
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (@DFunLike.coe.{1, 1, 1}
+                                            (@SimpleGraph.Copy.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (fun
+                                                (x :
+                                                  Fin
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                              V)
+                                            (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            e)))
+                                      (@Ne.{1} (Set.{0} V)
+                                        (@Set.range.{0, 1} V
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (@DFunLike.coe.{1, 1, 1}
+                                            (@SimpleGraph.Copy.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (fun
+                                                (x :
+                                                  Fin
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                              V)
+                                            (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            d))
+                                        (@Set.range.{0, 1} V
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (@DFunLike.coe.{1, 1, 1}
+                                            (@SimpleGraph.Copy.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (fun
+                                                (x :
+                                                  Fin
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                              V)
+                                            (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                              (SimpleGraph.cycleGraph
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                              G)
+                                            e)))))))) →
+                    Not
+                        (∀ (u v w : V),
+                          @SimpleGraph.Adj.{0} V G u v →
+                            @SimpleGraph.Adj.{0} V G v w →
+                              @Ne.{1} V u w →
+                                @Exists.{1}
+                                  (@SimpleGraph.Copy.{0, 0}
+                                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                    (SimpleGraph.cycleGraph
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                    G)
+                                  fun
+                                    (c :
+                                      @SimpleGraph.Copy.{0, 0}
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                        (SimpleGraph.cycleGraph
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        G) =>
+                                  And
+                                    (@Eq.{1} V
+                                      (@DFunLike.coe.{1, 1, 1}
+                                        (@SimpleGraph.Copy.{0, 0}
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (SimpleGraph.cycleGraph
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          G)
+                                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                        (fun
+                                            (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                          V)
+                                        (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                          (SimpleGraph.cycleGraph
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          G)
+                                        c
+                                        (@OfNat.ofNat.{0}
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (nat_lit 0)
+                                          (@Fin.instOfNat
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                                            (@Nat.instNeZeroSucc
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                                            (nat_lit 0))))
+                                      u)
+                                    (And
+                                      (@Eq.{1} V
+                                        (@DFunLike.coe.{1, 1, 1}
+                                          (@SimpleGraph.Copy.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (fun
+                                              (x :
+                                                Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                            V)
+                                          (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          c
+                                          (@OfNat.ofNat.{0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (nat_lit 1)
+                                            (@Fin.instOfNat
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                                              (@Nat.instNeZeroSucc
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                                              (nat_lit 1))))
+                                        v)
+                                      (@Eq.{1} V
+                                        (@DFunLike.coe.{1, 1, 1}
+                                          (@SimpleGraph.Copy.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                          (fun
+                                              (x :
+                                                Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) =>
+                                            V)
+                                          (@SimpleGraph.Copy.instFunLike.{0, 0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))) V
+                                            (SimpleGraph.cycleGraph
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            G)
+                                          c
+                                          (@OfNat.ofNat.{0}
+                                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (nat_lit 2)
+                                            (@Fin.instOfNat
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12)))
+                                              (@Nat.instNeZeroSucc
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                                              (nat_lit 2))))
+                                        w))) →
+                      Not
+                          (@SimpleGraph.IsContained.{0, 0}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))) V
+                            (SimpleGraph.cycleGraph (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32))))
+                            G) →
+                        Not
+                          (Nonempty.{1}
+                            (@SimpleGraph.Copy.{0, 0}
+                              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24)))) V
+                              (@SimpleGraph.fromRel.{0}
+                                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24))))
+                                fun (u v : Fin (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24)))) =>
+                                @Membership.mem.{0, 0} (Prod.{0, 0} Nat Nat) (List.{0} (Prod.{0, 0} Nat Nat))
+                                  (@List.instMembership.{0} (Prod.{0, 0} Nat Nat))
+                                  (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                    (@Prod.mk.{0, 0} Nat Nat
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                    (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                      (@Prod.mk.{0, 0} Nat Nat
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10))))
+                                      (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                        (@Prod.mk.{0, 0} Nat Nat
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 13) (instOfNatNat (nat_lit 13))))
+                                        (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                          (@Prod.mk.{0, 0} Nat Nat
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9))))
+                                          (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                            (@Prod.mk.{0, 0} Nat Nat
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                                              (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                            (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                              (@Prod.mk.{0, 0} Nat Nat
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                                                (@OfNat.ofNat.{0} Nat (nat_lit 14) (instOfNatNat (nat_lit 14))))
+                                              (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                (@Prod.mk.{0, 0} Nat Nat
+                                                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                  (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+                                                (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                  (@Prod.mk.{0, 0} Nat Nat
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                    (@OfNat.ofNat.{0} Nat (nat_lit 12) (instOfNatNat (nat_lit 12))))
+                                                  (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                    (@Prod.mk.{0, 0} Nat Nat
+                                                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                                                      (@OfNat.ofNat.{0} Nat (nat_lit 18) (instOfNatNat (nat_lit 18))))
+                                                    (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                      (@Prod.mk.{0, 0} Nat Nat
+                                                        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                                                        (@OfNat.ofNat.{0} Nat (nat_lit 13) (instOfNatNat (nat_lit 13))))
+                                                      (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                        (@Prod.mk.{0, 0} Nat Nat
+                                                          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                                                          (@OfNat.ofNat.{0} Nat (nat_lit 17)
+                                                            (instOfNatNat (nat_lit 17))))
+                                                        (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                          (@Prod.mk.{0, 0} Nat Nat
+                                                            (@OfNat.ofNat.{0} Nat (nat_lit 3)
+                                                              (instOfNatNat (nat_lit 3)))
+                                                            (@OfNat.ofNat.{0} Nat (nat_lit 23)
+                                                              (instOfNatNat (nat_lit 23))))
+                                                          (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                            (@Prod.mk.{0, 0} Nat Nat
+                                                              (@OfNat.ofNat.{0} Nat (nat_lit 4)
+                                                                (instOfNatNat (nat_lit 4)))
+                                                              (@OfNat.ofNat.{0} Nat (nat_lit 5)
+                                                                (instOfNatNat (nat_lit 5))))
+                                                            (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                              (@Prod.mk.{0, 0} Nat Nat
+                                                                (@OfNat.ofNat.{0} Nat (nat_lit 5)
+                                                                  (instOfNatNat (nat_lit 5)))
+                                                                (@OfNat.ofNat.{0} Nat (nat_lit 6)
+                                                                  (instOfNatNat (nat_lit 6))))
+                                                              (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                (@Prod.mk.{0, 0} Nat Nat
+                                                                  (@OfNat.ofNat.{0} Nat (nat_lit 6)
+                                                                    (instOfNatNat (nat_lit 6)))
+                                                                  (@OfNat.ofNat.{0} Nat (nat_lit 7)
+                                                                    (instOfNatNat (nat_lit 7))))
+                                                                (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                  (@Prod.mk.{0, 0} Nat Nat
+                                                                    (@OfNat.ofNat.{0} Nat (nat_lit 7)
+                                                                      (instOfNatNat (nat_lit 7)))
+                                                                    (@OfNat.ofNat.{0} Nat (nat_lit 8)
+                                                                      (instOfNatNat (nat_lit 8))))
+                                                                  (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                    (@Prod.mk.{0, 0} Nat Nat
+                                                                      (@OfNat.ofNat.{0} Nat (nat_lit 8)
+                                                                        (instOfNatNat (nat_lit 8)))
+                                                                      (@OfNat.ofNat.{0} Nat (nat_lit 9)
+                                                                        (instOfNatNat (nat_lit 9))))
+                                                                    (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                      (@Prod.mk.{0, 0} Nat Nat
+                                                                        (@OfNat.ofNat.{0} Nat (nat_lit 10)
+                                                                          (instOfNatNat (nat_lit 10)))
+                                                                        (@OfNat.ofNat.{0} Nat (nat_lit 11)
+                                                                          (instOfNatNat (nat_lit 11))))
+                                                                      (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                        (@Prod.mk.{0, 0} Nat Nat
+                                                                          (@OfNat.ofNat.{0} Nat (nat_lit 14)
+                                                                            (instOfNatNat (nat_lit 14)))
+                                                                          (@OfNat.ofNat.{0} Nat (nat_lit 15)
+                                                                            (instOfNatNat (nat_lit 15))))
+                                                                        (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                          (@Prod.mk.{0, 0} Nat Nat
+                                                                            (@OfNat.ofNat.{0} Nat (nat_lit 15)
+                                                                              (instOfNatNat (nat_lit 15)))
+                                                                            (@OfNat.ofNat.{0} Nat (nat_lit 16)
+                                                                              (instOfNatNat (nat_lit 16))))
+                                                                          (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                            (@Prod.mk.{0, 0} Nat Nat
+                                                                              (@OfNat.ofNat.{0} Nat (nat_lit 16)
+                                                                                (instOfNatNat (nat_lit 16)))
+                                                                              (@OfNat.ofNat.{0} Nat (nat_lit 17)
+                                                                                (instOfNatNat (nat_lit 17))))
+                                                                            (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                              (@Prod.mk.{0, 0} Nat Nat
+                                                                                (@OfNat.ofNat.{0} Nat (nat_lit 18)
+                                                                                  (instOfNatNat (nat_lit 18)))
+                                                                                (@OfNat.ofNat.{0} Nat (nat_lit 19)
+                                                                                  (instOfNatNat (nat_lit 19))))
+                                                                              (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                                (@Prod.mk.{0, 0} Nat Nat
+                                                                                  (@OfNat.ofNat.{0} Nat (nat_lit 19)
+                                                                                    (instOfNatNat (nat_lit 19)))
+                                                                                  (@OfNat.ofNat.{0} Nat (nat_lit 20)
+                                                                                    (instOfNatNat (nat_lit 20))))
+                                                                                (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                                  (@Prod.mk.{0, 0} Nat Nat
+                                                                                    (@OfNat.ofNat.{0} Nat (nat_lit 20)
+                                                                                      (instOfNatNat (nat_lit 20)))
+                                                                                    (@OfNat.ofNat.{0} Nat (nat_lit 21)
+                                                                                      (instOfNatNat (nat_lit 21))))
+                                                                                  (@List.cons.{0} (Prod.{0, 0} Nat Nat)
+                                                                                    (@Prod.mk.{0, 0} Nat Nat
+                                                                                      (@OfNat.ofNat.{0} Nat (nat_lit 21)
+                                                                                        (instOfNatNat (nat_lit 21)))
+                                                                                      (@OfNat.ofNat.{0} Nat (nat_lit 22)
+                                                                                        (instOfNatNat (nat_lit 22))))
+                                                                                    (@List.cons.{0}
+                                                                                      (Prod.{0, 0} Nat Nat)
+                                                                                      (@Prod.mk.{0, 0} Nat Nat
+                                                                                        (@OfNat.ofNat.{0} Nat
+                                                                                          (nat_lit 22)
+                                                                                          (instOfNatNat (nat_lit 22)))
+                                                                                        (@OfNat.ofNat.{0} Nat
+                                                                                          (nat_lit 23)
+                                                                                          (instOfNatNat (nat_lit 23))))
+                                                                                      (@List.nil.{0}
+                                                                                        (Prod.{0, 0} Nat
+                                                                                          Nat))))))))))))))))))))))))))))
+                                  (@Prod.mk.{0, 0} Nat Nat
+                                    (@Fin.val (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24))) u)
+                                    (@Fin.val (@OfNat.ofNat.{0} Nat (nat_lit 24) (instOfNatNat (nat_lit 24))) v)))
+                              G))

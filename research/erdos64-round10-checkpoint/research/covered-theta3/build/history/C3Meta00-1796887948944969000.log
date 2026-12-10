@@ -1,0 +1,9 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Meta00.lean:80:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'C3Meta00.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Meta00.lengths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Meta00.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Meta00.face_miss' does not depend on any axioms

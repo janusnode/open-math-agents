@@ -1,0 +1,2 @@
+'C3PrefixFallback03.full_frontier_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Split03.frontier_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

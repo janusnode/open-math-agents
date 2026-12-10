@@ -1,0 +1,86 @@
+{
+  "status": "All six native modules PASS; exact original frontier theorem has no assumptions",
+  "theorem": "C3Split05.frontier_checked",
+  "source_bytes": 4301,
+  "maximum_peak_rss_bytes": 6695370752,
+  "modules": [
+    {
+      "module": "C3Prefix05EarlyData",
+      "status": "passed",
+      "seconds": 9.28625604195986,
+      "peak_rss_bytes": 6342606848,
+      "source_bytes": 1300,
+      "source_sha256": "4db7d5209137af42c03e0c58c3e341c5692c59570c59456c41ddc83b65719e23",
+      "output_sha256": "47def54e2e4eee6ddcd37660b706d378ced9f36fc24d03b0d01e9c69c14ebd32",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "C3Prefix05First",
+      "status": "passed",
+      "seconds": 8.005255458061583,
+      "peak_rss_bytes": 5988646912,
+      "source_bytes": 479,
+      "source_sha256": "8316929988bed3637f704e1094e378f1c6d945f6bc6141715509075a9a17fd89",
+      "output_sha256": "ea20caffbee006a03757b3eb4facfb34040060168535513b1ee9cc373d7c3ff5",
+      "log_sha256": "2092254602f2726a8e727516f852d0f03799e5019daff7f37eddb08b83b5e2a0"
+    },
+    {
+      "module": "C3Prefix05Later00",
+      "status": "passed",
+      "seconds": 11.437912833993323,
+      "peak_rss_bytes": 6695370752,
+      "source_bytes": 459,
+      "source_sha256": "ca29141647bb6c1cb230aab8ef77a01b3e0e36c05ccbfb49710e8a8670b17e9c",
+      "output_sha256": "4eea832bd71403e6c36cb7d75b700a11025a66d2508aa4fbd0758293f9710ed1",
+      "log_sha256": "07aa845dd017f0e89e9e3922eabed4bb84ef0df8dabe1f7e9f958333d54f6276"
+    },
+    {
+      "module": "C3Prefix05Later01",
+      "status": "passed",
+      "seconds": 12.737674749922007,
+      "peak_rss_bytes": 6630408192,
+      "source_bytes": 459,
+      "source_sha256": "f5de89e969b635f10b3fc988d01447e73a3c0ccb99b2ab161cdc764f3397cb8e",
+      "output_sha256": "25f51cb8658c49e5f5bc15b78c5bf659ca6c88b73d04094d7607fe36628685b4",
+      "log_sha256": "e24e54db68605bf39ab5acf8013c52aae49300913d333fd1ab097fd781e12534"
+    },
+    {
+      "module": "C3Prefix05Later02",
+      "status": "passed",
+      "seconds": 11.623415041016415,
+      "peak_rss_bytes": 6636355584,
+      "source_bytes": 459,
+      "source_sha256": "fc73858794e6850f8d18239a99435be54d361b6ac0da396097c35dbe78b8853b",
+      "output_sha256": "db2f158e6ec0cc952f0af9504752ce33861135f806d0cd0df8031508c07d3085",
+      "log_sha256": "48f83dd836411ba484f44873fda29a4048a6585ce255f4b4d9ad66cea1fbcdc1"
+    },
+    {
+      "module": "C3Prefix05Assembly",
+      "status": "passed",
+      "seconds": 8.778060875018127,
+      "peak_rss_bytes": 5863194624,
+      "source_bytes": 1145,
+      "source_sha256": "f0153bab1c5fe8590e2a52d0d1f219e542fda03dd131cb4e9d02c15a3d0b67b6",
+      "output_sha256": "e615305a5992e2d0539a2737ec9e7b2447bab4a635abb12c406a8fe6a274181a",
+      "log_sha256": "9603fe9f461259638bee9d1d895919da604edb9e9749de04b322f8169da1242d"
+    }
+  ],
+  "owner_data_source": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05Data.lean",
+  "owner_data_sha256": "bb016a2c005823307d37b14b2a59dd63fca2494db47d5e65482dd8e5e1538014",
+  "generic_append_source_sha256": "d5f25432d65ffd64c7f2eec0496c00de5518e0190d4c97176422451c9223ce9a",
+  "early_frontier": 3,
+  "later_chunk_sizes": [
+    8,
+    4,
+    4
+  ],
+  "exact_full_frontier": 16,
+  "all_concrete_equations_closed": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "whole_flat_source_profile": "Not performed; only the modular prefix fallback was requested",
+  "owner_integration": "Import C3Prefix05Assembly, with this build directory on LEAN_PATH. Do not also import old C3Split05Boxed or another frontier_checked definition."
+}

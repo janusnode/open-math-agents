@@ -1,0 +1,38 @@
+[
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddPatchBridge.lean",
+    "original_sha256": "21da37b67df75d7e07db81c5ce204c3a9fe5d724980e397d5707eb94e14511b5",
+    "new": "CoveredPatchBridge.lean",
+    "new_sha256": "d785b0c514eab960095ef0d84a7de14bc2acb0b436e09e50669cba1613fe4e5f"
+  },
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddContactIntervals.lean",
+    "original_sha256": "489c39021e7f642e849a23030b96a4a47f5d42b3d9c0aef84c15af034140749b",
+    "new": "CoveredContactIntervals.lean",
+    "new_sha256": "a8787e8a068e104d1a1c647aca6aa486506fed1ad3cb2a8e597e8c83341320d1"
+  },
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddPatternMerge.lean",
+    "original_sha256": "97aa968f9e330b7906f7f9f2c68e6414e04bef052e8d348dc46f5641e2219d90",
+    "new": "CoveredPatternMerge.lean",
+    "new_sha256": "e8f7fb9945e1a5c929a75d7842ac122cd4efc3f0646d56305ac46d863a5a3b40"
+  },
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddRootedPatterns.lean",
+    "original_sha256": "6f4b300994a610e88777d98f829f08176607eaa479a9efaff733e073b62d9809",
+    "new": "CoveredRootedPatterns.lean",
+    "new_sha256": "1d41b117c1b191801e7a1a5b1b1866accd096f7c2c034a7aa63c4a79a0b8ec7b"
+  },
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddEnumeration.lean",
+    "original_sha256": "93b6354e7c700c45aaef73a1141f04668e9cff37b4bf35d41eafc46de7b38cf0",
+    "new": "CoveredEnumeration.lean",
+    "new_sha256": "c6a75e585f288e9b5defad01a25728620fabd1bd147bcb5eb340acb8b9a06b3f"
+  },
+  {
+    "original": ".oma/erdos64-round9/theta3/odd-contacts/OddGraphEnumeration.lean",
+    "original_sha256": "bc648d903da0739ea1474186b846a85a420a60fe6b38cff94a0ed7e4c126d4d2",
+    "new": "CoveredGraphEnumeration.lean",
+    "new_sha256": "091a5fdb7bc414934f8dc4c035784eaaa90f7139895fc960bf6ea95673913dcb"
+  }
+]

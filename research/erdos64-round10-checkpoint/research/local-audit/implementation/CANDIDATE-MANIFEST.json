@@ -1,0 +1,26 @@
+{
+  "status": "new isolated candidate files, pending strict checks; no old source modified",
+  "sources": [
+    {
+      "file": "OddPackedPathOracle.lean",
+      "bytes": 696,
+      "sha256": "77bb9a1b132411778f955dfcaeeb1556eddf2446017d6409994e9c66d0b630f7"
+    },
+    {
+      "file": "TerminalClosuresCompact.lean",
+      "bytes": 3152,
+      "sha256": "89acda8d0d2c94a6c78988fac90935be19124c83940ef5c1058a7217ecc31d41"
+    },
+    {
+      "file": "PackedOracle40Profile.lean",
+      "bytes": 8006,
+      "sha256": "c8c7364302f7bcc4ad1149b850863396ae7e066177ec5c3ba95efa23351f7262"
+    },
+    {
+      "file": "TerminalTurnCertificates.lean",
+      "bytes": 5146,
+      "sha256": "f0c02d2b31a18b769a95d4d9c13539e706c0376e5498cf9c41d06561d157b6a8"
+    }
+  ],
+  "row25_packet_sha256": "6a295e1fee65920cafb240cb171df7380fdd1a5cf2576339f209d42e282e3e74"
+}

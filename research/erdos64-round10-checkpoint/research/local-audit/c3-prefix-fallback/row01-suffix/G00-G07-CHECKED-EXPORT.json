@@ -1,0 +1,189 @@
+{
+  "status": "Assigned G00-G07 PASS; owner exclusively checks G08-G13",
+  "modules": [
+    {
+      "module": "C3Part01G00",
+      "status": "passed",
+      "seconds": 24.55013833392877,
+      "peak_rss_bytes": 8927854592,
+      "source_bytes": 2634,
+      "source_sha256": "1719f0c3f985bab1757922a64e5553d74180a21dce7061e5f6ad61812f722747",
+      "output_sha256": "8323fdaea603b771a1da4b73e42c3dc83f5497bc07ebf04e4560ed5d6318a9e8",
+      "log_sha256": "af465c2090cd36d8a19072992f0c1d9d7fc294750d94d54d40f8a0291ae8e095",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G00.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G00.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G00.log",
+      "prefix_states": [
+        0
+      ],
+      "leaves": 49
+    },
+    {
+      "module": "C3Part01G01",
+      "status": "passed",
+      "seconds": 48.783473416930065,
+      "peak_rss_bytes": 7234977792,
+      "source_bytes": 5605,
+      "source_sha256": "0882b5c2f44e480718e22846a319333f364a0ba3dbe4c1d95d6464058d809365",
+      "output_sha256": "aaee48ab659b83a0884a43103a9442c067a05c48a8d9546b7cc8de12ff158ad4",
+      "log_sha256": "a1f5bcde648629326b69b48276dfda39846b5e7d53f5aca3b0a991fa96541573",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G01.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G01.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G01.log",
+      "prefix_states": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "leaves": 29
+    },
+    {
+      "module": "C3Part01G02",
+      "status": "passed",
+      "seconds": 51.43110483291093,
+      "peak_rss_bytes": 7250771968,
+      "source_bytes": 5407,
+      "source_sha256": "d62336a9dac3e5bbbaa90caf3a7e5eb691590dacb6a584e0ac3850d5e7ae8e94",
+      "output_sha256": "c842456fc4a47c6eb314b82486fbf355b60fbe274383dd3d8c5f8a0b4d7b64a0",
+      "log_sha256": "43647407b3e51ba3f19f9b201aee3ef537b1027cdcdbd9b3dae2d0eaa2d5f888",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G02.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G02.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G02.log",
+      "prefix_states": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "leaves": 23
+    },
+    {
+      "module": "C3Part01G03",
+      "status": "passed",
+      "seconds": 33.690602291957475,
+      "peak_rss_bytes": 8306442240,
+      "source_bytes": 3494,
+      "source_sha256": "ced7d215086e7368d781a7c634637c68a115c6425e47fa1be7524defb7646511",
+      "output_sha256": "d73b784df38aed797ff4a274de70de80f76c021a05e71d5fc63084dc188d0f34",
+      "log_sha256": "25710467c07c96a699b9325aacef8a47e585a284d6b7ecfb4e312a57fe8dafc8",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G03.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G03.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G03.log",
+      "prefix_states": [
+        17,
+        18,
+        19
+      ],
+      "leaves": 43
+    },
+    {
+      "module": "C3Part01G04",
+      "status": "passed",
+      "seconds": 51.799116165959276,
+      "peak_rss_bytes": 7252377600,
+      "source_bytes": 5615,
+      "source_sha256": "8425c6f555fff81a096346197da4c3854ce3ddc05e5e41596cbfc2baf17975d7",
+      "output_sha256": "0fa845a413f2d2b5232be0e23a01439b9e7a2d25e189d24c6f995328ab29d4fc",
+      "log_sha256": "fed5e0c0de0697cc8451f7fd4619e7532e397fba9b2be52a226f576329651ada",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G04.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G04.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G04.log",
+      "prefix_states": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "leaves": 28
+    },
+    {
+      "module": "C3Part01G05",
+      "status": "passed",
+      "seconds": 48.61547037505079,
+      "peak_rss_bytes": 7083311104,
+      "source_bytes": 5021,
+      "source_sha256": "bbd4b9dcdfa58cd359ea269333528878e375e8df8b8e255cd7ed2add7e1bb671",
+      "output_sha256": "8e1050cef7c7e1b6bf8bcf700f26ef41f929edf95ec0830a8cf05c49f81116fc",
+      "log_sha256": "34a9c7f58838b1749a611474d063a711f561900caa804002dae127cee1f00015",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G05.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G05.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G05.log",
+      "prefix_states": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "leaves": 13
+    },
+    {
+      "module": "C3Part01G06",
+      "status": "passed",
+      "seconds": 52.832726749940775,
+      "peak_rss_bytes": 7959592960,
+      "source_bytes": 6012,
+      "source_sha256": "69ae81aa45ce6303714ffe372c6ba7b28c89ff87f3373c644a1f43901709d54e",
+      "output_sha256": "b891b3562d6616d3355f460d9428752d18793add37067bdb5f108b7dcff4c72c",
+      "log_sha256": "9c861129035a8370324e2ebdc709aeee95cc3b6d5030ae01dc1b36300735d3c3",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G06.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G06.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G06.log",
+      "prefix_states": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "leaves": 37
+    },
+    {
+      "module": "C3Part01G07",
+      "status": "passed",
+      "seconds": 48.360216125031,
+      "peak_rss_bytes": 7131529216,
+      "source_bytes": 5103,
+      "source_sha256": "51368cf49094c438696b2af4e7327a872fd78dac20918844c7df4e587866a31f",
+      "output_sha256": "04851232c82b2f108393ddcdfb11cf9ec01e604ac59025e2d2ec906295c6c77d",
+      "log_sha256": "35c49b5dd5fe0d3a3092961c3145f666cb2ee435e9937f03f819eca70ecd554a",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G07.receipt.json",
+      "object": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G07.olean",
+      "log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/c3-prefix-fallback/row01-suffix/build/C3Part01G07.log",
+      "prefix_states": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "leaves": 15
+    }
+  ],
+  "leaves": 237,
+  "prefix_state_count": 52,
+  "maximum_peak_rss_bytes": 8927854592,
+  "no_owned_compiler": true
+}

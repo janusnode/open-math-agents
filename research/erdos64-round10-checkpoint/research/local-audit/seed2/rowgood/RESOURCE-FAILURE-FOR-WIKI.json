@@ -1,0 +1,10 @@
+{
+  "target": "Erdos64.erdos_64",
+  "agent": "codex",
+  "model": "gpt-6 (exact runtime model ID unavailable)",
+  "kind": "resources",
+  "strategy": "Flatten the exact seed2 missing-coverage subtree into one site-sized Lean proof, using packed positive path oracles, numeric leaf streams, and 326 closed per-source-label RowGood metadata facts instead of all-source finite oracle checks.",
+  "breaks_at": "The Mathlib-only marked native monolith was terminated by its 13.5 GB RSS guard after 94.411288082949 seconds; peak RSS 13541670912 bytes, exit code -15. The Lean log is empty. Native-only module ordinal #check markers did not flush before termination, so no specific failing declaration is located. The combined candidate has no kernel-pass claim.",
+  "salvage": "The original ten exact-successor seed2 row data modules, ten actual-row instances, concrete forward closure, and faithful raw seed2 exclusion theorem all pass strict modular Lean with only propext, Classical.choice, and Quot.sound; maximum modular RSS 10974003200 bytes. The original modular sources and earlier 468469-byte flat candidate are unchanged. The RowGood site source fits 512 KiB and passes current static lint, but its new 326 closed facts have not completed a full-file kernel check.",
+  "notes": "Failed marked native source SHA256 c25ef5624ccb54614de45e9d99ed9690159c03d9dd947a9fc1360ff248cc76db; 515552 bytes. Receipt status memory_limit; log SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855. Corresponding unmarked site proof 514270 bytes, SHA256 5916dfc6261d2b102fc51a543d352a89b956bb5ca7ceef3c54abc36c2d8d31b0. This is a local resource failure, not an official checker verdict or mathematical counterexample. Legal synchronous proof-valued definitions are being investigated; no repair acceptance is claimed."
+}

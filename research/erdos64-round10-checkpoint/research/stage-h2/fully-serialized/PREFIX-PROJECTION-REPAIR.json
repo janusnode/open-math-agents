@@ -1,0 +1,36 @@
+{
+  "status": "Exact two .down projection repair; corrected full source awaiting official check",
+  "byte_diff_proved_exactly_two_projections": true,
+  "before_site_sha256": "97a7d61bf06198ad19a6d26e477f33d61dcccf75e15bac7662c6c80dfa83578a",
+  "after_site_bytes": 458960,
+  "after_site_sha256": "6c69ccf304593beb49f14f9786be36c188e82e2598e5cee68416516c38b82458",
+  "after_native_sha256": "af947b17e71eb1a5f666fec63873f391011c41232ee29e9ecb6830354ba6ee58",
+  "lint_pass": true,
+  "prior_native_receipt": {
+    "module": "Seed0FullySerializedStandalone",
+    "status": "failed",
+    "exit_code": 1,
+    "seconds": 218.25306745804846,
+    "source_bytes": 458883,
+    "source_sha256": "b703382a286895e2915c6f776832de9201a3a8a52bcdcc8102677199670721a2",
+    "peak_rss_bytes": 10260856832,
+    "max_sampled_rss_bytes": 10260840448,
+    "rss_guard_bytes": 13500000000,
+    "output_sha256": null,
+    "log_sha256": "f462544ca061e322106a291a221323cffa5b5f7ea56697b6fa8fdfd6873dc850",
+    "LEAN_PATH": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/odd-contacts/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/old-or-fresh/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta5-missing/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/leaf/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round9/turn-bridge/incidence/build:<WORKSPACE>/open-math-agents/.oma/erdos64-round6/theta3/fresh-triple-replay-20261207-112729:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:<WORKSPACE>/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:<WORKSPACE>/.oma-tools/elan-home/toolchains/leanprover--lean4---v4.33.1/lib/lean"
+  },
+  "verbatim_prior_lean_log": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0FullySerializedStandalone.lean:6246:8: error: Type mismatch\n  PrefixPackets.leaves9_checked\nhas type\n  PLift\n    (foldStates\n        (fun state =>\n          checkLeaf Targets.successors00\n            (extensionEdges\n              [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),\n                (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),\n                (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]\n              (cycleLabel state.2))\n            [] (cycleLabel state.2))\n        RowPrefix12Data.expected9 PrefixPackets.input9 =\n      some [])\nof sort `Type` but is expected to have type\n  foldStates leaf RowPrefix12Data.expected9 PrefixPackets.input9 = some []\nof sort `Prop`\n<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0FullySerializedStandalone.lean:6249:8: error: Type mismatch\n  PrefixPackets.leaves14_checked\nhas type\n  PLift\n    (foldStates\n        (fun state =>\n          checkLeaf Targets.successors00\n            (extensionEdges\n              [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),\n                (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),\n                (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]\n              (cycleLabel state.2))\n            [] (cycleLabel state.2))\n        RowPrefix12Data.expected14 PrefixPackets.input14 =\n      some [])\nof sort `Type` but is expected to have type\n  foldStates leaf RowPrefix12Data.expected14 PrefixPackets.input14 = some []\nof sort `Prop`\n'Seed0StandaloneAudit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+  "repair": [
+    {
+      "before": "StageH2.PrefixPackets.leaves9_checked",
+      "after": "StageH2.PrefixPackets.leaves9_checked.down"
+    },
+    {
+      "before": "StageH2.PrefixPackets.leaves14_checked",
+      "after": "StageH2.PrefixPackets.leaves14_checked.down"
+    }
+  ],
+  "verified_actual_full_repair": false,
+  "next_check": "Current official checker, parent-owned, after H3/H4; no redundant native rerun requested"
+}

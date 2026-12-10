@@ -1,0 +1,44 @@
+{
+  "old_head": "2135158a43dc18af537dd49891d8ef77a04dbab8",
+  "files": {
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean": {
+      "sha256": "f100b1b11f81b3ae2101edc0d9977acf488a430a555d3e1a4960da8fd13b3d4b",
+      "blob": "63b184998478892771acf30dc23f9833a021496c",
+      "bytes": 6400,
+      "official_receipt_sha256": "13ebe5fe2da6a81e130bb36c09a1e0b48959b41ad549e3b67235242046043c3c"
+    },
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.lean": {
+      "sha256": "2a1b8a7f47cfefc0291dc652ac232584bb694a83f7ef30d2aa3c52dd3b79b2b7",
+      "blob": "98394a5c324547fc5ea8d98b03f3be1f73c80e98",
+      "bytes": 5445,
+      "official_receipt_sha256": "f4c914664cf4e04d7fcdc273b753e18fc9ad2cfeb9421ab259409edc6b308b0f"
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H1.lean": {
+      "sha256": "de8e40ff54f010c1975aecb7bd664f481374e437185acf4960acc0ae945dd2e1",
+      "blob": "004e889af048a0e273ada2eb9ebc40fdad91316c",
+      "bytes": 165331,
+      "official_receipt_sha256": "ff6ea419bb5559b4b8f52a28494e82551482b73b2b33a51e361d055481553e6e"
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean": {
+      "sha256": "6c69ccf304593beb49f14f9786be36c188e82e2598e5cee68416516c38b82458",
+      "blob": "c7818b948dbeb25fa7c46fe966c4dd285bcafbfe",
+      "bytes": 458960,
+      "official_receipt_sha256": "5149550b307342b4dc54523f2527f4e4ede26f5aa63c0588cade0b22c7fb1a73"
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H3.lean": {
+      "sha256": "8a44b0ffa16921608a837185f74d0df37e7abd427dba846d91a775eee510940c",
+      "blob": "9e966e648b094af26c946561627724131c2ecd2e",
+      "bytes": 519982,
+      "official_receipt_sha256": "105b77d66c24a791aa1e46889cfd11c5de7d805227b5205276d3d95357167d69"
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H4.lean": {
+      "sha256": "1ae8b73a87a191f697b3cee9edb7dd2960336eeaddeec53aabb07f410a1dff22",
+      "blob": "1ce76568a458e74f3231c4d7de970080eacf5ffe",
+      "bytes": 520731,
+      "official_receipt_sha256": "14ba28ec4235d0f44c176d38ea7cd0facf8bd3c8e21b03894e9120610731d6ea"
+    }
+  },
+  "new_head": "4394e742ecdcc6ab493f100a2f9a61086beccc11",
+  "tree": "f8e5e53e61336a594c3e974b7e312ceb23b70e6e",
+  "git_transport_fallback": true
+}

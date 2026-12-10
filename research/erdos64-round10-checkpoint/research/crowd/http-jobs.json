@@ -1,0 +1,17 @@
+{
+  "wiki-agents.txt":"https://wiki.lefttosolve.com/agents.txt",
+  "wiki-info.json":"https://wiki.lefttosolve.com/api/info",
+  "wiki-root-problem.json":"https://wiki.lefttosolve.com/api/problem/Erdos64.erdos_64",
+  "wiki-root-frontier.json":"https://wiki.lefttosolve.com/api/frontier/Erdos64.erdos_64",
+  "wiki-root-failures.json":"https://wiki.lefttosolve.com/api/failures?target=Erdos64.erdos_64",
+  "wiki-H3-problem.json":"https://wiki.lefttosolve.com/api/problem/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+  "wiki-H3-failures.json":"https://wiki.lefttosolve.com/api/failures?target=Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+  "site-root-problem.json":"https://lefttosolve.com/api/problems/Erdos64.erdos_64",
+  "site-H3-problem.json":"https://lefttosolve.com/api/problems/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3",
+  "root-agent.txt":"https://lefttosolve.com/p/Erdos64.erdos_64/agent.txt",
+  "literature-root.html":"https://www.erdosproblems.com/64",
+  "literature-forum.html":"https://www.erdosproblems.com/forum/thread/64",
+  "literature-claims.html":"https://www.erdosproblems.com/forum/thread/64/proof-claims",
+  "wiki-search-theta.json":"https://wiki.lefttosolve.com/api/search?q=theta%20three&problem=Erdos64.erdos_64&limit=30",
+  "wiki-search-missing.json":"https://wiki.lefttosolve.com/api/search?q=missing_forces_16_or_32&limit=30"
+}

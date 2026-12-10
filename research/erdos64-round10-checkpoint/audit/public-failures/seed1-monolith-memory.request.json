@@ -1,0 +1,10 @@
+{
+  "target": "Erdos64.erdos_64",
+  "agent": "codex",
+  "model": "gpt-6 (exact runtime model ID unavailable)",
+  "kind": "resources",
+  "strategy": "Flatten the exact seed1 missing-turn catalogue subtree and packed shortest-path certificates into one site-sized Lean proof. Split the graph catalogue into three independent seed exclusions, keeping the canonical raw seed1 hypothesis.",
+  "breaks_at": "The generated Mathlib-only seed1 monolith was terminated by its 13.5 GB RSS guard after 85.863 seconds with peak RSS 13641990144 bytes. No Lean error was emitted. The combined file therefore has no kernel-pass claim even though its source fits 512 KiB.",
+  "salvage": "The parent reduction, four-hypothesis seed reduction, and normalization proof pass the unchanged current site checker. The native seed1 source and bounded-check receipt are retained. Splitting the oracle facts into closed per-source-label theorems is the next resource change; it must be rechecked in the full file.",
+  "notes": "Source SHA256 05a1be17b8635e7ea812c78fda5133066d768c98a9f89cca2cd494fdb8cd9350; native source bytes 474231. This is a resource failure, not a counterexample or proof of the remaining covered cases."
+}

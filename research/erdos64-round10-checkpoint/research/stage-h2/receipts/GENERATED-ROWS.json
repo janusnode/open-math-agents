@@ -1,0 +1,75 @@
+{
+  "indices": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    16,
+    17
+  ],
+  "records": [
+    {
+      "index": 3,
+      "source": "Seed0Row03Data",
+      "successors": [
+        16
+      ],
+      "data_bytes": 15631,
+      "data_sha256": "789df7e69bbef51d54d8b1b1e80642b18902202dd24f30505c1c3eb88f264bf3"
+    },
+    {
+      "index": 4,
+      "source": "Seed0Row04Data",
+      "successors": [],
+      "data_bytes": 16092,
+      "data_sha256": "b5246cc54dfb64d988598f3f72db826160c0edd9565d571d9c3a55321eddc16f"
+    },
+    {
+      "index": 5,
+      "source": "Seed0Row05Data",
+      "successors": [],
+      "data_bytes": 19161,
+      "data_sha256": "0c5733ed9bce209ca1c0803ea2f347233f0af788538c3e3b37b901d18d373cef"
+    },
+    {
+      "index": 6,
+      "source": "Seed0Row06Data",
+      "successors": [
+        17
+      ],
+      "data_bytes": 15002,
+      "data_sha256": "703a17790936d436bc42fe697b9688bff3d3882d2221b69b89ce4aa81eaf5e15"
+    },
+    {
+      "index": 16,
+      "source": "Seed0Row16Data",
+      "successors": [],
+      "data_bytes": 18074,
+      "data_sha256": "674a2acfac599d422d7bb65d9c95f283cd93cdb5b6a18518df03bcd1839c38bc"
+    },
+    {
+      "index": 17,
+      "source": "Seed0Row17Data",
+      "successors": [],
+      "data_bytes": 16795,
+      "data_sha256": "94843a0de8f342ac0e59e941e0904b88287bf1d0ec67715a4c73a7328bdae63d"
+    }
+  ],
+  "prefix_successors": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "shared_transform_sha256": "161a75efaaad1eb81ad296cb0a8524af147ad5c82c98b9a564793c9bf309ebff",
+  "proof_status": "Generated numeric data are not trusted until complete fresh Lean checks pass",
+  "phase_cases": [
+    "R_incidence1_0",
+    "R_incidence1_1",
+    "R_incidence1_2",
+    "R_incidence1_3",
+    "R_incidence2_0",
+    "R_incidence2_1"
+  ]
+}

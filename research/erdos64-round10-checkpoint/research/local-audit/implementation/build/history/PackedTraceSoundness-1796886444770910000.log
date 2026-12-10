@@ -1,0 +1,2 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedTraceSoundness.lean:23:6: error: `simp` made no progress
+'OddContact.traceOldPath_of_decreasing' depends on axioms: [propext, sorryAx, Quot.sound]

@@ -1,0 +1,2 @@
+'CoveredContact.row_transition_of_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveredContact.CertifiedEvidenceRow.next_copy' depends on axioms: [propext, Classical.choice, Quot.sound]

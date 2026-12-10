@@ -1,0 +1,30 @@
+{
+  "ownerModules": [
+    {
+      "module": "C3Part01G08",
+      "source_sha256": "0588402a24929c43b9327858d83c6b6edf309c78dea9582d0a2bd8ef1d9b2e44"
+    },
+    {
+      "module": "C3Part01G09",
+      "source_sha256": "1aa5d5aa3735ac211ae8615a63bf4fcc473e428da2e1bba2b4d029e5d877db52"
+    },
+    {
+      "module": "C3Part01G10",
+      "source_sha256": "94d27b42041360532404d4ed784e9add1a6196f4e8c81fb07d51535c5dd121e3"
+    },
+    {
+      "module": "C3Part01G11",
+      "source_sha256": "1f2e281c6ecac9aa204e79f44f596e9d3090683dd7ac3105a0bdd62148633900"
+    },
+    {
+      "module": "C3Part01G12",
+      "source_sha256": "10128d93878ffeec6edd4528b287ecef1db70af77e722ad6f4a735cb2b4c8f52"
+    },
+    {
+      "module": "C3Part01G13",
+      "source_sha256": "59a2da31dae993ef3e31e0bdcff4e82b54b8c98e639b472fd20594ac1d28dceb"
+    }
+  ],
+  "helperStopsBefore": "C3Part01G08",
+  "authorizedBy": "root split heavy slots"
+}

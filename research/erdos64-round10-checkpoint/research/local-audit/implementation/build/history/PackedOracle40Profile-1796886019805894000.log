@@ -1,0 +1,331 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨0, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨0, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨0, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨1, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨1, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨1, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨2, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨2, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨2, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨3, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨3, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨3, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨4, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨4, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨4, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨5, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨5, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨5, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨6, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨6, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨6, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨7, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨7, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨7, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨8, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨8, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨8, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨9, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨9, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨9, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨10, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨10, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨10, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨11, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨11, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨11, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨12, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨12, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨12, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨13, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨13, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨13, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨14, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨14, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨14, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨15, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨15, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨15, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨16, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨16, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨16, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨17, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨17, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨17, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨18, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨18, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨18, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨19, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨19, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨19, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨20, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨20, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨20, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨21, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨21, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨21, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨22, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨22, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨22, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨23, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨23, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨23, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨24, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨24, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨24, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨25, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨25, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨25, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨26, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨26, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨26, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨27, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨27, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨27, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨28, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨28, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨28, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨29, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨29, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨29, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨30, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨30, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨30, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨31, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨31, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨31, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨32, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨32, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨32, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨33, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨33, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨33, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨34, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨34, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨34, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨35, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨35, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨35, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨36, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨36, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨36, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨37, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨37, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨37, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨38, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨38, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨38, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:22:18: error: failed to synthesize
+  Decidable
+    (∀ (v : Fin 40),
+      match oracle ((fun i => i) ⟨39, ⋯⟩) v with
+      | none => False
+      | some p => OldPathValid H ((fun i => i) ⟨39, ⋯⟩) v p ∧ p.length - 1 = distance ((fun i => i) ⟨39, ⋯⟩) v)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/local-audit/implementation/PackedOracle40Profile.lean:40:14: error: Application type mismatch: The argument
+  ho
+has type
+  oracle u v = some p
+but is expected to have type
+  some p = some p
+in the application
+  And.intro ho
+'R10PackedOracle40.oracle_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R10PackedOracle40.oracle_valid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'R10PackedOracle40.lengths_valid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

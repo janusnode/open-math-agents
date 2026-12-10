@@ -1,0 +1,10 @@
+@C3Terminal08.forces32 : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj],
+  (∀ (v : V), G.degree v ≤ 3) →
+    (∀ (v : V) (q : G.Walk v v), q.IsCycle → 12 ≤ q.length) →
+      G.IsBipartite →
+        ¬(SimpleGraph.cycleGraph 16).IsContained G →
+          ¬OddContact.CleanThetaData G 5 →
+            (∀ (x v y : V), G.Adj x v → G.Adj v y → x ≠ y → ∃ E, E 0 = x ∧ E 1 = v ∧ E 2 = y) →
+              ∀ (f : (OddContact.natEdgeGraph 42 C3Targets.edges08).Copy G), (SimpleGraph.cycleGraph 32).IsContained G
+'C3Terminal08.forces32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Evidence08.row' depends on axioms: [propext, Classical.choice, Quot.sound]

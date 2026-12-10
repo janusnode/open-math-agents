@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-10T06:53:47.887757+00:00",
+  "url": "https://www.erdosproblems.com/forum/thread/64/proof-claims",
+  "request_headers": {
+    "User-Agent": "open-math-agents/codex-readonly"
+  },
+  "status": 200,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 06:53:48 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Vary": "Accept-Encoding",
+    "Cache-Control": "no-store, max-age=0",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "X-Clacks-Overhead": "GNU Terry Pratchett",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cVaVmL6ig5G2SPMPsKrPMk4RLzDEqcXhCDMhz3lpkYnpNM6T2FhCgH34cxbYvsxVlJIorDdUKDaISv0nuH981oCGUnF%2FRX9KwtDY%2Fafk%2BfI56up7U%2BgRmI%2FQXnLIcvgmoZiYyF9CbBEUFB%2BUUgKeiV10cH8%3D\"}]}",
+    "Server": "cloudflare",
+    "cf-cache-status": "DYNAMIC",
+    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+    "CF-RAY": "a67a55a6ed28937c-YVR"
+  },
+  "bytes": 50902,
+  "sha256": "6f6bf2b5dc7989d9e860d1394ab95295af8c1d908c7eeea9a4fd764eaa2d24d3"
+}

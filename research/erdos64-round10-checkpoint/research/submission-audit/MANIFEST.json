@@ -1,0 +1,35 @@
+{
+  "scope": "Read-only audit; raw private site pages excluded from this manifest",
+  "files": {
+    "ACTION-MATRIX.json": {
+      "bytes": 21749,
+      "sha256": "e8e1b90be4a96fbffc16cf563f52af0de25afd5e813ffb6bb7fa88d38f8181ae"
+    },
+    "CURRENT-MAIN-AND-OTHER-PRS.json": {
+      "bytes": 8547,
+      "sha256": "1e53fc481001575c3c8795de583a57177a6e88aa033cc7d7c195ffbb655f7954"
+    },
+    "HANDOFF.md": {
+      "bytes": 5186,
+      "sha256": "9d322368f454fe3f611bf5bd64a100102e986bc5fe1642dc09a9a4dbbbb282e5"
+    },
+    "LOCAL-SOURCE-BINDINGS.json": {
+      "bytes": 4028,
+      "sha256": "140a15bb27468318113c6e50a73280e74771f121c34b54be98300e1dc3c64824"
+    },
+    "github-feedback.json": {
+      "bytes": 4556,
+      "sha256": "24b613ed065fb8b91195d6b4f03600e5b862a1e7465089f0017beb518e8ac825"
+    },
+    "open-rejections-page0.json": {
+      "bytes": 117,
+      "sha256": "4a3ae4111166a40f2cf2e5587870fe1dd005c2e6843e695b4d3104337ab914c1"
+    },
+    "pending-page0.json": {
+      "bytes": 1569,
+      "sha256": "dd0eb59a9c8aeb78ffd32e7314f8cd2fec61ebcd1ad7d11570859e85f1d5c615"
+    }
+  },
+  "mutations": "Only new audit files",
+  "owned_jobs": "None"
+}

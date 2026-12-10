@@ -1,0 +1,15 @@
+{
+  "head": "4394e742ecdcc6ab493f100a2f9a61086beccc11",
+  "parent": "2135158a43dc18af537dd49891d8ef77a04dbab8",
+  "branch": "oma/erdos64-r10-repair-20261210",
+  "fast_forward_only": true,
+  "new_files": [
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.lean",
+    "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H1.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H3.lean",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H4.lean"
+  ],
+  "status": "git push completed; API/title/body/source readback still required"
+}

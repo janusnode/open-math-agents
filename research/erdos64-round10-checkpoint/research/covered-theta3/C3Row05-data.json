@@ -1,0 +1,4049 @@
+{
+  "status": "UNTRUSTED exact fixed-order generator; requires Lean kernel checks",
+  "row": 5,
+  "source": "depth3-next3-leaf1-434.json",
+  "N": 43,
+  "faceOrder": [
+    0,
+    1,
+    4,
+    6,
+    2,
+    5,
+    3,
+    7
+  ],
+  "frontierSizes": [
+    4,
+    3,
+    3,
+    5,
+    4,
+    16,
+    55,
+    223
+  ],
+  "leaves": [
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CW012bklmnopqrCDEFGHLK67gfedcRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bklefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bklmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0BATSpqrCDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        26,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0BATSRqrCDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CW012balmnopqrCDEFGHLK67gfedcRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012balefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012balmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0BATSpqrCDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        26,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0BATSRqrCDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        28,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CW0123CrqponmZYXWVUNOPQRcdefg789AB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012baZefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012baZmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123CrqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG01MNUVWXYZmRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        26,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CG01MNUVWXYZmnSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        28,
+        27,
+        38,
+        null,
+        12
+      ],
+      "certificate": "CG0123Crcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32,
+        null,
+        null,
+        null,
+        12
+      ],
+      "certificate": "CW0123456789ATSRQPONUVWpqrCDEFGHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CW01MNUVWXYZabklmnopqDEFGHLK6789AB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bklefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bklmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        38,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG23456789ATSRmlkb",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        26,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG01MNOPQRqDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CW0BATSRQPONM12balmnopqDC3456KLHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012balefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012balmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        38,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG23456789ATSRmlab",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        26,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG01MNOPQRqDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        28,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CW0123CDqponmZYXWVUNOPQRcdefg789AB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        null,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012baZefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        39,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        39,
+        38,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012baZmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqpedcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        38,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        40,
+        39,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDqdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        40,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        39,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG01MNUVWXYZmRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        28,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        26,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        26,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        28,
+        27,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG01MNOPQRqDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        28,
+        27,
+        38,
+        13,
+        12
+      ],
+      "certificate": "CG0123CDcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32,
+        null,
+        null,
+        13,
+        12
+      ],
+      "certificate": "CG01MNUVWpqDEFGHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CW0BATSRQPONM12bklmnopqr43CDEFGHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bklefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bklmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG0BATSpqr456KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG0BATSRqr456KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CW01MNUVWXYZalmnopqr4567gfedcRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012balefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012balmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG0BATSpqr456KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG0BATSRqr456KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CW01234rqponmZYXWVUNOPQRcdefg789AB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        null,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpodcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012baZefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012baZmdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        42,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01234rqpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01MNUVWXYZmRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        28,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        26,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        28,
+        27,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CG01MNUVWXYZmnSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32,
+        null,
+        null,
+        null,
+        4
+      ],
+      "certificate": "CW01MNUVWpqr43CDEFGHLK67gfedcRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CW01MNUVWXYZabklmnopq567gfedcRSTAB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        40,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        40,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        null,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012bklcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        null,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012bkdefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CW0BATSRQPONM12balmnopq543CDEFGHIJ",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        40,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qponcRSTAB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        40,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        null,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        null,
+        38,
+        27,
+        26,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012balcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        39,
+        38,
+        27,
+        26,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012badefg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CW012345qponmZYXWVUNOPQRcdefg789AB",
+      "kind": "c32"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        null,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpofg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        40,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        null,
+        41,
+        42,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012345qpg76KLHIJ",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        38,
+        27,
+        26,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG012baZcdefg789AB",
+      "kind": "badCycle"
+    },
+    {
+      "contact": [
+        3,
+        2,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32,
+        null,
+        null,
+        5,
+        4
+      ],
+      "certificate": "CG01MNUVWpq56789AB",
+      "kind": "badCycle"
+    }
+  ],
+  "leafCount": 223,
+  "uniqueContacts": 223,
+  "statistics": {
+    "c32": 14,
+    "badCycle": 209
+  },
+  "stream": "CW012bklmnopqrCDEFGHLK67gfedcRSTABCG012bkdefg76KLHIJCG0123Crqpofg789ABCG0123CrqponcRSTABCG0123CrqpodcRSTABCG0123CrqpedcRSTABCG0123Crqpofg789ABCG0123CrqpodcRSTABCG012bklefg76KLHIJCG0123CrqpedcRSTABCG012bklmdefg789ABCG0123CrqpedcRSTABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crqdefg789ABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crcdefg789ABCG0BATSpqrCDEFGHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCG0123Crcdefg789ABCG0BATSRqrCDEFGHIJCG0123Crcdefg789ABCW012balmnopqrCDEFGHLK67gfedcRSTABCG012badefg76KLHIJCG0123Crqpofg789ABCG0123CrqponcRSTABCG0123CrqpodcRSTABCG0123CrqpedcRSTABCG0123Crqpofg789ABCG0123CrqpodcRSTABCG012balefg76KLHIJCG0123CrqpedcRSTABCG012balmdefg789ABCG0123CrqpedcRSTABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crqdefg789ABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crcdefg789ABCG0BATSpqrCDEFGHIJCG012balcdefg789ABCG012badefg76KLHIJCG012balcdefg789ABCG012badefg76KLHIJCG0123Crcdefg789ABCG0BATSRqrCDEFGHIJCG0123Crcdefg789ABCW0123CrqponmZYXWVUNOPQRcdefg789ABCG0123CrqpodcRSTABCG0123CrqpedcRSTABCG0123Crqpofg789ABCG0123CrqpodcRSTABCG012baZefg76KLHIJCG0123CrqpedcRSTABCG012baZmdefg789ABCG0123CrqpedcRSTABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crqdefg789ABCG0123Crqdefg789ABCG0123Crcdefg789ABCG0123Crcdefg789ABCG01MNUVWXYZmRSTABCG012baZcdefg789ABCG012baZcdefg789ABCG0123Crcdefg789ABCG01MNUVWXYZmnSTABCG0123Crcdefg789ABCW0123456789ATSRQPONUVWpqrCDEFGHIJCW01MNUVWXYZabklmnopqDEFGHLK6789ABCG012bkdefg76KLHIJCG0123CDqpofg789ABCG0123CDqponcRSTABCG0123CDqpodcRSTABCG0123CDqpedcRSTABCG0123CDqpofg789ABCG0123CDqpodcRSTABCG012bklefg76KLHIJCG0123CDqpedcRSTABCG012bklmdefg789ABCG0123CDqpedcRSTABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDqdefg789ABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDcdefg789ABCG23456789ATSRmlkbCG012bklcdefg789ABCG012bkdefg76KLHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCG0123CDcdefg789ABCG01MNOPQRqDEFGHIJCG0123CDcdefg789ABCW0BATSRQPONM12balmnopqDC3456KLHIJCG012badefg76KLHIJCG0123CDqpofg789ABCG0123CDqponcRSTABCG0123CDqpodcRSTABCG0123CDqpedcRSTABCG0123CDqpofg789ABCG0123CDqpodcRSTABCG012balefg76KLHIJCG0123CDqpedcRSTABCG012balmdefg789ABCG0123CDqpedcRSTABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDqdefg789ABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDcdefg789ABCG23456789ATSRmlabCG012balcdefg789ABCG012badefg76KLHIJCG012balcdefg789ABCG012badefg76KLHIJCG0123CDcdefg789ABCG01MNOPQRqDEFGHIJCG0123CDcdefg789ABCW0123CDqponmZYXWVUNOPQRcdefg789ABCG0123CDqpodcRSTABCG0123CDqpedcRSTABCG0123CDqpofg789ABCG0123CDqpodcRSTABCG012baZefg76KLHIJCG0123CDqpedcRSTABCG012baZmdefg789ABCG0123CDqpedcRSTABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDqdefg789ABCG0123CDqdefg789ABCG0123CDcdefg789ABCG0123CDcdefg789ABCG01MNUVWXYZmRSTABCG012baZcdefg789ABCG012baZcdefg789ABCG0123CDcdefg789ABCG01MNOPQRqDEFGHIJCG0123CDcdefg789ABCG01MNUVWpqDEFGHIJCW0BATSRQPONM12bklmnopqr43CDEFGHIJCG012bkdefg76KLHIJCG01234rqpofg789ABCG01234rqpg76KLHIJCG01234rqponcRSTABCG01234rqpodcRSTABCG01234rqpofg789ABCG01234rqpg76KLHIJCG01234rqpodcRSTABCG012bklefg76KLHIJCG012bklmdefg789ABCG01234rqpg76KLHIJCG0BATSpqr456KLHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCG0BATSRqr456KLHIJCW01MNUVWXYZalmnopqr4567gfedcRSTABCG012badefg76KLHIJCG01234rqpofg789ABCG01234rqpg76KLHIJCG01234rqponcRSTABCG01234rqpodcRSTABCG01234rqpofg789ABCG01234rqpg76KLHIJCG01234rqpodcRSTABCG012balefg76KLHIJCG012balmdefg789ABCG01234rqpg76KLHIJCG0BATSpqr456KLHIJCG012balcdefg789ABCG012badefg76KLHIJCG012balcdefg789ABCG012badefg76KLHIJCG0BATSRqr456KLHIJCW01234rqponmZYXWVUNOPQRcdefg789ABCG01234rqpodcRSTABCG01234rqpofg789ABCG01234rqpg76KLHIJCG01234rqpodcRSTABCG012baZefg76KLHIJCG012baZmdefg789ABCG01234rqpg76KLHIJCG01MNUVWXYZmRSTABCG012baZcdefg789ABCG012baZcdefg789ABCG01MNUVWXYZmnSTABCW01MNUVWpqr43CDEFGHLK67gfedcRSTABCW01MNUVWXYZabklmnopq567gfedcRSTABCG012bkdefg76KLHIJCG012345qpofg789ABCG012345qpg76KLHIJCG012345qponcRSTABCG012345qpofg789ABCG012345qpg76KLHIJCG012345qpg76KLHIJCG012bklcdefg789ABCG012bkdefg76KLHIJCW0BATSRQPONM12balmnopq543CDEFGHIJCG012badefg76KLHIJCG012345qpofg789ABCG012345qpg76KLHIJCG012345qponcRSTABCG012345qpofg789ABCG012345qpg76KLHIJCG012345qpg76KLHIJCG012balcdefg789ABCG012badefg76KLHIJCW012345qponmZYXWVUNOPQRcdefg789ABCG012345qpofg789ABCG012345qpg76KLHIJCG012345qpg76KLHIJCG012baZcdefg789ABCG01MNUVWpq56789AB"
+}

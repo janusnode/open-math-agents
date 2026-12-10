@@ -1,0 +1,20 @@
+{
+  "status": "Native full source checked; official site check pending",
+  "canonical_staged_path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/staged-submission/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H4.lean",
+  "site_source_bytes": 520731,
+  "site_sha256": "1ae8b73a87a191f697b3cee9edb7dd2960336eeaddeec53aabb07f410a1dff22",
+  "native_sha256": "1d6f076e975435001a76126e635b37f8c8d208dd89e029639b5ff5112fc87d96",
+  "common_proof_body_sha256": "c2d3a8de070370479428c3b902b2748eda0a0a188a8a0e6be806281b65ecf2bb",
+  "native_site_body_identical": true,
+  "all65_source_hashes_intact": true,
+  "raw_modular_and_flat_expanded_type_and_axioms_identical": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "native_profile_seconds": 291.5700554589275,
+  "peak_rss_bytes": 11298521088,
+  "source_cap_bytes": 524288,
+  "source_margin_bytes": 3557
+}

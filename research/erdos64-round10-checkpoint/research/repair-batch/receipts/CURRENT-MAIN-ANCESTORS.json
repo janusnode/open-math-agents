@@ -1,0 +1,48 @@
+{
+  "pin": "b046fdb59c82d53f7c00d211ed23d66b74f30e76",
+  "complete_tree": true,
+  "bindings": [
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.lean",
+      "local_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "main_blob": "27bd6305f19d1ce3aae93343596bd7acc695f594",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "local_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "main_blob": "360a6f0f2f2579be7485b66be88c682f2d932f9e",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.lean",
+      "local_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "main_blob": "66e91f4b4ca3cb2ffe9934ba21cb926c12a6d27d",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.lean",
+      "local_blob": "bdc53ef35ce65f03b883a1495fd5e07a728873b5",
+      "main_blob": "bdc53ef35ce65f03b883a1495fd5e07a728873b5",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.lean",
+      "local_blob": "09d7b002f2b11e276592d0dc5339258a173249f4",
+      "main_blob": "09d7b002f2b11e276592d0dc5339258a173249f4",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.H2.R1.lean",
+      "local_blob": "6873dd364f9f09b27a0709125b48e7e97b731727",
+      "main_blob": "6873dd364f9f09b27a0709125b48e7e97b731727",
+      "match": true
+    },
+    {
+      "path": "reductions/Erdos64.erdos_64.R4.lean",
+      "local_blob": "b95f27cb00fe32aad7e3e1dc6079854615a4ed93",
+      "main_blob": "b95f27cb00fe32aad7e3e1dc6079854615a4ed93",
+      "match": true
+    }
+  ]
+}

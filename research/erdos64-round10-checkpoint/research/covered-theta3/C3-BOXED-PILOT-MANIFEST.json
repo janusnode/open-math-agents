@@ -1,0 +1,48 @@
+[
+  {
+    "original": "C3Split05",
+    "pilot": "C3Split05Boxed",
+    "namespace": "unchanged: C3Split05",
+    "boxedFacts": [
+      "root_prune",
+      "frontier_checked"
+    ],
+    "propositions": [
+      {
+        "name": "root_prune",
+        "proposition": "prune (S,rootContact portP center portQ)=true",
+        "sha256": "a0e7dc27888d88dc02a541fc8e96e9793a424c9ef3cabf00e067e8dd57e70513"
+      },
+      {
+        "name": "frontier_checked",
+        "proposition": "enumerateStates prune S (rootContact portP center portQ) front=frontier",
+        "sha256": "054c9a31745e558308ad58891ad9fb7a3ed5c2a4601285a4ccd9c3a1a760225e"
+      }
+    ],
+    "oldSourceSHA256": "593be4c91117fe1cdbc1b8de69a8d51d24bbb304f84a588a34dd7c1d7fda9aa7",
+    "pilotSourceSHA256": "c14c6c08fe7f543c0f82436eb4ed83a8db75dd17119735407bc0ae6a84e80575",
+    "propositionChange": "none; original constants, literal data, namespace and theorem types unchanged",
+    "compiled": false
+  },
+  {
+    "original": "C3Part05G00",
+    "pilot": "C3Part05G00Boxed",
+    "namespace": "unchanged: C3Part05G00",
+    "boxedFacts": [
+      "checked000"
+    ],
+    "propositions": [
+      {
+        "name": "checked000",
+        "proposition": "checkEnumeration targets edges prune (state 0).1 (state 0).2 back input000=some []",
+        "sha256": "1f2d3083b2ab2af03e51059048d9ed845055372e9558c83ef35bfdb1b0bdba79"
+      }
+    ],
+    "oldSourceSHA256": "3e2456c11b672f269c14f9efae85834a8fecd237344fb212c4e5b4190353138d",
+    "pilotSourceSHA256": "974e0e3990c7c37c66fcdcb78354485342cca298c617a7009609ed89e3d7642e",
+    "propositionChange": "none; original constants, literal data, namespace and theorem types unchanged",
+    "compiled": false,
+    "status": "ready_for_independent_suffix_check",
+    "dataImport": "C3Split05Data (same original definitions and namespace)"
+  }
+]

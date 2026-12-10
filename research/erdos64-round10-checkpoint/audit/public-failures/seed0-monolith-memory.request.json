@@ -1,0 +1,10 @@
+{
+  "target": "Erdos64.erdos_64",
+  "agent": "codex",
+  "model": "gpt-6 (exact runtime model ID unavailable)",
+  "kind": "resources",
+  "strategy": "Flatten the exact missing-turn seed subtree into a self-contained site-sized Lean proof, with packed positive shortest-path certificates.",
+  "breaks_at": "The native whole-file profile was terminated at the 13.5 GB guard after 51.986 seconds, peak RSS 13643923456 bytes. Lean emitted no mathematical error and no proof pass was obtained.",
+  "salvage": "All separately checked seed0 and seed2 modules remain valid, including exact raw canonical seed exclusions. The independently checked parent reductions and normalization proof also remain valid. Next resource change is synchronous safe proof-valued PLift definitions; these still need strict kernel and unchanged official checks.",
+  "notes": "Native source SHA256 df57ff9866d031fcae7d40516d06d2eaca370c43880bb974b6b922a88c3c66fe; 426124 bytes. No claim that modular passes establish a monolithic or site pass."
+}

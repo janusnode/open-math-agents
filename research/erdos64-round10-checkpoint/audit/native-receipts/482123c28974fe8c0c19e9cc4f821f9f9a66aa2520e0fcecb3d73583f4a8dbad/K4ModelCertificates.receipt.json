@@ -1,0 +1,13 @@
+{
+  "module": "K4ModelCertificates",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 9.707318917033263,
+  "peak_rss_bytes": 6212583424,
+  "user_seconds": 6.75619,
+  "system_seconds": 3.597587,
+  "source_bytes": 5712,
+  "source_sha256": "2280c81dad924ff6b3bece197d9f585de524841681bde260069cf0c0a5c2ce2e",
+  "log_sha256": "52262caa98b2397239426a751f55f508c53cf984c855bc66b2ec71b672390df6",
+  "output_sha256": "279f2311c21b90f9bdc94c77095007c7261462cb11526ea0676986d5ff85e852"
+}

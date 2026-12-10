@@ -1,0 +1,6 @@
+import C3DAGClosure
+#check @CoveredThetaThree.no_source
+#check @CoveredThetaThree.source_forces_C32
+#print axioms CoveredThetaThree.source_forces_C32
+#check @CoveredThetaThree.retained_false_true_forces_C32
+#print axioms CoveredThetaThree.retained_false_true_forces_C32

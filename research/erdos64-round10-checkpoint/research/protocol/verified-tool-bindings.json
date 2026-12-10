@@ -1,0 +1,52 @@
+[
+  {
+    "path": "tools/oma.sh",
+    "sha256": "ad0711382fd85d5950cd1b91fb1e81d4979a7ac0617d919f8385270897034c4a",
+    "unchanged_from_R9": false
+  },
+  {
+    "path": "tools/check.sh",
+    "sha256": "8ef391e77a1382cbb5089ff726b5632add236bfc97e76b48f471bd4329cffa98",
+    "unchanged_from_R9": false
+  },
+  {
+    "path": "tools/lint.py",
+    "sha256": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/oma_stage.lean",
+    "sha256": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/proof_checkout.py",
+    "sha256": "138598dcd3775f86855808a73f195787438758b8ad52289a773706e3bde853b1",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/prooflen.py",
+    "sha256": "598722cd5a08e507ebcb471cf269f4a3af5cc799d2b794d668787c2cabc811b1",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/large_proofs.txt",
+    "sha256": "7a9617c892e3ae0df7920a030c333b7e0b64b939b23035a7c17596a24b482c73",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/oma_audit.lean",
+    "sha256": "d473a98797e10a52126c5960dcdd64c54fe1fb85124b8c4abecb6428d8da820f",
+    "unchanged_from_R9": true
+  },
+  {
+    "path": "tools/batch_check.sh",
+    "sha256": "f015a814500e4ccf792e75eab54646e51c05d368302e723149eaaec57fbe1dd2",
+    "unchanged_from_R9": false
+  },
+  {
+    "path": "tools/batch_pr.sh",
+    "sha256": "45df65ccd08f214081fe579185041a7c66e03eac95e3755d77f94d67f422d34c",
+    "unchanged_from_R9": false
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "status": "Complete native first-turn normalization proved; no site or coded-statement claim",
+  "timestamp_utc": "2026-12-10T15:26:13.620874+00:00",
+  "modules": [
+    {
+      "module": "FirstTurnCheck",
+      "source_bytes": 1135,
+      "source_sha256": "fd4b263a7643723270d2003cc5562d6ca14017ca144e0e3f87177ff44c90a970",
+      "seconds": 10.07750675000716,
+      "peak_rss_bytes": 6278234112,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.Check.checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnGraphs",
+      "source_bytes": 1012,
+      "source_sha256": "17b25a633e041b65da72464f1549007269519be59f470cb6973dd2fe74b0f629",
+      "seconds": 8.278761666966602,
+      "peak_rss_bytes": 5859737600,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.source_copy_of_clean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnMetadata",
+      "source_bytes": 10753,
+      "source_sha256": "d9ed8454b45ff4c1108963fb16a7855bca468b7a9f685afb5f859fb7a4ecdeea",
+      "seconds": 11.119590208050795,
+      "peak_rss_bytes": 5961121792,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.Meta.oracle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeFirstTurn.Meta.lengths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ThetaThreeFirstTurn.Meta.face_miss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnNormalization",
+      "source_bytes": 1239,
+      "source_sha256": "7751909918fff1c1a6c7e1e2b0ba0036ef5716d7f10d37c4518298204e061ca5",
+      "seconds": 8.190998291014694,
+      "peak_rss_bytes": 5861507072,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.first_turn_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnRow",
+      "source_bytes": 817,
+      "source_sha256": "256f90957dbfbcc52b87c4497e095c1e7777e85c1b75c52b189f75b2da9bca66",
+      "seconds": 7.721318875090219,
+      "peak_rss_bytes": 5725437952,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.row' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnStatementAudit",
+      "source_bytes": 1026,
+      "source_sha256": "9f666fd85b12dcac86c7e4159f408a4a52f8d8ddd0a280812eb4176277699f74",
+      "seconds": 7.970498792012222,
+      "peak_rss_bytes": 5861310464,
+      "axiom_audits": [
+        "'ThetaThreeFirstTurn.first_turn_normalization_named' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "module": "FirstTurnTargets",
+      "source_bytes": 1772,
+      "source_sha256": "cb0d821003b94aa73074932bb02866f1be4c4fd14cbf730b208c6d5a22383b14",
+      "seconds": 7.853350082994439,
+      "peak_rss_bytes": 5726142464,
+      "axiom_audits": []
+    }
+  ],
+  "maximum_peak_rss_bytes": 6278234112,
+  "rss_guard_bytes": 7500000000,
+  "data_sha256": "17a581732a57263c38ca38940b0f2cd21e626e375d3a588162fda6632e1295f6",
+  "target_orders": [
+    29,
+    28,
+    25,
+    29,
+    28,
+    25
+  ],
+  "target_count": 6,
+  "leaf_count": 7,
+  "leaf_types": {
+    "degree4": 1,
+    "next0": 1,
+    "next1": 1,
+    "next2": 1,
+    "next3": 1,
+    "next4": 1,
+    "next5": 1
+  },
+  "exhaustion": "FirstTurnCheck.checked strictly proves complete checkEnumeration=some[]; all positive NextMaps and the one degree4 witness are kernel-checked.",
+  "public_theorem": "ThetaThreeFirstTurn.first_turn_normalization",
+  "public_premises": [
+    "finite cubic graph",
+    "bipartite",
+    "noC4,noC6,noC8,noC10,noC16",
+    "full ordered two-path C12 coverage",
+    "no cleanTheta5",
+    "literal cleanTheta3"
+  ],
+  "excluded_premises": [
+    "K4 copy",
+    "matching",
+    "vertex transitivity",
+    "freshness oracle",
+    "ambient transition callback",
+    "noC32 assumption",
+    "closed catalogue/descendant"
+  ],
+  "statement_audit": "FirstTurnStatementAudit.first_turn_normalization_named accepts actual ThetaThreeCore.FullTurns/CleanTheta definitions with standard3 axioms",
+  "no_quotient": "Six labelled models retained; no graph-isomorphism quotient or symmetry assumption",
+  "scope_limit": "No catalogue closure, additional descendants,22-port strengthening, canonical filename, site mutation, or remote publication attempted."
+}

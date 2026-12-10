@@ -1,0 +1,11 @@
+{
+  "archive": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/covered-theta3-false-true-native.tar.gz",
+  "archiveSha256": "91cf214f543c55a64389382ca976dacced1f6286ad4f08aca5e1d9178e876666",
+  "archiveBytes": 357860,
+  "checkedFileCount": 399,
+  "sourceModuleCount": 392,
+  "plaintextSourceBytes": 1305651,
+  "allArchivedFileHashesMatch": true,
+  "sourceScope": "Only retained k4NextGraph false true30-case; not full Erdos64",
+  "sitePlaintextLimitSatisfied": false
+}

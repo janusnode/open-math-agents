@@ -1,0 +1,96 @@
+{
+  "status": "Read-only final statement/bridge audit PASS; owner final native DAG and type/axiom PASS bindings verified",
+  "source_bindings": [
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3DAGClosure.lean",
+      "sha256": "0a7d430af454fddea296e11403955736ffe55f7358e94eac006c8858e1e4c60c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3DAGClosureAudit.lean",
+      "sha256": "d92ccd4b445f8cbeb234676fdeb2c7a27a6d889ba73b97982fac881be8a8550f"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3SourceGraph.lean",
+      "sha256": "02356537abff04de9f02cac8ff00f76b58d3429e83370d689e736923cce4681b"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Targets.lean",
+      "sha256": "d3fc14883c072a4c7b4f6e29c339c2550a58816f168a52ffdbcec38e09024551"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3ClosedList.lean",
+      "sha256": "b7567a3a2b1329e8536c2148c8256745f4cfd62b671d7b17622678fe4331e92e"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEvidenceRowClosure.lean",
+      "sha256": "903e682c9ca1cdde6ec9a2f76a0ef7d3f962ca47e4479362d7bcb45e45855f3c"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/CoveredEvidenceRow.lean",
+      "sha256": "28ee38a2fcd42ca77d9f6bfaee80318357783e9cb06616252a52d24ed378b568"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Evidence08.lean",
+      "sha256": "96575e5277bad8abcd05342dda868170fa3e8a200b971c866551f2b410e198ac"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/odd-witness/OddWitnessSemantics.lean",
+      "sha256": "84d15d927605df1a7d362d426c8de87414063eab827deb8c0d13bf5dc65d0526"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/ThetaThreeCore.lean",
+      "sha256": "560b45567b0845890675b71c40bf7e9132dec1558457c672cbbda0efda53b7e4"
+    },
+    {
+      "path": "<WORKSPACE>/open-math-agents/.oma/erdos64-round9/theta3/SaturatedK4Extension.lean",
+      "sha256": "530431093b53c99acbd5c908fe7f1501f162f4019baa36fccfaec1d48ce3296c"
+    }
+  ],
+  "theorem": "CoveredThetaThree.source_forces_C32",
+  "raw_inputs": [
+    "V : Type* with Fintype V",
+    "G : SimpleGraph V with DecidableRel G.Adj",
+    "degree at most 3 at every vertex",
+    "every simple closed walk/cycle has length at least 12",
+    "G is bipartite",
+    "no copy of cycleGraph 16",
+    "no CleanThetaData G 5",
+    "every ordered nondegenerate two-edge path extends to a C12 copy with prescribed positions 0, 1, and 2",
+    "an injective adjacency-preserving copy of the explicit 30-vertex graph natEdgeGraph 30 C3Targets.edges00"
+  ],
+  "output": "cycleGraph 32 is contained in G as a graph copy",
+  "clean_theta5_meaning": "Two C12 copies whose entire common vertex support is exactly the aligned initial path of 5 edges, as stated by CleanThetaData.",
+  "no_source_inputs": "AvoidsBadWitnesses G, no CleanThetaData G 5, full ordered two-edge C12 coverage; no ClosedList or other target callback parameter",
+  "callback_audit": "ClosedList is a local proof device. no_source constructs suffix exclusions from the empty drop 10 list backward through explicitly proved h09 through h01, then supplies the proved drop 1 closure to row00.",
+  "empty_menu_lift": "Terminal C3Evidence adapters turn empty-menu LeafEvidence into the original suffix menu by preserving bad/theta evidence and eliminating the impossible [] next-target branch. Their row targets therefore match the explicit backward ClosedList chain.",
+  "source_bridge": "source_adj proves pointwise adjacency equivalence on Fin 30 between k4NextGraph false true and the literal graph; sourceCopy preserves the given copy function and injectivity. It requires the actual K4-next copy as input.",
+  "legacy_interface": "retained_false_true_forces_C32 requires GoodG, no CleanTheta5, FullTurns, and an explicit k4NextGraph false true copy. GoodG has cubic degree, bipartiteness, and exclusions C4/C6/C8/C10/C16; it has no theta3 existence axiom.",
+  "alias_audit": "ThetaThreeCore.CleanTheta and OddContact.CleanThetaData have the same explicit two-C12 formula; FullTurns is exactly the ordered turn statement used by the raw theorem.",
+  "no_canonical_theta3_to_K4_claim": true,
+  "no_pending_target_callback": true,
+  "no_vertex_transitivity_or_matching_in_raw_statement": true,
+  "limits": [
+    "No new compiler run was performed for this independent audit; the owner final PASS artifacts were hash-verified.",
+    "This proves the single retained false/true 30-vertex input case; it does not assert that every theta3 configuration supplies that input or that all Erdos64 cases are solved.",
+    "No 512 KiB site eligibility claim is made for the complete native closure."
+  ],
+  "final_native_checks": [
+    {
+      "module": "C3DAGClosure",
+      "source_sha256": "0a7d430af454fddea296e11403955736ffe55f7358e94eac006c8858e1e4c60c",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build/C3DAGClosure.receipt.json",
+      "seconds": 8.329259958001785,
+      "peak_rss_bytes": 5895241728,
+      "log_sha256": "0c9293a9c9f2956435743abf966aebee78885814263390c65488cdebf94ff893"
+    },
+    {
+      "module": "C3DAGClosureAudit",
+      "source_sha256": "d92ccd4b445f8cbeb234676fdeb2c7a27a6d889ba73b97982fac881be8a8550f",
+      "receipt": "<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/build/C3DAGClosureAudit.receipt.json",
+      "seconds": 7.837076790980063,
+      "peak_rss_bytes": 5748670464,
+      "log_sha256": "7e36bd91ebaf6baebfb3269f8050a9de5dfa3443effd7ff00e157b48106a7be4"
+    }
+  ],
+  "native_plaintext_source_bytes_reported_by_owner": 1305651
+}

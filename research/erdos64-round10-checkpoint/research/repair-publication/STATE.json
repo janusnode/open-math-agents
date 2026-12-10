@@ -1,0 +1,32 @@
+{
+  "author": "janusnode",
+  "base": "6cdc12bf8e44c406264193f2977d80087a37a5c7",
+  "base_tree": "5aaea6ab959eee174194d433e3090f6df1f5d46c",
+  "files": {
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": {
+      "sha256": "5fcc3d5ceafbd701566c233f787dc9f7d07a155b877d915b7a689aab69652a4a",
+      "blob": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+      "bytes": 135650
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": {
+      "sha256": "dfbbd0421680138c99a6c840e8f1e888cc53ae87cf1ab1bfa30de18b2dc0a114",
+      "blob": "2b109d182118db31dc9889e4fb8c52392c81290a",
+      "bytes": 41950
+    },
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": {
+      "sha256": "9f1c079660b3c2f10ff5395fbaff7c776d82727f11074f02071b44a58c46f38e",
+      "blob": "14f35b22f8511bd6f90677e0c081bb84836ddc46",
+      "bytes": 85446
+    }
+  },
+  "created_blobs": {
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean": "f6965e018c0cc7dd1bb702bdd5c11015fb2d39f8",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean": "2b109d182118db31dc9889e4fb8c52392c81290a",
+    "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H1.lean": "14f35b22f8511bd6f90677e0c081bb84836ddc46"
+  },
+  "tree": "eb76be454d96798a092afe9abae9f9d9b481a56c",
+  "head": "2135158a43dc18af537dd49891d8ef77a04dbab8",
+  "branch": "oma/erdos64-r10-repair-20261210",
+  "verified_remote_sources": true,
+  "prepared_at": "2026-12-10T07:24:45.657699+00:00"
+}

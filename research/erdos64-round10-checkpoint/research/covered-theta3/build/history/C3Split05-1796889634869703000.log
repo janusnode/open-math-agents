@@ -1,0 +1,9 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/covered-theta3/C3Split05.lean:20:27: error: Ambiguous term
+  enumerateStates
+Possible interpretations:
+  OddContact.enumerateStates prune S (rootContact portP center portQ) front : List (OddContact.PartialState (Fin 43))
+  
+  CoveredContact.enumerateStates prune S (rootContact portP center portQ)
+    front : List (CoveredContact.PartialState (Fin 43))
+'C3Split05.root_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3Split05.frontier_checked' depends on axioms: [propext, sorryAx, Quot.sound]

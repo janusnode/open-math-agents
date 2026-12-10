@@ -1,0 +1,22 @@
+# Seed0 H2 packaging checkpoint
+
+The exact raw short H2 has a complete strict modular Lean proof. Its self-contained source still needs a fresh monolithic native check and the current official checker before publication.
+
+- Canonical reduction: `../staged-submission/reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.lean`, 5445 bytes, SHA-256 `2a1b8a7f47cfefc0291dc652ac232584bb694a83f7ef30d2aa3c52dd3b79b2b7`.
+- `StageH2Target.RawH2` is text-identical to canonical H2, 901 characters.
+- Reachable model indices: `0,3,4,5,6,16,17`. Exact successor lists are `0 → [3,4,5,6]`, `3 → [16]`, `6 → [17]`, and empty for the remaining four.
+- Every generated row uses only its immediate-successor target table; every positive packet index is re-encoded and every complete stream has been freshly checked by Lean. No unrelated target/no-copy premise is present.
+- `StageH2Common.context_of_counterexample` derives matching from the original graph hypotheses, triple, missing ordered-two-path coverage, and no C32; no extra matching hypothesis occurs in H2.
+- All 22 own native modules pass strict warning-as-error Lean. Maximum peak RSS: 10,282,450,944 bytes; each process has a 600-second / 13.5GB guard. `StageH2.seed0_closed` and `StageH2.raw_h2` use only `propext`, `Classical.choice`, `Quot.sound`.
+- Native source `Seed0Standalone.lean`: 426124 bytes, Mathlib only. Generated site proof: `proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean`, 426191 bytes, SHA-256 `57ebe0cb595e6001d9ce882cd367ac01f2f4ae97f8fa019a21696a457762def4`. Current static lint passes.
+- `receipts/MODULAR-CHECKS.json` binds all native source hashes, logs, resource receipts, and axiom audits. `receipts/FLATTENED-SOURCE.json` binds all 60 source modules and transformations. `REPAIR-PAIRS.json` contains three verified minimal namespace/doc-comment fixes with errors.
+
+The first full 426124-byte native monolith reached the RSS guard after 51.9856 seconds, peak 13,643,923,456 bytes, without a Lean error. Its exact sources/site proof/log/receipt are frozen under `experiments/monolithic-metadata-v1/MANIFEST.json`. Root posted the native resource failure privately (receipt id `0549e2f8feeff05188851b0b`); this was not an official checker rejection.
+
+An isolated candidate now uses 202 ordinary `PLift` proof-data definitions, each checked with `decide +kernel`, to prove one source-label row of the path metadata synchronously. The old prefix's four large closed checks are boxed too. The original distance/oracle/stream theorem statements stay explicit and unchanged; no proof-data assumption is added. Candidate `boxed-rowgood/proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H3.R1.H2.lean` is 456793 bytes, SHA-256 `e9f15d12f391a50eb3a38abdb710f384f10b8b6632c3f1cc874c5639209159c5`. Current static lint passes. A tiny core-Lean syntax probe for `PLift`/`decide +kernel` passes with no axioms and 1.34GB RSS; this does not replace full candidate verification.
+
+The fully serialized native profile finished in 218.253 seconds with peak RSS 10,260,856,832 bytes. Strict exit 1 reported exactly two type mismatches: the prefix actual-transition caller still treated `PrefixPackets.leaves9_checked` and `leaves14_checked` as proofs rather than `PLift` data. All other source elaboration completed; the final axiom report contained recovery `sorryAx`, so this profile is **not** a proof pass. The exact failed version is frozen under `experiments/fully-serialized-before-prefix-projection/MANIFEST.json`.
+
+The corrected `Seed0FullySerializedStandalone.lean` is 458893 bytes, SHA-256 `af947b17e71eb1a5f666fec63873f391011c41232ee29e9ecb6830354ba6ee58`. Its site candidate under `fully-serialized/proofs` is 458960 bytes, SHA-256 `6c69ccf304593beb49f14f9786be36c188e82e2598e5cee68416516c38b82458`, and current static lint passes. Byte equality proves that the only change from the full 218-second profile is adding the two missing `.down` projections (+10 bytes). It uses 238 ordinary boxes total; the raw H2 and public oracle/enumeration theorem types stay unchanged.
+
+Root has queued the corrected H2 for the current official checker after H3/H4, avoiding a redundant complete native rerun. The corrected full pass remains unclaimed pending that check. Exact errors, source hashes, and the two-line repair are in `fully-serialized/PREFIX-PROJECTION-REPAIR.json`. No owned Lean process remains. Root owns all official checks, staging copies, wiki posts, and publication.

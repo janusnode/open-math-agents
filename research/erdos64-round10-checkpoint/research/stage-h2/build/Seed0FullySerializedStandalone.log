@@ -1,0 +1,37 @@
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0FullySerializedStandalone.lean:6246:8: error: Type mismatch
+  PrefixPackets.leaves9_checked
+has type
+  PLift
+    (foldStates
+        (fun state =>
+          checkLeaf Targets.successors00
+            (extensionEdges
+              [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+                (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+                (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+              (cycleLabel state.2))
+            [] (cycleLabel state.2))
+        RowPrefix12Data.expected9 PrefixPackets.input9 =
+      some [])
+of sort `Type` but is expected to have type
+  foldStates leaf RowPrefix12Data.expected9 PrefixPackets.input9 = some []
+of sort `Prop`
+<WORKSPACE>/open-math-agents/.oma/erdos64-round10/stage-h2/Seed0FullySerializedStandalone.lean:6249:8: error: Type mismatch
+  PrefixPackets.leaves14_checked
+has type
+  PLift
+    (foldStates
+        (fun state =>
+          checkLeaf Targets.successors00
+            (extensionEdges
+              [(0, 2), (0, 4), (0, 13), (1, 9), (1, 10), (1, 14), (2, 12), (2, 18), (3, 13), (3, 17), (3, 25), (4, 5),
+                (5, 6), (6, 7), (7, 8), (8, 9), (10, 11), (11, 12), (14, 15), (15, 16), (16, 17), (18, 19), (19, 20),
+                (20, 21), (21, 22), (22, 23), (23, 24), (24, 25)]
+              (cycleLabel state.2))
+            [] (cycleLabel state.2))
+        RowPrefix12Data.expected14 PrefixPackets.input14 =
+      some [])
+of sort `Type` but is expected to have type
+  foldStates leaf RowPrefix12Data.expected14 PrefixPackets.input14 = some []
+of sort `Prop`
+'Seed0StandaloneAudit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
