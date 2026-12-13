@@ -1,0 +1,28 @@
+{
+  "girth18": [
+    "Wide18Dyadic",
+    "G18Pair",
+    "G18Close",
+    "Any18Base",
+    "Any18Check0",
+    "Any18Check1",
+    "Any18Check2",
+    "Any18Check3",
+    "Any18Check4",
+    "Any18Check5",
+    "Any18Check6",
+    "Any18Check7",
+    "Any18Check8",
+    "Any18Dyadic",
+    "Complete18"
+  ],
+  "independent": [
+    "Complete10",
+    "Complete12",
+    "Complete14",
+    "DeepFlat",
+    "SharpBalance",
+    "Shortest",
+    "Unified"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file": "reductions/Erdos64.erdos_64.R5.H1.R1.lean",
+  "source_sha256": "eb19bca584a6e508de9079328a852db39c41c0557b761dd8652bf0990f172505",
+  "source_bytes": 3729,
+  "exit_code": 0,
+  "seconds": 14.341104791965336,
+  "peak_rss_bytes": 6043107328,
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "guard_ok": true,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verdict_sha256": "51706641b8d4dd2f40c93ae8f69da6e8f1db93ff213908681e1cec0822046f0b",
+  "timeout": false,
+  "memory_limited": false,
+  "sampled_tree_peak_rss_bytes": 6460588032,
+  "rss_guard_bytes": 13500000000
+}

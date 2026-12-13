@@ -1,0 +1,187 @@
+[
+  {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/280281",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "user": "janusnode",
+    "head": "fba4ded5f74b56506ce2986ce3ade38041727f40",
+    "allFilesVerified": true,
+    "checkedAt": "2026-12-13T05:12:42.680824+00:00",
+    "base": "d8585d99aa5ed155ab3c3e72a912651635ef50f0",
+    "title": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1",
+    "files": {
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H1.lean": {
+        "oid": "62f2cc146ee1e23bbf5b1b686e58d464e5daf263",
+        "source_sha256": "ba28cae1961399a3ce75e5030a6bf270cec02d18cbcdc9d90f744873e33aa28e",
+        "size": 250429
+      }
+    },
+    "review": {
+      "checkedAt": "2026-12-13T07:06:30.331769+00:00",
+      "number": 280281,
+      "updated_at": "2026-12-13T05:12:34Z",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "comments": 0,
+      "review_comments": 0,
+      "changed_files": 1
+    }
+  },
+  {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/279913",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "user": "janusnode",
+    "head": "0804e0871bf4dcb13a5ccd07b4554c1ed68b005d",
+    "allFilesVerified": true,
+    "checkedAt": "2026-12-13T04:34:22.598292+00:00",
+    "base": "d8585d99aa5ed155ab3c3e72a912651635ef50f0",
+    "title": "Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2",
+    "files": {
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H2.lean": {
+        "oid": "854e207224675336221ade6ee3995a1fd1426bd9",
+        "source_sha256": "0c15220845bf5738f0b0a8a50ece5a4d3349e131b70883e2d9e064232b0a11c3",
+        "size": 124698
+      }
+    },
+    "review": {
+      "checkedAt": "2026-12-13T07:06:29.620594+00:00",
+      "number": 279913,
+      "updated_at": "2026-12-13T04:33:52Z",
+      "state": "open",
+      "merged": false,
+      "mergeable": null,
+      "mergeable_state": "unknown",
+      "comments": 0,
+      "review_comments": 0,
+      "changed_files": 1
+    }
+  },
+  {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/280640",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "user": "janusnode",
+    "head": "f345a7ee0f5bb71801f84b557c64d65af14c2059",
+    "allFilesVerified": true,
+    "checkedAt": "2026-12-13T05:48:20.714044+00:00",
+    "base": "d8585d99aa5ed155ab3c3e72a912651635ef50f0",
+    "title": "[batch] 2 files: Erdos64.erdos_64.R4.H2.R1.H2.R1.H3.R1.H3.R2, Erdos64.erdos_64.R4.H2.R1.H2.R1.H3.R1.H3.R2.H1",
+    "files": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H2.R1.H3.R1.H3.R2.lean": {
+        "oid": "5c4318513d6df2660563ab938e2090c26055bc84",
+        "source_sha256": "b8d4808b5898908cdc38764231093becd9c84e7b5740c555fce83d16c5cb1286",
+        "size": 3697
+      },
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H2.R1.H3.R1.H3.R2.H1.lean": {
+        "oid": "add93f4d72c280fd7b59965f8e6f9f277930f03e",
+        "source_sha256": "145a0d024c29970bf8488d2846543509a447fe3d27b2e16740e95a4ffcbd1722",
+        "size": 179453
+      }
+    },
+    "review": {
+      "checkedAt": "2026-12-13T07:06:31.030556+00:00",
+      "number": 280640,
+      "updated_at": "2026-12-13T05:48:10Z",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "comments": 0,
+      "review_comments": 0,
+      "changed_files": 2
+    }
+  },
+  {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/280925",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "user": "janusnode",
+    "head": "6f9fd14f707e595cf6c4569dbf8dc25df0c2f137",
+    "allFilesVerified": true,
+    "checkedAt": "2026-12-13T06:12:33.470724+00:00",
+    "base": "d8585d99aa5ed155ab3c3e72a912651635ef50f0",
+    "title": "[batch] 4 files: Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H3.R2 and H1-H3",
+    "files": {
+      "reductions/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H3.R2.lean": {
+        "oid": "3aa53c37ff456e017553aadaefc009abca2e385f",
+        "source_sha256": "cb7158971ac62f7ca3027b30bfbaf5ea924318ab3ef3f5a1c6ebeeec7ca19b8f",
+        "size": 7310
+      },
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H3.R2.H1.lean": {
+        "oid": "b459365d82b9e562c4874243bf2ef5963caa1461",
+        "source_sha256": "496a536b496760359c25453e882e78a5d6563434bfc603d95e62a504594f4d08",
+        "size": 80560
+      },
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H3.R2.H2.lean": {
+        "oid": "f6883d4cffd080b42ae70c4684d8081c483b9e45",
+        "source_sha256": "5e3b9ddb8c57ffff5cc3e755be93aee673cb28213e710a2b2e11adc886bf0fae",
+        "size": 250321
+      },
+      "proofs/Erdos64.erdos_64.R4.H2.R1.H1.R1.H2.R1.H3.R2.H3.lean": {
+        "oid": "2aba0a05ca6893a21b8707f4914a63c5aec65e71",
+        "source_sha256": "6da4b183e879cf5731c166c85b622ad4bd2a9d6e4713b1c1272d265b68fe9036",
+        "size": 435253
+      }
+    },
+    "review": {
+      "checkedAt": "2026-12-13T07:06:31.719419+00:00",
+      "number": 280925,
+      "updated_at": "2026-12-13T06:23:27Z",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "comments": 0,
+      "review_comments": 0,
+      "changed_files": 4
+    }
+  },
+  {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/281285",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "user": "janusnode",
+    "head": "330b3fd9abeded07a69d3e69de4f935cb9e6a29f",
+    "allFilesVerified": true,
+    "checkedAt": "2026-12-13T06:45:41.004407+00:00",
+    "base": "d64b4472cc6f048c92fc3e7cb2180e0810fe7348",
+    "title": "[batch] 3 files: Erdos64.erdos_64.R5.H1.R1 and H1-H2",
+    "files": {
+      "reductions/Erdos64.erdos_64.R5.H1.R1.lean": {
+        "oid": "8d9e893f38f57e40594b527c54afbeddefd91513",
+        "source_sha256": "eb19bca584a6e508de9079328a852db39c41c0557b761dd8652bf0990f172505",
+        "size": 3729
+      },
+      "proofs/Erdos64.erdos_64.R5.H1.R1.H1.lean": {
+        "oid": "5b60bebcfc5f4baf2f1653a6b9547595804ad904",
+        "source_sha256": "6b4febc289abe4e383c6e3a92a5360e7dbbd69fd47c5c774c83bcec4bb04014c",
+        "size": 245503
+      },
+      "proofs/Erdos64.erdos_64.R5.H1.R1.H2.lean": {
+        "oid": "8746532ad2086ec22bea2182bbb3b0fb59c37429",
+        "source_sha256": "3aad22904770c2d0f91a9960f26e726470185224a9a92c96eb885325dff1b1f4",
+        "size": 292424
+      }
+    },
+    "review": {
+      "checkedAt": "2026-12-13T07:06:32.414725+00:00",
+      "number": 281285,
+      "updated_at": "2026-12-13T06:45:34Z",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "comments": 0,
+      "review_comments": 0,
+      "changed_files": 3
+    }
+  }
+]
