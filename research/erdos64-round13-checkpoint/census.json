@@ -1,0 +1,44 @@
+{
+  "coupled": [
+    {
+      "blocks": 735,
+      "counts": {
+        "complete": 51752,
+        "earlier": 7658,
+        "six_edge_overlap": 18304
+      },
+      "rows": 137,
+      "stars": 1002,
+      "tagged_cases": 1139,
+      "terminal_prefixes": 77714,
+      "words": 2097152
+    },
+    {
+      "blocks": 549,
+      "counts": {
+        "complete": 37097,
+        "earlier": 5947,
+        "six_edge_overlap": 14562
+      },
+      "rows": 66,
+      "stars": 1045,
+      "tagged_cases": 1111,
+      "terminal_prefixes": 57606,
+      "words": 2097152
+    }
+  ],
+  "independent_tickets": 326,
+  "turn": {
+    "blocks": 268,
+    "counts": {
+      "checked_64": 183,
+      "earlier": 41020,
+      "long_overlap": 3680,
+      "periodic": 2,
+      "short_products": 1165,
+      "six_edge_overlap": 21017
+    },
+    "terminal_prefixes": 67067,
+    "words": 4194304
+  }
+}

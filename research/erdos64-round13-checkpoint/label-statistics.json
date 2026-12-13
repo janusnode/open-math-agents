@@ -1,0 +1,331 @@
+[
+  {
+    "candidates": 7807,
+    "contacts": {
+      "already_alternating": 18,
+      "board_need_products": 796,
+      "board_pairs": 459,
+      "board_potential": 18642,
+      "mixed_pairs": 5832,
+      "mixed_potential": 16872,
+      "mixed_stars": 1944,
+      "product_steps": 1185,
+      "star_pairs": 7788,
+      "star_potential": 29046
+    },
+    "encoded_bits": 2591925,
+    "encoded_blocks": 459,
+    "examples": {
+      "board3": {
+        "gaps": [
+          1,
+          8,
+          1
+        ],
+        "start": 0,
+        "tags": [
+          2,
+          32,
+          31
+        ],
+        "widths": [
+          7,
+          3,
+          2
+        ],
+        "word": "ababababacacbcbcbcbcac"
+      },
+      "board6": {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        "start": 0,
+        "tags": [
+          2,
+          30,
+          33,
+          1,
+          1,
+          24
+        ],
+        "widths": [
+          5,
+          3,
+          1,
+          1,
+          1,
+          2
+        ],
+        "word": "abababacacbacbcbcabcac"
+      },
+      "short_relation": {
+        "code": 1145,
+        "seed": "ababababababababababac",
+        "steps": [
+          [
+            1145,
+            "babababacababababababa",
+            "ababababababababababac",
+            "babababacbabababac"
+          ]
+        ]
+      },
+      "star": {
+        "code": 490718976,
+        "gaps": [
+          3,
+          1,
+          6
+        ],
+        "start": 0,
+        "tags": [
+          4,
+          17,
+          37
+        ],
+        "widths": [
+          9,
+          2,
+          1
+        ],
+        "word": "ababababababacabcacbac"
+      },
+      "two_products": {
+        "code": 4333861,
+        "seed": "ababababababacabacabac",
+        "steps": [
+          [
+            293,
+            "bababababacabacabacaba",
+            "abacabacababababababac",
+            "bababababacbababababac"
+          ],
+          [
+            529,
+            "babacbababababacbababa",
+            "ababababababacabacabac",
+            "abababacabacabacbabacbababababac"
+          ]
+        ]
+      }
+    },
+    "inner_forks": 89996,
+    "kept": [
+      "ababababababababababab",
+      "abababababacabacacabac",
+      "abababababacbcbcacbcbc",
+      "ababababacabacacacabac",
+      "ababababacacabacabacac"
+    ],
+    "lean_forks": 456,
+    "leaves": 90455,
+    "max_block_bits": 9142,
+    "mode": "involutions",
+    "product_depth": {
+      "1": 2629,
+      "2": 2052,
+      "3": 234,
+      "4": 186
+    },
+    "product_lengths": {
+      "6": 159,
+      "10": 368,
+      "12": 3,
+      "14": 673,
+      "16": 28,
+      "18": 1352,
+      "20": 64,
+      "32": 2454
+    },
+    "raw_words": 6291456,
+    "residual": {
+      "board3": 93,
+      "board6": 12,
+      "kept": 5
+    },
+    "terminals": {
+      "backtrack": 26656,
+      "earlier": 47075,
+      "overlap": 8917,
+      "product": 5101,
+      "residual": 110,
+      "star": 2596
+    },
+    "weighted_words": {
+      "backtrack": 26656,
+      "earlier": 6218383,
+      "overlap": 38610,
+      "product": 5101,
+      "residual": 110,
+      "star": 2596
+    }
+  },
+  {
+    "candidates": 18552,
+    "contacts": {
+      "board_need_products": 895,
+      "board_pairs": 525,
+      "board_potential": 23097,
+      "product_steps": 1478,
+      "star_pairs": 32742,
+      "star_potential": 140131
+    },
+    "encoded_bits": 4531133,
+    "encoded_blocks": 820,
+    "examples": {
+      "board3": {
+        "gaps": [
+          2,
+          5,
+          3
+        ],
+        "start": 1,
+        "tags": [
+          10,
+          5,
+          9
+        ],
+        "widths": [
+          7,
+          3,
+          2
+        ],
+        "word": "ababababbbbababababbbb"
+      },
+      "board6": {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          3
+        ],
+        "start": 0,
+        "tags": [
+          2,
+          6,
+          2,
+          39,
+          4,
+          17
+        ],
+        "widths": [
+          3,
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "word": "ababacacababacacabbacc"
+      },
+      "short_relation": {
+        "code": 1191,
+        "seed": "ababababababababababac",
+        "steps": [
+          [
+            1191,
+            "babababacababababababa",
+            "acacacacacacacacacacab",
+            "cacacacabbabababac"
+          ]
+        ]
+      },
+      "star": {
+        "code": 489705480,
+        "gaps": [
+          3,
+          1,
+          6
+        ],
+        "start": 0,
+        "tags": [
+          4,
+          26,
+          13
+        ],
+        "widths": [
+          9,
+          2,
+          1
+        ],
+        "word": "ababababababacccaccccc"
+      },
+      "two_products": {
+        "code": 7725177,
+        "seed": "ababababababacababbacc",
+        "steps": [
+          [
+            121,
+            "babababababacababbacca",
+            "abbaccababababababacab",
+            "babababababacabbabababababacab"
+          ],
+          [
+            943,
+            "bacabbabababababacabbababababa",
+            "acacacacacacabbaccacab",
+            "acabacabbaccacabbacabbababababab"
+          ]
+        ]
+      }
+    },
+    "inner_forks": 154560,
+    "kept": [
+      "ababababababababababab",
+      "ababbabacccababbabaccc",
+      "bbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "lean_forks": 817,
+    "leaves": 155380,
+    "max_block_bits": 9195,
+    "mode": "paired",
+    "product_depth": {
+      "1": 3141,
+      "2": 3606,
+      "3": 538,
+      "4": 243
+    },
+    "product_lengths": {
+      "2": 120,
+      "4": 2,
+      "6": 211,
+      "8": 6,
+      "10": 405,
+      "12": 11,
+      "14": 720,
+      "16": 73,
+      "18": 1437,
+      "20": 208,
+      "32": 4335
+    },
+    "raw_words": 6291456,
+    "residual": {
+      "board3": 90,
+      "board6": 17,
+      "kept": 3
+    },
+    "terminals": {
+      "backtrack": 46625,
+      "earlier": 65996,
+      "overlap": 24207,
+      "product": 7528,
+      "residual": 110,
+      "star": 10914
+    },
+    "weighted_words": {
+      "backtrack": 46625,
+      "earlier": 6098802,
+      "overlap": 127477,
+      "product": 7528,
+      "residual": 110,
+      "star": 10914
+    }
+  }
+]
